@@ -1,0 +1,13 @@
+{
+    "name": "Western Sahara Claims Fix",
+    "id": "com.riggsmarkham.western-sahara-mod",
+    "version": "0.1",
+    "game_id": "victoria3",
+    "supported_game_version": "1.*",
+    "short_description": "Fixes claims on the Western Sahara with new journal entries",
+    "tags": ["morocco","france","spain","journal"],
+    "relationships": [],
+    "game_custom_data" : {
+      "multiplayer_synchronized" : true
+    }
+}

@@ -1,0 +1,228 @@
+﻿namespace = french_pop
+
+# add modifier to french homelands
+french_pop.1 = {
+	type = country_event
+	title = french_pop.1.t
+	desc = french_pop.1.d
+	flavor = french_pop.1.f
+	is_popup = yes
+	
+	event_image = {
+		video = "europenorthamerica_rich_and_poor"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	duration = 3
+
+	trigger = {
+		this = c:FRA
+		NOT = { has_variable = french_pop_triggered }
+	}
+
+	option = { 
+		name = french_pop.1.a
+		every_scope_state = {
+			limit = {
+				state_region = { 
+					is_homeland = cu:french
+				}
+			}
+			add_modifier = {
+				name = french_pop_mod
+				months = -1
+			}
+		}
+		set_variable = french_pop_triggered
+		set_variable = french_pop_slowing_unnoticed
+	}
+}
+
+# journal starting event
+french_pop.2 = {
+	type = country_event
+	title = french_pop.2.t
+	desc = french_pop.2.d_2
+	flavor = french_pop.2.f
+	
+	event_image = {
+		video = "unspecific_politicians_arguing"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	duration = 3
+
+	trigger = {
+	}
+
+	immediate = {
+		remove_variable = french_pop_slowing_unnoticed
+	}
+	
+	option = {
+		name = french_pop.2.a
+		add_journal_entry = { type = je_french_pop }
+	}
+	option = {
+		name = french_pop.2.b
+		add_journal_entry = { type = je_french_pop }
+	}
+	option = {
+		name = french_pop.2.c
+		add_journal_entry = { type = je_french_pop }
+	}
+	option = {
+		name = french_pop.2.d
+		default_option = yes
+		add_journal_entry = { type = je_french_pop }
+	}
+}
+
+# remove modifier from non-french state
+french_pop.3 = {
+	type = country_event
+	placement = scope:formerly_french_state
+	title = french_pop.3.t
+	desc = french_pop.3.d
+	flavor = french_pop.3.f
+	
+	event_image = {
+		video = "unspecific_world_fair"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	duration = 3
+
+	trigger = {
+		NOR = {
+			this = c:FRA
+			has_variable = already_triggered_removal
+		}
+		any_scope_state = {
+			has_modifier = french_pop_mod
+		}
+	}
+
+	immediate = {
+		random_scope_state = {
+			limit = {
+				has_modifier = french_pop_mod
+			}
+			save_scope_as = formerly_french_state
+		}
+		set_variable = already_triggered_removal
+	}
+	
+	option = {
+		name = french_pop.3.a
+		every_scope_state = {
+			limit = { has_modifier = french_pop_mod }
+			remove_modifier = french_pop_mod
+		}
+		remove_variable = already_triggered_removal
+	}
+}
+
+# adding modifier to newly french state
+french_pop.4 = {
+	type = country_event
+	placement = scope:new_french_state
+	title = french_pop.4.t
+	desc = french_pop.4.d
+	flavor = french_pop.4.f
+	
+	event_image = {
+		video = "europenorthamerica_rich_and_poor"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	duration = 3
+
+	trigger = {
+		this = c:FRA
+		has_variable = french_pop_triggered
+		NOR = { 
+			has_variable = french_pop_solved
+			has_variable = already_triggered_addition
+		}
+		any_scope_state = {
+			state_region = { 
+				is_homeland = cu:french
+			}
+			NOT = { has_modifier = french_pop_mod }
+		}
+	}
+
+	immediate = {
+		random_scope_state = {
+			limit = {
+				state_region = { 
+					is_homeland = cu:french
+				}
+				NOT = { has_modifier = french_pop_mod }
+			}
+			save_scope_as = new_french_state
+		}
+		set_variable = already_triggered_addition
+	}
+
+	option = { 
+		name = french_pop.4.a
+		every_scope_state = {
+			limit = {
+				state_region = { 
+					is_homeland = cu:french
+				}
+				NOT = { has_modifier = french_pop_mod }
+			}
+			add_modifier = {
+				name = french_pop_mod
+				months = -1
+			}
+		}
+		remove_variable = already_triggered_addition
+	}
+}
+
+# remove modifier from all french states (end of je)
+french_pop.5 = {
+	type = country_event
+	title = french_pop.5.t
+	desc = french_pop.5.d
+	flavor = french_pop.5.f
+	is_popup = yes
+	
+	event_image = {
+		video = "unspecific_world_fair"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	duration = 3
+
+	trigger = {
+	}
+	
+	option = {
+		name = french_pop.5.a
+		set_variable = french_pop_solved
+		every_scope_state = {
+			limit = { has_modifier = french_pop_mod }
+			remove_modifier = french_pop_mod
+		}
+	}
+}

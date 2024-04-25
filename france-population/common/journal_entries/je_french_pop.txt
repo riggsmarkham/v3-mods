@@ -1,0 +1,114 @@
+﻿je_french_pop = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	is_shown_when_inactive = {
+		has_variable = french_pop_slowing_unnoticed
+	}
+
+	possible = {
+		OR = {
+			# just lost a war and french territory
+			AND = {
+				custom_tooltip = {
+					text = lost_war_tt
+					OR = {
+						has_variable = recently_lost_war
+						AND = {
+							has_variable = recently_had_war
+							NOT = {
+								has_variable = recently_won_war
+							}
+						}
+					}
+				}
+				any_state = {
+					state_region = { 
+						is_homeland = cu:french
+					}
+					custom_tooltip = {
+						text = originally_owned_french_homelands_tt
+						OR = {
+							state_region = s:STATE_LANGUEDOC
+							state_region = s:STATE_RHONE
+							state_region = s:STATE_FRENCH_LOW_COUNTRIES
+							state_region = s:STATE_PICARDY
+							state_region = s:STATE_ALSACE_LORRAINE
+							state_region = s:STATE_POITOU
+							state_region = s:STATE_GUYENNE
+							state_region = s:STATE_AUVERGNE_LIMOUSIN
+							state_region = s:STATE_BRITTANY
+							state_region = s:STATE_BURGUNDY
+							state_region = s:STATE_CHAMPAGNE
+							state_region = s:STATE_FRANCHE_COMTE
+							state_region = s:STATE_LORRAINE
+							state_region = s:STATE_AQUITAINE
+							state_region = s:STATE_MAINE_ANJOU
+							state_region = s:STATE_ORLEANS
+							state_region = s:STATE_ILE_DE_FRANCE
+							AND = {
+								state_region = s:STATE_PROVENCE
+								state_region = {
+									NOT = {
+										any_scope_state = {
+											owner = c:FRA
+										}
+									}
+								}
+							}
+						}
+					}
+					NOT = { owner = root }
+				}
+			}
+			# smaller population than a western european rival
+			any_rival_country = {
+				total_population > 10000000
+			}
+			# default way through techs
+			AND = {
+				has_technology_researched = nationalism
+				has_technology_researched = identification_documents
+			}
+		}
+	}
+
+	immediate = {
+		trigger_event = { id = french_pop.2 popup = yes }
+	}
+
+	complete = {
+		calc_true_if = {
+			amount >= 4
+			has_law = law_type:law_no_womens_rights
+			OR = {
+				has_law = law_type:law_state_religion
+				ig:ig_devout = {
+					is_powerful = yes
+					is_in_government = yes
+				}
+			}
+			AND = {
+				has_law = law_type:law_religious_schools
+				has_law = law_type:law_charitable_health_system
+			}
+			OR = {
+				has_law = law_type:law_agrarianism
+				has_law = law_type:law_traditionalism
+			}
+			institution_investment_level = {
+				institution = institution_social_security
+				value >= 4
+			}
+		}
+	}
+
+	on_complete = {
+		trigger_event = { id = french_pop.5 popup = yes }
+	}
+
+	weight = 100
+	should_be_pinned_by_default = yes
+	can_revolution_inherit = yes
+	transferable = no
+	can_deactivate = no
+}
