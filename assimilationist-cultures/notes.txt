@@ -1,0 +1,10 @@
+Existing assimilationist cultures:
+afro_american - USA Anglophone, African
+afro_brazilian - Brazil Lusophone, African
+afro_caribbean - Caribbean Anglophone, African
+afro_caribeno - Caribbean Hispanophone, African
+afro_antillean - Caribbean Francophone, African
+
+Countries that need a primary culture:
+India (BHT) - South Asian Heritage, Hindu, Hindustani, Indian Ethnicity
+Indonesia (IDN) - Southeast Asian Heritage, Sunni, Malay Culture, Asian Ethnicity
