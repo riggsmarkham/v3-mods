@@ -161,7 +161,7 @@ print("Multicultural Countries: ",len(multicultural_countries))
 # for k, v in multicultural_countries.items():
 #     print(k + ": " + str(v['cultures']))
 
-weird_multicultural_countries = dict((k, v) for k, v in multicultural_countries.items() if v['cultures'] == sorted(v['cultures']) and len(v['cultures']) > 2)
+weird_multicultural_countries = dict((k, v) for k, v in multicultural_countries.items() if v['cultures'] == sorted(v['cultures']) and len(v['cultures']) > 1)
 
 print("Weird Multicultural Countries: ",len(weird_multicultural_countries))
 
@@ -194,6 +194,10 @@ print("Truly Multicultural Countries: ",len(truly_multicultural_countries))
 
 # for key in truly_multicultural_countries:
 #     print(key + ": " + str(truly_multicultural_countries[key]['traits']))
+
+# for key in truly_multicultural_countries:
+#     if key in weird_multicultural_countries:
+#         print(key + ": " + str(weird_multicultural_countries[key]['cultures']) + " - " + str(truly_multicultural_countries[key]['traits']))
 
 boring_countries = {}
 for code in list(filter(lambda x: x not in multicultural_countries, country_info)):
@@ -290,6 +294,6 @@ def write_to_file(cultures, filename):
         for culture in cultures:
             file.write(culture.file_format())
 
-filename = "assimilationist-cultures\\common\\cultures\\assimilationist_cultures.txt"
-new_cultures = create_assimilationist_cultures(country_info, culture_dict, heritage_list)
-write_to_file(new_cultures, filename)
+# filename = "assimilationist-cultures\\common\\cultures\\assimilationist_cultures.txt"
+# new_cultures = create_assimilationist_cultures(country_info, culture_dict, heritage_list)
+# write_to_file(new_cultures, filename)
