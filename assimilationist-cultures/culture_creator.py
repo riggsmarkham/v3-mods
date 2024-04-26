@@ -158,6 +158,15 @@ multicultural_countries = dict((k, v) for k, v in country_info.items() if len(v[
 
 print("Multicultural Countries: ",len(multicultural_countries))
 
+# for k, v in multicultural_countries.items():
+#     print(k + ": " + str(v['cultures']))
+
+weird_multicultural_countries = dict((k, v) for k, v in multicultural_countries.items() if v['cultures'] == sorted(v['cultures']) and len(v['cultures']) > 2)
+
+print("Weird Multicultural Countries: ",len(weird_multicultural_countries))
+
+# for k, v in weird_multicultural_countries.items():
+#     print(k + ": " + str(v['cultures']))
 
 truly_multicultural_countries = {}
 for country_code, info in multicultural_countries.items():
@@ -183,14 +192,14 @@ for country_code, info in multicultural_countries.items():
 
 print("Truly Multicultural Countries: ",len(truly_multicultural_countries))
 
-for key in truly_multicultural_countries:
-    print(key + ": " + str(truly_multicultural_countries[key]['traits']))
+# for key in truly_multicultural_countries:
+#     print(key + ": " + str(truly_multicultural_countries[key]['traits']))
 
 boring_countries = {}
 for code in list(filter(lambda x: x not in multicultural_countries, country_info)):
     boring_countries[code] = country_info[code]
 
-print(len(boring_countries))
+print("Boring Countries: ", len(boring_countries))
 
 class Heritage:
     def __init__(self, code, name, cultures, ethnicity):
@@ -258,14 +267,14 @@ heritage_list = [
 def create_assimilationist_cultures(countries, cultures, heritages) -> list:
     new_cultures = []
     for code, country in countries.items():
-        sole_culture = cultures[country['cultures'][0]]
-        for heritage in filter(lambda x: x.code != sole_culture.heritage, heritages):
-            new_culture = deepcopy(sole_culture)
+        first_culture = cultures[country['cultures'][0]]
+        for heritage in filter(lambda x: x.code != first_culture.heritage, heritages):
+            new_culture = deepcopy(first_culture)
             new_culture.name = code.lower() + heritage.name_code
             new_culture.heritage = heritage.code
-            new_culture.male_common_first_names = heritage.mix_male_first_names(sole_culture.male_common_first_names)
-            new_culture.female_common_first_names = heritage.mix_female_first_names(sole_culture.female_common_first_names)
-            new_culture.common_last_names = heritage.mix_last_names(sole_culture.common_last_names)
+            new_culture.male_common_first_names = heritage.mix_male_first_names(first_culture.male_common_first_names)
+            new_culture.female_common_first_names = heritage.mix_female_first_names(first_culture.female_common_first_names)
+            new_culture.common_last_names = heritage.mix_last_names(first_culture.common_last_names)
             new_culture.male_noble_first_names = []
             new_culture.female_noble_first_names = []
             new_culture.noble_last_names = []
@@ -282,5 +291,5 @@ def write_to_file(cultures, filename):
             file.write(culture.file_format())
 
 filename = "assimilationist-cultures\\common\\cultures\\assimilationist_cultures.txt"
-new_cultures = create_assimilationist_cultures(boring_countries, culture_dict, heritage_list)
+new_cultures = create_assimilationist_cultures(country_info, culture_dict, heritage_list)
 write_to_file(new_cultures, filename)
