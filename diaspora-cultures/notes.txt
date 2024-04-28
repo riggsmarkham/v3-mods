@@ -1,12 +1,38 @@
-Existing assimilationist cultures:
-afro_american - USA Anglophone, African
-afro_brazilian - Brazil Lusophone, African
-afro_caribbean - Caribbean Anglophone, African
-afro_caribeno - Caribbean Hispanophone, African
-afro_antillean - Caribbean Francophone, African
+Existing diaspora cultures:
+afro_american - USA area, African
+dixie - New Africa, European
+afro_brazilian - Brazil area, African
+brazilian - Brazil area, European
+afro_caribbean - Caribbean area-Anglophone, African
+afro_caribeno - Caribbean area-Hispanophone, African
+caribeno - Caribbean area-Hispanophone, European
+afro_antillean - Caribbean area-Francophone (+ Louisiana), African
 
 Countries that need a primary culture:
-India (BHT) - South Asian Heritage, Hindu, Hindustani, Indian Ethnicity
-Indonesia (IDN) - Southeast Asian Heritage, Sunni, Malay Culture, Asian Ethnicity
+India (BHT) - South Asian Heritage, Hindu, Hindustani, Indian Ethnicity (marathi)
+Indonesia (IDN) - Southeast Asian Heritage, Sunni, Malay Culture, Asian Ethnicity (javan)
 
 Files on Windows: D:\SteamLibrary\steamapps\common\Victoria 3\game
+
+remove african_settler from boer
+
+All tags with just 1 accepted culture generally use that culture as the diaspora name
+Some cultures/tags are united with others:
+    north_italian, south_italian -> italian
+    icelandic, swedish, danish, norwegian -> scandinavian
+    amhara, oromo, tigray -> ethiopian
+    british, scottish -> british
+    yankee, dixie -> american
+    north_german, south_german -> german
+    han -> chinese
+    anglo_canadian -> canadian
+    franco_canadian -> quebecois
+Most others just use the country name to name the diaspora
+    Exceptions:
+        maghrebi
+        bedouin
+        yemenite
+        dutch
+        platinean
+        miskito
+        nahua

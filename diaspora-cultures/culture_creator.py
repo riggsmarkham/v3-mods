@@ -38,9 +38,9 @@ class Culture:
         # self.color = ''
         self.religion = re.search(r'.*religion\s*=\s*(\w+).*', input, re.DOTALL).group(1)
         self.obsessions = check_for_list(input, 'obsessions')
-        self.traits = re.search(r'.*traits\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
-        self.heritage = self.traits[[idx for idx, s in enumerate(self.traits) if s.endswith('heritage')][0]]
-        self.other_traits = list(filter(lambda x: not x.endswith('heritage'), self.traits))
+        traits = re.search(r'.*traits\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
+        self.heritage = traits[[idx for idx, s in enumerate(traits) if s.endswith('heritage')][0]]
+        self.other_traits = list(filter(lambda x: not x.endswith('heritage'), traits))
 
         self.male_common_first_names = re.search(r'.*male_common_first_names\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
         self.female_common_first_names = re.search(r'.*female_common_first_names\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
@@ -55,6 +55,8 @@ class Culture:
         self.ethnicities = [x.strip() for x in re.search(r'.*ethnicities\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().splitlines()]
         self.graphics = re.search(r'.*graphics\s*=\s*(\w+).*', input, re.DOTALL).group(1)
 
+        self.tags = []
+
     def __str__(self) -> str:
         return str(self.__dict__)
     
@@ -68,42 +70,44 @@ class Culture:
             lines.extend([f"\t\t{obsession}" for obsession in self.obsessions])
             lines.append("\t}")
         lines.append("\tmale_common_first_names = {")
-        lines.extend([f"\t\t{name}" for name in self.male_common_first_names])
+        lines.extend(name_lines(self.male_common_first_names))
         lines.append("\t}")
         lines.append("\tfemale_common_first_names = {")
-        lines.extend([f"\t\t{name}" for name in self.female_common_first_names])
+        lines.extend(name_lines(self.female_common_first_names))
         lines.append("\t}")
         lines.append("\tcommon_last_names = {")
-        lines.extend([f"\t\t{name}" for name in self.common_last_names])
+        lines.extend(name_lines(self.common_last_names))
         lines.append("\t}")
         if self.male_noble_first_names:
             lines.append("\tmale_noble_first_names = {")
-            lines.extend([f"\t\t{name}" for name in self.male_noble_first_names])
+            lines.extend(name_lines(self.male_noble_first_names))
             lines.append("\t}")
         if self.female_noble_first_names:
             lines.append("\tfemale_noble_first_names = {")
-            lines.extend([f"\t\t{name}" for name in self.female_noble_first_names])
+            lines.extend(name_lines(self.female_noble_first_names))
             lines.append("\t}")
         if self.noble_last_names:
             lines.append("\tnoble_last_names = {")
-            lines.extend([f"\t\t{name}" for name in self.noble_last_names])
+            lines.extend(name_lines(self.noble_last_names))
             lines.append("\t}")
         if self.male_regal_first_names:
             lines.append("\tmale_regal_first_names = {")
-            lines.extend([f"\t\t{name}" for name in self.male_regal_first_names])
+            lines.extend(name_lines(self.male_regal_first_names))
             lines.append("\t}")
         if self.female_regal_first_names:
             lines.append("\tfemale_regal_first_names = {")
-            lines.extend([f"\t\t{name}" for name in self.female_regal_first_names])
+            lines.extend(name_lines(self.female_regal_first_names))
             lines.append("\t}")
         if self.regal_last_names:
             lines.append("\tregal_last_names = {")
-            lines.extend([f"\t\t{name}" for name in self.regal_last_names])
+            lines.extend(name_lines(self.regal_last_names))
             lines.append("\t}")
         lines.append("\tethnicities = {")
         lines.extend([f"\t\t{ethnicity}" for ethnicity in self.ethnicities])
         lines.append("\t}")
         lines.append(f"\tgraphics = {self.graphics}")
+        if self.tags:
+            lines.append(f"\ttags = {{ {' '.join(self.tags)} }}")
         lines.append("}\n\n")
         return '\n'.join(lines)
 
@@ -115,6 +119,15 @@ def check_for_list(input, key):
     else:
         return []
     
+def name_lines(name_list):
+    grouped_names = {}
+    for name in name_list:
+        first_letter = name[0]
+        if first_letter not in grouped_names:
+            grouped_names[first_letter] = []
+        grouped_names[first_letter].append(name)
+    return sorted(["\t\t" + ' '.join(x) for x in grouped_names.values()])
+    
 def files_to_culture_dict(filelist):
     elements = files_to_elements(filelist)
     culture_dict = dict()
@@ -123,13 +136,22 @@ def files_to_culture_dict(filelist):
         culture_dict[culture.name] = culture
     return culture_dict
 
+def files_to_culture_list(filelist):
+    elements = files_to_elements(filelist)
+    culture_list = []
+    for i in range(len(elements)):
+        culture_list.append(Culture(elements[i]))
+        if i % 100 == 0:
+            print(i)
+    return culture_list
+
 culture_dict = files_to_culture_dict(["00_cultures.txt", "00_additional_cultures.txt"])
 print("Cultures: ", len(culture_dict))
 # print(culture_dict['misri'])
 
 def extract_country_info(filelist):
     country_info = {}
-    pattern = r'(\w{3})\s*=\s*{.*?cultures\s*=\s*{([^}]*)}[^}]*}'
+    pattern = r'(\w{3})\s*=\s*{.*?tier\s*=\s*(\w+).*?cultures\s*=\s*{([^}]*)}[^}]*}'
     for filename in filelist:
         with open(filename, 'r') as file:
             data = file.read()
@@ -137,13 +159,24 @@ def extract_country_info(filelist):
             
             for match in matches:
                 country_code = match.group(1)
-                cultures = match.group(2).strip().split()
+                tier = match.group(2)
+                cultures = match.group(3).strip().split()
                 
                 country_info[country_code] = {
+                    'tier': tier,
                     'cultures': cultures
                 }
 
     return country_info
+
+tier_dict = {
+    'hegemony': '1',
+    'empire': '2',
+    'kingdom': '3',
+    'grand_principality': '4',
+    'principality': '5',
+    'city_state': '6'
+}
 
 country_files = ["00_countries.txt",
          "01_africa.txt",
@@ -154,43 +187,47 @@ country_info = extract_country_info(country_files)
 print("Countries: ",len(country_info))
 
 
-multicultural_countries = dict((k, v) for k, v in country_info.items() if len(v['cultures']) > 1)
+# multicultural_countries = dict((k, v) for k, v in country_info.items() if len(v['cultures']) > 1)
 
-print("Multicultural Countries: ",len(multicultural_countries))
+# print("Multicultural Countries: ",len(multicultural_countries))
 
 # for k, v in multicultural_countries.items():
 #     print(k + ": " + str(v['cultures']))
 
-weird_multicultural_countries = dict((k, v) for k, v in multicultural_countries.items() if v['cultures'] == sorted(v['cultures']) and len(v['cultures']) > 1)
+# weird_multicultural_countries = dict((k, v) for k, v in multicultural_countries.items() if v['cultures'] == sorted(v['cultures']) and len(v['cultures']) > 1)
 
-print("Weird Multicultural Countries: ",len(weird_multicultural_countries))
+# print("Weird Multicultural Countries: ",len(weird_multicultural_countries))
 
 # for k, v in weird_multicultural_countries.items():
 #     print(k + ": " + str(v['cultures']))
 
-truly_multicultural_countries = {}
-for country_code, info in multicultural_countries.items():
-    total = len(info['cultures'])
-    trait_dict = dict()
-    for culture in info['cultures']:
-        religion = culture_dict[culture].religion
-        if religion not in trait_dict:
-            trait_dict[religion] = 0
-        trait_dict[religion] += 1
-        for trait in culture_dict[culture].traits:
-            if trait not in trait_dict:
-                trait_dict[trait] = 0
-            trait_dict[trait] += 1
-    differing_traits = {}
-    for k, v in trait_dict.items():
-        if v != total:
-            differing_traits[k] = round(v / total, 2)
-    if len(differing_traits) != 0:
-        truly_multicultural_countries[country_code] = {
-            'traits': differing_traits
-        }
+# truly_multicultural_countries = {}
+# for country_code, info in multicultural_countries.items():
+#     total = len(info['cultures'])
+#     trait_dict = dict()
+#     for culture in info['cultures']:
+#         religion = culture_dict[culture].religion
+#         if religion not in trait_dict:
+#             trait_dict[religion] = 0
+#         trait_dict[religion] += 1
+#         heritage = culture_dict[culture].heritage
+#         if heritage not in trait_dict:
+#             trait_dict[heritage] = 0
+#         trait_dict[heritage] += 0
+#         for trait in culture_dict[culture].other_traits:
+#             if trait not in trait_dict:
+#                 trait_dict[trait] = 0
+#             trait_dict[trait] += 1
+#     differing_traits = {}
+#     for k, v in trait_dict.items():
+#         if v != total:
+#             differing_traits[k] = round(v / total, 2)
+#     if len(differing_traits) != 0:
+#         truly_multicultural_countries[country_code] = {
+#             'traits': differing_traits
+#         }
 
-print("Truly Multicultural Countries: ",len(truly_multicultural_countries))
+# print("Truly Multicultural Countries: ",len(truly_multicultural_countries))
 
 # for key in truly_multicultural_countries:
 #     print(key + ": " + str(truly_multicultural_countries[key]['traits']))
@@ -199,17 +236,17 @@ print("Truly Multicultural Countries: ",len(truly_multicultural_countries))
 #     if key in weird_multicultural_countries:
 #         print(key + ": " + str(weird_multicultural_countries[key]['cultures']) + " - " + str(truly_multicultural_countries[key]['traits']))
 
-boring_countries = {}
-for code in list(filter(lambda x: x not in multicultural_countries, country_info)):
-    boring_countries[code] = country_info[code]
+# boring_countries = {}
+# for code in list(filter(lambda x: x not in multicultural_countries, country_info)):
+#     boring_countries[code] = country_info[code]
 
-print("Boring Countries: ", len(boring_countries))
+# print("Boring Countries: ", len(boring_countries))
 
 class Heritage:
     def __init__(self, code, name, cultures, ethnicity):
         self.code = code;
         self.name = name
-        self.name_code = '_' + name.lower().replace(' ', '_')
+        self.name_code = name.lower().replace(' ', '_')
         male_first_set = set()
         female_first_set = set()
         last_set = set()
@@ -226,23 +263,9 @@ class Heritage:
     def __str__(self) -> str:
         return self.name
     
-    def mix_male_first_names(self, other_list) -> list:
-        count = min(len(other_list) // 2, len(self.male_common_first_names))
-        selected_list = sorted(self.male_common_first_names, key=lambda x: random())[:count]
-        selected_other_list = sorted(other_list, key=lambda x: random())[:count]
-        return sorted(selected_list + selected_other_list)
-
-    def mix_female_first_names(self, other_list) -> list:
-        count = min(len(other_list) // 2, len(self.female_common_first_names))
-        selected_list = sorted(self.female_common_first_names, key=lambda x: random())[:count]
-        selected_other_list = sorted(other_list, key=lambda x: random())[:count]
-        return sorted(selected_list + selected_other_list)
-        
-    def mix_last_names(self, other_list) -> list:
-        count = min(len(other_list) // 2, len(self.common_last_names))
-        selected_list = sorted(self.common_last_names, key=lambda x: random())[:count]
-        selected_other_list = sorted(other_list, key=lambda x: random())[:count]
-        return sorted(selected_list + selected_other_list)
+def mix_names(list_1, list_2):
+    count = min(len(list_1) // 2, len(list_2) // 2)
+    return sorted(sorted(list_1, key=lambda x: random())[:count] + sorted(list_2, key=lambda x: random())[:count])
 
 heritage_list = [
     Heritage('indigenous_american_heritage','Indigenous American',culture_dict, 'native_american'),
@@ -268,25 +291,44 @@ heritage_list = [
 # print(graphics_set)
 # print(big_set)
 
+special_dict = {
+    'BHT': 'marathi',
+    'IDN': 'javan',
+    'CHI': 'han'
+}
+
 def create_diaspora_cultures(countries, cultures, heritages) -> list:
     new_cultures = []
+    new_culture_dict = {}
     for code, country in countries.items():
         first_culture = cultures[country['cultures'][0]]
-        for heritage in filter(lambda x: x.code != first_culture.heritage, heritages):
-            new_culture = deepcopy(first_culture)
-            new_culture.name = code.lower() + heritage.name_code
-            new_culture.heritage = heritage.code
-            new_culture.male_common_first_names = heritage.mix_male_first_names(first_culture.male_common_first_names)
-            new_culture.female_common_first_names = heritage.mix_female_first_names(first_culture.female_common_first_names)
-            new_culture.common_last_names = heritage.mix_last_names(first_culture.common_last_names)
-            new_culture.male_noble_first_names = []
-            new_culture.female_noble_first_names = []
-            new_culture.noble_last_names = []
-            new_culture.male_regal_first_names = []
-            new_culture.female_regal_first_names = []
-            new_culture.regal_last_names = []
-            new_culture.ethnicities = heritage.ethnicities
-            new_cultures.append(new_culture)
+        if code in special_dict:
+            first_culture = cultures[special_dict[code]]
+        key = code.lower() if len(country['cultures']) > 1 else first_culture.name
+        if key not in new_culture_dict:
+            new_culture_list = []
+            for heritage in filter(lambda x: x.code != first_culture.heritage, heritages):
+                new_culture = deepcopy(first_culture)
+                new_culture.name = key + '_' + heritage.name_code
+                new_culture.heritage = heritage.code
+                new_culture.other_traits.insert(0, heritage.name_code + '_diaspora_culture_group')
+                new_culture.male_common_first_names = mix_names(heritage.male_common_first_names, first_culture.male_common_first_names)
+                new_culture.female_common_first_names = mix_names(heritage.female_common_first_names, first_culture.female_common_first_names)
+                new_culture.common_last_names = mix_names(heritage.common_last_names, first_culture.common_last_names)
+                new_culture.male_noble_first_names = []
+                new_culture.female_noble_first_names = []
+                new_culture.noble_last_names = []
+                new_culture.male_regal_first_names = []
+                new_culture.female_regal_first_names = []
+                new_culture.regal_last_names = []
+                new_culture.ethnicities = heritage.ethnicities
+                new_culture.tags.append(code)
+                new_culture_list.append(new_culture)
+            new_culture_dict[key] = new_culture_list
+            new_cultures.extend(new_culture_list)
+        else:
+            for new_culture in new_culture_dict[key]:
+                new_culture.tags.append(code)
     return new_cultures
 
 def write_to_file(cultures, filename):
@@ -294,6 +336,44 @@ def write_to_file(cultures, filename):
         for culture in cultures:
             file.write(culture.file_format())
 
-# filename = "diaspora-cultures\\common\\cultures\\diaspora_cultures.txt"
-# new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
-# write_to_file(new_cultures, filename)
+filename = "diaspora-cultures\\common\\cultures\\diaspora_cultures.txt"
+new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
+write_to_file(new_cultures, filename)
+
+# culture_list = files_to_culture_list(["diaspora-cultures\\common\\cultures\\diaspora_cultures.txt"])
+# print(len(culture_list))
+# unique_dict = dict()
+# for culture in culture_list:
+#     trait_string = culture.religion + ' ' + " ".join(sorted(culture.other_traits))
+#     if trait_string in unique_dict:
+#         unique_dict[trait_string].add(culture.name[:3])
+#     else:
+#         unique_dict[trait_string] = {culture.name[:3]}
+
+# unique_dict = dict()
+# for key in filter(lambda x: len(country_info[x]['cultures']) == 1, country_info):
+#     cultures = country_info[key]['cultures']
+#     tier = country_info[key]['tier']
+#     for i in range(len(cultures)):
+#         culture = cultures[i]
+#         text = ('P' if (i == 0) else 'S') + tier_dict[tier] + '-' + key
+#         if culture in unique_dict:
+#             unique_dict[culture].append(text)
+#         else:
+#             unique_dict[culture] = [text]
+
+# unique_dict = dict()
+# for culture_name in culture_dict:
+#     culture = culture_dict[culture_name]
+#     trait_string = culture.heritage + ' ' + culture.religion + ' ' + " ".join(sorted(culture.other_traits))
+#     if trait_string in unique_dict:
+#         unique_dict[trait_string].add(culture.name)
+#     else:
+#         unique_dict[trait_string] = {culture.name}
+
+# print_list = sorted([key + " -> " + str(sorted(unique_dict[key])) for key in unique_dict if len(unique_dict[key]) > 0])
+# for s in print_list:
+#     print(s)
+
+# for key in filter(lambda x: len(country_info[x]['cultures']) > 1, country_info):
+#     print(key + " -> " + str(country_info[key]['cultures']))
