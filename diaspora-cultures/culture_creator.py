@@ -268,7 +268,7 @@ heritage_list = [
 # print(graphics_set)
 # print(big_set)
 
-def create_assimilationist_cultures(countries, cultures, heritages) -> list:
+def create_diaspora_cultures(countries, cultures, heritages) -> list:
     new_cultures = []
     for code, country in countries.items():
         first_culture = cultures[country['cultures'][0]]
@@ -294,6 +294,6 @@ def write_to_file(cultures, filename):
         for culture in cultures:
             file.write(culture.file_format())
 
-# filename = "assimilationist-cultures\\common\\cultures\\assimilationist_cultures.txt"
-# new_cultures = create_assimilationist_cultures(country_info, culture_dict, heritage_list)
+# filename = "diaspora-cultures\\common\\cultures\\diaspora_cultures.txt"
+# new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
 # write_to_file(new_cultures, filename)
