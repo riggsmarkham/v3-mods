@@ -34,7 +34,8 @@ def string_to_elements(input):
 
 class Culture:
     def __init__(self, input):
-        self.name = re.search(r'(\w+)\s*=\s*{.*', input, re.DOTALL).group(1)
+        self.code = re.search(r'(\w+)\s*=\s*{.*', input, re.DOTALL).group(1)
+        self.name = ''
         # self.color = ''
         self.religion = re.search(r'.*religion\s*=\s*(\w+).*', input, re.DOTALL).group(1)
         self.obsessions = check_for_list(input, 'obsessions')
@@ -58,11 +59,21 @@ class Culture:
         self.tags = []
 
     def __str__(self) -> str:
-        return str(self.__dict__)
+        if self.name:
+            return str(self.name)
+        else:
+            return self.code
     
-    def file_format(self) -> str:
+    def file_format(self, only_ascii) -> str:
         lines = []
-        lines.append(f"{self.name} = {{")
+        first_line = f"{self.code} = {{"
+        if self.name or self.tags:
+            first_line += ' #'
+        if self.name:
+            first_line += ' ' + (self.name if not only_ascii else convert_to_ascii(self.name))
+        if self.tags:
+            first_line += ' (' + ' '.join(self.tags) + ')'
+        lines.append(first_line)
         lines.append(f"\treligion = {self.religion}")
         lines.append(f"\ttraits = {{ {self.heritage} {' '.join(self.other_traits)} }}")
         if self.obsessions:
@@ -106,8 +117,6 @@ class Culture:
         lines.extend([f"\t\t{ethnicity}" for ethnicity in self.ethnicities])
         lines.append("\t}")
         lines.append(f"\tgraphics = {self.graphics}")
-        if self.tags:
-            lines.append(f"\ttags = {{ {' '.join(self.tags)} }}")
         lines.append("}\n\n")
         return '\n'.join(lines)
 
@@ -127,13 +136,27 @@ def name_lines(name_list):
             grouped_names[first_letter] = []
         grouped_names[first_letter].append(name)
     return sorted(["\t\t" + ' '.join(x) for x in grouped_names.values()])
+
+def convert_to_ascii(name):
+    ascii_equivalents = {
+        "ñ": "n",
+        "é": "e",
+        "á": "a",
+        "ç": "c",
+        "ā": "a"
+        # Add more mappings as needed
+    }
+    ascii_string = name
+    for utf8_char, ascii_char in ascii_equivalents.items():
+        ascii_string = ascii_string.replace(utf8_char, ascii_char)
+    return ascii_string
     
 def files_to_culture_dict(filelist):
     elements = files_to_elements(filelist)
     culture_dict = dict()
     for element in elements:
         culture = Culture(element)
-        culture_dict[culture.name] = culture
+        culture_dict[culture.code] = culture
     return culture_dict
 
 def files_to_culture_list(filelist):
@@ -145,9 +168,44 @@ def files_to_culture_list(filelist):
             print(i)
     return culture_list
 
-culture_dict = files_to_culture_dict(["00_cultures.txt", "00_additional_cultures.txt"])
+culture_dict = files_to_culture_dict(["sources/00_cultures.txt",
+                                      "sources/00_additional_cultures.txt"])
 print("Cultures: ", len(culture_dict))
-# print(culture_dict['misri'])
+
+def files_to_culture_name_dict(filelist):
+    culture_name_dict = {}
+    pattern = r'([\w-]+):.*?"(.+?)"'
+    for filename in filelist:
+        with open(filename, 'r', encoding="utf-8") as file:
+            data = file.read()
+            matches = re.finditer(pattern, data)
+            for match in matches:
+                culture_name_dict[match.group(1)] = match.group(2)
+    return culture_name_dict
+
+culture_name_dict = files_to_culture_name_dict(["sources/cultures_l_english.yml"])
+print("Culture Names: " + str(len(culture_name_dict)))
+# for k, v in culture_name_dict.items():
+#     print(k + ": " + v)
+
+def files_to_country_adj_dict(filelist):
+    country_adj_dict = {}
+    pattern = r'([\w-]+)_[Aa][Dd][Jj]:.*?"(.+?)"'
+    for filename in filelist:
+        with open(filename, 'r', encoding="utf-8") as file:
+            data = file.read()
+            matches = re.finditer(pattern, data)
+            for match in matches:
+                country_adj_dict[match.group(1)] = match.group(2)
+    return country_adj_dict
+
+country_adj_dict = files_to_country_adj_dict(["sources/countries_l_english.yml",
+                                              "sources/content_1_l_english.yml",
+                                              "sources/content_3_l_english.yml",
+                                              "sources/content_103_l_english.yml"])
+print("Country Adjectives: " + str(len(country_adj_dict)))
+# for k, v in country_adj_dict.items():
+#     print(k + ": " + v)
 
 def extract_country_info(filelist):
     country_info = {}
@@ -178,9 +236,9 @@ tier_dict = {
     'city_state': '6'
 }
 
-country_files = ["00_countries.txt",
-         "01_africa.txt",
-         "01_pacific_and_australasia.txt"]
+country_files = ["sources/00_countries.txt",
+                 "sources/01_africa.txt",
+                 "sources/01_pacific_and_australasia.txt"]
 
 country_info = extract_country_info(country_files)
 
@@ -258,7 +316,7 @@ class Heritage:
         self.male_common_first_names = sorted(list(male_first_set))
         self.female_common_first_names = sorted(list(female_first_set))
         self.common_last_names = sorted(list(last_set))
-        self.ethnicities = ["1 - " + ethnicity]
+        self.ethnicities = ["1 = " + ethnicity]
 
     def __str__(self) -> str:
         return self.name
@@ -304,12 +362,14 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
         first_culture = cultures[country['cultures'][0]]
         if code in special_dict:
             first_culture = cultures[special_dict[code]]
-        key = code.lower() if len(country['cultures']) > 1 else first_culture.name
+        key = code.lower() if len(country['cultures']) > 1 else first_culture.code
+        name_suffix = country_adj_dict[code] if len(country['cultures']) > 1 else culture_name_dict[key]
         if key not in new_culture_dict:
             new_culture_list = []
             for heritage in filter(lambda x: x.code != first_culture.heritage, heritages):
                 new_culture = deepcopy(first_culture)
-                new_culture.name = key + '_' + heritage.name_code
+                new_culture.code = key + '_' + heritage.name_code
+                new_culture.name = heritage.name + '-' + name_suffix
                 new_culture.heritage = heritage.code
                 new_culture.other_traits.insert(0, heritage.name_code + '_diaspora_culture_group')
                 new_culture.male_common_first_names = mix_names(heritage.male_common_first_names, first_culture.male_common_first_names)
@@ -331,14 +391,14 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
                 new_culture.tags.append(code)
     return new_cultures
 
-def write_to_file(cultures, filename):
-    with open(filename, 'w') as file:
+def write_to_file(cultures, filename, format):
+    with open(filename, 'w', encoding=format) as file:
         for culture in cultures:
-            file.write(culture.file_format())
+            file.write(culture.file_format(True))
 
 filename = "diaspora-cultures\\common\\cultures\\diaspora_cultures.txt"
 new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
-write_to_file(new_cultures, filename)
+write_to_file(new_cultures, filename, 'utf-8')
 
 # culture_list = files_to_culture_list(["diaspora-cultures\\common\\cultures\\diaspora_cultures.txt"])
 # print(len(culture_list))
@@ -346,9 +406,9 @@ write_to_file(new_cultures, filename)
 # for culture in culture_list:
 #     trait_string = culture.religion + ' ' + " ".join(sorted(culture.other_traits))
 #     if trait_string in unique_dict:
-#         unique_dict[trait_string].add(culture.name[:3])
+#         unique_dict[trait_string].add(culture.code[:3])
 #     else:
-#         unique_dict[trait_string] = {culture.name[:3]}
+#         unique_dict[trait_string] = {culture.code[:3]}
 
 # unique_dict = dict()
 # for key in filter(lambda x: len(country_info[x]['cultures']) == 1, country_info):
@@ -367,9 +427,9 @@ write_to_file(new_cultures, filename)
 #     culture = culture_dict[culture_name]
 #     trait_string = culture.heritage + ' ' + culture.religion + ' ' + " ".join(sorted(culture.other_traits))
 #     if trait_string in unique_dict:
-#         unique_dict[trait_string].add(culture.name)
+#         unique_dict[trait_string].add(culture.code)
 #     else:
-#         unique_dict[trait_string] = {culture.name}
+#         unique_dict[trait_string] = {culture.code}
 
 # print_list = sorted([key + " -> " + str(sorted(unique_dict[key])) for key in unique_dict if len(unique_dict[key]) > 0])
 # for s in print_list:
