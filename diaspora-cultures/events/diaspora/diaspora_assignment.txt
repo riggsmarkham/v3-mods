@@ -28,16 +28,20 @@ diaspora_assignment.1 = {
 			limit = {
 				this = c:USA
 			}
-			cu:usa_indigenous_american = {
-				save_scope_as = indigenous_american_diaspora_culture
+			set_variable = {
+				name = indigenous_american_diaspora_culture
+				value = cu:usa_indigenous_american
 			}
+		}
+		root.var:indigenous_american_diaspora_culture = {
+			save_scope_as = new_culture
 		}
 		every_scope_state = {
 			limit = {
 				is_homeland_of_country_cultures = root
 			}
 			state_region = {
-				add_homeland = scope:indigenous_american_diaspora_culture
+				add_homeland = scope:new_culture
 			}
 		}
 		set_variable = indigenous_american_diaspora_spawned
