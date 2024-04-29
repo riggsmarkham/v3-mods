@@ -36,7 +36,7 @@ class Culture:
     def __init__(self, input):
         self.code = re.search(r'(\w+)\s*=\s*{.*', input, re.DOTALL).group(1)
         self.name = ''
-        # self.color = ''
+        # self.color = []
         self.religion = re.search(r'.*religion\s*=\s*(\w+).*', input, re.DOTALL).group(1)
         self.obsessions = check_for_list(input, 'obsessions')
         traits = re.search(r'.*traits\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
@@ -74,6 +74,7 @@ class Culture:
         if self.tags:
             first_line += ' (' + ' '.join(self.tags) + ')'
         lines.append(first_line)
+        lines.append(f"\tcolor = {{ {round(random(), 2)}  {round(random(), 2)}  {round(random(), 2)} }}")
         lines.append(f"\treligion = {self.religion}")
         lines.append(f"\ttraits = {{ {self.heritage} {' '.join(self.other_traits)} }}")
         if self.obsessions:
