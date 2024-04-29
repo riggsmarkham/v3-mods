@@ -22,8 +22,7 @@ diaspora_assignment.1 = {
 		NOT = { has_variable = indigenous_american_diaspora_spawned }
 	}
 
-	option = {
-		name = diaspora_assignment.1.a
+	immediate = {
 		if = {
 			limit = {
 				this = c:USA
@@ -33,9 +32,14 @@ diaspora_assignment.1 = {
 				value = cu:usa_indigenous_american
 			}
 		}
-		root.var:indigenous_american_diaspora_culture = {
+		owner.var:indigenous_american_diaspora_culture = {
 			save_scope_as = new_culture
 		}
+		set_variable = indigenous_american_diaspora_spawned
+	}
+
+	option = {
+		name = diaspora_assignment.1.a
 		every_scope_state = {
 			limit = {
 				is_homeland_of_country_cultures = root
@@ -44,7 +48,6 @@ diaspora_assignment.1 = {
 				add_homeland = scope:new_culture
 			}
 		}
-		set_variable = indigenous_american_diaspora_spawned
         indigenous_american_diaspora_assimilation = yes
 	}
 }

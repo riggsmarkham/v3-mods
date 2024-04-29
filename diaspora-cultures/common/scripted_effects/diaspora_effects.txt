@@ -5,18 +5,18 @@
                 has_discrimination_trait = indigenous_american_heritage
                 NOR = {
                     has_homeland = prev.state
-                    this = root.var:indigenous_american_diaspora_culture
+                    this = owner.var:indigenous_american_diaspora_culture
                 }
             }
             state = {
                 state_region = { 
-                    is_homeland = root.var:indigenous_american_diaspora_culture
+                    is_homeland = owner.var:indigenous_american_diaspora_culture
                 }
                 is_incorporated = yes
             }
         }
         change_pop_culture = {
-            target = root.var:indigenous_american_diaspora_culture
+            target = owner.var:indigenous_american_diaspora_culture
             value = 0.1
         }
     }
