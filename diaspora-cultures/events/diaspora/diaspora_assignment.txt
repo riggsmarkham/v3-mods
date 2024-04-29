@@ -1,0 +1,45 @@
+namespace = diaspora_assignment
+
+diaspora_assignment.1 = {
+	type = country_event
+	title = diaspora_assignment.1.t
+	desc = diaspora_assignment.1.d
+	flavor = diaspora_assignment.1.f
+	is_popup = yes
+	
+	event_image = {
+		video = "europenorthamerica_rich_and_poor"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	duration = 3
+
+	trigger = {
+        this = c:USA
+		NOT = { has_variable = indigenous_american_diaspora_spawned }
+	}
+
+	option = { 
+		name = diaspora_assignment.1.a
+		every_scope_state = {
+			limit = {
+				state_region = { 
+					OR = {
+						is_homeland = cu:yankee
+						is_homeland = cu:dixie
+						is_homeland = cu:afro_american
+					}
+				}
+			}
+			add_homeland = cu:usa_indigenous_american
+		}
+		set_variable = indigenous_american_diaspora_spawned
+        cu:usa_indigenous_american = {
+            save_scope_as = indigenous_american_diaspora_culture
+        }
+        indigenous_american_diaspora_assimilation = yes
+	}
+}

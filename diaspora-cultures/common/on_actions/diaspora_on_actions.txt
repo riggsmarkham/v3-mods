@@ -1,0 +1,67 @@
+on_monthly_pulse_country = {
+    events = {
+        diaspora_assignment.1
+    }
+	effect = {
+        if = {
+            limit = {
+				has_variable = indigenous_american_diaspora_spawned
+            }
+            indigenous_american_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = southeast_asian_diaspora_spawned
+            }
+            southeast_asian_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = indigenous_oceanic_diaspora_spawned
+            }
+            indigenous_oceanic_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = european_diaspora_spawned
+            }
+            european_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = south_asian_diaspora_spawned
+            }
+            south_asian_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = african_diaspora_spawned
+            }
+            african_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = east_asian_diaspora_spawned
+            }
+            east_asian_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = north_asian_diaspora_spawned
+            }
+            north_asian_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = middle_eastern_diaspora_spawned
+            }
+            middle_eastern_diaspora_assimilation = yes
+        }
+        if = {
+            limit = {
+				has_variable = central_asian_diaspora_spawned
+            }
+            central_asian_diaspora_assimilation = yes
+        }
+	}
+}

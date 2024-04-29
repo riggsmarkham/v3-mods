@@ -401,13 +401,14 @@ def write_cultures_to_files(cultures, heritages, culture_filename, culture_name_
     with open(culture_filename, 'w', encoding='ascii') as culture_file, \
         open(culture_name_filename, 'w', encoding='utf-8') as culture_name_file, \
         open(culture_group_filename, 'w', encoding='ascii') as culture_group_file:
+        culture_name_file.write("l_english:\n")
         for heritage in heritages:
             if heritage.name_code != "african":
                 culture_group_file.write(f'{heritage.name_code}_diaspora_culture_group = {{}}\n')
-                culture_name_file.write(f'{heritage.name_code}_diaspora_culture_group: "{heritage.name} Diaspora"\n')
+                culture_name_file.write(f' {heritage.name_code}_diaspora_culture_group: "{heritage.name} Diaspora"\n')
         for culture in cultures:
             culture_file.write(culture.file_format(True))
-            culture_name_file.write(f'{culture.code}: "{culture.name}"\n')
+            culture_name_file.write(f' {culture.code}: "{culture.name}"\n')
 
 culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
 culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures.yml"
