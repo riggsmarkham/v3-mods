@@ -1,4 +1,4 @@
-namespace = diaspora_assignment
+﻿namespace = diaspora_assignment
 
 diaspora_assignment.1 = {
 	type = country_event

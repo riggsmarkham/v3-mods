@@ -1,4 +1,4 @@
-indigenous_american_diaspora_culture_group = {}
+﻿indigenous_american_diaspora_culture_group = {}
 southeast_asian_diaspora_culture_group = {}
 indigenous_oceanic_diaspora_culture_group = {}
 european_diaspora_culture_group = {}

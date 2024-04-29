@@ -1,4 +1,4 @@
-indigenous_american_diaspora_assimilation = {
+﻿indigenous_american_diaspora_assimilation = {
     every_scope_state = {
         limit = {
             state_region = { 
