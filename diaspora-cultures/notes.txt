@@ -8,13 +8,7 @@ afro_caribeno - Caribbean area-Hispanophone, African
 caribeno - Caribbean area-Hispanophone, European
 afro_antillean - Caribbean area-Francophone (+ Louisiana), African
 
-Countries that need a primary culture:
-India (BHT) - South Asian Heritage, Hindu, Hindustani, Indian Ethnicity (marathi)
-Indonesia (IDN) - Southeast Asian Heritage, Sunni, Malay Culture, Asian Ethnicity (javan)
-
 Files on Windows: D:\SteamLibrary\steamapps\common\Victoria 3\game
-
-remove african_settler from boer
 
 All tags with just 1 accepted culture generally use that culture as the diaspora name
 Some cultures/tags are united with others:

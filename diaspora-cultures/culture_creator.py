@@ -371,8 +371,12 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
                 new_culture = deepcopy(first_culture)
                 new_culture.code = key + '_' + heritage.name_code
                 new_culture.name = heritage.name + '-' + name_suffix
+
                 new_culture.heritage = heritage.code
+                if 'african_settler' in new_culture.other_traits:
+                    new_culture.other_traits.remove('african_settler')
                 new_culture.other_traits.insert(0, heritage.name_code + '_diaspora_culture_group')
+
                 new_culture.male_common_first_names = mix_names(heritage.male_common_first_names, first_culture.male_common_first_names)
                 new_culture.female_common_first_names = mix_names(heritage.female_common_first_names, first_culture.female_common_first_names)
                 new_culture.common_last_names = mix_names(heritage.common_last_names, first_culture.common_last_names)
@@ -382,6 +386,7 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
                 new_culture.male_regal_first_names = []
                 new_culture.female_regal_first_names = []
                 new_culture.regal_last_names = []
+
                 new_culture.ethnicities = heritage.ethnicities
                 new_culture.tags.append(code)
                 new_culture_list.append(new_culture)
