@@ -391,16 +391,25 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
                 new_culture.tags.append(code)
     return new_cultures
 
-def write_to_file(cultures, filename, format):
-    with open(filename, 'w', encoding=format) as file:
+def write_cultures_to_files(cultures, heritages, culture_filename, culture_name_filename, culture_group_filename):
+    with open(culture_filename, 'w', encoding='ascii') as culture_file, \
+        open(culture_name_filename, 'w', encoding='utf-8') as culture_name_file, \
+        open(culture_group_filename, 'w', encoding='ascii') as culture_group_file:
+        for heritage in heritages:
+            if heritage.name_code != "african":
+                culture_group_file.write(f'{heritage.name_code}_diaspora_culture_group = {{}}\n')
+                culture_name_file.write(f'{heritage.name_code}_diaspora_culture_group: "{heritage.name} Diaspora"\n')
         for culture in cultures:
-            file.write(culture.file_format(True))
+            culture_file.write(culture.file_format(True))
+            culture_name_file.write(f'{culture.code}: "{culture.name}"\n')
 
-filename = "diaspora-cultures\\common\\cultures\\diaspora_cultures.txt"
+culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
+culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures.yml"
+culture_group_filename = "diaspora-cultures/common/discrimination_traits/diaspora_culture_groups.txt"
 new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
-write_to_file(new_cultures, filename, 'utf-8')
+write_cultures_to_files(new_cultures, heritage_list, culture_filename, culture_name_filename, culture_group_filename)
 
-# culture_list = files_to_culture_list(["diaspora-cultures\\common\\cultures\\diaspora_cultures.txt"])
+# culture_list = files_to_culture_list(["diaspora-cultures/common/cultures/diaspora_cultures.txt"])
 # print(len(culture_list))
 # unique_dict = dict()
 # for culture in culture_list:
