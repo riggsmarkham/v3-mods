@@ -7,6 +7,14 @@
             limit = {
 				has_variable = indigenous_american_diaspora_spawned
             }
+            if = {
+                limit = {
+                    this = c:USA
+                }
+                cu:usa_indigenous_american = {
+                    save_scope_as = indigenous_american_diaspora_culture
+                }
+            }
             indigenous_american_diaspora_assimilation = yes
         }
         if = {

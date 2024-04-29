@@ -22,26 +22,25 @@ diaspora_assignment.1 = {
 		NOT = { has_variable = indigenous_american_diaspora_spawned }
 	}
 
-	option = { 
+	option = {
 		name = diaspora_assignment.1.a
+		if = {
+			limit = {
+				this = c:USA
+			}
+			cu:usa_indigenous_american = {
+				save_scope_as = indigenous_american_diaspora_culture
+			}
+		}
 		every_scope_state = {
 			limit = {
-				state_region = { 
-					OR = {
-						is_homeland = cu:yankee
-						is_homeland = cu:dixie
-						is_homeland = cu:afro_american
-					}
-				}
+				is_homeland_of_country_cultures = root
 			}
 			state_region = {
-				add_homeland = cu:usa_indigenous_american
+				add_homeland = scope:indigenous_american_diaspora_culture
 			}
 		}
 		set_variable = indigenous_american_diaspora_spawned
-        cu:usa_indigenous_american = {
-            save_scope_as = indigenous_american_diaspora_culture
-        }
         indigenous_american_diaspora_assimilation = yes
 	}
 }

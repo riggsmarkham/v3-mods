@@ -1,26 +1,25 @@
 ﻿indigenous_american_diaspora_assimilation = {
-    every_scope_state = {
+    every_scope_pop = {
         limit = {
-            state_region = { 
-                is_homeland = scope:indigenous_american_diaspora_culture
-            }
-            is_incorporated = yes
-        }
-        every_scope_pop = {
-            limit = {
-                culture = {
-                    AND = {
-                        has_discrimination_trait = indigenous_american_heritage
-                        NOT = {
-                            has_discrimination_trait = indigenous_american_diaspora_culture_group
-                        }
+            state = {
+                state_region = { 
+                    is_homeland = scope:indigenous_american_diaspora_culture
+                    NOT = {
+                        is_homeland = prev.prev.culture
                     }
                 }
+                is_incorporated = yes
             }
-            change_pop_culture = {
-                target = scope:indigenous_american_diaspora_culture
-                value = 0.1
+            NOT = {
+                culture = scope:indigenous_american_diaspora_culture
             }
+            culture = {
+                has_discrimination_trait = indigenous_american_heritage
+            }
+        }
+        change_pop_culture = {
+            target = scope:indigenous_american_diaspora_culture
+            value = 0.1
         }
     }
 }
