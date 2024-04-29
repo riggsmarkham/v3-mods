@@ -34,7 +34,9 @@ diaspora_assignment.1 = {
 					}
 				}
 			}
-			add_homeland = cu:usa_indigenous_american
+			state_region = {
+				add_homeland = cu:usa_indigenous_american
+			}
 		}
 		set_variable = indigenous_american_diaspora_spawned
         cu:usa_indigenous_american = {
