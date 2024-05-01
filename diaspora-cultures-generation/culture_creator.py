@@ -169,8 +169,8 @@ def files_to_culture_list(filelist):
             print(i)
     return culture_list
 
-culture_dict = files_to_culture_dict(["sources/00_cultures.txt",
-                                      "sources/00_additional_cultures.txt"])
+culture_dict = files_to_culture_dict(["diaspora-cultures-generation/00_cultures.txt",
+                                      "diaspora-cultures-generation/00_additional_cultures.txt"])
 print("Cultures: ", len(culture_dict))
 
 def files_to_culture_name_dict(filelist):
@@ -184,7 +184,7 @@ def files_to_culture_name_dict(filelist):
                 culture_name_dict[match.group(1)] = match.group(2)
     return culture_name_dict
 
-culture_name_dict = files_to_culture_name_dict(["sources/cultures_l_english.yml"])
+culture_name_dict = files_to_culture_name_dict(["diaspora-cultures-generation/cultures_l_english.yml"])
 print("Culture Names: " + str(len(culture_name_dict)))
 # for k, v in culture_name_dict.items():
 #     print(k + ": " + v)
@@ -200,10 +200,10 @@ def files_to_country_adj_dict(filelist):
                 country_adj_dict[match.group(1)] = match.group(2)
     return country_adj_dict
 
-country_adj_dict = files_to_country_adj_dict(["sources/countries_l_english.yml",
-                                              "sources/content_1_l_english.yml",
-                                              "sources/content_3_l_english.yml",
-                                              "sources/content_103_l_english.yml"])
+country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/countries_l_english.yml",
+                                              "diaspora-cultures-generation/content_1_l_english.yml",
+                                              "diaspora-cultures-generation/content_3_l_english.yml",
+                                              "diaspora-cultures-generation/content_103_l_english.yml"])
 print("Country Adjectives: " + str(len(country_adj_dict)))
 # for k, v in country_adj_dict.items():
 #     print(k + ": " + v)
@@ -237,9 +237,9 @@ tier_dict = {
     'city_state': '6'
 }
 
-country_files = ["sources/00_countries.txt",
-                 "sources/01_africa.txt",
-                 "sources/01_pacific_and_australasia.txt"]
+country_files = ["diaspora-cultures-generation/00_countries.txt",
+                 "diaspora-cultures-generation/01_africa.txt",
+                 "diaspora-cultures-generation/01_pacific_and_australasia.txt"]
 
 country_info = extract_country_info(country_files)
 
@@ -411,7 +411,7 @@ def write_cultures_to_files(cultures, heritages, culture_filename, culture_name_
             culture_name_file.write(f' {culture.code}: "{culture.name}"\n')
 
 culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
-culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures.yml"
+culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures_l_english.yml"
 culture_group_filename = "diaspora-cultures/common/discrimination_traits/diaspora_culture_groups.txt"
 new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
 write_cultures_to_files(new_cultures, heritage_list, culture_filename, culture_name_filename, culture_group_filename)
