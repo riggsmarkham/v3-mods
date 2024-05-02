@@ -1,10 +1,10 @@
-﻿namespace = diaspora_assignment
+﻿namespace = diaspora_spawning
 
-diaspora_assignment.1 = {
+diaspora_spawning.1 = {
 	type = country_event
-	title = diaspora_assignment.1.t
-	desc = diaspora_assignment.1.d
-	flavor = diaspora_assignment.1.f
+	title = diaspora_spawning.1.t
+	desc = diaspora_spawning.1.d
+	flavor = diaspora_spawning.1.f
 	is_popup = yes
 	
 	event_image = {
@@ -39,7 +39,7 @@ diaspora_assignment.1 = {
 	}
 
 	option = {
-		name = diaspora_assignment.1.a
+		name = diaspora_spawning.1.a
 		every_scope_state = {
 			limit = {
 				is_homeland_of_country_cultures = root
