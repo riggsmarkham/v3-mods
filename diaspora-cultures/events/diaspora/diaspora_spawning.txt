@@ -19,10 +19,11 @@ diaspora_spawning.1 = {
 
 	trigger = {
 		NOT = { has_variable = indigenous_american_diaspora_spawned }
+		has_variable = indigenous_american_diaspora_culture
 	}
 
 	immediate = {
-		owner.var:indigenous_american_diaspora_culture = {
+		this.var:indigenous_american_diaspora_culture = {
 			save_scope_as = new_culture
 		}
 		set_variable = indigenous_american_diaspora_spawned
