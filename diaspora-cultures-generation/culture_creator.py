@@ -398,9 +398,9 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
     return new_cultures
 
 def write_cultures_to_files(cultures, culture_filename, culture_name_filename):
-    with open(culture_filename, 'w', encoding='ascii') as culture_file, \
-        open(culture_name_filename, 'w', encoding='utf-8') as culture_name_file:
-        # open(culture_group_filename, 'w', encoding='ascii') as culture_group_file:
+    with open(culture_filename, 'w', encoding='utf-8-sig') as culture_file, \
+        open(culture_name_filename, 'w', encoding='utf-8-sig') as culture_name_file:
+        # open(culture_group_filename, 'w', encoding='utf-8-sig') as culture_group_file:
         culture_name_file.write("l_english:\n")
         # for heritage in heritages:
         #     if heritage.name_code != "african":
@@ -464,7 +464,7 @@ write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
 #             code_country_dict[code] = culture.tags
 #             code_culture_dict[code] = []
 #         code_culture_dict[code].append(culture.code)
-#     with open(filename, 'w') as file:
+#     with open(filename, 'w', encoding='utf-8-sig') as file:
 #         first_line = True
 #         file.write("set_diaspora_cultures = {\n")
 #         for code, tags in code_country_dict.items():
