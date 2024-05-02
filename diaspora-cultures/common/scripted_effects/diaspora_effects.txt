@@ -17,7 +17,7 @@
         }
         change_pop_culture = {
             target = $DIASPORA_CULTURE$
-            value = 0.1
+            value = 0.01
         }
     }
 }

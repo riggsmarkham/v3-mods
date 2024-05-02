@@ -18,20 +18,10 @@ diaspora_spawning.1 = {
 	duration = 3
 
 	trigger = {
-        this = c:USA
 		NOT = { has_variable = indigenous_american_diaspora_spawned }
 	}
 
 	immediate = {
-		if = {
-			limit = {
-				this = c:USA
-			}
-			set_variable = {
-				name = indigenous_american_diaspora_culture
-				value = cu:usa_indigenous_american
-			}
-		}
 		owner.var:indigenous_american_diaspora_culture = {
 			save_scope_as = new_culture
 		}
@@ -41,13 +31,21 @@ diaspora_spawning.1 = {
 	option = {
 		name = diaspora_spawning.1.a
 		every_scope_state = {
+			limit = { is_incorporated = yes }
+			state_region = { add_homeland = scope:new_culture }
+		}
+        every_scope_pop = {
 			limit = {
-				is_homeland_of_country_cultures = root
+				culture = {
+					has_discrimination_trait = indigenous_american_heritage
+					NOT = { has_homeland = prev.state }
+				}
+				state = { is_incorporated = yes }
 			}
-			state_region = {
-				add_homeland = scope:new_culture
+			change_pop_culture = {
+				target = scope:new_culture
+				value = 0.2
 			}
 		}
-        indigenous_american_diaspora_assimilation = yes
 	}
 }
