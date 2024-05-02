@@ -1,13 +1,4 @@
-﻿l_english:
- indigenous_american_diaspora_culture_group: "Indigenous American Diaspora"
- southeast_asian_diaspora_culture_group: "Southeast Asian Diaspora"
- indigenous_oceanic_diaspora_culture_group: "Indigenous Oceanic Diaspora"
- european_diaspora_culture_group: "European Diaspora"
- south_asian_diaspora_culture_group: "South Asian Diaspora"
- east_asian_diaspora_culture_group: "East Asian Diaspora"
- north_asian_diaspora_culture_group: "North Asian Diaspora"
- middle_eastern_diaspora_culture_group: "Middle Eastern Diaspora"
- central_asian_diaspora_culture_group: "Central Asian Diaspora"
+l_english:
  ger_indigenous_american: "Indigenous American-German"
  ger_southeast_asian: "Southeast Asian-German"
  ger_indigenous_oceanic: "Indigenous Oceanic-German"
