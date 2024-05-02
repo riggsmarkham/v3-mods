@@ -1,4 +1,4 @@
-ger_indigenous_american = { # Indigenous American-German (GER)
+﻿ger_indigenous_american = { # Indigenous American-German (GER)
 	color = { 0.5  0.68  0.44 }
 	religion = protestant
 	traits = { indigenous_american_heritage german_speaking }
