@@ -43,3 +43,5 @@ Stages of events:
     3. Add homelands, set the variable for assimilation, and give it starting pops
     4. Repeatedly assimilate (a percentage and a minimum pop size)
     5. Ocassionally check primary cultures' homelands and add or remove them to match
+
+Traits to remove (maybe?): jewish_group, aboriginal_australian, african_settler, yamato, han_chinese, celtic_people
