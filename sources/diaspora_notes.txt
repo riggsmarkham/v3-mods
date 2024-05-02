@@ -22,11 +22,24 @@ Some cultures/tags are united with others:
     anglo_canadian -> canadian
     franco_canadian -> quebecois
 Most others just use the country name to name the diaspora
-    Exceptions:
-        maghrebi
-        bedouin
-        yemenite
-        dutch
-        platinean
-        miskito
-        nahua
+    Exceptions: maghrebi, bedouin, yemenite, dutch, platinean, miskito, nahua
+
+The South American cultures need to be accounted for (along with all other culture switches)
+Every instance of added homelands also needs to be accounted for
+Do we even need the cultural groups?
+Maybe add Latin Americans as a group? Maybe remove North Asians?
+
+Native Americans need to not immediately get assimilated in the US or Canada
+Also Africans in South Africa or Oceanians in Australia
+So, the rule should be:
+    1. Tags with original capitals on a different continent than the heritage + having a different heritage
+    2. Only in incorporated states
+    3. Only in homelands of the tag's primary cultures
+    4. Multiple states with multiple cultural communities
+
+Stages of events:
+    1. Initialize all the culture variables
+    2. Check for any new cultures that need to be created, and trigger an event
+    3. Add homelands, set the variable for assimilation, and give it starting pops
+    4. Repeatedly assimilate (a percentage and a minimum pop size)
+    5. Ocassionally check primary cultures' homelands and add or remove them to match
