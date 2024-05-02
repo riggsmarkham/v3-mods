@@ -453,3 +453,35 @@ write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
 
 # for key in filter(lambda x: len(country_info[x]['cultures']) > 1, country_info):
 #     print(key + " -> " + str(country_info[key]['cultures']))
+
+# def write_assignment_effect(cultures, filename):
+#     pattern = '^(\w+)_(?:indigenous_american|southeast_asian|indigenous_oceanic|european|south_asian|east_asian|african|north_asian|middle_eastern|central_asian)'
+#     code_country_dict = {}
+#     code_culture_dict = {}
+#     for culture in cultures:
+#         code = re.search(pattern, culture.code).group(1)
+#         if code not in code_country_dict:
+#             code_country_dict[code] = culture.tags
+#             code_culture_dict[code] = []
+#         code_culture_dict[code].append(culture.code)
+#     with open(filename, 'w') as file:
+#         first_line = True
+#         file.write("set_diaspora_cultures = {\n")
+#         for code, tags in code_country_dict.items():
+#             if first_line:
+#                 file.write("\tif = { limit = {")
+#                 first_line = False
+#             else:
+#                 file.write("\t} else_if = { limit = {")
+#             if len(tags) == 1:
+#                 file.write(f" this = c:{tags[0].upper()} }}\n")
+#             else:
+#                 file.write("\n\t\t\tOR = {\n")
+#                 for tag in tags:
+#                     file.write(f"\t\t\t\tthis = c:{tag.upper()}\n")
+#                 file.write("\t\t\t}\n\t\t}\n")
+#             for culture in code_culture_dict[code]:
+#                 file.write(f"\t\tset_variable = {{ name = {culture[len(code) + 1:]}_diaspora_culture value = cu:{culture} }}\n")
+#         file.write("\t}\n}\n")
+
+# write_assignment_effect(new_cultures, "diaspora-cultures/common/scripted_effects/diaspora_assignment_effect.txt")
