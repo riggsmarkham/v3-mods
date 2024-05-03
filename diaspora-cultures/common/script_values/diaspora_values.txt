@@ -1,0 +1,16 @@
+﻿assimilation_ratio = {
+    add = size
+    add = 10000
+    if = {
+        limit = { is_pop_type = slaves }
+        multiply = 0.01
+    } else_if = {
+        limit = { owner.has_institution = institution_schools }
+        multiply = 0.002
+        multiply  = owner.institution:institution_schools.investment
+    } else = {
+        multiply = 0.001
+    }
+    divide = size
+    min = 1
+}

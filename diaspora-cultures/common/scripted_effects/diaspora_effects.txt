@@ -3,21 +3,17 @@
         limit = {
             culture = {
                 has_discrimination_trait = $DIASPORA_HERITAGE$
-                NOR = {
-                    has_homeland = prev.state
-                    this = $DIASPORA_CULTURE$
-                }
+                NOT = { has_homeland = prev.state }
             }
-            state = {
-                state_region = { 
-                    is_homeland = $DIASPORA_CULTURE$
-                }
-                is_incorporated = yes
+            $DIASPORA_CULTURE$ ?= {
+                NOT = { this = prev.culture }
+                has_homeland = prev.state
             }
+            state = { is_incorporated = yes }
         }
         change_pop_culture = {
             target = $DIASPORA_CULTURE$
-            value = 0.01
+            value = assimilation_ratio
         }
     }
 }

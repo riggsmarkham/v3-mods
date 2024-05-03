@@ -1,5 +1,5 @@
 from copy import deepcopy
-from random import random
+import random
 import re
 
 def files_to_elements(filelist):
@@ -36,7 +36,7 @@ class Culture:
     def __init__(self, input):
         self.code = re.search(r'(\w+)\s*=\s*{.*', input, re.DOTALL).group(1)
         self.name = ''
-        # self.color = []
+        self.color = []
         self.religion = re.search(r'.*religion\s*=\s*(\w+).*', input, re.DOTALL).group(1)
         self.obsessions = check_for_list(input, 'obsessions')
         traits = re.search(r'.*traits\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
@@ -74,7 +74,8 @@ class Culture:
         if self.tags:
             first_line += ' (' + ' '.join(self.tags) + ')'
         lines.append(first_line)
-        lines.append(f"\tcolor = {{ {round(random(), 2)}  {round(random(), 2)}  {round(random(), 2)} }}")
+        if self.color:
+            lines.append(f"\tcolor = hsv {{ {self.color[0]} {self.color[1]} {self.color[2]} }}")
         lines.append(f"\treligion = {self.religion}")
         lines.append(f"\ttraits = {{ {self.heritage} {' '.join(self.other_traits)} }}")
         if self.obsessions:
@@ -324,7 +325,7 @@ class Heritage:
     
 def mix_names(list_1, list_2):
     count = min(len(list_1) // 2, len(list_2) // 2)
-    return sorted(sorted(list_1, key=lambda x: random())[:count] + sorted(list_2, key=lambda x: random())[:count])
+    return sorted(sorted(list_1, key=lambda x: random.random())[:count] + sorted(list_2, key=lambda x: random.random())[:count])
 
 heritage_list = [
     Heritage('indigenous_american_heritage','Indigenous American',culture_dict, 'native_american'),
@@ -370,7 +371,9 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
             for heritage in filter(lambda x: x.code != first_culture.heritage, heritages):
                 new_culture = deepcopy(first_culture)
                 new_culture.code = key + '_' + heritage.name_code
+                random.seed(new_culture.code)
                 new_culture.name = heritage.name + '-' + name_suffix
+                new_culture.color = [round(random.random(), 2), round(random.random(), 2),  round(random.random(), 2)]
 
                 new_culture.heritage = heritage.code
                 if 'african_settler' in new_culture.other_traits:
