@@ -20,6 +20,15 @@ diaspora_spawning.1 = {
 	trigger = {
 		NOT = { has_variable = indigenous_american_diaspora_spawned }
 		has_variable = indigenous_american_diaspora_culture
+		any_scope_culture = {
+			has_discrimination_trait = indigenous_american_heritage
+			culture_is_discriminated_in = root
+			any_scope_pop = {
+				owner = root
+				state = { is_incorporated = yes }
+			}
+			count > 2
+		}
 	}
 
 	immediate = {
