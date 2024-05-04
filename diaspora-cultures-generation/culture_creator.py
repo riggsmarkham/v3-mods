@@ -280,25 +280,32 @@ heritage_list = [
     Heritage('central_asian_heritage','Central Asian',culture_dict, 'central_asian')
 ]
 
-special_dict = {
-    'BHT': 'marathi',
-    'IDN': 'javan',
-    'CHI': 'han'
-}
+class UnitedCultures:
+    def __init__(self, name, tags, original_culture):
+        self.name = name
+        self.tags = tags
+        self.original_culture = original_culture
+
+special_cultures_list = [
+    UnitedCultures("Indian", ['BHT'], 'marathi'),
+    UnitedCultures("Indonesian", ['IDN'], 'javan'),
+    UnitedCultures("Chinese", ['CHI'], 'han'),
+    UnitedCultures("Scandinavian", ['SCA', 'SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'], "swedish")
+]
 
 def create_diaspora_cultures(countries, cultures, heritages) -> list:
     new_cultures = []
     new_culture_dict = {}
     for code, country in countries.items():
-        first_culture = cultures[country['cultures'][0]]
+        source_culture = cultures[country['cultures'][0]]
         if code in special_dict:
-            first_culture = cultures[special_dict[code]]
-        key = code.lower() if len(country['cultures']) > 1 else first_culture.code
+            source_culture = cultures[special_dict[code]]
+        key = code.lower() if len(country['cultures']) > 1 else source_culture.code
         name_suffix = country_adj_dict[code] if len(country['cultures']) > 1 else culture_name_dict[key]
         if key not in new_culture_dict:
             new_culture_list = []
-            for heritage in filter(lambda x: x.code != first_culture.heritage, heritages):
-                new_culture = deepcopy(first_culture)
+            for heritage in filter(lambda x: x.code != source_culture.heritage, heritages):
+                new_culture = deepcopy(source_culture)
                 new_culture.code = key + '_' + heritage.name_code
                 random.seed(new_culture.code)
                 new_culture.name = heritage.name + '-' + name_suffix
@@ -308,9 +315,9 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
                 if 'african_settler' in new_culture.other_traits:
                     new_culture.other_traits.remove('african_settler')
 
-                new_culture.male_common_first_names = mix_names(heritage.male_common_first_names, first_culture.male_common_first_names)
-                new_culture.female_common_first_names = mix_names(heritage.female_common_first_names, first_culture.female_common_first_names)
-                new_culture.common_last_names = mix_names(heritage.common_last_names, first_culture.common_last_names)
+                new_culture.male_common_first_names = mix_names(heritage.male_common_first_names, source_culture.male_common_first_names)
+                new_culture.female_common_first_names = mix_names(heritage.female_common_first_names, source_culture.female_common_first_names)
+                new_culture.common_last_names = mix_names(heritage.common_last_names, source_culture.common_last_names)
                 new_culture.male_noble_first_names = []
                 new_culture.female_noble_first_names = []
                 new_culture.noble_last_names = []
