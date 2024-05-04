@@ -415,7 +415,7 @@ def write_cultures_to_files(cultures, culture_filename, culture_name_filename):
 
 culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
 culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures_l_english.yml"
-culture_group_filename = "diaspora-cultures/common/discrimination_traits/diaspora_culture_groups.txt"
+# culture_group_filename = "diaspora-cultures/common/discrimination_traits/diaspora_culture_groups.txt"
 new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
 write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
 
@@ -457,34 +457,34 @@ write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
 # for key in filter(lambda x: len(country_info[x]['cultures']) > 1, country_info):
 #     print(key + " -> " + str(country_info[key]['cultures']))
 
-# def write_assignment_effect(cultures, filename):
-#     pattern = '^(\w+)_(?:indigenous_american|southeast_asian|indigenous_oceanic|european|south_asian|east_asian|african|north_asian|middle_eastern|central_asian)'
-#     code_country_dict = {}
-#     code_culture_dict = {}
-#     for culture in cultures:
-#         code = re.search(pattern, culture.code).group(1)
-#         if code not in code_country_dict:
-#             code_country_dict[code] = culture.tags
-#             code_culture_dict[code] = []
-#         code_culture_dict[code].append(culture.code)
-#     with open(filename, 'w', encoding='utf-8-sig') as file:
-#         first_line = True
-#         file.write("set_diaspora_cultures = {\n")
-#         for code, tags in code_country_dict.items():
-#             if first_line:
-#                 file.write("\tif = { limit = {")
-#                 first_line = False
-#             else:
-#                 file.write("\t} else_if = { limit = {")
-#             if len(tags) == 1:
-#                 file.write(f" c:{tags[0].upper()} ?= this }}\n")
-#             else:
-#                 file.write("\n\t\t\tOR = {\n")
-#                 for tag in tags:
-#                     file.write(f"\t\t\t\tc:{tag.upper()} ?= this\n")
-#                 file.write("\t\t\t}\n\t\t}\n")
-#             for culture in code_culture_dict[code]:
-#                 file.write(f"\t\tset_variable = {{ name = {culture[len(code) + 1:]}_diaspora_culture value = cu:{culture} }}\n")
-#         file.write("\t}\n}\n")
+def write_assignment_effect(cultures, filename):
+    pattern = '^(\w+)_(?:indigenous_american|southeast_asian|indigenous_oceanic|european|south_asian|east_asian|african|north_asian|middle_eastern|central_asian)'
+    code_country_dict = {}
+    code_culture_dict = {}
+    for culture in cultures:
+        code = re.search(pattern, culture.code).group(1)
+        if code not in code_country_dict:
+            code_country_dict[code] = culture.tags
+            code_culture_dict[code] = []
+        code_culture_dict[code].append(culture.code)
+    with open(filename, 'w', encoding='utf-8-sig') as file:
+        first_line = True
+        file.write("set_diaspora_cultures = {\n")
+        for code, tags in code_country_dict.items():
+            if first_line:
+                file.write("\tif = { limit = {")
+                first_line = False
+            else:
+                file.write("\t} else_if = { limit = {")
+            if len(tags) == 1:
+                file.write(f" c:{tags[0].upper()} ?= this }}\n")
+            else:
+                file.write("\n\t\t\tOR = {\n")
+                for tag in tags:
+                    file.write(f"\t\t\t\tc:{tag.upper()} ?= this\n")
+                file.write("\t\t\t}\n\t\t}\n")
+            for culture in code_culture_dict[code]:
+                file.write(f"\t\tset_variable = {{ name = {culture[len(code) + 1:]}_diaspora_culture value = cu:{culture} }}\n")
+        file.write("\t}\n}\n")
 
-# write_assignment_effect(new_cultures, "diaspora-cultures/common/scripted_effects/diaspora_assignment_effect.txt")
+write_assignment_effect(new_cultures, "diaspora-cultures/common/scripted_effects/diaspora_assignment_effect.txt")
