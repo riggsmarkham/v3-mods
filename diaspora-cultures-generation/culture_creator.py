@@ -187,8 +187,6 @@ def files_to_culture_name_dict(filelist):
 
 culture_name_dict = files_to_culture_name_dict(["diaspora-cultures-generation/cultures_l_english.yml"])
 print("Culture Names: " + str(len(culture_name_dict)))
-# for k, v in culture_name_dict.items():
-#     print(k + ": " + v)
 
 def files_to_country_adj_dict(filelist):
     country_adj_dict = {}
@@ -206,8 +204,6 @@ country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/coun
                                               "diaspora-cultures-generation/content_3_l_english.yml",
                                               "diaspora-cultures-generation/content_103_l_english.yml"])
 print("Country Adjectives: " + str(len(country_adj_dict)))
-# for k, v in country_adj_dict.items():
-#     print(k + ": " + v)
 
 def extract_country_info(filelist):
     country_info = {}
@@ -245,62 +241,6 @@ country_files = ["diaspora-cultures-generation/00_countries.txt",
 country_info = extract_country_info(country_files)
 
 print("Countries: ",len(country_info))
-
-
-# multicultural_countries = dict((k, v) for k, v in country_info.items() if len(v['cultures']) > 1)
-
-# print("Multicultural Countries: ",len(multicultural_countries))
-
-# for k, v in multicultural_countries.items():
-#     print(k + ": " + str(v['cultures']))
-
-# weird_multicultural_countries = dict((k, v) for k, v in multicultural_countries.items() if v['cultures'] == sorted(v['cultures']) and len(v['cultures']) > 1)
-
-# print("Weird Multicultural Countries: ",len(weird_multicultural_countries))
-
-# for k, v in weird_multicultural_countries.items():
-#     print(k + ": " + str(v['cultures']))
-
-# truly_multicultural_countries = {}
-# for country_code, info in multicultural_countries.items():
-#     total = len(info['cultures'])
-#     trait_dict = dict()
-#     for culture in info['cultures']:
-#         religion = culture_dict[culture].religion
-#         if religion not in trait_dict:
-#             trait_dict[religion] = 0
-#         trait_dict[religion] += 1
-#         heritage = culture_dict[culture].heritage
-#         if heritage not in trait_dict:
-#             trait_dict[heritage] = 0
-#         trait_dict[heritage] += 0
-#         for trait in culture_dict[culture].other_traits:
-#             if trait not in trait_dict:
-#                 trait_dict[trait] = 0
-#             trait_dict[trait] += 1
-#     differing_traits = {}
-#     for k, v in trait_dict.items():
-#         if v != total:
-#             differing_traits[k] = round(v / total, 2)
-#     if len(differing_traits) != 0:
-#         truly_multicultural_countries[country_code] = {
-#             'traits': differing_traits
-#         }
-
-# print("Truly Multicultural Countries: ",len(truly_multicultural_countries))
-
-# for key in truly_multicultural_countries:
-#     print(key + ": " + str(truly_multicultural_countries[key]['traits']))
-
-# for key in truly_multicultural_countries:
-#     if key in weird_multicultural_countries:
-#         print(key + ": " + str(weird_multicultural_countries[key]['cultures']) + " - " + str(truly_multicultural_countries[key]['traits']))
-
-# boring_countries = {}
-# for code in list(filter(lambda x: x not in multicultural_countries, country_info)):
-#     boring_countries[code] = country_info[code]
-
-# print("Boring Countries: ", len(boring_countries))
 
 class Heritage:
     def __init__(self, code, name, cultures, ethnicity):
@@ -340,17 +280,6 @@ heritage_list = [
     Heritage('central_asian_heritage','Central Asian',culture_dict, 'central_asian')
 ]
 
-# ethnicity_set = set()
-# graphics_set = set()
-# big_set = set()
-# for key, culture in culture_dict.items():
-#     ethnicity_set.update(culture.ethnicities)
-#     graphics_set.add(culture.graphics)
-#     big_set.add(culture.heritage + " " + culture.graphics + " " + str(culture.ethnicities))
-# print(ethnicity_set)
-# print(graphics_set)
-# print(big_set)
-
 special_dict = {
     'BHT': 'marathi',
     'IDN': 'javan',
@@ -378,7 +307,6 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
                 new_culture.heritage = heritage.code
                 if 'african_settler' in new_culture.other_traits:
                     new_culture.other_traits.remove('african_settler')
-                # new_culture.other_traits.insert(0, heritage.name_code + '_diaspora_culture_group')
 
                 new_culture.male_common_first_names = mix_names(heritage.male_common_first_names, first_culture.male_common_first_names)
                 new_culture.female_common_first_names = mix_names(heritage.female_common_first_names, first_culture.female_common_first_names)
@@ -403,59 +331,15 @@ def create_diaspora_cultures(countries, cultures, heritages) -> list:
 def write_cultures_to_files(cultures, culture_filename, culture_name_filename):
     with open(culture_filename, 'w', encoding='utf-8-sig') as culture_file, \
         open(culture_name_filename, 'w', encoding='utf-8-sig') as culture_name_file:
-        # open(culture_group_filename, 'w', encoding='utf-8-sig') as culture_group_file:
         culture_name_file.write("l_english:\n")
-        # for heritage in heritages:
-        #     if heritage.name_code != "african":
-        #         culture_group_file.write(f'{heritage.name_code}_diaspora_culture_group = {{}}\n')
-        #         culture_name_file.write(f' {heritage.name_code}_diaspora_culture_group: "{heritage.name} Diaspora"\n')
         for culture in cultures:
             culture_file.write(culture.file_format(True))
             culture_name_file.write(f' {culture.code}: "{culture.name}"\n')
 
 culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
 culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures_l_english.yml"
-# culture_group_filename = "diaspora-cultures/common/discrimination_traits/diaspora_culture_groups.txt"
 new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
 write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
-
-# culture_list = files_to_culture_list(["diaspora-cultures/common/cultures/diaspora_cultures.txt"])
-# print(len(culture_list))
-# unique_dict = dict()
-# for culture in culture_list:
-#     trait_string = culture.religion + ' ' + " ".join(sorted(culture.other_traits))
-#     if trait_string in unique_dict:
-#         unique_dict[trait_string].add(culture.code[:3])
-#     else:
-#         unique_dict[trait_string] = {culture.code[:3]}
-
-# unique_dict = dict()
-# for key in filter(lambda x: len(country_info[x]['cultures']) == 1, country_info):
-#     cultures = country_info[key]['cultures']
-#     tier = country_info[key]['tier']
-#     for i in range(len(cultures)):
-#         culture = cultures[i]
-#         text = ('P' if (i == 0) else 'S') + tier_dict[tier] + '-' + key
-#         if culture in unique_dict:
-#             unique_dict[culture].append(text)
-#         else:
-#             unique_dict[culture] = [text]
-
-# unique_dict = dict()
-# for culture_name in culture_dict:
-#     culture = culture_dict[culture_name]
-#     trait_string = culture.heritage + ' ' + culture.religion + ' ' + " ".join(sorted(culture.other_traits))
-#     if trait_string in unique_dict:
-#         unique_dict[trait_string].add(culture.code)
-#     else:
-#         unique_dict[trait_string] = {culture.code}
-
-# print_list = sorted([key + " -> " + str(sorted(unique_dict[key])) for key in unique_dict if len(unique_dict[key]) > 0])
-# for s in print_list:
-#     print(s)
-
-# for key in filter(lambda x: len(country_info[x]['cultures']) > 1, country_info):
-#     print(key + " -> " + str(country_info[key]['cultures']))
 
 def write_assignment_effect(cultures, filename):
     pattern = '^(\w+)_(?:indigenous_american|southeast_asian|indigenous_oceanic|european|south_asian|east_asian|african|north_asian|middle_eastern|central_asian)'
