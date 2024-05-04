@@ -477,11 +477,11 @@ write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
 #             else:
 #                 file.write("\t} else_if = { limit = {")
 #             if len(tags) == 1:
-#                 file.write(f" this = c:{tags[0].upper()} }}\n")
+#                 file.write(f" c:{tags[0].upper()} ?= this }}\n")
 #             else:
 #                 file.write("\n\t\t\tOR = {\n")
 #                 for tag in tags:
-#                     file.write(f"\t\t\t\tthis = c:{tag.upper()}\n")
+#                     file.write(f"\t\t\t\tc:{tag.upper()} ?= this\n")
 #                 file.write("\t\t\t}\n\t\t}\n")
 #             for culture in code_culture_dict[code]:
 #                 file.write(f"\t\tset_variable = {{ name = {culture[len(code) + 1:]}_diaspora_culture value = cu:{culture} }}\n")
