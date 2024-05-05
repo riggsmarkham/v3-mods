@@ -306,7 +306,9 @@ special_culture_list = [
                     'GRG', 'FLR']),
     UnitedCultures("Canadian", "anglo_canadian",
                    ['CAN', 'NEW', 'HBC', 'ONT', 'NBS', 'NVS']),
-    UnitedCultures("Québécois", "franco_canadian", ['QUE'])
+    UnitedCultures("Québécois", "franco_canadian", ['QUE']),
+    UnitedCultures("Brazilian", "brazilian",
+                   ['BRZ', 'MNG', 'PRA', 'BHI', 'EQT', 'PAU', 'PNI', 'CTR'])
 ]
 
 def special_cultures_to_dict(special_culture_list):

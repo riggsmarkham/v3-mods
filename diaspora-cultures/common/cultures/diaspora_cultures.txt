@@ -14966,47 +14966,54 @@ lux_central_asian = { # Central Asian-Luxembourgian (LUX)
 	graphics = european
 }
 
-amazonic_indigenous_american = { # Indigenous American-Amazonic (PRA)
-	color = hsv { 0.37 0.45 0.33 }
+brazilian_indigenous_american = { # Indigenous American-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.99 0.05 0.79 }
 	religion = catholic
 	traits = { indigenous_american_heritage lusophone }
 	male_common_first_names = {
-		Ahuhwuthtakum AntO_nia
-		Honorina
-		Joana
-		Leonarda
-		Maria Mineru
-		Rosa
-		Sara Shawsheen
-		Teodorica
-		Yulaka
+		Carmen
+		Francisca
+		Josefina
+		Kung_Jaadee
+		Mahchettawookey Maria Mariana Matilde Mina
+		Pearl
+		Sheila
+		Teresa
+		Veridiana Violanta Violeta
+		Woryi
 	}
 	female_common_first_names = {
-		Alacie
-		Cleofas
-		Freda
-		Honorina
-		Josefa
-		Madeline Matilde
-		Nampeyo
-		Rita Rosa Rosalina
-		Teodorica
+		Amalia_2 Amaranta
+		Bartolina Beatriz
+		Emilia
+		Francisca
+		Glecia
+		Isabel
+		Josefina
+		Laurencita
+		Maria Martha
+		Omesia
+		Polly
+		Tonarcy
+		Violanta
 	}
 	common_last_names = {
-		Arivaipa Arreak Aureoles
-		Campos Coelho Costa
-		Evaloarjuk
-		GonC_alves GurjA_o
-		Henriques
-		Malcher MaranhA_o Mexias
-		Nogueira
-		Palacios Paraense Pitchlynn
-		Silvado Snail
-		Teul
-		Vinagre
-		Wickliff
-		Xicara
-		Zicotencatl
+		Arguedas
+		Barley Barreiro Barreto Bittencourt
+		Cabral_da_Silva Chino Coc Costa
+		Frontin
+		Galvao Geeska Gonzalez
+		Harris
+		Jordao_2
+		KaskE_
+		Labatut Lopes Lumoulein
+		Mallet Marques Maurity Moreira
+		Pena Picagua Pohee
+		Remultray Rondon
+		Soares Still
+		Torres
+		Vargas Velazquez
+		Walkingstick
 	}
 	ethnicities = {
 		1 = native_american
@@ -15014,46 +15021,54 @@ amazonic_indigenous_american = { # Indigenous American-Amazonic (PRA)
 	graphics = european
 }
 
-amazonic_southeast_asian = { # Southeast Asian-Amazonic (PRA)
-	color = hsv { 0.59 0.27 0.77 }
+brazilian_southeast_asian = { # Southeast Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.79 0.92 0.42 }
 	religion = catholic
 	traits = { southeast_asian_heritage lusophone }
 	male_common_first_names = {
-		Bahira
-		CA_ndida Catalina
-		Honorina
-		Matilde
-		Naw_Paw Nyoman
-		Rita Rosa
-		Siti
-		Teodora Teodorica
+		Adelia
+		Carmen
+		Domitila
+		Emilia
+		Fatimah
+		Hinh
+		Julia
+		Khampinh Khamune
+		Mariana
+		Narcisa
+		Putu
+		Sirabhorn
+		Vara Violanta
+		Wayan_Balik
 	}
 	female_common_first_names = {
-		Abbhantripaja Aminah AnastA_cia
-		CA_ndida
-		Hearn Honorina
-		Isabel
-		Loan
-		Matilde
-		Sunarti
-		Teodorica Trinidad
+		Amanah
+		Beatriz Bunlei
+		Carmen
+		Emilia
+		Fatimah Fayza Francisca
+		Josefina
+		Lien
+		Mariana
+		Nang_Khin Narcisa
+		Pheng
+		Veridiana
+		Yen
 	}
 	common_last_names = {
-		Antunes Arbage
-		Bangun Bunnag
-		Campos Coelho
-		GonC_alves GurjA_o
-		Inswang
-		Jacinto
-		Kompyang
-		Lopes
-		Mangali Muttakin
-		Natadiningrat Nocon Nogueira
-		Paraense
-		Rabibadhana Ratang
-		Silpikul
-		Vinagre
-		de_Lima de_Sampaio
+		Bagyidaw Barreto Basa Berasa Bintang Bittencourt Brandao Bye
+		Cabral_da_Silva Caldwell Cibro Constant Cuong
+		Dutra
+		Emiruddin Eng
+		Fragoso
+		Galvao
+		Labatut Leiwakabessy
+		Maciel Mainaky Mallet Maurity Moreira
+		Ongkili
+		Peixoto Pena
+		Silpikul Suka Sulayman
+		Thura Tinendung
+		Vargas
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -15061,43 +15076,51 @@ amazonic_southeast_asian = { # Southeast Asian-Amazonic (PRA)
 	graphics = european
 }
 
-amazonic_indigenous_oceanic = { # Indigenous Oceanic-Amazonic (PRA)
-	color = hsv { 0.21 0.29 0.96 }
+brazilian_indigenous_oceanic = { # Indigenous Oceanic-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.11 0.23 0.04 }
 	religion = catholic
 	traits = { indigenous_oceanic_heritage lusophone }
 	male_common_first_names = {
-		AnastA_cia Auli_i
-		CA_ndida
-		Josefa
-		Maria Matilde Mele
-		Naata Namokuelua
-		Rosa
-		Teodorica
-		Xinyi
+		Adelia
+		Carmen
+		Emilia
+		Francisca
+		Giwas
+		Hana
+		Josefina
+		Kamamalu Kauwahine
+		Maria Miriama
+		Sarojini Sorong
+		Ta_Puea Teresa
+		Violanta
 	}
 	female_common_first_names = {
-		AnastA_cia
-		Gewas
+		Adelia Amalia_2
+		Biho
+		Carmen
 		Isabel
-		Josefa
-		Laura
-		Matilde Mayaw Mindup
-		Namahana
-		Rita Rosa
+		Josefina
+		Kalitiang
+		Maria Mindup
+		Narcisa
+		Panai Papapaunauapu
+		Ta_Puea Tarore Teresa
 		Yamup
 	}
 	common_last_names = {
-		Antunes Apoliona
-		Campos Ciro Costa
-		Hayung Henriques Hiwauli
-		Kaybaybaw
-		Malcher Mermes
-		Ngapora Nogueira Nunes
-		Panena Paraense Patroni Pukui
-		Ryuzo
-		Vendegou Vinagre
-		Waiamau Wherowhero
-		de_Sousa
+		Bernardes Brandao
+		Caldwell Constant Costa
+		Dutra
+		Fragoso
+		Iaukea
+		Kaapana Kanahele Kapaa Kawelo Kaybaybaw Koahou Kociang
+		Labatut Lahilahi Lakeba Lanne
+		Maciel Malo Marques_de_Sousa Maurity Moreira
+		Nainoa
+		Pena Pessoa Pukui
+		Rondon
+		SiApenKotan Soares
+		Tavares Tuabayi Tuwana
 	}
 	ethnicities = {
 		1 = polynesian
@@ -15105,46 +15128,53 @@ amazonic_indigenous_oceanic = { # Indigenous Oceanic-Amazonic (PRA)
 	graphics = european
 }
 
-amazonic_south_asian = { # South Asian-Amazonic (PRA)
-	color = hsv { 0.87 0.41 0.8 }
+brazilian_south_asian = { # South Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.29 0.47 0.25 }
 	religion = catholic
 	traits = { south_asian_heritage lusophone }
 	male_common_first_names = {
-		AntO_nia
-		CA_ndida
-		Fateh
-		Isabel
-		Kalsoom
-		Lata Leonarda
-		Maria Maryam
-		Tarana Teodorica Thangamma
+		Adelia
+		Carmen
+		Fathima Francisca
+		Iffat Isabel
+		Josefina
+		Lakshmi
+		Mariana Mehtab
+		Parbati
+		Rangammal
+		Tehmina Teresa
+		Umabai
+		Veridiana
 	}
 	female_common_first_names = {
-		AntO_nia
+		Adelia Amalia_2
 		Bibhusita
-		CA_ndida Chindodi
-		Josefa
+		Carmen Chindodi
+		Emilia
+		Gangabai
+		Josefina
+		Kamlesh
 		Lakshmi
-		Maryam Matilde
+		Maria
 		Pushpalata
-		Rosa
-		Sheorajvati
-		Teodorica
+		Sanjukta
+		Thangamma
+		Veridiana Violanta
 	}
 	common_last_names = {
-		Acharya Alwani Ambani Antunes
-		Bezerra_da_Rocha_Morais
-		Chaudhury
-		Dias Dogoi
-		Gabol GurjA_o
-		Jarasandh
-		Lopes
-		Malcher Mermes Mohaptra
-		Nayudu
-		Pansara Paraense Patroni
-		Rajpar
-		Sob
-		da_Natividade_Goulart de_Lima de_Sousa
+		Alwani
+		Bhurgari Bibi Bittencourt Brandao Bras
+		Cabral_da_Silva Constant Costa
+		Deva
+		Jordao_2
+		Kapoor Kesavadas
+		Marques_de_Sousa Mehta Mohaptra Moreira Mudaliar
+		Narendrasimha Neupane
+		Parmar Peixoto Pena Pessoa
+		Rajapopalachari Rajasimha Rao
+		Saldanha_da_Gama Santos Singh Soares Solangi
+		Tavares
+		Wandenkolk
 	}
 	ethnicities = {
 		1 = indian
@@ -15152,47 +15182,54 @@ amazonic_south_asian = { # South Asian-Amazonic (PRA)
 	graphics = european
 }
 
-amazonic_east_asian = { # East Asian-Amazonic (PRA)
-	color = hsv { 0.85 0.97 0.45 }
+brazilian_east_asian = { # East Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.7 0.22 0.02 }
 	religion = catholic
 	traits = { east_asian_heritage lusophone }
 	male_common_first_names = {
-		AnastA_cia
-		Honorina
-		Jin Josefa
-		Lhakpa
-		Masako Matilde Miki
-		Natsu
-		Rita
-		Sunghee
-		Teodorica
-	}
-	female_common_first_names = {
-		AnastA_cia AntO_nia
-		Jamyang Josefa
-		Kaho
-		Leonarda
-		Maria
-		Qingtang
-		Rita
-		Taiqing Teru
+		Adelia
+		Carmen
+		Emilia
+		Josefina Julia Junying
+		Kumehachi
+		Masako
+		Narcisa Nobu
+		Rengetsu
+		Teresa Teru Tsuneko
+		Violanta
 		Xiefen
 	}
+	female_common_first_names = {
+		Akew Amalia_2
+		Bingheogak
+		Emilia
+		Francisca
+		Jin Josefina Julia
+		Maria
+		Narcisa
+		Oi
+		Sayoko Sinjeong
+		Violanta
+		Xiugu Xuanjiao
+	}
 	common_last_names = {
-		Antunes Araki
-		Cha Chophel Coelho Costa
-		Fang
-		GonC_alves
-		Henriques
-		Kataoka
-		Lu
-		Malcher Mermes Muto
-		Paraense
-		Tamon Thu Tian
-		Vinagre
-		Wu
-		Yui
-		de_Lima de_Sampaio de_Sousa
+		Ch_ok Constant Costa
+		Fragoso Frontin
+		Galvao
+		Hau
+		Im
+		Kamio Kido Kuroki
+		Labatut Lo Lopes
+		Mallet Marques Marques_de_Sousa Maurity
+		Oyama
+		Pena Pessoa
+		Rondon
+		Santos Seo Shen Sun
+		Takashima
+		Vargas
+		Wandenkolk
+		Yamaya Yatsen Yong Yucheng
+		Zhiming
 	}
 	ethnicities = {
 		1 = asian
@@ -15200,47 +15237,53 @@ amazonic_east_asian = { # East Asian-Amazonic (PRA)
 	graphics = european
 }
 
-amazonic_african = { # African-Amazonic (PRA)
-	color = hsv { 0.92 0.56 0.74 }
+brazilian_african = { # African-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.89 0.89 0.86 }
 	religion = catholic
 	traits = { african_heritage lusophone }
 	male_common_first_names = {
-		AnastA_cia AntO_nia
-		Euphemie
-		Hester
+		Adebumi Amalia_2
+		Bulanda
+		Domitila
+		Emilia
+		Fanny
+		Guilly
 		Isabel
-		Josefa
-		Khalila
-		Leonarda
-		Niara
-		Opondo
-		Rosa
-		Taonere
+		Josephine Julia
+		Mukashema
+		Nandi Nyamazana
+		Teresa
+		Veridiana Violanta
 	}
 	female_common_first_names = {
-		Ataui
-		Fanny Florida
-		Honorina
-		Isabel
-		Kavidi
-		Maria Matilde Muganzirwazzaza
-		Rita
-		Temwa Teodorica
+		Adelia Asmau
+		Beatriz
+		Emilia
+		Faduma Francisca
+		Josefina Josephine
+		Mabela Maria Mariana
+		Najjuka Nwametu
+		Sy
+		Timemenne
+		Veridiana
 	}
 	common_last_names = {
-		Antunes
-		Bezerra_da_Rocha_Morais Bowlegs Buqul
-		Campos Coelho Costa
-		Dias
-		GonC_alves Gonzalez
-		Henriques
-		Mbano Miller MoC_ambique
-		Naweej Nogueira Nunes
-		Patroni
-		Rice
-		Sengele Stollmeyer
-		Wossen
-		da_Natividade_Goulart de_Souza
+		Bittencourt Boum Bowman Brandao Brander Bwana_Mkuu
+		Cabral_da_Silva Caldwell Costa
+		Dartiguenave Dekiye
+		Findley Frontin
+		Galvao Gamab Gil
+		Jasper
+		Labatut
+		Maciel Magaya Maurity Melekot Moreira Mutiwapangome
+		Nujumi
+		Osorio_2
+		Pinto
+		Rice Rondon
+		Saldanha_da_Gama
+		Tavares Thiik
+		Vargas
+		Younga
 	}
 	ethnicities = {
 		1 = african
@@ -15248,44 +15291,53 @@ amazonic_african = { # African-Amazonic (PRA)
 	graphics = european
 }
 
-amazonic_north_asian = { # North Asian-Amazonic (PRA)
-	color = hsv { 0.83 0.99 0.39 }
+brazilian_north_asian = { # North Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.21 0.73 0.4 }
 	religion = catholic
 	traits = { north_asian_heritage lusophone }
 	male_common_first_names = {
-		Anna AntO_nia
-		Choduraa
-		Dondogdulam
-		Huixing
-		Ider Isabel
-		Josefa
-		Matilde
-		Rita Rosa
-		Sardana
+		Adelia Anna
+		Beatriz Belek Belek-maa
+		Carmen Choduraa
+		Francisca
+		Isabel
+		Josefina
+		Mariana
+		Narcisa
+		Osku-saar
+		Tahkonanna
+		Umeko
+		Wanrong
 	}
 	female_common_first_names = {
-		AnastA_cia
-		Galina
-		Haru Honorina
-		Josefa
-		Khajidsuren Khertek
-		Maria Matilde
+		Adelia
+		Beatriz Belek-maa Borbak-kis
+		Cristina
+		Francisca
+		Ider
+		Khajidsuren
+		Maria Mariana
 		Osku-saar
-		Rita
-		Shizue
+		Teresa
+		Umeko
+		Veridiana
+		Wanrong
+		Yaeko
 	}
 	common_last_names = {
-		Antunes
-		Bicheldey
-		Campos Chagdarjav Choibalsan Coelho Costa
-		Harukor Henriques
-		Kang_an Keutoranke Khovalyg Kuvezin
-		Malcher MaranhA_o Murdorj
-		Nemtushkin Nogueira
-		Paraense Patroni
-		Shashkov
-		Tserendorj
-		de_Lima de_Sampaio
+		Amar
+		Barreto Bernardes Bicheldey Bittencourt Brandao Bras
+		Cabral_da_Silva Caldwell Chaoke Constant
+		Jamyan Jordao_2
+		Lopes
+		Mallet Maurity Munzuk
+		Namtchylak
+		Ondar Osorio_2
+		Pena Pessoa Pinigin Pinto Potanin
+		Sat Shangzhi Shchapov Sivtsev
+		Tomorbaatar Tumat
+		Vanchinbalyn Vargas
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -15293,47 +15345,53 @@ amazonic_north_asian = { # North Asian-Amazonic (PRA)
 	graphics = european
 }
 
-amazonic_middle_eastern = { # Middle Eastern-Amazonic (PRA)
-	color = hsv { 0.57 0.97 0.05 }
+brazilian_middle_eastern = { # Middle Eastern-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.66 0.25 0.06 }
 	religion = catholic
 	traits = { middle_eastern_heritage lusophone }
 	male_common_first_names = {
-		AnastA_cia
-		Bethani
-		Hamida Honorina
-		Izzet
-		Josefa
-		Leonarda
-		Maria
-		Tabitha Tamara Tassadit Teodorica
+		Bagiyeh Beatriz
+		Cristina
+		Isabel
+		Josefina
+		Maria Melek
+		Narcisa Nazli Noura
+		Samira Shafri
+		Talitha Teresa
+		Violanta
+		Zohra
 	}
 	female_common_first_names = {
-		AnastA_cia
-		Ghaliyya
-		Insoph Isabel
-		Josefa
-		Leonarda
-		Maria
-		Rita
-		Samiye Shamura Shirin
-		Tassadit
+		Adelia Amalia_2
+		Beatriz Bethani
+		Carmen Cristina
+		Domitila
+		Hediya
+		Isabel
+		Layla
+		Mariana
+		Raya
+		Sedigheh Seniye Shirin
+		Zarah
 	}
 	common_last_names = {
-		Arbage
-		Bet_Abram Bezerra_da_Rocha_Morais
-		Costa
-		Dias
-		Engineri
-		GurjA_o
-		Malcher Mermes
-		Nafash Nunes
-		Paraense
-		Rasulzade
-		Sabanci Shaaban
-		Tufail
-		al-Araishi al-Faransawi al-Fasi al-Tahtawi
-		da_Natividade_Goulart de_Sampaio de_Sousa
-		ibn_Abd_Allah
+		Bras
+		Cabral_da_Silva Caldwell
+		Deneche
+		Ercman
+		Frontin
+		Galvao Gorgi Guchev
+		Jordao_2
+		Khaldon Khan
+		Maciel Marques Marques_de_Sousa Moreira
+		Peixoto Pena Pessoa
+		Saldanha_da_Gama
+		Tahmasebi Tavares
+		Vargas
+		Wandenkolk
+		Zuhr
+		al-Bishri al-Halabi al-Himsi al-Tahtawi al-Tatwani al-Tunusi
+		ibn_Khalid ibn_Mustafa ibn_Umar
 	}
 	ethnicities = {
 		1 = arab
@@ -15341,46 +15399,57 @@ amazonic_middle_eastern = { # Middle Eastern-Amazonic (PRA)
 	graphics = european
 }
 
-amazonic_central_asian = { # Central Asian-Amazonic (PRA)
-	color = hsv { 0.81 0.46 0.42 }
+brazilian_central_asian = { # Central Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+	color = hsv { 0.14 0.22 0.71 }
 	religion = catholic
 	traits = { central_asian_heritage lusophone }
 	male_common_first_names = {
-		Aisha AnastA_cia AntO_nia
-		Gulimina
-		Ider
-		Leonarda
-		Maria Matilde Medeniyet
-		Nilofar
-		Rita
-		Yulduz
+		Bayartsetseg Beatriz
+		Emilia
+		Francisca
+		Guljahon Gulnazar
+		Isabel
+		Josefina
+		Kuluypa
+		Maria
+		Narcisa
+		Sabira
+		Teresa Tursunoy
+		Zamira Zilola
 	}
 	female_common_first_names = {
-		Aisha Aksoltan AnastA_cia
-		CA_ndida
-		Honorina
-		Isabel
-		Josefa
-		Maria Mohlaroyim
-		Nargiz
-		Riza
-		Zulfiya
+		Adelia Amalia_2
+		Cristina
+		Emilia
+		Ghazala Gulsat
+		Josefina
+		Mariana Medeniyet Muza
+		Nazia
+		Oyuungerel
+		Sabira
+		Tattybubu Teresa
+		Veridiana
 	}
 	common_last_names = {
-		Antunes Arbage
-		Bahadur Bezerra_da_Rocha_Morais
-		Campos Costa
-		Damdinbazar Dias
-		Faysi
-		GonC_alves GurjA_o
-		Javed
-		Kamal Konanbai_uli
-		Lopes
-		MaranhA_o Masanchi
+		Amar
+		Bahadur Bayramov Bernardes Brandao Bukhari
+		Caldwell Costa
+		Dulatuli
+		Frontin
+		Galvao Gulkhani Gurmani
+		Ibraimov
+		Kutebar_uli
+		Labatut
+		Maciel Maksum Mallet Marques_de_Sousa Moreira
+		Nurali
+		Osorio_2
+		Peixoto Pinto
 		Qasim
-		Shinwari Shoshak-ula Sukhbaatar
-		Tomorbaatar
-		de_Lima de_Sousa
+		Santos Shinwari
+		Taunsvi Tserendorj
+		Vargas
+		Wandenkolk
+		Yamasev Yanbayev
 	}
 	ethnicities = {
 		1 = central_asian
@@ -49113,497 +49182,6 @@ south_andean_central_asian = { # Central Asian-South Andean (BOL CHL PEU PBC NPU
 	graphics = european
 }
 
-brazilian_indigenous_american = { # Indigenous American-Brazilian (BRZ MNG)
-	color = hsv { 0.99 0.05 0.79 }
-	religion = catholic
-	traits = { indigenous_american_heritage lusophone }
-	male_common_first_names = {
-		Carmen
-		Francisca
-		Josefina
-		Kung_Jaadee
-		Mahchettawookey Maria Mariana Matilde Mina
-		Pearl
-		Sheila
-		Teresa
-		Veridiana Violanta Violeta
-		Woryi
-	}
-	female_common_first_names = {
-		Amalia_2 Amaranta
-		Bartolina Beatriz
-		Emilia
-		Francisca
-		Glecia
-		Isabel
-		Josefina
-		Laurencita
-		Maria Martha
-		Omesia
-		Polly
-		Tonarcy
-		Violanta
-	}
-	common_last_names = {
-		Arguedas
-		Barley Barreiro Barreto Bittencourt
-		Cabral_da_Silva Chino Coc Costa
-		Frontin
-		Galvao Geeska Gonzalez
-		Harris
-		Jordao_2
-		KaskE_
-		Labatut Lopes Lumoulein
-		Mallet Marques Maurity Moreira
-		Pena Picagua Pohee
-		Remultray Rondon
-		Soares Still
-		Torres
-		Vargas Velazquez
-		Walkingstick
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-brazilian_southeast_asian = { # Southeast Asian-Brazilian (BRZ MNG)
-	color = hsv { 0.79 0.92 0.42 }
-	religion = catholic
-	traits = { southeast_asian_heritage lusophone }
-	male_common_first_names = {
-		Adelia
-		Carmen
-		Domitila
-		Emilia
-		Fatimah
-		Hinh
-		Julia
-		Khampinh Khamune
-		Mariana
-		Narcisa
-		Putu
-		Sirabhorn
-		Vara Violanta
-		Wayan_Balik
-	}
-	female_common_first_names = {
-		Amanah
-		Beatriz Bunlei
-		Carmen
-		Emilia
-		Fatimah Fayza Francisca
-		Josefina
-		Lien
-		Mariana
-		Nang_Khin Narcisa
-		Pheng
-		Veridiana
-		Yen
-	}
-	common_last_names = {
-		Bagyidaw Barreto Basa Berasa Bintang Bittencourt Brandao Bye
-		Cabral_da_Silva Caldwell Cibro Constant Cuong
-		Dutra
-		Emiruddin Eng
-		Fragoso
-		Galvao
-		Labatut Leiwakabessy
-		Maciel Mainaky Mallet Maurity Moreira
-		Ongkili
-		Peixoto Pena
-		Silpikul Suka Sulayman
-		Thura Tinendung
-		Vargas
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-brazilian_indigenous_oceanic = { # Indigenous Oceanic-Brazilian (BRZ MNG)
-	color = hsv { 0.11 0.23 0.04 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage lusophone }
-	male_common_first_names = {
-		Adelia
-		Carmen
-		Emilia
-		Francisca
-		Giwas
-		Hana
-		Josefina
-		Kamamalu Kauwahine
-		Maria Miriama
-		Sarojini Sorong
-		Ta_Puea Teresa
-		Violanta
-	}
-	female_common_first_names = {
-		Adelia Amalia_2
-		Biho
-		Carmen
-		Isabel
-		Josefina
-		Kalitiang
-		Maria Mindup
-		Narcisa
-		Panai Papapaunauapu
-		Ta_Puea Tarore Teresa
-		Yamup
-	}
-	common_last_names = {
-		Bernardes Brandao
-		Caldwell Constant Costa
-		Dutra
-		Fragoso
-		Iaukea
-		Kaapana Kanahele Kapaa Kawelo Kaybaybaw Koahou Kociang
-		Labatut Lahilahi Lakeba Lanne
-		Maciel Malo Marques_de_Sousa Maurity Moreira
-		Nainoa
-		Pena Pessoa Pukui
-		Rondon
-		SiApenKotan Soares
-		Tavares Tuabayi Tuwana
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-brazilian_south_asian = { # South Asian-Brazilian (BRZ MNG)
-	color = hsv { 0.29 0.47 0.25 }
-	religion = catholic
-	traits = { south_asian_heritage lusophone }
-	male_common_first_names = {
-		Adelia
-		Carmen
-		Fathima Francisca
-		Iffat Isabel
-		Josefina
-		Lakshmi
-		Mariana Mehtab
-		Parbati
-		Rangammal
-		Tehmina Teresa
-		Umabai
-		Veridiana
-	}
-	female_common_first_names = {
-		Adelia Amalia_2
-		Bibhusita
-		Carmen Chindodi
-		Emilia
-		Gangabai
-		Josefina
-		Kamlesh
-		Lakshmi
-		Maria
-		Pushpalata
-		Sanjukta
-		Thangamma
-		Veridiana Violanta
-	}
-	common_last_names = {
-		Alwani
-		Bhurgari Bibi Bittencourt Brandao Bras
-		Cabral_da_Silva Constant Costa
-		Deva
-		Jordao_2
-		Kapoor Kesavadas
-		Marques_de_Sousa Mehta Mohaptra Moreira Mudaliar
-		Narendrasimha Neupane
-		Parmar Peixoto Pena Pessoa
-		Rajapopalachari Rajasimha Rao
-		Saldanha_da_Gama Santos Singh Soares Solangi
-		Tavares
-		Wandenkolk
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-brazilian_east_asian = { # East Asian-Brazilian (BRZ MNG)
-	color = hsv { 0.7 0.22 0.02 }
-	religion = catholic
-	traits = { east_asian_heritage lusophone }
-	male_common_first_names = {
-		Adelia
-		Carmen
-		Emilia
-		Josefina Julia Junying
-		Kumehachi
-		Masako
-		Narcisa Nobu
-		Rengetsu
-		Teresa Teru Tsuneko
-		Violanta
-		Xiefen
-	}
-	female_common_first_names = {
-		Akew Amalia_2
-		Bingheogak
-		Emilia
-		Francisca
-		Jin Josefina Julia
-		Maria
-		Narcisa
-		Oi
-		Sayoko Sinjeong
-		Violanta
-		Xiugu Xuanjiao
-	}
-	common_last_names = {
-		Ch_ok Constant Costa
-		Fragoso Frontin
-		Galvao
-		Hau
-		Im
-		Kamio Kido Kuroki
-		Labatut Lo Lopes
-		Mallet Marques Marques_de_Sousa Maurity
-		Oyama
-		Pena Pessoa
-		Rondon
-		Santos Seo Shen Sun
-		Takashima
-		Vargas
-		Wandenkolk
-		Yamaya Yatsen Yong Yucheng
-		Zhiming
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-brazilian_african = { # African-Brazilian (BRZ MNG)
-	color = hsv { 0.89 0.89 0.86 }
-	religion = catholic
-	traits = { african_heritage lusophone }
-	male_common_first_names = {
-		Adebumi Amalia_2
-		Bulanda
-		Domitila
-		Emilia
-		Fanny
-		Guilly
-		Isabel
-		Josephine Julia
-		Mukashema
-		Nandi Nyamazana
-		Teresa
-		Veridiana Violanta
-	}
-	female_common_first_names = {
-		Adelia Asmau
-		Beatriz
-		Emilia
-		Faduma Francisca
-		Josefina Josephine
-		Mabela Maria Mariana
-		Najjuka Nwametu
-		Sy
-		Timemenne
-		Veridiana
-	}
-	common_last_names = {
-		Bittencourt Boum Bowman Brandao Brander Bwana_Mkuu
-		Cabral_da_Silva Caldwell Costa
-		Dartiguenave Dekiye
-		Findley Frontin
-		Galvao Gamab Gil
-		Jasper
-		Labatut
-		Maciel Magaya Maurity Melekot Moreira Mutiwapangome
-		Nujumi
-		Osorio_2
-		Pinto
-		Rice Rondon
-		Saldanha_da_Gama
-		Tavares Thiik
-		Vargas
-		Younga
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-brazilian_north_asian = { # North Asian-Brazilian (BRZ MNG)
-	color = hsv { 0.21 0.73 0.4 }
-	religion = catholic
-	traits = { north_asian_heritage lusophone }
-	male_common_first_names = {
-		Adelia Anna
-		Beatriz Belek Belek-maa
-		Carmen Choduraa
-		Francisca
-		Isabel
-		Josefina
-		Mariana
-		Narcisa
-		Osku-saar
-		Tahkonanna
-		Umeko
-		Wanrong
-	}
-	female_common_first_names = {
-		Adelia
-		Beatriz Belek-maa Borbak-kis
-		Cristina
-		Francisca
-		Ider
-		Khajidsuren
-		Maria Mariana
-		Osku-saar
-		Teresa
-		Umeko
-		Veridiana
-		Wanrong
-		Yaeko
-	}
-	common_last_names = {
-		Amar
-		Barreto Bernardes Bicheldey Bittencourt Brandao Bras
-		Cabral_da_Silva Caldwell Chaoke Constant
-		Jamyan Jordao_2
-		Lopes
-		Mallet Maurity Munzuk
-		Namtchylak
-		Ondar Osorio_2
-		Pena Pessoa Pinigin Pinto Potanin
-		Sat Shangzhi Shchapov Sivtsev
-		Tomorbaatar Tumat
-		Vanchinbalyn Vargas
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-brazilian_middle_eastern = { # Middle Eastern-Brazilian (BRZ MNG)
-	color = hsv { 0.66 0.25 0.06 }
-	religion = catholic
-	traits = { middle_eastern_heritage lusophone }
-	male_common_first_names = {
-		Bagiyeh Beatriz
-		Cristina
-		Isabel
-		Josefina
-		Maria Melek
-		Narcisa Nazli Noura
-		Samira Shafri
-		Talitha Teresa
-		Violanta
-		Zohra
-	}
-	female_common_first_names = {
-		Adelia Amalia_2
-		Beatriz Bethani
-		Carmen Cristina
-		Domitila
-		Hediya
-		Isabel
-		Layla
-		Mariana
-		Raya
-		Sedigheh Seniye Shirin
-		Zarah
-	}
-	common_last_names = {
-		Bras
-		Cabral_da_Silva Caldwell
-		Deneche
-		Ercman
-		Frontin
-		Galvao Gorgi Guchev
-		Jordao_2
-		Khaldon Khan
-		Maciel Marques Marques_de_Sousa Moreira
-		Peixoto Pena Pessoa
-		Saldanha_da_Gama
-		Tahmasebi Tavares
-		Vargas
-		Wandenkolk
-		Zuhr
-		al-Bishri al-Halabi al-Himsi al-Tahtawi al-Tatwani al-Tunusi
-		ibn_Khalid ibn_Mustafa ibn_Umar
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-brazilian_central_asian = { # Central Asian-Brazilian (BRZ MNG)
-	color = hsv { 0.14 0.22 0.71 }
-	religion = catholic
-	traits = { central_asian_heritage lusophone }
-	male_common_first_names = {
-		Bayartsetseg Beatriz
-		Emilia
-		Francisca
-		Guljahon Gulnazar
-		Isabel
-		Josefina
-		Kuluypa
-		Maria
-		Narcisa
-		Sabira
-		Teresa Tursunoy
-		Zamira Zilola
-	}
-	female_common_first_names = {
-		Adelia Amalia_2
-		Cristina
-		Emilia
-		Ghazala Gulsat
-		Josefina
-		Mariana Medeniyet Muza
-		Nazia
-		Oyuungerel
-		Sabira
-		Tattybubu Teresa
-		Veridiana
-	}
-	common_last_names = {
-		Amar
-		Bahadur Bayramov Bernardes Brandao Bukhari
-		Caldwell Costa
-		Dulatuli
-		Frontin
-		Galvao Gulkhani Gurmani
-		Ibraimov
-		Kutebar_uli
-		Labatut
-		Maciel Maksum Mallet Marques_de_Sousa Moreira
-		Nurali
-		Osorio_2
-		Peixoto Pinto
-		Qasim
-		Santos Shinwari
-		Taunsvi Tserendorj
-		Vargas
-		Wandenkolk
-		Yamasev Yanbayev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 north_andean_indigenous_american = { # Indigenous American-North Andean (CLM ECU VNZ GCO)
 	color = hsv { 0.25 0.53 0.83 }
 	religion = catholic
@@ -71197,517 +70775,6 @@ sorb_central_asian = { # Central Asian-Sorb (SRB)
 	graphics = european
 }
 
-sulista_indigenous_american = { # Indigenous American-Sulista (PNI CTR)
-	color = hsv { 0.63 0.81 0.55 }
-	religion = catholic
-	traits = { indigenous_american_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2
-		Charlotte
-		Elizabeth Evelina
-		HermI_nia Honorina
-		Idalina
-		Jacqueline
-		LI_sia_Ricardina
-		Maria_Joaquina Martha
-		Paulina PropI_cia
-		Rosalyn
-		Sadie Sofia
-		Teresa Topahhdewin
-	}
-	female_common_first_names = {
-		Beatrice Blance
-		Cayetana Claudia
-		Guilhermina
-		HermI_nia
-		Idalina
-		Jacqueline Joaquina Juanita
-		LI_sia_Ricardina Louise
-		Maria Maria_Carolina Mary
-		Rosa
-		Teresa
-		Wenega
-	}
-	common_last_names = {
-		Antunez Arredondo Ashoona
-		BarE_a Borna
-		Canabarro Canellas Carrera Clarque
-		Dourado
-		Geeska GonC_alves_de_Faria GuimarA_es
-		Kayapo Kusugak
-		Loreto_de_Barcellos Lowry
-		Matlacuahuac Mays Millakoyam Morales
-		Pecan_Wakpa Pedrosa Pekowi Pereira Pimental Pohee Puk
-		Ribeiro Rodrigues Rossato
-		Saddleback Sankier Saraiva
-		Tabajara Teton Thayah Thompson
-		da_Rosa da_Silva_Gomes da_Silveira de_Castilhos de_Oliveira_GuimarA_es dos_Santos
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-sulista_southeast_asian = { # Southeast Asian-Sulista (PNI CTR)
-	color = hsv { 0.06 0.47 0.68 }
-	religion = catholic
-	traits = { southeast_asian_heritage lusophone }
-	male_common_first_names = {
-		Aminah
-		Catalina
-		Di
-		Guilhermina
-		HermI_nia Honorina
-		Joaquina
-		LI_sia
-		Maria_Joaquina
-		Nokiang
-		Paulina PropI_cia
-		Samira
-		Teresa Thao
-		Vara
-		Yaovabha Yen
-	}
-	female_common_first_names = {
-		Aishah Amalia_2
-		Bawk_Ja
-		Fayza
-		Guilhermina
-		Idalina
-		Khamune
-		LI_sia LI_sia_Ricardina LuI_sa
-		Maria_Carolina
-		Nokiang
-		Ricardina
-		Sari Soimah
-		Teresa
-		Valaya
-		Zeina
-	}
-	common_last_names = {
-		Alaeddin Anuvong
-		Bada Bampi Bandeira Borna
-		Canellas
-		Dabayin Diaz_2 Dimaporo Dourado
-		GonC_alves
-		Han Hutasingha
-		Janjalani Jardim
-		Khairuddin Koroh
-		Leiwakabessy Leng Lilipaly Loreto_de_Barcellos
-		Murshidul Muttakin
-		Nien
-		Ortiz
-		Rodrigues
-		Si Snguon Sulau
-		Than Tong
-		da_Fontoura da_Rosa da_Silva_Gomes de_Almeida de_Carvalho de_Matos de_Oliveira_GuimarA_es de_Sousa do_Carmo_Cheuiche do_Couto dos_Anjos_France dos_Santos
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-sulista_indigenous_oceanic = { # Indigenous Oceanic-Sulista (PNI CTR)
-	color = hsv { 0.5 0.87 0.04 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage lusophone }
-	male_common_first_names = {
-		Eomien
-		Gewas Guilhermina
-		Haleloke
-		Joaquina
-		Kaliko
-		Maria Mariana Mevevo
-		Namahana
-		Pauahi Paulina PropI_cia
-		Rahela Ricardina Rosa
-		Sumay
-		Teresa
-	}
-	female_common_first_names = {
-		Amalia_2
-		Eigamoiya
-		Guilhermina
-		Haupa
-		Jacinta Joaquina
-		Kamaikui Kipa
-		LI_sia Lanihau LuI_sa
-		Maria Mariana Mevevo
-		Parengaope Paulina
-		Rosa
-		Sumay
-	}
-	common_last_names = {
-		BenvegnU_ Bipikane Borna
-		Canellas Carneiro
-		Damasceno Danapan
-		GonC_alves GonC_alves_de_Faria
-		Hortense
-		Iaukea Isqaqavut
-		Kahanamoku Kapaa Kekuku
-		Makalua Moengangongo
-		Nahakuelua Nahaolelua Nahinu Nawahi
-		Ortiz
-		Panena Pedrosa Pereira Pimenta
-		Ribeiro Rudao Ryuzo
-		Shiqatafu
-		Tyuienon
-		Waiamau Waipuilani
-		_I_i
-		da_Fontoura da_Rosa de_Almeida de_Araujo_Prates de_Carvalho de_Matos de_Oliveira_GuimarA_es de_Sa__Brito de_Sousa dos_Santos
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-sulista_south_asian = { # South Asian-Sulista (PNI CTR)
-	color = hsv { 0.77 0.98 0.56 }
-	religion = catholic
-	traits = { south_asian_heritage lusophone }
-	male_common_first_names = {
-		Anuradha
-		Dimple
-		Fahmida Firoza
-		Ganga
-		Idalina
-		Joaquina
-		LI_sia LI_sia_Ricardina
-		Malati Maria Maria_Carolina
-		Nidhi
-		Rajini Ricardina Rosa
-		Selima
-		Teresa
-	}
-	female_common_first_names = {
-		Firoza
-		Guilhermina
-		HermI_nia Honorina
-		Iffat
-		Joaquina
-		LI_sia LI_sia_Ricardina Lakshmi LuI_sa
-		Mariana
-		Pushpalata
-		Razia Rupamanjari
-		Sudhamani
-		Tarana Teresa Thangamma
-	}
-	common_last_names = {
-		Acharya Ahluwalia Akaba Appa_Sahib
-		Ballal Bampi BarE_a BenvegnU_
-		Canabarro Clarque
-		Dalawa Damasceno Das Devi Doraisami Dourado
-		Gabol Gowda Gujar
-		Jardim
-		Kalpar
-		Loreto_de_Barcellos
-		Mallaah Mehta
-		Narendrasimha
-		Pereira Pimenta
-		Rajpar Ribeiro Ribeiro
-		Sarfaraz Shekha Sirki Sitaramaraju
-		Vaghela
-		da_Fontoura da_Rosa da_Silva_Coutinho da_Silva_Gomes de_Almeida de_Carvalho de_Castilhos de_Sa__Brito do_Couto
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-sulista_east_asian = { # East Asian-Sulista (PNI CTR)
-	color = hsv { 0.46 1.0 0.41 }
-	religion = catholic
-	traits = { east_asian_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2
-		Idalina
-		Jeongildang
-		Kin
-		LI_sia_Ricardina
-		Maria Maria_Joaquina Mariana Masako
-		Natsu Nobu
-		Paulina
-		Ricardina
-		Sayoko Seonhui Sinjeong
-		Teresa Tsuneko
-	}
-	female_common_first_names = {
-		Amalia_2
-		Bingheogak
-		Chikako
-		Guilhermina
-		HermI_nia Hwahyeop
-		Joaquina
-		LI_sia LuI_sa
-		Maria_Carolina Mariana Masako
-		Ngawang Nobu
-		Rengetsu Rosa
-		Shanziang
-		Teru
-	}
-	common_last_names = {
-		Arisugawa
-		Bampi BarE_a
-		Canabarro Canellas
-		Damasceno Dourado
-		Fang
-		GonC_alves_de_Faria GuimarA_es
-		Hu
-		Inoue
-		Jardim
-		Loreto_de_Barcellos Lu
-		Makino Moua Muto
-		Nakamuta Nozu
-		Ortiz
-		Pao Pereira Phung
-		Ribeiro Ribeiro Rodrigues
-		Saigo Sato Shirakawa Shu Suzuki
-		Tachibana Tamon Tsuboi
-		Uehara
-		Yashiro
-		da_Rosa da_Silva_Coutinho de_Almeida de_Castilhos de_Oliveira_GuimarA_es de_Sousa do_Couto
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-sulista_african = { # African-Sulista (PNI CTR)
-	color = hsv { 0.45 0.26 0.59 }
-	religion = catholic
-	traits = { african_heritage lusophone }
-	male_common_first_names = {
-		Adla
-		Channa
-		Damali
-		Elizabeth
-		Guilhermina
-		HermI_nia
-		Idalina
-		Khalo
-		LI_sia
-		Maria Maria_Carolina Maria_Joaquina Mariana Mmanthatisi
-		Nfambe Nwametu
-		Paulina
-		Ranavalona
-	}
-	female_common_first_names = {
-		Amalia_2
-		Balgada
-		HermI_nia Honorina
-		Kouta
-		LI_sia LI_sia_Ricardina Laakeeri LuI_sa
-		Maria Maria_Joaquina
-		Nalubowa Nwaoluchi
-		Opo_Olu
-		Paulina
-		Tejumade
-		Victoria
-		Zenab
-	}
-	common_last_names = {
-		Ahmad Atobatele
-		BenvegnU_
-		Camakama Canabarro Canellas Cinene Clark Coleman
-		Dourado
-		Gamab Gemeda GonC_alves GonC_alves_de_Faria
-		Harlan Henson Hlatshwayo
-		Laranjeira
-		Marave
-		Nyondo
-		Obote Odingar
-		Penda Pongo
-		Ribeiro Ribeiro Rodrigues Rossato
-		Saraiva
-		Umkubu_Muntu
-		Yaava Young
-		ag_Amastan
-		da_Fontoura da_Silva_Gomes da_Silveira de_Almeida de_Araujo_Prates de_Carvalho de_Matos de_Sousa dos_Anjos_France dos_Santos
-		vaZemba
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-sulista_north_asian = { # North Asian-Sulista (PNI CTR)
-	color = hsv { 0.88 0.33 0.63 }
-	religion = catholic
-	traits = { north_asian_heritage lusophone }
-	male_common_first_names = {
-		Anna
-		Bayartsetseg
-		Choduraa Chudur
-		Guilhermina
-		Joaquina
-		Khertek
-		LI_sia_Ricardina
-		Maria_Carolina Maria_Joaquina Mariana
-		Oyuungerel
-		PropI_cia
-		Rosa
-		Sonomyn
-		Teresa
-		Wengjing
-		Zoya
-	}
-	female_common_first_names = {
-		Abahai Anay-kis
-		Belek
-		Dondogdulam
-		Galina Guilhermina
-		Idalina
-		Joaquina
-		LI_sia Linggui LuI_sa
-		Maria_Carolina Mariana
-		PropI_cia
-		Quejing
-		Ricardina
-		Umeko
-		Zoya
-	}
-	common_last_names = {
-		Anchimaa
-		Bampi Bandeira BenvegnU_ Bicheldey Borna
-		Canellas Chaoke
-		Damasceno
-		Genden GonC_alves_de_Faria GuimarA_es
-		Harukor
-		Isonash
-		Jamyan
-		Keutoranke Khovalyg Koshamine Krakovetsky
-		Namtchylak
-		Pereira Pimental Pinigin
-		Ribeiro Ribeiro
-		Saraiva Sat Sevek Shakushine Shangzhi Shashkov Shchapov Shoygu Shtyrov
-		Toka
-		da_Fontoura da_Rosa da_Silva_Gomes da_Silveira de_Castilhos de_Matos de_Oliveira_GuimarA_es de_Sa__Brito dos_Santos
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-sulista_middle_eastern = { # Middle Eastern-Sulista (PNI CTR)
-	color = hsv { 0.27 0.71 0.43 }
-	religion = catholic
-	traits = { middle_eastern_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2 Amaliya
-		Fatma
-		Hawah HermI_nia
-		Istir
-		Joaquina
-		LI_sia_Ricardina LuI_sa
-		Maria_Carolina Mariana Marsha
-		Nurefsun
-		PropI_cia
-		Safinaz
-		Tamara Tassadit Teresa
-	}
-	female_common_first_names = {
-		Albina
-		Bethani
-		Idalina
-		Khalida
-		LI_sia_Ricardina
-		Maha Maria Maria_Carolina Maria_Joaquina Mariam Mariana Maryam Mihrengiz
-		Paulina
-		Ricardina
-		Shlama
-		Teresa
-		Zeliha
-	}
-	common_last_names = {
-		Ahmadzade Airom
-		Bandeira Bet_Abram Borna
-		Cakin Carneiro Clarque
-		Eczacibashi El_Saadawi
-		GonC_alves
-		Iftaten
-		Jardim
-		Laranjeira Loreto_de_Barcellos
-		Manas
-		Nagi
-		Ocalan Ortiz
-		Pereira Pimenta Pimental
-		Rodrigues Rossato Rushd
-		Shaaban
-		Talishkhan
-		Wanly
-		al-Fasi al-Idrisi al-Mawsili al-Miknasi al-Misurati al-Najdi al-Wujdi al-Zanatawi
-		da_Silva_Coutinho de_Araujo_Prates de_Carvalho de_Castilhos de_Oliveira_GuimarA_es do_Carmo_Cheuiche do_Couto dos_Santos
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-sulista_central_asian = { # Central Asian-Sulista (PNI CTR)
-	color = hsv { 0.1 0.38 0.04 }
-	religion = catholic
-	traits = { central_asian_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2 Asylgul
-		Bayartsetseg
-		Dilraba
-		Hazrat Honorina
-		Idalina
-		Khajidsuren
-		LI_sia LI_sia_Ricardina LuI_sa
-		Maria Mariana
-		Nilofar
-		Sediqa Semsat
-		Teresa
-		Zilola
-	}
-	female_common_first_names = {
-		Aisha Amalia_2 Asylgul
-		Guilhermina Gulnazar Gulsat
-		Honorina
-		Joaquina
-		Khursheda Kiran
-		LI_sia
-		Maria Mariana Medeniyet
-		PropI_cia
-		Ricardina
-		Sabira Shaima
-	}
-	common_last_names = {
-		Abdulbaqi Agumov Amirkhanov
-		Bampi Bandeira BarE_a Bukhari
-		Canabarro Canellas Choibalsan Clarque
-		Damdinbazar Damolla
-		Faysi
-		GonC_alves GonC_alves_de_Faria
-		Hydyr
-		Jan
-		Kasym Konanbai_uli Kutebar
-		Laranjeira
-		Naqshbandi Niyaz
-		Ortiz
-		Pimenta
-		Qasim
-		Rossato
-		Shinwari Shoshak-ula Sukhbaatar
-		Taunsvi Tinchurin
-		Yanbayev
-		da_Fontoura da_Silva_Gomes da_Silveira de_Almeida de_Araujo_Prates de_Carvalho de_Castilhos de_Matos de_Sa__Brito de_Sousa
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 sinhala_indigenous_american = { # Indigenous American-Sinhala (CEY)
 	color = hsv { 0.25 0.99 0.93 }
 	religion = theravada
@@ -80484,1016 +79551,6 @@ francoprovencal_central_asian = { # Central Asian-Franco-Provencal (SAV)
 		Vulliet
 		Waxitov
 		Yamasev Yanbayev Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-paulista_indigenous_american = { # Indigenous American-Paulista (PAU)
-	color = hsv { 0.34 0.75 0.4 }
-	religion = catholic
-	traits = { indigenous_american_heritage lusophone }
-	male_common_first_names = {
-		Ana
-		CA_ndida Carlota Catharina
-		Evelina
-		Frederica
-		Gabriella Georgina Gertrudes
-		Henriqueta Herculana
-		Isabel
-		Joaquina
-		Kaniehtiio
-		Margaret Margarita
-		Pi_tamaka
-		Skil_Kew_Wat
-		Verna
-		WelepiiwehS_i
-	}
-	female_common_first_names = {
-		Ana_Maria
-		CA_ndida Catharina Cindoche
-		Elizabeth Eufrosina
-		Frederica
-		Gabriella Gertrudes
-		Haya Herculana
-		Laura Leonor
-		Maria Maria Martha
-		Pablita Pi_tamaka
-		Ruth
-		Tyonajanegen
-	}
-	common_last_names = {
-		Alvares Alves_dos_Santos Arawak Arivaipa Ashoona Ayres_de_Aguirra
-		Cano Carr Corahua Crawfeeder Cusurichi
-		Dagardo
-		Garifuna
-		Hewlett
-		Jicarilla
-		Kispokotha
-		Lessa Lopes Lopes_Chaves_Porto
-		McIntosh Mendes Mohawk Monteiro
-		Nappaaluk Ni-isyuus
-		Patino Pereira Pinto Pinto_de_Lina Piratininga Plummer Pritchett
-		Rael Ramalho Ribas Rivera Rodrigues_de_Sousa
-		Sankier Sisa
-		Taques_de_Almeida_Alvim Teul To_tso_nii Trahant Tupiniquim
-		da_Cunha_Barbosa da_Fonseca da_Rocha da_Silva_Bueno da_Silva_de_Carvalho de_Almeida_Machado de_Barros de_Faria_DO_ria de_Godoy de_Matos de_Oliveira_Salgado_Bueno de_Paula_Sousa
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-paulista_southeast_asian = { # Southeast Asian-Paulista (PAU)
-	color = hsv { 0.58 0.7 0.48 }
-	religion = catholic
-	traits = { southeast_asian_heritage lusophone }
-	male_common_first_names = {
-		Atiqah
-		Carlota Catharina
-		Emilia
-		Fatima Fayza Felizarda
-		Gabriella
-		Henriqueta Herculana Hinh
-		Kadek
-		Leonor
-		Mai_Loan
-		Narcisca Nyoman
-		PrudE_ncia
-		Soepiah Sunarti
-		Yayuk
-	}
-	female_common_first_names = {
-		Ana_Maria
-		Bellaetrix
-		CA_ndida Carlota
-		Emilia Eufrosina
-		Fatin Frederica
-		Gabriella
-		Hearn Herculana
-		Maria
-		PrudE_ncia
-		Ros
-		Sari
-		Trinidad
-		Valaya Vichitra
-		Yayuk
-		Zaharah
-	}
-	common_last_names = {
-		Alvares Alves_dos_Santos
-		Cantinho Capah Chichalerm
-		Daukom Dias Dias_Novaes Dias_de_Toledo Domingues
-		Em
-		Fontes
-		Han
-		Janjalani
-		Kridakorn
-		Lasa Lessa Longga
-		Mainaky Mangudadatu Monteiro Muttakin Myo
-		Natadiningrat Nhkum Nitithada Nocon
-		Padang Pereira
-		Ramalho Ribas Rodrigues_de_Sousa
-		Sahidulla Silpikul Sinhaseni Sinn Soe
-		Tajul Tie Tinendung
-		al-Marhum
-		da_Costa_e_Almeida da_Fonseca da_Silva_Bueno da_Silva_de_Carvalho de_Almeida_Machado de_AssumpC_A_o de_Barros de_Faria_DO_ria de_Godoy de_Matos de_Oliveira_Salgado_Bueno de_Paula_Eduardo de_Paula_Sousa de_RessurreiC_A_o
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-paulista_indigenous_oceanic = { # Indigenous Oceanic-Paulista (PAU)
-	color = hsv { 0.74 0.42 0.21 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage lusophone }
-	male_common_first_names = {
-		Ana_Maria Auli_i
-		BA_rbara
-		CA_ndida Carlota Catharina
-		Eufrosina
-		Felizarda
-		Hana Haupa
-		Joaquina
-		Kacaw Kaha
-		Mele Mevevo
-		Namokuelua
-		Pomare PrudE_ncia
-		Rafaela
-		Tuhikura
-	}
-	female_common_first_names = {
-		Abigail Ana Ana_Maria
-		BA_rbara
-		CA_ndida Catharina
-		Eibiaun
-		Hariata Henriqueta Herculana
-		Inaina
-		Jiahui
-		Kahupeka Kamaikui
-		Leonor
-		Mona
-		Narcisca
-		PrudE_ncia
-		Salote Sumay
-	}
-	common_last_names = {
-		Aires Aki Alvares Alves
-		Bauro
-		Ciro
-		Danapan Dias_Novaes Dias_de_Toledo Domingues
-		Fontes
-		Hakuole Hohopa
-		Iaukea Isqaqavut
-		Kahanamoku Kahauolopua Kaluna Kapaa Kapahu Karotu Kosang
-		Lessa Loganimoce Lopes Lopes_Chaves_Porto
-		Makalua
-		Nahaolelua Nannup Napuaelua
-		Pantera Pinto Piratininga
-		Qaraniqio
-		Ramalho Ribas Rodrigues_de_Sousa
-		Sapwasap SiAman Siqeya
-		Taques_de_Almeida_Alvim Te_Fuli Tuwana
-		ValadA_o
-		Wherowhero
-		_I_i
-		da_Fonseca da_Silva_Bueno da_Silva_de_Carvalho de_Aguiar de_Almeida_Machado de_Matos de_Oliveira_Salgado_Bueno de_RessurreiC_A_o de_Sousa_Aranha do_Amaral_Gurgel
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-paulista_south_asian = { # South Asian-Paulista (PAU)
-	color = hsv { 0.93 0.94 0.58 }
-	religion = catholic
-	traits = { south_asian_heritage lusophone }
-	male_common_first_names = {
-		Ahilyabai
-		CA_ndida Carlota
-		Dimple
-		Emilia
-		Fahmida
-		Gertrudes
-		Henriqueta Herculana
-		Joaquina
-		Laila
-		Maria Marudhar
-		Narcisca
-		PrudE_ncia
-		Rasamanohari
-		Sampat Saraswati Selima Sheorajvati
-	}
-	female_common_first_names = {
-		BA_rbara
-		CA_ndida Carlota Chandrakanti
-		Emilia Eufrosina
-		Gabriella
-		Henriqueta Herculana
-		Kalsoom
-		Lata Leonor
-		Meena
-		PrudE_ncia
-		Radhabai
-		Sada Sangita Selima Syeda
-		Thangamma
-	}
-	common_last_names = {
-		Ali Alves_dos_Santos
-		Ballala Bamzai Bhandari Bhil Bjaeen
-		Cantinho Chaves_de_Alvarenga
-		Das Daudpota Debi Dhillon
-		Ferreira
-		Gabol
-		Hanumathu
-		Jafar
-		Kaur Kesavadas
-		Lessa Lopes
-		Mal Marcondes Martins Mendes Mohite Muhammad
-		Najabut Narayan Narendrasimha Nayudu
-		Pereira Pereira_de_Barros Pinto_de_Lina Piratininga Purnananda
-		Ram Ramalho Ramgarhia
-		Sarfaraz Sarki
-		Taques_de_Almeida_Alvim
-		da_Cunha_Barbosa da_Rocha da_Silva_de_Carvalho de_Aguiar de_Almeida_Leme de_Almeida_Machado de_Godoy de_Oliveira_Salgado_Bueno de_Paula_Eduardo de_Paula_Sousa de_RessurreiC_A_o de_Sousa_Aranha do_Nascimento_Lessa
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-paulista_east_asian = { # East Asian-Paulista (PAU)
-	color = hsv { 0.63 0.09 0.92 }
-	religion = catholic
-	traits = { east_asian_heritage lusophone }
-	male_common_first_names = {
-		Asako
-		BA_rbara
-		CA_ndida Carlota
-		Emilia
-		Frederica
-		Gabriella Gertrudes
-		Henriqueta
-		Jeongildang
-		Kei
-		Leonor
-		Ngawang Nobu
-		PrudE_ncia
-		Qingtang
-		Seonhui Shanziang Sinjeong
-		Yunmei
-	}
-	female_common_first_names = {
-		Ana Ana_Maria
-		BA_rbara
-		CA_ndida Carlota
-		Eufrosina
-		Ginko
-		Herculana Hwahyeop
-		Jamyang Jin
-		Kei Kin Kumehachi
-		Maria
-		Narcisca
-		PrudE_ncia
-		Sanniang
-		Toyoko
-		Yeongsuhap
-	}
-	common_last_names = {
-		Aires Alvares Arisugawa Ayres_de_Aguirra
-		Baozhen Bo Brasiliense
-		Cao Cha Chaves_de_Alvarenga
-		Debang Dias
-		Hau Haung
-		Itagaki
-		Lopes Lyfoung
-		Marcondes Martins Monteiro Moua
-		Nai-siong Nakamuta Nee
-		Osumi
-		Pereira Phung Pinto Pinto_de_Lina Piratininga
-		Rodrigues_de_Sousa
-		Tachibana Taques_de_Almeida_Alvim Tashi Thu Tsuboi
-		Ugaki
-		ValadA_o
-		Wangyal Wei
-		Yamamoto Yongfu Yucheng
-		Zexu Zhao
-		da_Costa_Carvalho da_Costa_e_Almeida da_Cunha_Barbosa da_Silva_de_Carvalho de_Almeida_Machado de_AssumpC_A_o de_Barros de_Faria_DO_ria de_Oliveira_Salgado_Bueno de_Sousa_Aranha do_Nascimento_Lessa
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-paulista_african = { # African-Paulista (PAU)
-	color = hsv { 0.57 0.1 0.48 }
-	religion = catholic
-	traits = { african_heritage lusophone }
-	male_common_first_names = {
-		Abisagi Ana Ana_Maria Angelamaria Arabang
-		BA_rbara
-		Carlota Carolyn Charlotte
-		Eufrosina
-		Felizarda Frederica
-		Herculana
-		Josefina
-		Leonor
-		Narcisca Nomaka Noura
-		Penehupifo
-		Teresa
-	}
-	female_common_first_names = {
-		Abisagi Amarya Ana_Maria Ataui
-		Delores
-		Emilia
-		Felizarda Frederica
-		Gabriella Gertrudes
-		Herculana
-		Margaretta Maria Matodzi Mmanthatisi
-		Narcisca Ngenzahayo
-		Obeah
-		Rafaela
-		Serwaa_Nyarko
-	}
-	common_last_names = {
-		Ahmed Alvares Alves Aranha Atasa
-		Bellegarde
-		Chaves_de_Alvarenga
-		Dias_Novaes Dias_de_Toledo Dudu
-		Fairbanks Ferreira
-		Ibrahim
-		Juuk
-		KaMdlela Kandeya Kazadi Keyna Kiplagat
-		Lawton
-		Machupa Martins Mbwana Mendes Mgayi Monteiro Morel Muhuru
-		NE_bias Nsindi
-		Pantera Purnell
-		Ramalho Ribas Riviere-Herard Rodrigues_de_Sousa
-		Sengele
-		Torkula
-		Umkubu_Muntu
-		ValadA_o
-		Warner Wescott Wiggins
-		da_Cunha_Barbosa da_Fonseca da_Rocha de_Aguiar de_AssumpC_A_o de_Barros de_Faria_DO_ria de_Godoy de_Matos de_Oliveira_Salgado_Bueno de_Paula_Eduardo de_Paula_Sousa de_RessurreiC_A_o
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-paulista_north_asian = { # North Asian-Paulista (PAU)
-	color = hsv { 0.11 0.17 0.21 }
-	religion = catholic
-	traits = { north_asian_heritage lusophone }
-	male_common_first_names = {
-		Ana Anay-kis
-		BA_rbara
-		CA_ndida Carlota Choduraa
-		Dondogdulam
-		Eufrosina
-		Huixing
-		Joaquina
-		Kara-Kat Khertek
-		Maria
-		Narcisca
-		PrudE_ncia
-		Rafaela
-		Tahkonanna
-		Xingzhen
-		Yaeko
-		Zoya
-	}
-	female_common_first_names = {
-		Abahai Ana Anay-kis
-		Borbak-kis
-		CA_ndida Carlota
-		Eufrosina
-		Frederica
-		Gabriella
-		Henriqueta Herculana
-		Imekanu
-		Joaquina
-		Osku-saar
-		Rafaela
-		Sainkho
-		Wengjing
-		Xingzhen
-		Yaeko
-		Zoya
-	}
-	common_last_names = {
-		Aires Anchimaa Ando Ayres_de_Aguirra
-		Brasiliense
-		Cantinho Chaoke
-		Damdinbazar Dias_de_Toledo Domingues
-		Fontes
-		Genden
-		Isonash
-		Jamyan
-		Koshamine Krakovetsky Kuular Kuvezin
-		Linge Lopes
-		NE_bias
-		Pereira_de_Barros Pinto Piratininga
-		Ramalho Ribas
-		Sevek Shaimiev Shangzhi Shashkov Shchapov Shoygu Sivtsev
-		Toka Tserendorj Tumat Turushno
-		Vanchinbalyn
-		Xiangying Xingde
-		Zhanshan
-		da_Costa_Carvalho da_Cunha_Barbosa da_Fonseca da_Rocha da_Silva_Bueno da_Silva_de_Carvalho de_Almeida_Machado de_AssumpC_A_o de_Barros de_Paula_Eduardo de_Paula_Sousa de_RessurreiC_A_o de_Sousa_Aranha
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-paulista_middle_eastern = { # Middle Eastern-Paulista (PAU)
-	color = hsv { 0.23 0.96 0.03 }
-	religion = catholic
-	traits = { middle_eastern_heritage lusophone }
-	male_common_first_names = {
-		Aziza
-		Bahira
-		CA_ndida Catharina
-		Dwura
-		Emilia
-		Felizarda
-		Gabriella Ghazaleh
-		Heyran Huda
-		Leonor
-		Maria Mihrengiz
-		Narcisca
-		PrudE_ncia
-		Rafaela
-		Sedigheh Shamura Sulafa
-	}
-	female_common_first_names = {
-		Amina Ana Ana_Maria
-		Bethani
-		CA_ndida Carlota
-		Emilia
-		Frederica
-		Gabriella
-		Joaquina
-		Leonor
-		Marjane
-		Narcisca
-		Raya
-		Sayyida Sulafa
-		Tamara Touria
-		Zainab Zohra
-	}
-	common_last_names = {
-		Abd_al-Rahman Aires Alvares Alves
-		Buldan
-		Cakin Chaves_de_Alvarenga
-		Dias Dias_de_Toledo Domingues
-		Elbaroudy
-		Fontes
-		Imalayen
-		Jahanbani
-		Kashani Khuzai Kosalay
-		Lopes_Chaves_Porto
-		Marcondes Martins Monteiro
-		NE_bias Nakhchevani
-		Pereira Pereira_de_Barros Pinto
-		Ramalho Rasulzade Ribas Rokni Rushd
-		Sabiri Shahbakhti Shirazi
-		Tahmasebi Tufail
-		ValadA_o
-		Wanly
-		Zuhr
-		al-Arusi al-Hamawi al-Majriti al-Rifi al-Sahrawi al-Shawiyyati
-		da_Costa_Carvalho da_Cunha_Barbosa da_Fonseca da_Silva_de_Carvalho de_Aguiar de_Barros de_Oliveira_Salgado_Bueno de_RessurreiC_A_o do_Amaral_Gurgel
-		ibn_Fuad ibn_Salim
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-paulista_central_asian = { # Central Asian-Paulista (PAU)
-	color = hsv { 0.5 0.94 0.25 }
-	religion = catholic
-	traits = { central_asian_heritage lusophone }
-	male_common_first_names = {
-		Ana
-		Bayan
-		CA_ndida Carlota
-		Demesh
-		Emilia Eufrosina
-		Frederica
-		Gertrudes Guljahon Gulsat Gulshat
-		Henriqueta
-		Kuluypa
-		Leonor
-		Madina
-		Rafaela
-		Samal Sonomyn
-		Toktayum
-	}
-	female_common_first_names = {
-		Bakhargul
-		CA_ndida Carlota
-		Eufrosina
-		Frederica
-		Gabriella Gulimina
-		Joaquina
-		Khajidsuren Kuluypa
-		Leonor
-		Madina Maria Medeniyet
-		Narcisca Nazia Nilufar
-		PrudE_ncia
-		Samal Shahlyla
-	}
-	common_last_names = {
-		Agumov Alves Amar Arif Ayres_de_Aguirra Aytakov
-		Babajan Bayramov Bodoo Brasiliense Bugti
-		Chaves_de_Alvarenga
-		Damolla Dias Dias_Novaes Domingues Dulatuli
-		Faysi Ferreira
-		Gulkhani Gurmani
-		Hydyr
-		Ibrahim
-		Javed
-		Kamal Kasym
-		Marcondes Martins Mazari Murdorj
-		Pereira Pereira_de_Barros Pinto Pinto_de_Lina
-		Qasim_uli
-		Ramalho Ribas Rodrigues_de_Sousa
-		Shinwari Sukhbaatar
-		Taunsvi Tinchurin Tserendorj
-		Vanchinbalyn
-		Yamasev
-		da_Cunha_Barbosa da_Rocha da_Silva_de_Carvalho de_Almeida_Leme de_AssumpC_A_o de_Barros de_Faria_DO_ria de_Godoy de_Paula_Eduardo de_Paula_Sousa do_Amaral_Gurgel
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-nordestino_indigenous_american = { # Indigenous American-Nordestino (EQT BHI)
-	color = hsv { 0.95 0.09 0.39 }
-	religion = catholic
-	traits = { indigenous_american_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2
-		Celsa
-		Edite Emilia
-		Francisca
-		Henriqueta
-		K-woiyang
-		Laureana
-		Raimunda
-		Tekakwitha Teresa
-		Wakhan_Inazin_Win
-	}
-	female_common_first_names = {
-		Amalia_2 Ana Ansnaq
-		Edite Emilia
-		Gowongo
-		Heyoon_Yoyikt
-		Isabel
-		Lido
-		OtI_lia
-		Ramona
-		Teresa
-	}
-	common_last_names = {
-		Ak_ab_al AraU_jo
-		BenI_cio BevilA_qua Bravo BulcA_o
-		Carleial Carmo Carneiro_Monteiro Cunhagatu
-		DI_dimo Dias_de_Castro
-		Enuaraq
-		Galeno Grimmett
-		Hak Haymond Hightower HorA_cio
-		Ketahtoh
-		Lamar Lazarte Leite
-		Macambira Mendes
-		Nappaaluk
-		Proctor
-		Sweecullee
-		Teixeira Tupiniquim
-		Ungallaq
-		Velazquez Vickory Vieira_da_Cunha Vieira_de_Melo
-		Yahgulanaas
-		Zah
-		da_Cunha da_Silva_Prado de_Castro_Paiva
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-nordestino_southeast_asian = { # Southeast Asian-Nordestino (EQT BHI)
-	color = hsv { 0.92 0.3 0.82 }
-	religion = catholic
-	traits = { southeast_asian_heritage lusophone }
-	male_common_first_names = {
-		AdI_lia Adorndibyanibha Amalia_2 Ana
-		Bellaetrix
-		Francisca
-		Henriqueta
-		Loan
-		Naw_Ohn
-		OtI_lia
-		Sirabhorn
-		Zuhur
-	}
-	female_common_first_names = {
-		AdI_lia Amalia_2 Ana
-		Edite
-		Henriqueta
-		Naw_Ohn Noura Nyoman
-		Raimunda Ros
-		Samathi Sharena
-	}
-	common_last_names = {
-		Alaeddin Anuvong Asarul
-		Barroso BenI_cio Bezerra BulcA_o
-		Carleial Carneiro_Monteiro Carvalho
-		DI_dimo Daukom
-		Furtado
-		HorA_cio
-		Khai Koroh
-		Leite Lilipaly
-		Martins MourA_o
-		Phonphayuhasena Pyatin
-		Rabibadhana Rinong Riwut
-		Sahidulla Sales Sang Sin Soe
-		Teixeira Trong_Hiep
-		Vinh_San
-		Weisapy
-		Ximenes
-		Yuktanandana
-		da_Silva_Prado de_Abreu_Albano de_AragA_o de_Castro
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-nordestino_indigenous_oceanic = { # Indigenous Oceanic-Nordestino (EQT BHI)
-	color = hsv { 0.73 0.67 0.26 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2 Ana
-		Edite
-		Imelda Inaina
-		Jacinta
-		Kacaw
-		Maria Maria Mayaw
-		Papapaunauapu
-		Raimunda
-	}
-	female_common_first_names = {
-		Amalia_2
-		Edite Eidukiri EmI_lia
-		Francisca
-		Gewas
-		Kaliko Kauwahine
-		Maria Miriama
-		Tauta Teresa
-	}
-	common_last_names = {
-		Aki Alapai
-		Baiteke Barroso Bauro BevilA_qua Binoka Bunurong
-		Carvalho
-		DI_dimo
-		Furtado
-		Galeno
-		Haili
-		Kaai Kahanamoku Kahanawai Kapena Kenena
-		Leite Linhares
-		Macambira Mahealani MaranhA_o Martins Mendes MourA_o
-		Nannup Nawahi
-		Palalin Punahoa
-		Sales SiNan Soares
-		Tawaia
-		Ximenes
-		Yatauyungana
-		da_Cunha de_Abreu_Albano de_Morais de_Sampaio
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-nordestino_south_asian = { # South Asian-Nordestino (EQT BHI)
-	color = hsv { 0.77 0.66 0.02 }
-	religion = catholic
-	traits = { south_asian_heritage lusophone }
-	male_common_first_names = {
-		Dipali
-		Edite EmI_lia
-		Francisca
-		Indira Isabel
-		Kuranganayani
-		Mehtab
-		Nidhi
-		OtI_lia
-		Sheorajvati
-		Teresa
-	}
-	female_common_first_names = {
-		AdI_lia Amalia_2 Asha
-		Francisca
-		Giribala
-		Isabel
-		Laila Lakshmi
-		Maria Marudhar
-		Raimunda Rupamanjari
-	}
-	common_last_names = {
-		Bamzai Baro Barroso Bjaeen Bowa_Sahib BulcA_o
-		Carmo Carneiro_Monteiro Carvalho
-		Debi Dhillon
-		Gabol Galeno
-		HorA_cio
-		Krishnamachari
-		Leite
-		Maciel MaranhA_o Mendes Mulraj
-		Nalwa Narayan Nayudu Neupane
-		Pansara
-		Qasim_Ali
-		Rani Rao Raya
-		Sales Soares
-		Tajuddin Teixeira Tiwana
-		Vieira_da_Cunha Vieira_de_Melo
-		de_Castro de_Castro_Paiva de_Morais de_Oliveira_Paiva
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-nordestino_east_asian = { # East Asian-Nordestino (EQT BHI)
-	color = hsv { 0.27 0.74 0.84 }
-	religion = catholic
-	traits = { east_asian_heritage lusophone }
-	male_common_first_names = {
-		AdI_lia Akew
-		Edite EmI_lia
-		Francisca
-		Isabel
-		Jeongildang Jinhong Junying
-		Ngawang
-		Phuntsog
-		Raimunda
-	}
-	female_common_first_names = {
-		Amalia_2
-		Bingheogak
-		Edite
-		Francisca
-		Henriqueta
-		Jin
-		Kumehachi
-		OtI_lia
-		Teresa
-		Xiefen
-		Yeongsuhap Yunmei
-	}
-	common_last_names = {
-		AraU_jo
-		Barroso Bezerra Bo
-		Carleial Carvalho
-		Furtado
-		Galeno
-		Haung Honjo HorA_cio Huiyin
-		Itagaki
-		Kodama Kuroki
-		Macambira MaranhA_o Masaki Mendes MourA_o
-		Phach Phung Pinto
-		Seo Soares
-		Takasugi Tashi Teixeira Terauchi Tian
-		Vieira_da_Cunha
-		Wangyal
-		Ximenes
-		Yamagata Yang Yashiro
-		Zicai
-		de_AragA_o de_Castro de_Sampaio
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-nordestino_african = { # African-Nordestino (EQT BHI)
-	color = hsv { 0.77 0.72 0.11 }
-	religion = catholic
-	traits = { african_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2 Ana Araminta
-		Bukelwa
-		Halima Henriqueta
-		Imelda
-		Loyiroosa
-		Marie-Louise Mmanthatisi
-		Raimunda
-		Teresa
-	}
-	female_common_first_names = {
-		AdI_lia Ahebi Ana
-		Bintou
-		Edite
-		Mussasa
-		Nandi
-		OtI_lia
-		Raimunda
-		Senate
-		Teresa
-		Virginia
-	}
-	common_last_names = {
-		AraU_jo
-		Bangwaketse Barreto Barroso Bezerra Bol Brathwaite Bwana_Mkuu
-		DI_dimo Dyara
-		Ene
-		Faraji
-		HorA_cio
-		Juma
-		MaranhA_o Martins Melekot Mendes MourA_o Musinga
-		Ndemi
-		Pinto Putnam
-		Quiwonkpa
-		Salehe Sales Sengele Singleton Soares
-		Tofa
-		Vieira_da_Cunha Vieira_de_Melo
-		Ximenes
-		da_Cunha de_Castro de_Castro_Paiva de_Ouro de_Sampaio
-		kaMpande
-		ole_Tameno
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-nordestino_north_asian = { # North Asian-Nordestino (EQT BHI)
-	color = hsv { 0.72 0.98 0.93 }
-	religion = catholic
-	traits = { north_asian_heritage lusophone }
-	male_common_first_names = {
-		AdI_lia Anay-kis
-		Choduraa
-		Edite
-		Huixing
-		Imekanu Imelda
-		OtI_lia
-		Quejing
-		Raimunda
-		Teresa
-		Wanrong
-	}
-	female_common_first_names = {
-		Bayartsetseg
-		Chudur
-		Edite EmI_lia
-		Ider Imelda Isabel
-		Maria
-		Osku-saar OtI_lia
-		Sardana Sonomyn
-	}
-	common_last_names = {
-		Amar
-		BenI_cio BevilA_qua Bilyaletdinov Bodoo BulcA_o
-		Carmo Carneiro_Monteiro Chagdarjav
-		DI_dimo Damdinbazar
-		Furtado
-		Galeno Genden
-		Harukor
-		Koshamine Krakovetsky Kuvezin
-		Macambira Maciel MaranhA_o Martins Munzuk
-		Okhlopkov Ondar
-		Sales Shangzhi Soares Sukhbaatar
-		Tiemei Toka
-		Vanchinbalyn Vieira_da_Cunha
-		Xiangying Ximenes
-		Yadrintsev
-		da_Silva_Prado de_Morais de_Oliveira_Paiva de_Sampaio
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-nordestino_middle_eastern = { # Middle Eastern-Nordestino (EQT BHI)
-	color = hsv { 0.81 0.33 0.65 }
-	religion = catholic
-	traits = { middle_eastern_heritage lusophone }
-	male_common_first_names = {
-		AdI_lia
-		Diyana
-		Edite EmI_lia
-		Imelda Isabel
-		Marta
-		Nada Nasiba
-		OtI_lia
-		Sefika
-		Tassadit
-	}
-	female_common_first_names = {
-		AdI_lia Amalia_2
-		Bahiya
-		Edite
-		Francisca
-		Isabel Izzet
-		Jamila
-		Khalida
-		OtI_lia
-		Saffet Shargiyya
-	}
-	common_last_names = {
-		Abd_al-Rahman AraU_jo
-		Badirkhan Barreto Barroso Bek BevilA_qua
-		Carleial Carmo Carneiro_Monteiro Carvalho
-		Engineri
-		Galeno
-		Iftaten
-		Khuzai
-		Leite
-		Macambira MaranhA_o Mendes
-		Sabanci
-		Tabrizi Tisbaa
-		Vieira_de_Melo
-		Yohannan
-		Ziyad
-		al-Askari al-Faransawi al-Qabisi al-Qalasadi al-Tahtawi al-Tunusi al-Wahrani al-Zanatawi
-		da_Silva_Prado de_Abreu_Albano de_Castro de_Castro_Paiva de_Oliveira_Paiva de_Sampaio
-		ibn_Ja_far
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-nordestino_central_asian = { # Central Asian-Nordestino (EQT BHI)
-	color = hsv { 0.87 0.12 0.68 }
-	religion = catholic
-	traits = { central_asian_heritage lusophone }
-	male_common_first_names = {
-		AdI_lia
-		Dilraba
-		Edite
-		Francisca
-		Ghazala
-		Imelda
-		Maria Masrura Mohlaroyim
-		Robina
-		Shahlyla
-		Teresa
-	}
-	female_common_first_names = {
-		Aksoltan Amalia_2
-		Edite EmI_lia
-		Gozel
-		Henriqueta
-		Ider Isabel
-		Maria Mavjuda Muza
-		Nilufar
-	}
-	common_last_names = {
-		Amirkhanov Arif
-		Babajan Baitursynov Balkhi Barreto Bayramov BenI_cio BevilA_qua BulcA_o
-		Carmo Carneiro_Monteiro Carvalho
-		Damdinbazar Damolla
-		Furtado
-		Gizzat Gulkhani
-		Hydyr
-		Kamal Khusainov
-		Leite
-		Mazari Mendes MourA_o
-		Pinto
-		Sales Sultan-Galiev
-		Teixeira Tinchurin Tore Tukay
-		Vieira_da_Cunha Vieira_de_Melo
-		Ximenes
-		Yanbayev Yazdani
-		de_Castro de_Castro_Paiva de_Sampaio
 	}
 	ethnicities = {
 		1 = central_asian

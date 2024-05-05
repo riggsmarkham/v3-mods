@@ -22,6 +22,7 @@ Some cultures/tags are united with others:
         yankee, dixie -> american
         anglo_canadian -> canadian
         franco_canadian -> quebecois
+        brazilian, amazonic, nordestino, paulista, sulista -> brazilian
 
 Most others just use the country name to name the diaspora
     Exceptions: maghrebi, bedouin, yemenite, dutch, platinean, miskito, nahua
