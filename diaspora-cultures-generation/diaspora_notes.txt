@@ -14,14 +14,14 @@ All tags with just 1 accepted culture generally use that culture as the diaspora
 Some cultures/tags are united with others:
     amhara, oromo, tigray -> ethiopian
     han -> chinese
-    anglo_canadian -> canadian
-    franco_canadian -> quebecois
     Done:
         icelandic, swedish, danish, norwegian -> scandinavian
         north_italian, south_italian -> italian
         british, scottish -> british
         north_german, south_german -> german
         yankee, dixie -> american
+        anglo_canadian -> canadian
+        franco_canadian -> quebecois
 
 Most others just use the country name to name the diaspora
     Exceptions: maghrebi, bedouin, yemenite, dutch, platinean, miskito, nahua

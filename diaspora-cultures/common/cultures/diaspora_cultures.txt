@@ -43321,72 +43321,69 @@ manchu_central_asian = { # Central Asian-Manchu (MCH)
 	graphics = east_asian
 }
 
-can_indigenous_american = { # Indigenous American-Canadian (CAN)
-	color = hsv { 0.41 0.82 0.22 }
+canadian_indigenous_american = { # Indigenous American-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.05 0.52 0.56 }
 	religion = protestant
 	traits = { indigenous_american_heritage anglophone }
 	male_common_first_names = {
-		Adela Agnes Amelia Anacaona Ansnaq
-		Candida Chony Clara Clara
-		Ellen Emily Ethelwyn
-		Florence
-		Georgina Georgina Gladys Grizelda
-		Henriette Hortense
-		Jane Josephine Julia
-		Kaniehtiio Kecharte Kung_Jaadee
-		Laura Louisa Lucy
-		Madeline Mahchettawookey Marie-Anne Martha
-		Omesia
-		Pamelia Pauline Pearl
-		Qawkuna
-		Rosanna
-		Tekarihogen Tishynah
-		Victoria Virna
-		Weakeah Wenega
+		Alice Alliquippa Antonia
+		Bartolina
+		Charlotte Cindoche Clara Claudeen Constance
+		Edith Eleanor Ellen Elvia Emily Ethelwyn
+		Frances
+		Georgina
+		Hazel Helena
+		Jane Jenny Josephine Jovita Julia
+		Katie
+		Laureana Lindaura Louisa Lucy
+		Mahchettawookey Marta Martha Modesta
+		Nampeyo
+		Otellie
+		Pauline Pearl
+		Ramona Rebecca Rhoda Rosanna
+		Thelma Tinima
+		Virna
 	}
 	female_common_first_names = {
-		Amelia Ana
-		Caroline Charlotte Constance
-		Eleanor Eliza Elvia
-		Felicita Florence
-		Harriet Haya Helena
-		Isani
-		Josephine Judy Julia
-		Kaniehtiio Kateri Kawisenhawe
-		Lily Louisa Lucy
-		Margaret Marta Mary Micael Mineru
-		Naduah
-		Owanah
-		Pamelia Pauline
-		Rebecca Rebecca Rosalie Rosanna Rosanna
-		Savina Skil_Kew_Wat
-		Tuhbenahneequay
-		Victoria Virna
-		Weakeah Wenega
+		Agnes Alice Alliquippa Amelia Anne
+		Caroline Catarina Celsa Charlotte
+		Edith Elena Eliza Emily Eva Evelina
+		Florence Frances
+		Georgina
+		Helene_2 Henriette
+		Inez
+		Jenny Josephine
+		Katie
+		Margaret Margarita Marta Martha Mary Matilda Methoataske Mina
+		Omesia
+		Pamelia Pauline Pearl
+		Rosario
+		Sadie Sarah Silvia
+		Victoria Virginia
+		Wakanmaniwin Weakeah
 	}
 	common_last_names = {
-		Aguilar Amuylifko Armstrong Arredondo
-		Badiano Baldridge Banyacya Beavan Beckwith Bernal Bethune Boggs Borden Bowell Bradford Buffalo
-		Calder Calisaya Campbell Churchill Corrigan Cowart Crawford Curzon
-		Deeks Delagado Dougall Duncan
-		Espejo Esquivel
-		Frisancho Fry
-		Gallardo Garner Gonzalez Guani
-		Harrison Hass Humala
-		Ishii
-		Jennings
-		Kan Kennedy Kumlafken
-		Leprohon Levinanco Loloma
-		Maitland Maksagak Mayes Mays McDonald McIlwraith Mes Mewburn Mitchell Mongelos Moodie Morin Mountcastle Murray
-		Neil
-		Owane
-		Palacios Panet Parave Parker Patterson Piers Pope Pottinger Puma
-		Remultray Rivarola
-		Sankier Sarris Shaw Sheard Sivell Smith Strong
-		Tisdale Tonge Trenholme Tupinamba
-		Uliyuu
-		Vail Velazquez
-		Walshe Watt Wetherald Wood
+		Armour
+		Baltazar Bates Bearmeat Beckwith Bethune Bishop Bradford Brito Brown
+		Calder Castilla Chacon Choquehuanca Churchill Clarence Corrigan Currie Cushing
+		Dagardo Deeks Dickey Diggs Duta
+		Field Fish Fleming Flores
+		Gallardo Garner
+		Harrison Herbert Huanitzin
+		Ilwen Israel
+		Jones
+		Kennedy King
+		Largos Llanero Longboat
+		MacNab Maitland McCray McIlwraith McKellar Mena Mexias Monthomery More Morin Motsai Mountcastle Murray
+		Nayeli Neil
+		Palacio Panet Parave Parke Perryman Piers Pimienta Piugattuk Potter Pudluk Pym
+		Rae Reed Robertson Rodas Ruiz_2
+		Sapuana Seneca Sheard Sivell Smith Strong Suarez
+		Tamoios Thompson Timbira Tonge Trenholme Tupinamba
+		Uraliyyu
+		Wahkoh Walepushana Walker Wetherald
+		Yrahi
+		Zendejas
 	}
 	ethnicities = {
 		1 = native_american
@@ -43394,73 +43391,74 @@ can_indigenous_american = { # Indigenous American-Canadian (CAN)
 	graphics = european
 }
 
-can_southeast_asian = { # Southeast Asian-Canadian (CAN)
-	color = hsv { 0.39 0.73 0.66 }
+canadian_southeast_asian = { # Southeast Asian-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.25 0.58 0.64 }
 	religion = protestant
 	traits = { southeast_asian_heritage anglophone }
 	male_common_first_names = {
-		Adorndibyanibha Aminah Anne
-		Bismai Brijida Bunlei
-		Caroline Chandra Charlotte Charm Clara Clementina Constance
-		Eleanor Eliza Ellen
-		Fatima Fayza Frances
-		Georgina
-		Helena Henriette Hinh
-		Jane Julia
-		Kadek Katie
-		Leona Lucy
-		Margaret Mary Matilda
-		Nadia
-		Rhoda
-		Samira Sirikit Soepiah
-		Teodora Thao Thin Trinidad
-		Victoria
-		Yaovabha
-		Zuhur
+		Agnes Alice Amanah Amelia Anne Aut
+		Brijida
+		Charlotte Charm Chudharatana Clara Constance
+		Debsirindra
+		Edith Eliza Ellen
+		Fayza Frances
+		Harriet Henriette Hortense Hsinbyumashin
+		Josephine
+		Khamune
+		Librada Lien Louisa
+		Mai_Loan Mary Matilda
+		Naw_Paw Nokiang
+		Pamelia Pheng Prabai Prabha
+		Rebecca Rhoda
+		Siti Sulafa
+		Teodora
+		Vichitra Victoria
+		Zaharah
 	}
 	female_common_first_names = {
-		Adibah Agnes Aut
-		Bawk_Ja Bich
-		Catalina Chudharatana Clara Clementina
-		Edith Eleanor Ellen Emily Ethelwyn
-		Florence Frances
-		Ghalia
-		Helena Hinh Hortense
-		Jane Josephine
-		Ketut Kham-Oun Khampeng
-		Lily Louisa Lucy
-		Martha Mary Matilda Megawati
-		Naw_Paw
-		Prabha
-		Sarah Sirikit
-		Thiha Tuu
-		Valaya Vanthy Virna
-		Yayuk
-		Zeina Zuhur
+		Amanah Amelia Aminah Amirah
+		Brijida
+		Caroline Charm Chudharatana
+		Eliza Ellen Emily
+		Fatin Fatmawati Florence
+		Ghalia Grizelda
+		Harriet Hortense
+		Jane Josephine Julia
+		Ketut Koming
+		Laisa Lily Louisa
+		Mai Margaret Mary
+		Nan_Moe_Moe Noura
+		Pamelia Pearl Prabai
+		Rebecca Rhoda Ros
+		Sarah Sharena Sirikit
+		Vichitra Victoria
+		Yen
+		Zuhur
 	}
 	common_last_names = {
-		Affleck Akbar Amin Arellano Armour
-		Bagyidaw Basa Baw Bintang Bishop Bowell Bunnag
-		Calder Caron Churchill Conan Curzon
-		Deeks Diaz_2 Dickey Diwa Djalaluddin Dougall
-		Emiruddin
-		Gajah Garner Graham Guthrie
-		Harrison Herbert Hmu Hpu Hutasingha
-		Janjalani Jennings
-		Katzmann Kaw Kemp King Kridakorn
-		Langkau Lasa Lawson Lefevre Long
-		MacNab Maitland Maung McDonald McIlwraith McIsaac Meka Merrick Min Mitchell Muadzam
-		Newhall Nge Nitithada
-		Ongkili
-		Parke Patterson Pottinger
+		Alaeddin Amin Arellano Asarul
+		Barieng Bates Beckwith Bethune Blewett Bunnag Buu_Lan Bye
+		Chan Chichalerm Churchill Clark Coleman Conan Corrigan Crawford Cushing
+		Daukom Deeks Diaz_2 Diwa Dougall
+		Field Fleming
+		Garner Guthrie
+		Harrison Herbert Hkawt Hung Hutasingha
+		Jones
+		Kemp Khai Khairuddin King Kompyang
+		Lahpai Langton Lawson Leiwakabessy Leprohon Lilipaly
+		Mabini Mainaky Mangudadatu McKellar Mewburn Mien_Trinh Moodie Morin Mountcastle Myo
+		Neil Newhall Ngakan Nhkum
+		Palyama Panet Pasi Piers Pottinger
 		Quang
-		Robertson Rogers
-		Sang Saovabha Saw Sedgewick Sheard Si Silpikul Smith Soe Som Suka Supho
-		Tendang Than Thi Tisdale Tonge Traill Trenholme Turutan
+		Raja_Inu Reachea Riwut Robertson Rogers Ross
+		Sabran Sahidulla Salihin Sepuh Sivell Smith
+		Thi Thompson Tinendung Tonge Trenholme
 		U
-		Vong
-		Walker Walshe Wetherald
-		Yuktanandana
+		Vail Vinh_San
+		Walshe Wetherald
+		Ya
+		al-Marhum
+		vinh_Thuy
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -43468,66 +43466,70 @@ can_southeast_asian = { # Southeast Asian-Canadian (CAN)
 	graphics = european
 }
 
-can_indigenous_oceanic = { # Indigenous Oceanic-Canadian (CAN)
-	color = hsv { 0.77 0.06 0.94 }
+canadian_indigenous_oceanic = { # Indigenous Oceanic-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.35 0.76 0.4 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage anglophone }
 	male_common_first_names = {
-		Agnes Alice Anne
-		Clara Clementina
-		Eidingab Eidukiri Eleanor Eliza Ellen Emily Ethelwyn
-		Gewas
-		Haleloke Hana Helena Henriette Hortense
-		Josephine Julia
-		Kahiliopua Kahupeka Kaliko Kamaikui Kamamalu Kusui
-		Lily
-		Margaret Maria Mele
+		Ado Alice Ana Auli_i
+		Caroline Constance
+		Edith Eibiaun Eleanor Ethelwyn
+		Florence Frances
+		Georgina Giwas
+		Harriet Helena Henriette
+		Jane Julia
+		Kalitiang Kamaikui Kamamalu Kauwa Kina_u
+		Laura Lily
+		Manjula Margaret Martha Mary
 		Na_awa
-		Panai Papapaunauapu Parengaope Pearl
-		Rhoda Rosanna
-		Sumay
-		Ta_Puea Tiahuia Tuhikura
-		Victoria Virna
-		Whakaawi
+		Pacidal Pamelia Panai Pearl Peishan
+		Rhoda Ruawehea
+		Salote Sumay
+		Te_Tahuna Tiahuia
+		Virna
+		Xinyi
 	}
 	female_common_first_names = {
-		Agnes Ana Anne
+		Alanieta Alice
 		Berengera
-		Charlotte Clementina Constance
-		Edith Eibiaun Eidingab Emily Ethelwyn
-		Florence Frances
+		Caroline Charlotte Clara Constance
+		Edith Eleanor Eliza Eomien
+		Florence
 		Georgina Grizelda
-		Haleloke Hana Helena Hortense
-		Jane Julia
-		Kacaw Kahiliopua Kauwa
+		Haleloke Hana Hariata Harriet Henriette Hortense Hulijun
+		Inaina
+		Jiahui
+		Kahupeka Kalitiang Kamamalu Kauwa Kekahili Kina_u Kipa Kusui
 		Lucy
-		Martha Mary Matilda Mindup
-		Pamelia Parengaope Pearl Peishan
-		Rahela Rosanna Ruawehea
-		Sorong Sumay
-		Ta_Puea Tain Tarore Te_Tahuna
-		Whakaawi
+		Margaret Mary Matilda Mayaw
+		Pauahi Pearl
+		Rosanna
+		Sarah Sarojini Sorong
+		Tauta
+		Victoria
 	}
 	common_last_names = {
-		Affleck Akaka Alapai Ataarangikaahu
-		Binoka Blewett Borden Bowell Boyd Bradford
-		Cakobau Calder Campbell Churchill Ciro Cokanauto Coleman Crawford Curzon
-		Deeks Dickey Diggs Dougall
+		Affleck Armour Ataarangikaahu
+		Banuve Beavan Binoka Bipikane Blewett Borden Bowell Bradford Brown
+		Churchill Clark Coleman Crawford Currie Curzon Cushing
+		Danapan Deeks Diggs
 		Fleming
-		Guthrie
-		Hakuole Harrison Hiwauli
-		Iaukea Ielemia
-		Jennings Jones
-		Kalama Kamakahi Kanahele Kapena Katzmann Kawelo Kekuku Kenena King
-		Langton Lawson
-		Mackenzie Maeakafa Maikai Maitland Makalua McIlwraith McIsaac McKellar Merrick Mewburn Moodie Mountcastle Murray
-		Nahaolelua Nahinu Nannup Nawahi Neil Ngapora Nowlein
-		Palalin Panena Parke Patterson Piers Piianaia Pope Pua Pukui Punahoa
-		Rae Ross Ryuzo
-		Sasala Sedgewick Sheard SiAman SiApenKotan Smith
-		Tao Te_Fuli Tonge Totonu Traill Tyuienon
-		Ukeke
-		Waiamau Windich Wonga
+		Graham Guthrie
+		Haili Hanaike Harrison Hayes Hayung Herbert Hortense Hughes
+		Iaukea
+		Jennings
+		Kahanawai Kahauolopua Kaluna Kamakahi Kapaa Katzmann Kawelo Kaybaybaw Kennedy Koahou Kociang Kosang
+		Lahilahi Lanne
+		Ma_ufanga MacNab Mackenzie Mahealani Maitland Malo McDonald McKellar Mitchell Momoa Monthomery Moodie Morin Mullagh Muolo
+		Nahakuelua Nainoa Napuaelua Neil Newhall
+		Panena Parke Patterson Pua Punahoa
+		Qaljupayare
+		Rudao
+		Sedgewick SiNan Siqeya Smith Strong
+		Tawaia Thao Thompson Tisdale Tuwana Tyuienon
+		Vendegou
+		Waipa Wetherald Wonga
+		Yatauyungana
 	}
 	ethnicities = {
 		1 = polynesian
@@ -43535,69 +43537,67 @@ can_indigenous_oceanic = { # Indigenous Oceanic-Canadian (CAN)
 	graphics = european
 }
 
-can_south_asian = { # South Asian-Canadian (CAN)
-	color = hsv { 0.29 0.65 0.4 }
+canadian_south_asian = { # South Asian-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.57 0.41 0.27 }
 	religion = protestant
 	traits = { south_asian_heritage anglophone }
 	male_common_first_names = {
-		Agnes Ahilyabai Amelia Anne
-		Berengera Bibhusita
-		Clementina
-		Datar Divyeshwari
-		Edith Eleanor Ellen
-		Florence Frances
-		Georgina
-		Harriet Helena
-		Jane Josephine Julia
-		Katie Kishore
-		Malati Manjula Maryam Matilda Meena Mehtab Moran
-		Nageswari
+		Amelia Anne
+		Chaobiton Clementina Constance
+		Dimple
+		Eleanor Eliza Emily Ethelwyn
+		Firoza Frances
+		Georgina Giribala Grizelda
+		Jane Josephine
+		Katie Konusana
+		Laxmi
+		Malati Margaret Maryam Matilda
+		Nageswari Nidhi
 		Pamelia Pauline
-		Razia Rhoda Riffat Rosanna
-		Sada Sanjukta Savita Selima Sitara
-		Thangamma
-		Umabai Usha
+		Rajini Rani Razia Rhoda Riffat Rosanna
+		Sada Sarah Saraswati Savita Sheorajvati Syeda
+		Upendramma Usha
+		Victoria
+		Yogmaya
 	}
 	female_common_first_names = {
-		Ahilyabai Anjali Anne
-		Bibhusita
-		Caroline Chandrakanti Chaobiton Clara Clementina Constance
-		Datar
-		Eleanor Ellen Emily
-		Fateh Florence
-		Ganga Gangabai Gayatri Georgina Gopikabai
-		Harriet Helena
-		Jane Jind Julia
-		Kalsoom
-		Laxmi Lucy
-		Martha Matilda
-		Nidhi
-		Pauline Pearl
-		Rahima Rajini Rama Razia Rhoda
-		Sarah Sudhamani Syeda
-		Victoria
-		Zohra
+		Agnes Alice Amelia Anjali Aparna Asha Asma
+		Bhawana
+		Charlotte Clementina
+		Degiri Divyeshwari Durga
+		Edith Eleanor Emily
+		Florence
+		Georgina
+		Haripriya Helena Hortense
+		Jane
+		Konusana
+		Lily Lucy
+		Mary Maryam
+		Pamelia Parbati Pearl Pushpalata
+		Rajini Rama Rasamanohari Rebecca Rhoda Rohini
+		Sarah Selima Soyarabai Sudhamani Sunita
+		Tarana
+		Virna
 	}
 	common_last_names = {
-		Acharya Affleck Ali Alokzai
-		Ban Baro Beavan Beckwith Bethune Bhandari Bhatti Bhil Bhurgari Bishop Bowell Bradford Brown Bulfati
-		Campbell Chandio Clark Conan Crawford Currie Cushing
-		Damjee Das Deshmukh Dhillon
-		Fleming
-		Gabol Garner Gowda Gujar Gupta
-		Harrison Herbert
-		Jawansher Jennings
-		Katzmann Kemp Khomba King Kunwar
-		Lefevre
-		MacNab Mal Mallaah McDonald McIlwraith McIsaac McKellar Merrick Mishra Mitchell Mohaptra Mountcastle Murray
-		Naidu Najabut Newhall
-		Panet Pansara Parke Phadnis Phukan Piers Pope
-		Qasim_Ali
-		Rajpar Ram Rani Rawat Robertson Rogers Ross
-		Sai Sarfaraz Sarki Sharma Shaw Shekha Singh Sirki Sivell
-		Thompson Tisdale Tiwana Traill
-		Valmiki
-		Walshe Wodeyar
+		Acharya Ahluwalia Alokzai Armour
+		Bachittar_Singh Ballala Baro Beavan Beckwith Bernard Bethune Bhatti Bishop Borden Bowell Bradford Brown
+		Chandio Chaudhury Clark Coleman Currie Curzon
+		Daudpota Deshmukh Devi Dharmasurya Dickey Diggs Doraisami Dougall Duncan
+		Field
+		Gabol Gowda
+		Harrison Herbert Hughes
+		Janak Jawansher Jennings Jones
+		Kaur Kemp Kennedy Khomba King Kolhi Kunwar
+		Lawson
+		MacNab Magsi Mal Mallaah McDonald McIlwraith Merrick Mishra Mohite Moodie Mulraj Murray
+		Najabut Nalwa Narendrasimha Nayudu
+		Pansara Patterson Pottinger
+		Rae Rajapopalachari Ramgarhia Rani Rayanna Robertson Ross
+		Sai Sastri Sivell Sob Solangi Solanki Strong
+		Tajuddin Taseer Tisdale Tonge Traill
+		Vaghela Vail Valmiki
+		Walker
 	}
 	ethnicities = {
 		1 = indian
@@ -43605,77 +43605,76 @@ can_south_asian = { # South Asian-Canadian (CAN)
 	graphics = european
 }
 
-can_east_asian = { # East Asian-Canadian (CAN)
-	color = hsv { 0.13 0.27 0.11 }
+canadian_east_asian = { # East Asian-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.68 0.66 0.41 }
 	religion = protestant
 	traits = { east_asian_heritage anglophone }
 	male_common_first_names = {
-		Agnes Akew Anne
-		Berengera
-		Charlotte Chikako
-		Emily
-		Frances
-		Georgina
-		Harriet Helena Henriette Hortense
-		Jeongildang Jin Jinhong Josephine Julia
-		Kaho Kei
-		Lhakpa Lily Louisa
-		Martha Masako Miki
-		Natsu Nobu
-		Oi
+		Akew Alice Anne
+		Bingheogak
+		Caroline Clementina Constance
+		Eleanor Ellen Emily
+		Georgina Grizelda
+		Harriet Henriette Hortense
+		Jamyang Jeongildang Jin Jinhong Josephine Julia
+		Kumehachi
+		Lhakpa Lily
+		Mary Miki
 		Pamelia Pauline Phuntsog
-		Rebecca Rhoda Rosanna
-		Sanniang Seonhui
-		Teru
-		Victoria
-		Xiugu Xuanjiao
-		Yeongsuhap Yu Yunmei
+		Qingtang
+		Rengetsu Rosanna
+		Sanniang Sarah Sayoko Shih Sinjeong Sunghee
+		Toyoko Tsewang
+		Virna
+		Xiefen
+		Yeongsuhap Yu
 	}
 	female_common_first_names = {
-		Agnes Alice Anne
+		Akew Alice Amelia Asako
 		Berengera
-		Caroline Charlotte Clementina Constance
-		Ellen Emily
-		Grizelda Gyokuran
-		Helena Henriette Hortense Hwahyeop
-		Jane Jeongildang Jin Junying
-		Kaho Kin
-		Lhakpa Lily Louisa Lucy
-		Masako
-		Ngawang
+		Caroline Charlotte Chikako Clara Clementina Constance
+		Edith Eliza Emily
+		Ginko
+		Henriette Hwahyeop
+		Jamyang Jeongildang Jin
+		Kaho Katie Kin
+		Lhakpa Louisa Lucy
+		Martha Masako Matilda
 		Oi
-		Pamelia Pauline
+		Pauline
 		Qingtang
-		Rosanna
-		Sayoko Shanziang
-		Taiqing Teru Toyoko
+		Rebecca Rengetsu Rhoda
+		Sanniang Sarah Seonhui Shih Sunghee
+		Tsuneko
 		Virna
-		Xiefen Xiugu
-		Yeongsuhap Yunjidang Yunmei
+		Xiugu Xuanjiao
 	}
 	common_last_names = {
-		Araki Arisugawa
-		Baochen Bernard Borden Bowell Bradford
-		Caron Ch_ok Cha Chan Churchill Coleman Corrigan Crawford
-		Dakai Debang Dougall Duncan Dzasa
-		Fleming
-		Garner Guthrie Gyu
-		Harrison Hasegawa Hau Hayes Herbert Hu Hughes Hyong
-		Jiang
-		Kamimura Kataoka Katsu Katzmann Kennedy King
-		Langton Lu Lyfoung
-		MacNab Manh Masaki McDonald McIsaac McKellar Monthomery Moua Mountcastle Murray Muto
-		Oku Osumi Oyama
-		Panet Parke Patterson Peng Pope Pottinger
-		Rengan Robertson Rogers Ross
-		Sen Seo Shatra Shaw Shibayama Shinjong Shu Sivell Suzuki
-		Thu Tisdale Tonge Traill
-		Ueda
-		Vail Vining
-		Walker Walshe Wu
-		Xiuquan
-		Yamakawa Yamamoto Ye Yong Yui
-		Zhiming
+		Araki Armour
+		Bates Beavan Beckwith Blewett Borden Bowell Brown
+		Caron Coleman Currie Curzon
+		Dickey Dougall Duncan
+		Enomoto
+		Fang Fengjia Field
+		Garner
+		Harrison Herbert Honjo Hu
+		Ichinohe
+		Jiang Jin
+		Katsu Kemp Kennedy Khanh Kodama Kuroda Kuroki
+		Langton Lawson Liangyu Lyfoung
+		MacNab Maitland McDonald McIlwraith McIsaac McKellar Mewburn Monthomery Morin Mountcastle Murray
+		Neil Newhall Nogi
+		Okubo
+		Patterson Peng Pope
+		Rengan Robertson
+		Saigo Sao Sato Sen Seo Shaw Shinjong Shirakawa Strong Sun
+		Takashima Tashi Thao Thompson Thu Ting Tisdale Tonge Tsuboi
+		Ugaki
+		Vail
+		Wangyal Wei Wetherald
+		Xiuqing
+		Yamamoto Yamashita Ye Yong Yucheng Yui
+		Zexu Zhiming
 	}
 	ethnicities = {
 		1 = asian
@@ -43683,75 +43682,75 @@ can_east_asian = { # East Asian-Canadian (CAN)
 	graphics = european
 }
 
-can_african = { # African-Canadian (CAN)
-	color = hsv { 0.82 0.11 0.04 }
+canadian_african = { # African-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.07 0.12 0.06 }
 	religion = protestant
 	traits = { african_heritage anglophone }
 	male_common_first_names = {
-		Adelia Agnes Alice
-		Berengera
-		Carmen Caroline Celestina Clara Clementina
-		Dandara
-		Eleanor Eliza Emily Esiteri Ethelwyn
-		Fatim Fatima Florence
-		Gertrudes
-		Helena Hortense
-		Jane
-		Kalsoume Kanuni
-		Lily Lucy
-		Malika Margaret Mariana Matilda Melnea
-		Nailantei Ntlo-Kholo Nwametu Nyiraburunga
-		Octavia
-		Pamelia Pauline Pearl
-		Tahina Trinidad
+		Adella Agnes
+		Baghis Berengera
+		Clara Clementina Constance
+		Ellen Emily Ethelwyn
+		Fatuma Frances Funke
+		Georgina
+		Hangbe Helena
+		Inankinso
+		Jane Joanna Julia
+		Koudpoko
+		Louisa
+		Martha Mary Matilda Menen_Asfaw Mercedes Mulikat
+		Nolitha Nontathu Noura Nthatisi
+		Olive Olivia
+		Pauline Pearl
+		Ramasindrazana Rebecca Redoshi Rhoda Rosanna
 		Victoria Virna
-		Zenebework
-	}
-	female_common_first_names = {
-		Amelia Amina Amy Anne
-		Berengera Bourkou
-		Clementina
-		Edith Ellen Ethelwyn Euphemie
-		Faduma Fatim Fatimah Felipa Frances
-		Harriet Helena Hortense
-		Isabel
-		Jane Jane Josephine Julia
-		Katie Kavidi
-		Lily
-		Martha Mary Matilda
-		Narcisa Nozamile Nthomeng
-		Olive
-		Pamelia Pauline
-		Rebecca Rosanna
-		Sibusile Sughiya
-		Temwa Thobeka Tsakana
 		Yaa_Akyaa
 	}
+	female_common_first_names = {
+		Adella Alice Anne Ataui Awkusaku
+		Berengera
+		Callie Charlotte Charlotte Clara Clementina
+		Dadji
+		Edzimbi Eleanor Ella Ellen Emose
+		Georgina Grizelda
+		Harriet Hortense
+		Ida
+		Jeanne Josephine
+		Katie
+		Louisa
+		Martha Matilda
+		Nakangu Noura Nwametu
+		Opondo
+		Pamelia Pauline Pauline
+		Razafinandriamanitra Rebecca Rosanna
+		Salama Samia
+		Victoria Virginia Virna
+		Wema
+	}
 	common_last_names = {
-		Arous Assuncao
-		Bahia Balozi Bamangwato Bari_Bwana Beavan Beckwith Bernard Bishop Bolia Boyer Bradford Bucknor
-		Campbell Caron Churchill Clark Coleman Coleman Cook Cuma
-		Deeks Derrick Dickey Dougall Duncan
-		Fleetwood Franklin
-		Gonzalez
-		Hall Holmes House Hyppolite
-		Jennings
-		Kalagho Kemp Kennedy Koddu Kony Kumong
-		Lafontant Lefevre Leprohon
-		Mackenzie Madiou Maduna Madyan Mayrumfa McDonald Merrick Mewburn Mitchell Moerane Moodie Mountcastle Msemwa Murray
-		Nakhomab Nechocho Neil Nimi Nkutu Nseenene
-		Obote
-		Patterson Peya Piers Pottinger
-		Robertson Rogers
-		Sedgewick Shaw Sheard Simon Sivell Smith Smith Strong Sweet
-		Thompson Tonge Traill Trenholme
-		Vining
-		Walshe
-		Young
-		Zaki
-		ag_Sidi as-Sarhir
-		de_Benguela
-		vaKuvale
+		Adeniran
+		Baba Bakalaka Banguro Beckwith Blackstone Borden Bowman Bradford
+		Calder Caron Cass Coleman Cromwell Currie Cushing
+		Dalatumi Darweshi Deeks Dhoobow Diggs Digna Dougall
+		El-Fadl Ensley
+		Field Filho
+		Garner Garnet Gloucester
+		Hayes Holmes Hughes
+		Jahidi Jennings
+		Kafeel Kalombo Karanja Katzmann Kemp Khamisi King Kivuli Konneh
+		Lawson Leabua Leprohon
+		Mabuku Mackenzie Malual McDonald McIlwraith McKellar Merrick Mewburn Mitchell Mmamba Muhuru Murray
+		Neil Newhall Ngabi Nganga Nunes Nurse
+		Odingar
+		Pandeiro Parke Patterson Peralte Piers Pottinger Purnell
+		Robertson Rogers Ross Roumain
+		Sengele Seyoum Shaw Shixiri Smith Strong
+		Tene Tonge Traill
+		Vail Vining
+		Ward
+		Zuberi
+		dos_Reis
+		zaki
 	}
 	ethnicities = {
 		1 = african
@@ -43759,72 +43758,73 @@ can_african = { # African-Canadian (CAN)
 	graphics = european
 }
 
-can_north_asian = { # North Asian-Canadian (CAN)
-	color = hsv { 0.43 0.68 0.17 }
+canadian_north_asian = { # North Asian-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.47 0.4 0.95 }
 	religion = protestant
 	traits = { north_asian_heritage anglophone }
 	male_common_first_names = {
-		Alice Anna
-		Belek Belek-maa
-		Choduraa Chudur Clara Clementina Constance
-		Eliza Ethelwyn
-		Florence
-		Galina
-		Haru Helena Henriette Hortense Huixing
-		Ider
-		Jane Josephine
-		Kara-Kat Katie Khajidsuren
-		Mary
-		Oyuungerel
-		Pamelia
-		Rhoda
-		Tahkonanna
-		Umeko
-		Virna
-		Wanrong
-		Xingzhen
-		Yaeko
-	}
-	female_common_first_names = {
-		Abahai Agnes
-		Berengera Borbak-kis
-		Choduraa Clementina Constance
-		Eleanor Eliza
-		Georgina
-		Harriet Haru Hortense
-		Ider Imekanu
-		Kara-Kat
-		Margaret Martha Matilda
+		Abahai Agnes Alice Anna Anne
+		Bayartsetseg Belek Belek-maa
+		Choduraa Clara Clementina Constance
+		Galina Grizelda
+		Harriet Helena Hortense Huixing
+		Imekanu
+		Khajidsuren
+		Linggui
+		Margaret Matilda
 		Osku-saar Oyuungerel
 		Pamelia Pauline
-		Rebecca
-		Sainkho Shizue Sonomyn
+		Rebecca Rosanna
+		Sardana
+		Tahkonanna
+		Virna
+		Wanrong Wengjing
+	}
+	female_common_first_names = {
+		Alice Anay-kis Anna
+		Belek-maa Berengera
+		Caroline Choduraa
+		Dondogdulam
+		Frances
+		Galina Grizelda
+		Helena Henriette
+		Imekanu
+		Jane Julia
+		Kara-Kat Khertek
+		Linggui Louisa Lucy
+		Mary Matilda
+		Natalia
+		Pamelia
+		Rebecca Rosanna
+		Sardana
 		Tahkonanna Tuyaa
-		Victoria Virna
-		Wanrong
+		Umeko
+		Victoria
+		Wengjing
 		Xingzhen
-		Yaeko
 	}
 	common_last_names = {
-		Amar Armour Aterui
-		Bates Beckwith Bilyaletdinov Bodoo Borden Brown
-		Calder Chagdarjav Clark Corrigan Currie Cushing
-		Damdinbazar
-		Garner
-		Harukor
-		Isonash
-		Jamyan Jennings
-		Kang_an Keutoranke Khovalyg Koshamine Krakovetsky Kuular Kuvezin
-		Linge
-		MacNab McIsaac Mitchell Munzuk Murdorj
-		Panet Patterson Piers Pope
-		Rae Robertson Rogers
-		Sevek Shaimiev Shoygu Sivell Sukhbaatar
-		Thompson Tomorbaatar Trenholme Tserendorj
-		Vail
-		Walshe
+		Anchimaa Ando Aterui
+		Bilyaletdinov Bodoo Bowell
+		Choibalsan Coleman Cushing
+		Damdinbazar Duncan
+		Fleming
+		Garner Genden Graham
+		Harrison Harukor
+		Jamyan
+		Katzmann Kennedy Koshamine Krakovetsky Kuular Kuvezin
+		Langton Leprohon
+		Mewburn Monthomery Moodie Mountcastle Murdorj Murray
+		Neil
+		Okhlopkov
+		Pottinger
+		Rogers
+		Sedgewick Sevek Shangzhi Shashkov Sheard Sivell Sivtsev Strong Sukhbaatar
+		Tiemei Tisdale Tomorbaatar Traill Tumat
+		Vanchinbalyn
+		Wetherald
+		Xingde
 		Yadrintsev
-		Zhanshan
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -43832,75 +43832,72 @@ can_north_asian = { # North Asian-Canadian (CAN)
 	graphics = european
 }
 
-can_middle_eastern = { # Middle Eastern-Canadian (CAN)
-	color = hsv { 0.36 0.41 0.2 }
+canadian_middle_eastern = { # Middle Eastern-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.98 0.57 0.92 }
 	religion = protestant
 	traits = { middle_eastern_heritage anglophone }
 	male_common_first_names = {
-		Aisha Amaliya Asieh
-		Berengera
-		Charlotte Clementina
-		Edith Eleanor Eliza Ellen Emily
-		Fadhma Frances
-		Georgina Ghalia Ghazaleh
-		Hawah Henriette
-		Irina Izzet
-		Julia
-		Louisa Lucy
-		Maria Marsha Martha Matilda
-		Nawal Nura
+		Aaliyah Agnes Amelia
+		Bahiya Berengera
+		Charlotte Clementina Constance
+		Edith Eliza Ellen Emina Ethelwyn
+		Fahda Fatma Florence
+		Ghazaleh Grizelda
+		Helena Heyran Huda
+		Istir
+		Jamila Josephine Julia
+		Kap-Ipha Katie Khalida
+		Marbita Martha
+		Nesrin Nour
 		Pamelia Pauline Pearl
-		Rosanna
-		Sadika Samira Sarah Suhaylah Sulafa Sussan
-		Tabitha Talitha Touria
-		Virna
-		Zina
+		Rebecca Rhoda
+		Safinaz Sakina Sayyida Suhaylah
+		Tabitha Talitha
+		Wardiya
 	}
 	female_common_first_names = {
-		Agnes
-		Batoul Berengera
-		Caroline Charlotte Constance
-		Eleanor Eliza Ellen Emily Emmita
-		Fayza Florence
-		Ghalia Ghaliyya Ghazaleh Grizelda
-		Helena Henriette
-		Iffat Iman Irina
-		Josephine
-		Katie
-		Latifa Layla Leyla
-		Martha Mary Matilda
-		Nazli Nuriyya
-		Pauline
-		Rebecca
-		Safinaz Samira Samiye Sarah Shlama Souhila Suhaylah
-		Victoria
-		Zainab Zehra
+		Agnes Albina Amina Amira Anne Arram
+		Batoul
+		Caroline Charlotte
+		Eleanor Eliza
+		Fayza
+		Grizelda
+		Haifa Harriet Hortense
+		Jane Josephine
+		Kap-Ipha Katie Khannah
+		Leyla Louisa Lucy
+		Margaret Mary Maryam Mastoureh Melek
+		Noura
+		Pamelia Pearl
+		Rebecca Rhoda
+		Sarah Shargiyya Suhaylah Sussan Svetlana
+		Touria
+		Virna
+		Zarah Zeina Zohra
 	}
 	common_last_names = {
-		Abd_al-Rahman Affleck Akbas
-		Bahgoury Beavan Beckwith Bernard Bey Bishop Borden Buldan Burhan Butrus
-		Campbell Caron Chemiakin Churchill Clark
-		Dickey Diggs Dougall Duncan
-		El_Saadawi
-		Farhani Field Fleming
-		Garner Graham Guchev
-		Habachy Hasagasi Hayes
-		Jahanbani Jones
-		Karayilan Katzmann Kemp Khuzai King Koc
-		Lawson Lefevre
-		Mackenzie McIsaac Meshhedi Morin
-		Neil
-		Panet Parke Pasha Pope Pottinger
-		Qasimzade
-		Robertson
-		Sedgewick Shaw Shilak Smith Strong
-		Tabrizi Talishkhan Thompson Tisdale Tonge Trenholme
+		Abu_Shadi Affleck Ahmadzade Akbas Armour
+		Bek Belkadi Bethune Bey Bishop Blewett Borden Bowell Bradford Brown
+		Calder Clark Coleman Conan Corrigan Crawford Currie
+		Deeks Deneche Dickey Duncan
+		Farhani Field Firnas Fleming
+		Garner Guthrie
+		Habachy Harrison Hasagasi Hughes
+		Jennings
+		Kamangar Khan Koc
+		Langton
+		MacNab McIlwraith Merrick Mewburn Mitchell Monthomery Mukrani Mulos
+		Nakhchivani Neil
+		Ocalan
+		Parke Pope
+		Ross Rushd
+		Sabanci Sedgewick Shaaban Shaw Shilak Sivell Smith
+		Tanut Taymur Thompson Tisdale Traill
 		Urabi
-		Vail
-		Walker Walshe Wetherald
-		Yohannan
-		al-Annabi al-Arusi al-Askari al-Baitar al-Binzarti al-Gharyani al-Ghazzawi al-Majriti al-Miknasi al-Nadeem al-Qayrawani al-Rahman al-Rifi al-Shawiyyati al-Tahtawi al-Tanjawi al-Tilimsani al-Tunusi al-Wahrani
-		ibn_Hisham ibn_Ishaq
+		Vining
+		Wanly Wetherald
+		al-Asfawi al-Attar al-Baghdadi al-Baitar al-Fasi al-Gharyani al-Habashiya al-Miknasi al-Qayrawani al-Ribati al-Shami al-Shawiyyati al-Tilimsani al-Wahrani
+		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Ishaq ibn_Mustafa ibn_Umar
 	}
 	ethnicities = {
 		1 = arab
@@ -43908,67 +43905,70 @@ can_middle_eastern = { # Middle Eastern-Canadian (CAN)
 	graphics = european
 }
 
-can_central_asian = { # Central Asian-Canadian (CAN)
-	color = hsv { 0.99 0.61 0.88 }
+canadian_central_asian = { # Central Asian-Canadian (CAN NEW HBC ONT NBS NVS)
+	color = hsv { 0.66 0.89 0.24 }
 	religion = protestant
 	traits = { central_asian_heritage anglophone }
 	male_common_first_names = {
-		Agnes Aisha Aksoltan Alice Asylgul
-		Bakhargul Balzhan
-		Caroline Charlotte Constance
-		Edith Eleanor Eliza Ellen Ethelwyn
-		Florence Frances
-		Ghazala Gulimina Gulrukh Gulsat Gulshat
-		Halima Hortense
-		Julia
-		Katie Khajidsuren Kiran Kuluypa
-		Latofat Lily Louisa Lucy
-		Madina Margaret Matilda
-		Nazia
-		Rhoda
-		Samal Sediqa Semsat Shaima
-		Virna
-		Yulduz
+		Agnes Aksoltan Anne
+		Bakhargul Bayan Bayartsetseg
+		Caroline Clara Clementina
+		Dondogdulam
+		Edith Eleanor Eliza Ellen
+		Fatema Frances
+		Ghazala Grizelda Gulshat
+		Hazrat Helena Henriette
+		Jane Josephine Julia
+		Khursheda Kiran
+		Lucy
+		Margaret Matilda Mavjuda
+		Nilufar Nizoramo
+		Rebecca Rosanna Roza
+		Sabira Samal Sarah Sediqa Shahlyla Shakardokht
+		Tursunoy
+		Zulfiya
 	}
 	female_common_first_names = {
-		Agnes Aisha Aksoltan Alice
-		Balzhan
-		Caroline Charlotte Clara Clementina Constance
-		Demesh
-		Edith Ellen
-		Fatema
-		Georgina Gozel Gulnazar Gulrukh
-		Halima Harriet Helena Henriette Hortense
-		Josephine
-		Katie Kiran
-		Louisa
-		Martha Masrura Matilda Medeniyet
-		Nazokat Nilofar
+		Alice Amelia Anne
+		Bayartsetseg Berengera
+		Caroline Clementina Constance
+		Dondogdulam
+		Ellen
+		Fatema Frances
+		Georgina Ghazala Gozel Gulrukh
+		Halima Harriet Helena
+		Ider
+		Jane Julia
+		Khursheda Kiran
+		Margaret Mary Masrura Matilda Medeniyet Muza
+		Nazia Nilufar
 		Pauline Pearl
-		Sabira Samal Sarah Semsat Shahlyla
-		Tattybubu
-		Zeyneb Zilola Zulfiya
+		Sabira Sarah Shaima Shakardokht Sonomyn
+		Toktayum
+		Victoria Virna
+		Zamira Zeyneb
 	}
 	common_last_names = {
-		Affleck Amar Amirkhanov Aytakov
-		Babajan Bahadur Balkhi Bethune Bishop Borhan Bukhari
-		Calder Caron Chagdarjav Churchill Clark Coleman Corrigan Currie
-		Dashtyari Dougall Dulatuli Duncan
-		Fleming
-		Garner Gizzat Graham
-		Hamdan Harrison Hayes Holmes Hydyr
-		Ibrahim Ibraimov
-		Jan Jones
-		Kamal Khoja Khusainov Konanbai_uli Kutebar_uli
-		Mazari McIlwraith McIsaac Mitchell Moodie Morin Mountcastle Murdorj
+		Abdulbaqi Agumov
+		Babajan Bahadur Baitursynov Balkhi Bates Beavan Bernard Bishop Borhan Brown Bugti
+		Campbell Chagdarjav Churchill Coleman Corrigan Crawford Currie Curzon
+		Damdinbazar Damolla
+		Faysi Field
+		Genden Gizzat Graham Gurmani Guthrie
+		Hamdan Herbert
+		Ibrahim
+		Jan Javed Jones
+		Kamal Keshtmand Khoja Konanbai_uli Kutebar_uli
+		Langton Leprohon
+		Maksum McIlwraith McIsaac Merrick Monthomery Morin Mountcastle
 		Newhall
-		Patterson Pottinger
-		Qurbani
-		Sedgewick Shoshak-ula Smith Strong Sultan-Galiev
-		Tinchurin Tomorbaatar Tonge Traill Tserendorj Tukay
-		Vanchinbalyn
-		Walker Walshe Waxitov
-		Yamasev Yazdani
+		Parke Pope
+		Qasim Qasim_uli
+		Shinwari Sivell Sukhbaatar Sultan-Galiev
+		Tinchurin Tore Traill Trenholme Tukay
+		Vining
+		Walker Walshe Wetherald
+		Yamasev Yanbayev
 	}
 	ethnicities = {
 		1 = central_asian
@@ -47415,722 +47415,68 @@ metis_central_asian = { # Central Asian-Metis (MTC)
 	graphics = decentralised_americas
 }
 
-anglo_canadian_indigenous_american = { # Indigenous American-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.24 0.84 0.23 }
-	religion = protestant
-	traits = { indigenous_american_heritage anglophone }
-	male_common_first_names = {
-		Agnes Alice Amanda Azayamankawin
-		Carola Caroline Clara Constance
-		Delfina Delilah
-		Eleanor Eliza Emily Eva
-		Felicita
-		Georgina Geronima Grizelda
-		Harriet Henriette
-		Isabel
-		Josephine Julia Julia
-		Katie
-		Lily Lisa Luzmila
-		Margarida Martha Mary Mary Matilda Maxima
-		Otellie
-		Pamelia Pauline Polikissut
-		Rhoda Rosanna Ruth
-		Shawsheen
-		Virginia
-		Woryi
-	}
-	female_common_first_names = {
-		Amalia Amelia
-		Barbe
-		Caroline Clementina Constance
-		Edith Eleanor Eliza Elizabeth Ellen Emily
-		Florence Frances
-		Grace
-		Helena
-		Ines Isani
-		Julia
-		Katie Kecharte
-		Lily Lindaura Lisa Louisa Lucy
-		Maria Mary Mina
-		Nanawu Nilda
-		Pamahas Pearl
-		Qawkuna
-		Ramita Rosalie Rosanna Rosella
-		Sarah Sheila
-		Tekakwitha Topsannah
-		Victoria
-		Woryi
-	}
-	common_last_names = {
-		Baltazar Barley Bates Beckwith Bethune Blewett Bowell Box Bradford Brown
-		Calder Campbell Caron Chapella Churchill Coaguila Coleman Coppinger Crawfeeder Currie Curumilla
-		Dougall Duncan
-		Eirakajaule Esquivel Estep
-		Fleming Flores
-		Garner Gilbreath Graham Graves Grubworm Guthrie
-		Hak Harrison Hass Hill Hogshooter Hokolesqua Holmes Humala
-		Iturri Iyotake
-		Jones
-		Katzmann Kayupi Kennedy King
-		Lamar Langton Lauchee
-		Masten Matus Mayes McKellar Medrano Monthomery Moodie Mountcastle
-		Neil
-		Palacios Parave Parke Pohee Pope Pottinger Puk
-		Ramos Robertson Rogers Ross
-		Sarris Sedgewick Sheard Sivell Steele Still Strong
-		Tenawa Teyoc Timbira Tisdale Torga Traill Tzehe
-		Vail Vichido Vining
-		Walker Wolf
-		Yahgulanaas
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-anglo_canadian_southeast_asian = { # Southeast Asian-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.22 0.32 0.8 }
-	religion = protestant
-	traits = { southeast_asian_heritage anglophone }
-	male_common_first_names = {
-		Abbhantripaja Agnes Aishah Amelia Anne Atiqah
-		Berengera Bismai Bunlei
-		Caroline Chandra Charlotte Clara Constance
-		Edith Ethelwyn
-		Fatmawati Frances
-		Georgina Grizelda
-		Hortense
-		Jane Javalit
-		Katie Ketut Khampeng
-		Lily Lucy
-		Mai Matilda
-		Noura Nur_Maznah
-		Pearl Pun Putu
-		Rhoda Rosanna
-		Sari Sharena Sirabhorn
-		Wayan Wayan_Balik
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Abbhantripaja Agnes Alice Amanah Amelia Anne
-		Charlotte Chudharatana Clementina
-		Debsirindra
-		Ellen
-		Fatin Fayza Florence
-		Georgina
-		Harriet Helena Henriette
-		Jane Josephine
-		Khampeng Koming
-		Leona Lily Louisa Lucy
-		Made Margaret
-		Naw_Ohn Nokiang Nur_Maznah
-		Pamelia Pauline Pheng Prabai
-		Rhoda
-		Samira
-		Tahira Thanh
-		Valaya Vara Virna
-		Wayan
-		Zuhur
-	}
-	common_last_names = {
-		Affleck Akbar Armour
-		Bangun Basa Beckwith Bendahara Blewett Brown Bun Bunnag
-		Calder Campbell Capah Churchill Clark Coleman Conan Currie Curzon Cushing
-		Dabayin Daukom Dickey Diwa Dougall Duncan
-		Field
-		Gajah Garner
-		Hayes Hpu
-		Jones
-		Kennedy Khai Khairuddin King Kridakorn
-		Lahpai Langton Lawson Lefevre Lek Leprohon Letya Lilipaly
-		Merrick Mewburn Mey Min Moodie Morin Mountcastle
-		Nan Nawng Newhall Nge Nhkum
-		Ongkili
-		Padang Pak Panet Patterson Polphantin Pope Pottinger Pyatin
-		Rabibadhana Raja_Ahmad Raja_Inu Ratang Robertson
-		Saraan Saw Sinamo Sinn Smith Som Strong Sulayman Supho
-		Thompson Tisdale Tonge Traill
-		Usman
-		Vinh_San Vong
-		Walker Walshe
-		Ya
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-anglo_canadian_indigenous_oceanic = { # Indigenous Oceanic-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.06 0.36 0.27 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage anglophone }
-	male_common_first_names = {
-		Agnes Alice Amelia Analea Anne
-		Caroline Constance
-		Edith Eigamoiya
-		Florence Frances
-		Georgina Gewas
-		Harriet Helena
-		Inaina
-		Jane Jiahui Josephine Julia
-		Kacaw Kahiliopua Kala Kalukuna Kekelaokalani
-		Lily Louisa Lucy
-		Maile Mareta Margaret Mary Mary
-		Naata
-		Papapaunauapu Pauline
-		Rosanna
-		Salote Sorong
-		Ta_Puea Te_Kona Te_Tahuna
-		Virna
-		Whakaawi
-	}
-	female_common_first_names = {
-		Agnes Ahia Alice Anne
-		Berengera
-		Caroline Charlotte Clementina Constance
-		Edith Eigamoiya Eliza
-		Florence
-		Georgina Giwas
-		Hana Hariata Harriet Hulijun
-		Kahupeka Kaliko Kalitiang Katie Kauwahine Kipa Kusui
-		Lanihau Lucy
-		Martha Mona
-		Na_awa Naomi Noelene
-		Pacidal Pamelia Pane Pauahi Pearl Pomare
-		Rhoda Rosanna
-		Sarah
-		Tauta
-		Victoria
-	}
-	common_last_names = {
-		Akaka Apoliona
-		Beavan Beckwith Bernard Bethune Bishop Blewett Borden Boyd
-		Cokanauto Coleman Crawford Curzon
-		Field
-		Garner Guthrie
-		Hayung Herbert Hiwauli Hughes
-		Ielemia Isqaqavut
-		Jennings Jones
-		Kahanawai Kamakahi Kamakau Kanahele Kapaa Kapahu Kapena Katzmann Kawelo Kaybaybaw Kekuku Kekumano Kemp Kennedy Kociang
-		Lawson
-		MacNab Mackenzie Maeakafa Mahealani Maitland Makalua Malo McIsaac McKellar Merrick Mewburn Mitchell Monthomery Mullagh
-		Nahaolelua Nainoa Namoriki Napuaelua Neil Newhall
-		Pacidal Patterson Pavao Pottinger Pukui
-		Qaraniqio
-		Raouparah Robertson Rogers Ross Rudao
-		Sapwasap Sasala Sedgewick Shaw Sheard Siqeya Smith
-		Tetabo Thompson Tisdale Tokatake Trenholme Tupou Tuwana
-		Vendegou
-		Waipuilani Walker Walshe Windich Wonga
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-anglo_canadian_south_asian = { # South Asian-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.53 0.47 0.32 }
-	religion = protestant
-	traits = { south_asian_heritage anglophone }
-	male_common_first_names = {
-		Amelia Anne Asma
-		Berengera Bibhusita
-		Caroline Chaobiton
-		Divyeshwari
-		Eleanor Ellen Ethelwyn
-		Firoza
-		Gangabai Gayatri Georgina
-		Haripriya Harriet Henriette Hortense
-		Iffat
-		Jane Josephine Julia
-		Katie Kuranganayani
-		Laila Lucy
-		Margaret Marudhar Mary Moran
-		Parbati Pearl
-		Rhoda
-		Sampat Sanjukta Sarah Savita Sitara
-		Tehmina
-		Upendramma Usha
-		Virna
-		Yogmaya
-	}
-	female_common_first_names = {
-		Ahilyabai Alice Amelia Anne Anuradha Aparna
-		Caroline Chandrakanti Charlotte Clementina
-		Datar
-		Edith Ellen
-		Fathima
-		Gayatri Georgina Gopikabai Grizelda
-		Helena Henriette
-		Iffat
-		Josephine Julia
-		Kuranganayani
-		Louisa
-		Maji Malati Martha Marudhar Mary Matilda Mehtab
-		Pamelia Parbati Pearl
-		Razia Rebecca Rhoda
-		Sada Sangita Sheitamala
-		Tehmina
-		Usha
-		Yumsangbi
-	}
-	common_last_names = {
-		Affleck Ahluwalia Alokzai Appa_Sahib Armour
-		Bachittar_Singh Ban Beavan Bhandari Bhatti Bhil Bishop Blewett Borden Bowa_Sahib
-		Campbell Coleman Cushing
-		Dalawa Das Deeks Deshmukh Dougall
-		Field
-		Garner Gowda Graham Gujar Gupta Guthrie
-		Hayes Herbert Holmes Hughes
-		Jennings Jones
-		Kalpar Kapoor Katzmann Kemp Kennedy
-		Langton Lawson Lefevre
-		MacNab Maitland McDonald McIsaac Mehta Merrick Mohite Monthomery Mountcastle Mudaliar Muhammad Murray
-		Naidu Nalwa Narendrasimha Nayaka Nayudu Neil Neupane
-		Panet Pottinger
-		Qaim Qasim_Ali
-		Rajpar Ram Rani Rao Rawat Rayanna
-		Sastri Shaw Shekha Sitaramaraju Sivell Sob Solanki Sriramulu
-		Tajuddin Taseer Thompson Tisdale Tiwana Traill Trenholme
-		Vining
-		Walshe Wodeyar
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-anglo_canadian_east_asian = { # East Asian-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.87 0.7 0.31 }
-	religion = protestant
-	traits = { east_asian_heritage anglophone }
-	male_common_first_names = {
-		Agnes Akew Alice Amelia
-		Berengera
-		Caroline Charlotte Chikako
-		Edith Ellen Emily
-		Florence
-		Grizelda Gyokuran
-		Harriet Helena Henriette
-		Jane Jeongildang Junying
-		Katie Kei Kin Kumehachi
-		Lhakpa Lily
-		Martha Miki
-		Natsu Nobu
-		Oi
-		Pamelia
-		Qingtang
-		Rhoda
-		Sanniang Shih
-		Toyoko Tsewang
-		Victoria Virna
-		Xiefen Xiugu
-		Yu Yunjidang
-	}
-	female_common_first_names = {
-		Agnes Akew Amelia Asako
-		Bingheogak
-		Caroline Clementina Constance
-		Eleanor Eliza Ellen Ethelwyn
-		Georgina Grizelda Gyokuran
-		Harriet Henriette Hortense Hwahyeop
-		Jane Jinhong Junying
-		Kin
-		Lucy
-		Mary Masako Miki
-		Natsu Ngawang Nobu
-		Pamelia Pauline Pearl
-		Rebecca Rengetsu Rhoda
-		Sanniang Seonhui Shih
-		Teru Toyoko Tsewang Tsuneko
-		Yunmei
-	}
-	common_last_names = {
-		Akiyama Araki
-		Baochen Beavan Bernard Bethune Blewett Borden Brown
-		Calder Caron Chophel Churchill Clark Conan Crawford Currie
-		Dakai Den Dickey Dong Duncan
-		Fang Fengjia Fu
-		Graham Guk Guthrie
-		Harrison Hasegawa Herbert Holmes Hwan
-		Ichinohe Itagaki
-		Jin Jones
-		Katzmann Kemp Khanh Kido
-		Lefevre Leprohon Lu Lyfoung
-		Ma MacNab Makino McIlwraith McIsaac Merrick Mitchell Mok Monthomery Morin Murray
-		Nai-siong Nogi
-		Omura
-		Panet Pao Patterson Pottinger
-		Rengan Rinpoche Robertson Rogers
-		Sakura Sato Sen Seo Shakabpa Shatra Sheard Smith Strong
-		Tachibana Tashi Thompson Traill Trenholme
-		Walker Walshe Wangyal Wu
-		Yamakawa Yashiro Yatsen Yongfu Yunshan
-		Zhao Zhiming
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-anglo_canadian_african = { # African-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.34 0.32 0.07 }
-	religion = protestant
-	traits = { african_heritage anglophone }
-	male_common_first_names = {
-		Agnes Amy Anne Antoinette
-		Bulanda
-		Carolyn Clara Constance
-		Ebla Edith Eleanor Eliza Emily
-		Fatoumata Florence Florida
-		Harriet Helena Henriette Hortense
-		Isabel
-		Jalila Jane Josephine Josephine
-		Lena Louisa Lucy
-		Margaretta Maritcha Martha Mary
-		Nailantei Nalubowa Njembot Nolitha Ntlo-Kholo Nwanyieze Nyirakabuga
-		Pauline Pearl
-		Samia
-		Thandi
-		Virna
-	}
-	female_common_first_names = {
-		Agnes Akofa Ana Anisa Anna
-		Berengera
-		Carlota Caroline Charlotte Charwe Clara
-		Edith Eleanor Ellen Ethelwyn
-		Florence Folashade Frances Francisca Francoise Funke
-		Grizelda
-		Henriette Hortense
-		Idowu Ifeoma
-		Jane Julia
-		Katie Kimpa_Vita Koudpoko
-		Lily Lucy
-		Mafory Moussa
-		Pauline
-		Rhoda Rosanna
-		Salama Samali Sarah
-		Tsakane
-		Vanessa Veridiana
-	}
-	common_last_names = {
-		Abd_al-Aziz Armour Ayuel
-		Beavan Bishop Borden Bowell Brown Buqul Bwana_Mkuu
-		Campbell Caron Chimai Cinene Coleman Conan
-		Darweshi Diaz_2 Diggs Dior Dougall Dudu Duncan
-		Ene
-		Fairbanks Faraji Feindouno Fleming
-		Gomes Graham Guthrie
-		Harrison Hayes Herbert Hilton Holmes
-		Jacobs
-		Kabe Khawatu Kwayi
-		Langton Lawson Lefevre Legitime Luwum
-		MacNab Mackenzie Maitland McDonald Melekot Merrick Mosi Msemwa Muhammad_Raja Murray Musa_Quanto Muwayi
-		Ndagushimiye Neil Ngatansou Ntabeni
-		Ogbebo Opobo Otelo
-		Panet Patterson Pennington Piers Pottinger
-		Rigaud Robertson Rodriguez Rogers
-		Sayfawa Schomburg Sedgewick Shaw Simon Smith Solee
-		Teklehaymanot Thiik Tisdale Tonge Traill
-		Vail Vining
-		Walshe Wetherald
-		Zamor
-		dan_Tyeba
-		wad_Nyidok
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-anglo_canadian_north_asian = { # North Asian-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.55 0.26 0.64 }
-	religion = protestant
-	traits = { north_asian_heritage anglophone }
-	male_common_first_names = {
-		Abahai Agnes Alice Amelia Anay-kis
-		Bayartsetseg Belek Belek-maa Borbak-kis
-		Clementina
-		Eleanor Eliza
-		Florence
-		Galina Grizelda
-		Haru Huixing
-		Ider
-		Jane
-		Khertek
-		Lucy
-		Margaret Matilda
-		Osku-saar
-		Pamelia Pauline
-		Rhoda Rosanna
-		Tahkonanna
-		Umeko
-		Victoria
-		Wanrong Wengjing
-		Zoya
-	}
-	female_common_first_names = {
-		Alice Anna
-		Borbak-kis
-		Choduraa Clara
-		Dondogdulam
-		Edith Eleanor
-		Florence Frances
-		Harriet Helena Henriette Hortense
-		Ider Imekanu
-		Kara-Kat Khajidsuren Khertek
-		Lily
-		Martha Mary Matilda
-		Oyuungerel
-		Pauline
-		Rosanna
-		Sainkho Sardana
-		Tahkonanna Tuyaa
-		Umeko
-		Victoria
-		Yaeko
-		Zoya
-	}
-	common_last_names = {
-		Amar
-		Beavan Beckwith Bernard Bicheldey Bilyaletdinov Blewett Bodoo
-		Campbell Choibalsan Churchill Clark Cushing
-		Damdinbazar Deeks Dickey Diggs
-		Fleming
-		Genden Guthrie
-		Harukor Herbert
-		Kang_an Kemp Keutoranke Krakovetsky Kuular Kuvezin
-		Lawson Linge
-		McIlwraith Murdorj
-		Nemtushkin Nulgynet
-		Okhlopkov
-		Panet Parke Patterson Pope Pottinger
-		Sevek Shaimiev Shaw Shishigin Shtyrov Sivell Sivtsev
-		Tiemei Toka Trenholme Tumat
-		Vail
-		Walker
-		Xiangying
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-anglo_canadian_middle_eastern = { # Middle Eastern-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.48 0.88 0.92 }
-	religion = protestant
-	traits = { middle_eastern_heritage anglophone }
-	male_common_first_names = {
-		Agnes Alice Amira Anoush
-		Berengera
-		Caroline Charlotte
-		Dunya
-		Eleanor Emily Emmita Ethelwyn
-		Fahda Frances
-		Georgina
-		Hagigat Haifa Henriette Huda
-		Irina Izzet
-		Jamila Jane Julia
-		Kap-Ipha Khadija
-		Lucy
-		Marsha Martha
-		Nada Nurefsun
-		Pamelia Pearl
-		Rebecca Rhoda Rosanna
-		Samiye Sarah Shargiyya Souhila
-		Talitha
-		Victoria
-		Walita
-		Zehra
-	}
-	female_common_first_names = {
-		Agnes Asieh
-		Bahiya Bethani
-		Caroline Charlotte Clara Constance
-		Dwura
-		Eleanor Eliza Emily
-		Georgina
-		Helena Heyran Hortense Huda
-		Jamila Julia
-		Khalida Khannah
-		Layla Louisa Lucy
-		Marbita Mariam Marta Martha Mary Maryam Mastoureh Matilda
-		Pauline
-		Rebqah Rhoda Rosanna
-		Saffet Seniye
-		Tabitha Talitha
-		Victoria Virna
-		Zainab Zeina
-	}
-	common_last_names = {
-		Abd_al-Rahman Abu_Shadi Affleck Airom Akbarzade Armour
-		Bajjah Barzani Beavan Bernard Bethune Bin_Mesbah Borden Bowell Bradford Buzarjomehri
-		Cakin Caron Chemiakin Clark Conan Corrigan Cushing
-		Diggs Dougall Duncan
-		El_Saadawi
-		Farhani Fehmy
-		Garner Graham Guchev Guthrie
-		Hasagasi Hughes
-		Jones
-		Kennedy Khuzai King
-		Lawson
-		Mackenzie McDonald McIlwraith McIsaac Mehmandar Messaoudi Mitchell Morin Mulos
-		Neil Newhall
-		Ocalan
-		Patterson
-		Rasulzade Robertson Ross Rowil
-		Sabiri Shaw Sheard Sivell Smith
-		Tahmasebi Talishkhan Taymur Thompson Tonge Traill
-		Vail Vining
-		Walker Wetherald
-		Zahedi Ziyad Zuhr
-		al-Annabi al-Araishi al-Baitar al-Bajuri al-Fasi al-Qalasadi al-Qudsi al-Sahrawi al-Silawi al-Tatwani al-Taymuriyya al-Zanatawi
-		ibm_Kamil ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Mustafa
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-anglo_canadian_central_asian = { # Central Asian-Anglo-Canadian (NEW HBC ONT NVS)
-	color = hsv { 0.36 0.05 0.45 }
-	religion = protestant
-	traits = { central_asian_heritage anglophone }
-	male_common_first_names = {
-		Agnes Aisha Aksoltan Alice Asylgul
-		Bakhargul
-		Caroline Charlotte Clementina Constance
-		Eliza
-		Florence
-		Ghazala Grizelda Gulrukh
-		Harriet Hazrat Helena Henriette
-		Ider
-		Julia
-		Khajidsuren Khursheda Kiran Kuluypa
-		Lily Lucy
-		Madina Margaret Mohlaroyim
-		Nilofar
-		Pauline
-		Rhoda Rosanna
-		Sarah Semsat Shaima Shakardokht Sima Sonomyn
-		Tursunoy
-		Victoria Virna
-		Zamira
-	}
-	female_common_first_names = {
-		Aisha Alice Amelia Anne
-		Balzhan Bayan Berengera
-		Caroline Clementina
-		Dondogdulam
-		Edith Eleanor Eliza Emily Ethelwyn
-		Frances
-		Georgina Ghazala Guljahon Gulrukh Gulsat
-		Halima
-		Jane
-		Khajidsuren Kuluypa
-		Lily Louisa Lucy
-		Mary Mohlaroyim
-		Nazokat Nilufar
-		Pamelia Pauline
-		Rosanna
-		Sabira Samal Sediqa Semsat Shaima Shakardokht Sonomyn
-		Victoria
-		Zulfiya
-	}
-	common_last_names = {
-		Abdulbaqi Arif Armour
-		Babajan Baitursynov Beavan Blewett Bodoo Borden Borhan Bradford Brown
-		Churchill Clark Conan Currie Cushing
-		Damolla Dougall Dulatuli Duncan
-		Faysi
-		Gurmani
-		Hamdan Harrison Holmes
-		Ibragimov
-		Jamyan Jan Javed
-		Katzmann Kemp Kennedy Keshtmand Khoja Khusainov Kutebar_uli
-		Lawson Leprohon
-		Mackenzie Maitland Maksum Masanchi Mazari Merrick Mitchell Moodie Morin Muhammad_uli Murdorj Murray
-		Niyaz
-		Panet Patterson
-		Qambari Qasim Qasim_uli Qurbani
-		Ross
-		Sivell Strong Sultan-Galiev
-		Taunsvi Thompson Tinchurin Tonge Tukay
-		Vining
-		Yanbayev Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-franco_canadian_indigenous_american = { # Indigenous American-Franco-Canadian (QUE)
-	color = hsv { 0.58 0.35 0.8 }
+quebecois_indigenous_american = { # Indigenous American-Quebecois (QUE)
+	color = hsv { 0.27 0.45 0.14 }
 	religion = catholic
 	traits = { indigenous_american_heritage francophone }
 	male_common_first_names = {
-		Alliquippa Amanda Antonia Azelie
-		Dahteste Denise
-		Elizabeth Ellen Elmire Ermelina
-		Georgina Gowongo Grace
-		Helene_2 Hercilia
-		Isabelle
-		Josephine Julie
-		Louise
-		Marcia Margarita Marie Marie-Anne Marie-Louise Martha Mina
-		Pablita Peahchepeahso Pierrette Polikissut
-		Raymonde Rowena
-		Savina Skil_Kew_Wat Sophie
-		Veronica
-		Wenega
-		Yvette
+		Ahuhwuthtakum Andrea Antonine Azelie
+		Catherine Charlotte Cora
+		Dehhewanis Dina
+		Edith_2 Erendira Eufrosina
+		Grace
+		Henriette
+		Jacqueline Jeanne Juana Julie
+		Kwiigeliones
+		Lucy Lyndia
+		Mahchettawookey Marie Marie-Amable Marie-Anne Marie-Louise Marjolaine MayataakwipiiwehS_i Modesta
+		Polikissut
+		Raymonde Rosella
+		Silvia Skil_Kew_Wat Susan
+		Tinima
+		Wahnenauhi Wakanmaniwin
 	}
 	female_common_first_names = {
-		Andrea Antonine
-		Barbara Bartolina Blanche
-		Charlotte Cora Cristina
-		Delfina Dina
-		Edith_2 Elise Eliza Elmire Emilia
-		Helene_2 Heyoon_Yoyikt
-		Jacqueline Jeanne Jenny Julie
-		Laureana Louise
-		Marcia Margaret Marinda Marjolaine
-		Norma
-		Philloma
-		Raymonde Rebecca Rosalie Rosanna
-		Savina Sofia
-		Theresa Tonarcy
-		Yvette
+		Anne-Marie Antonia Antonine Azelie
+		Barbe Blance Blanche
+		Casiguaya Claudeen
+		Dina
+		Edith_2 Ellen Elmire Esther
+		Geraldine
+		Hazel Helen Helene_2
+		Jeanne
+		Louise Lucy
+		Marie-Anne Marinda Marjolaine
+		Nilda Norma
+		Patricia Philloma Pierrette Polikissut Polly
+		Qawkuna
+		Raymonde Rigoberta Rosella
+		Savina Shawsheen
+		Tyonajanegen
 	}
 	common_last_names = {
-		Alleyn Arriaga Aureoles
-		Ballard Belleau Berryhill Brosseau
-		Canul Chalahgawtha
-		Dreadfulwater Dumouchel
-		Faucher
-		Garneau
-		Hamel Hebert Heron
-		Itzel
-		Langevin Lauchee Laviolette Leblanc Love
-		Manzanero Marchand Martinez Masson Matlacuahuac Mercier Morales
-		Nahuel
-		Painchaud Peladeau Pellerin Pritchett
-		Robitaille Rodier Ruddle
-		Simard Sosa
-		Tanguay Tanima Tessier
-		Vann
-		Xiloj
+		Alleyn Asselin
+		Babineau Ballard Belleau Brosseau Bushead
+		Calisaya Ch_ilhanjini
+		Daaxan Dumouchel Duval
+		Espejo
+		Falling Fremont
+		Guaiquil
+		Hamel
+		Iturri
+		Jalbert
+		Kanakantui Kvlapi
+		Laviolette Lemesurier Loughry
+		Machaca Mercier
+		Nantel Naranjo Nateges Nutarak
+		Ouimet
+		Pek Pym
+		Rodier
+		Simard Smith Steele
+		Taillon Tanguay Tessier Tiktaalaaq
+		Viger
+		Walepushana
+		Yoholo
 	}
 	ethnicities = {
 		1 = native_american
@@ -48138,678 +47484,68 @@ franco_canadian_indigenous_american = { # Indigenous American-Franco-Canadian (Q
 	graphics = european
 }
 
-franco_canadian_southeast_asian = { # Southeast Asian-Franco-Canadian (QUE)
-	color = hsv { 0.7 0.34 0.02 }
+quebecois_southeast_asian = { # Southeast Asian-Quebecois (QUE)
+	color = hsv { 0.74 0.71 0.33 }
 	religion = catholic
 	traits = { southeast_asian_heritage francophone }
 	male_common_first_names = {
-		Aishah Amanah Andrea Antonia Antonine Atiqah Azelie
-		Bawk_Ja Bich Blanche Brijida
-		Charlotte
-		Denise Dina
-		Grace
-		Helene_2
-		Jacqueline Javalit Jeanne
-		Mai Marie Marie-Anne Marie-Louise Marinda Marjolaine Maxime Mey
-		Nadia
-		Pierrette
-		Siti Soepiah Sulafa
-		Teodora Thaung Thin
-		Vanthy
-		Zaleha Zuhur
-	}
-	female_common_first_names = {
-		Abbhantripaja Aishah Anne-Marie Azelie
-		Bismai Blanche
-		Carmen Catalina Catherine Chandra Charm
-		Denise
-		Elise Elizabeth Elmire Esther
-		Faridah
-		Grace
-		Hinh
-		Isabelle
-		Loan Louise
-		Marcia Marie-Amable Marie-Anne Marinda Marjolaine
-		Nengah Nokiang
-		Rafidah Raymonde
-		Sirabhorn
-		Thin Tuu
-		Wayan_Balik
-		Yaovabha Yayuk Yvette
-	}
-	common_last_names = {
-		Angkat
-		Bada Bandula Brosseau
-		Cauchon Cheng Chichalerm
-		Daukom Dumouchel Duval
-		Eng
-		Faucher Fremont
-		Gajah
-		Hebert Hmu
-		Jalbert
-		Langelier Lawi Lemesurier
-		Marip Meka Mercier Morrin
-		Nantel
-		Painchaud Pellerin Pun
-		Rodier Ross
-		Sahidulla Senecal Simard Sin Snguon Som Suka Suriyawongse
-		Tache Tessier Tinendung Tuan
-		Usman
-		Vallieres
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-franco_canadian_indigenous_oceanic = { # Indigenous Oceanic-Franco-Canadian (QUE)
-	color = hsv { 0.32 0.67 0.49 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage francophone }
-	male_common_first_names = {
-		Ahia Analea Azelie
-		Blanche
-		Catherine Charlotte
-		Denise Dina
-		Edith_2 Eibiaun Elmire Esther
-		Grace
-		Haleloke Hariata Henriette Hulijun
-		Jeanne Jiahui Josephine
-		Kacaw Kamamalu Kekelaokalani
-		Lanihau
-		Maile Maria Marie-Amable Mavivo Maxime Miriama
-		Naata
-		Philloma Pierrette
-		Rahela Raymonde Ruawehea
-		Sophie
-		Te_Tahuna
-	}
-	female_common_first_names = {
-		Andrea Azelie
-		Biho
-		Catherine Charlotte
-		Denise
-		Edith_2 Elizabeth Ellen Elmire Esther
-		Giwas Grace
-		Haupa Henriette Hulijun
-		Jacqueline Jeanne
-		Kaha Kamamalu Kauwa Kina_u Kipa
-		Lanihau Laura
-		Maile Marcia Marjolaine Mayaw Mele
-		Naata Naomi
-		Panai Philloma Pierrette Pomare
-		Sophie
-		Tauta
-	}
-	common_last_names = {
-		Alleyn Angers Apoliona Ataarangikaahu
-		Cauchon Ciro
-		Dumouchel
-		Faucher
-		Hayung Hebert
-		Isqaqavut
-		Jalbert
-		Kahanamoku Kaybaybaw
-		Langelier Langevin Lemesurier
-		Marchand Mercier Moengangongo Morrin
-		Napuaelua Nowlein
-		Ouimet
-		Parent Piianaia Pukui Punahoa
-		Qaraniqio
-		Robitaille Ross
-		SiApenKotan Simard
-		Tache Taillon Tanguay Thao Tokatake Tuwana
-		Vallieres Vendegou
-		Waipa Wherowhero Windich
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-franco_canadian_south_asian = { # South Asian-Franco-Canadian (QUE)
-	color = hsv { 0.01 0.51 0.18 }
-	religion = catholic
-	traits = { south_asian_heritage francophone }
-	male_common_first_names = {
-		Anandibai Andrea Anne-Marie Azelie
-		Bibhusita Blanche
-		Chandrakanti
-		Datar Divyeshwari
-		Edith_2 Elise Elizabeth
-		Fahmida
-		Gayatri Gopikabai
-		Henriette
-		Isabelle
-		Jacqueline Jeanne Josephine
-		Marcia Marie Marie-Amable Marie-Louise Marinda Marudhar
-		Parbati Philloma
-		Rani Ranjana Rasamanohari Razia
-		Selima Sheitamala Soyarabai Sunita
-		Tehmina
-		Yvette
-	}
-	female_common_first_names = {
-		Anjali Anne-Marie Antonine Asha Azelie
-		Blanche
-		Catherine Cora
-		Degiri Denise Dimple
-		Ellen
-		Fahmida
-		Gayatri Grace
-		Helene_2
-		Iffat
-		Jacqueline Jeanne Julie
-		Kalsoom Kamlesh
-		Marie-Amable Marie-Anne Marie-Louise Marinda Maxime Meena
-		Rani Riffat Rupamanjari
-		Sampat Sanjukta Sophie Sudhamani
-		Tarana Thangamma
-		Zohra
-	}
-	common_last_names = {
-		Ahluwalia Alleyn Ambani
-		Babineau Ballal Belleau Bhandari Bhurgari
-		Cauchon
-		Deva Devi Dhillon Dogoi Doraisami Dumouchel
-		Hamel
-		Jarasandh
-		Langevin Laviolette Lemesurier Loughry
-		Mal Masson Mercier Morrin
-		Nantel Narendrasimha Neupane
-		Painchaud Parvin Peladeau
-		Rajapopalachari Rawat Robitaille Rodier Ross
-		Sai Sarki Sharma Sitaramaraju
-		Tache Tanguay Taseer
-		Viger
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-franco_canadian_east_asian = { # East Asian-Franco-Canadian (QUE)
-	color = hsv { 0.87 0.93 0.27 }
-	religion = catholic
-	traits = { east_asian_heritage francophone }
-	male_common_first_names = {
-		Antonine Asako Azelie
-		Bingheogak
-		Cora
+		Anne-Marie Antonia Azelie
+		Bawk_Ja
+		Catherine
 		Dina
-		Edith_2 Elise Ellen Elmire
-		Grace Gyokuran
-		Isabelle
-		Jamyang Jin Josephine
-		Kaho Kumehachi
-		Lhakpa Louise
-		Marcia Marie-Amable Marie-Louise Marinda
-		Natsu
-		Oi
-		Philloma Phuntsog
-		Raymonde Rengetsu
-		Seonhui Sinjeong Sophie Sunghee
-		Tsuneko
-		Xiugu
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Akew Antonine Azelie
-		Catherine Chikako
-		Edith_2 Elise Elizabeth Elmire Esther
-		Ginko
-		Helene_2 Henriette Hwahyeop
-		Isabelle
-		Jamyang Jin Josephine Julie
-		Kin Kumehachi
-		Louise
-		Marie Marie-Anne Masako Maxime Miki
-		Ngawang Nobu
-		Oi
-		Philloma Phuntsog Pierrette
-		Sayoko Sinjeong
-		Tsewang Tsuneko
-		Yeongsuhap
-	}
-	common_last_names = {
-		Akiyama Arisugawa Asselin
-		Babineau Bo Bourassa
-		Cao Chophel
-		Debang Duval
-		Faucher
-		Gallant Garneau Gyu
-		Hamel Hasegawa
-		Jalbert Jip
-		Kataoka Katsu Kawamura Kuroda
-		Langelier Langevin Loughry Lyfoung
-		Marchand Masson Meloche
-		Okubo
-		Painchaud Peladeau
-		Rodier Ross
-		Senecal Shibayama Si
-		Tache Terauchi
-		Viger Vue
-		Yashiro
-		Zhiming Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-franco_canadian_african = { # African-Franco-Canadian (QUE)
-	color = hsv { 0.06 0.15 0.57 }
-	religion = catholic
-	traits = { african_heritage francophone }
-	male_common_first_names = {
-		Adebumi Aicha Anna Antoinette Antonia Athenais
-		Blanche
-		Catherine Cora
-		Edith_2 Elizabeth Elmire Esther
-		Guilly
-		Hadja Henriette
-		Isabelle
-		Jeanne Josephine Julie
-		Khadija Khalila Khalo Kouta
-		Marcia Marie-Amable Marie-Anne Marjolaine Myra
-		Nailantei Ntlo-Kholo Nyirakabuga
-		Philloma
-		Sophie
-		Tamara Taonere Tembandumba
-		Violanta
-	}
-	female_common_first_names = {
-		Antonine Azelie
-		Blanche
-		Charlotte Cora
-		Dossou
-		Edith_2 Elisabeth Elise Ellen Emilia Esther
-		Helene_2
-		Igirgi Isabelle
-		Janie Jokate Julie
-		Kameria Kankazi
-		Mabamba Marinda Maxime
-		Nawaguma Njembot Nthatisi Nyamazana
-		Philloma Pierrette
-		Ranavalona Raymonde
-		Sidibe Sophie Sylvia
-		Tirunesh Tsakana
-		Verina
+		Edith_2 Ellen Elmire
+		Fayza
+		Ghalia
+		Helene_2 Hsinbyumashin
+		Jacqueline Javalit Jeanne Josephine Julie
+		Maimunah Marcia Marie-Louise Marjolaine Megawati
+		Naw_Ohn
+		Pierrette Prabai Prabha Putu
+		Raymonde Ros
+		Samira Sharena Sunarti
+		Thaung Trinidad
+		Vanthy
 		Yvette
-	}
-	common_last_names = {
-		Alleyn Angers Asselin
-		Baba Batsapong Bourassa Brosseau Bulgu
-		Cass Cauchon Chadakogundo
-		Duval Dyara
-		Eato Elkins Ewuare
-		Firmin
-		Hamel
-		Juuk
-		Laviolette Leblanc Lemesurier Loughry Lukeni
-		Marchand Meachum Mercier
-		Nakhomab Nantel
-		Parent Parsons
-		Rodier
-		Salomon Saxon Scottron Senecal Simard
-		Tache Taillon Teasman
-		Valdes Viger
-		Whitehurst Wiggins
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-franco_canadian_north_asian = { # North Asian-Franco-Canadian (QUE)
-	color = hsv { 0.52 0.04 0.21 }
-	religion = catholic
-	traits = { north_asian_heritage francophone }
-	male_common_first_names = {
-		Anay-kis Anna Anne-Marie Antonine Azelie
-		Blanche
-		Charlotte Choduraa
-		Denise
-		Elizabeth Ellen Elmire Esther
-		Galina
-		Huixing
-		Ider
-		Kara-Kat Khajidsuren Khertek
-		Linggui Louise
-		Marie Marie-Amable Marie-Anne Marjolaine
-		Natalia
-		Philloma
-		Quejing
-		Raymonde
-		Sardana Shizue Sonomyn
-		Wengjing
-		Zoya
+		Zaharah
 	}
 	female_common_first_names = {
-		Abahai Anne-Marie
-		Bayartsetseg Borbak-kis
-		Chudur
-		Dondogdulam
-		Edith_2 Elizabeth Ellen
-		Grace
-		Haru
-		Ider Isabelle
-		Josephine
-		Khajidsuren
-		Marcia Marie Marie-Amable Marie-Anne Marie-Louise Marinda Marjolaine
-		Natalia
-		Oyuungerel
-		Pierrette
-		Quejing
-		Raymonde
-		Sainkho Sonomyn
-		Tahkonanna Tuyaa
-		Wanrong
-		Yaeko Yvette
-	}
-	common_last_names = {
-		Alleyn Amar Anchimaa Ando Angers Asselin
-		Bicheldey Bilyaletdinov
-		Choibalsan
-		Dumouchel
-		Fremont
-		Gallant
-		Hebert
-		Isonash
-		Jalbert
-		Khovalyg Krakovetsky
-		Langevin Leblanc Lemesurier Linge Loughry
-		Masson Meloche Morrin Munzuk
-		Nantel Nulgynet
-		Ondar Ouimet
-		Pinigin Potanin
-		Rodier Ross
-		Sat Senecal Shangzhi Shashkov Shtyrov Simard
-		Toka Tumat
-		Viger
-		Xiangying
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-franco_canadian_middle_eastern = { # Middle Eastern-Franco-Canadian (QUE)
-	color = hsv { 0.93 0.54 0.45 }
-	religion = catholic
-	traits = { middle_eastern_heritage francophone }
-	male_common_first_names = {
-		Aaliyah Amaliya Andrea Anne-Marie Antonia Azelie
-		Blanche
+		Abbhantripaja Aminah Andrea Anne-Marie Antonia Atiqah Azelie
+		Blanche Bunlei
 		Catherine Charlotte Cora
-		Denise Dina
-		Ellen Elmire
-		Fadhma
-		Hamida Henriette Huda
-		Jacqueline Jeanne
-		Louise
-		Maha Marie Marie-Anne Marta
-		Nahrin Nasiba Nura
+		Dina
+		Esther
+		Faridah
+		Hearn Helene_2 Henriette
+		Isabelle
+		Jacqueline Josephine Julie
+		Kadek Ketut Khampeng
+		Laisa Librada Lien Loan
+		Marie-Amable Marinda
+		Nengah
 		Pierrette
-		Sefika Shafira Shafri Shirin Suhaylah Sultana Svetlana
-		Zehra Zina
-	}
-	female_common_first_names = {
-		Amaliya Arram Azelie
-		Bahira Batoul Blanche
-		Catherine Charlotte
-		Dina Dunya
-		Elise Elizabeth
-		Hatice
-		Insoph Isabelle
-		Jacqueline Julie
-		Khadija Khalida
-		Louise
-		Marcia Marie-Amable Marie-Anne Marie-Louise Marinda Marjolaine Marta Maxime
-		Nada Nour Nura
-		Raymonde
-		Saffet Samiye Sefika Seniye Sussan
-		Zohra
+		Sharena Sirikit Supayalat
+		Teodora
+		Valaya
 	}
 	common_last_names = {
-		Asselin
-		Barzani Bek Belleau Bourassa
-		Cakin
-		Davallu
-		Fremont
-		Gallant Ganjavi Garneau Guchev
-		Hamel Hasagasi Hebert
-		Jalbert Jamshidian
-		Langelier Langevin Loughry
-		Masson Meshhedi
-		Nakhchevani Nantel
-		Painchaud Parent Peladeau
-		Robitaille Ross Rushd
-		Senecal
-		Tabrizi Taymur Tufail
+		Angers
+		Babineau Bangun Belleau
+		Chan Cheng
+		Dabayin Dumouchel Duval
+		Em
+		Garneau
+		Hafiedz Hamel
+		Jacinto
+		Kitingan
+		Langelier Leblanc Lek Lemesurier Loughry
+		Mainaky Marchand Marip Mey
+		Ningkan
+		Ongkili
+		Painchaud Peladeau Plata
+		Riwut Rodier
+		Salihin Senecal Si Silpikul Simard Snguon Sulau
+		Tache Tanguay Tessier
 		Vallieres Viger
-		al-Bajuri al-Basri al-Biblawi al-Bishri al-Misurati al-Ribati al-Trablusi
-		ibn_Salim
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-franco_canadian_central_asian = { # Central Asian-Franco-Canadian (QUE)
-	color = hsv { 0.01 0.69 0.47 }
-	religion = catholic
-	traits = { central_asian_heritage francophone }
-	male_common_first_names = {
-		Aisha Aksoltan Andrea Anne-Marie
-		Bakhargul Balzhan Bayan
-		Charlotte Cora
-		Denise Dina
-		Elise Elizabeth Ellen Esther
-		Grace Gulnazar Gulrukh
-		Julie
-		Khursheda
-		Louise
-		Madina Marie-Anne Marinda Marjolaine Muza
-		Nargiz Nilofar
-		Philloma Pierrette
-		Robina
-		Shahlyla Sima
-		Tattybubu Tuyaa
-		Yvette
-		Zeyneb Zilola
-	}
-	female_common_first_names = {
-		Andrea Anne-Marie Antonia Antonine Asylgul
-		Balzhan
-		Catherine Charlotte Cora
-		Denise
-		Edith_2 Elmire
-		Guljahon Gulnazar
-		Halima Helene_2 Henriette
-		Isabelle
-		Jacqueline Josephine
-		Louise
-		Marie-Louise Masrura Medeniyet
-		Nargiz Nazia Nazokat
-		Oyuungerel
-		Pierrette
-		Riza Robina
-		Semsat Shahlyla Shakardokht Sima Sophie
-		Tattybubu Tursunoy
-	}
-	common_last_names = {
-		Abdulbaqi Asselin
-		Bahadur Balkhi Bourassa
-		Cauchon Choibalsan
-		Damolla Dashtyari Dulatuli Dumouchel Duval
-		Gallant Garneau Genden
-		Hamel
-		Ibragimov Ibraimov
-		Jan Javed
-		Keshtmand Khusainov Konanbai_uli
-		Leblanc
-		Marchand Masson Mazari Morrin Murdorj
-		Painchaud Parent Peladeau Pellerin
-		Robitaille Rodier
-		Shoshak-ula Sukhbaatar
-		Taillon Tanguay Tessier
-		Viger
-		Waxitov
-		Yanbayev Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-nbs_indigenous_american = { # Indigenous American-New Brunswicker (NBS)
-	color = hsv { 0.23 0.76 0.27 }
-	religion = protestant
-	traits = { indigenous_american_heritage anglophone }
-	male_common_first_names = {
-		Alice Amelia Azayamankawin
-		Berengera
-		Caroline Catarina Clara Constance Cristina
-		Edith Eliza Elizabeth Ellen Erendira Ethelwyn
-		Frances
-		Georgina Grizelda
-		Harriet Helena Helene_2 Henriette
-		Jane Jenny Josephine
-		K-woiyang
-		Lido Lily Louisa Lucy
-		Margarita Mary Mineru Modesta
-		Naduah Nonhelema
-		Omesia
-		Pearl
-		Rosalie Rosalyn
-		Sarah
-		Tishynah
-		Victoria
-		WelepiiwehS_i
-	}
-	female_common_first_names = {
-		Alfonsita Amanda Angelica Ansnaq Azayamankawin
-		Bartira
-		Candida Caroline Casiguaya Catarina Charlotte Clara Constance
-		Edith Eleanor Ellen Ethelwyn
-		Frances
-		Georgina Gladys
-		Harriet Hortense
-		Jadal_q-eganga Jane Janequeo
-		K-woiyang Katie
-		Lido Louisa
-		Margaret Martha Martha Mary
-		Nilda
-		Pearl
-		Ramona Rebecca Rhoda Rosalyn Rosanna
-		Sarah Shirley Silvia
-		Tinima
-	}
-	common_last_names = {
-		Abinanti Affleck Awiakta
-		Beavan Bernard Bishop Bowell Brown
-		Calder Calisaya Canek Canul Chapella Chihuan Coaguila Currie Curzon
-		Davis Deeks Dickey Duncan
-		Fleming
-		Gallardo Garner Graham Grasshopper
-		Hak Harrison Heredia Hogshooter Huste
-		Itehtah_o
-		Jennings
-		Kamakan Kan Kemp Kennedy King Kvlapi
-		Lamar Lefevre Lincoman Longboat Lopez
-		Maitland Mamani Matses McDonald McKellar Melgarejo Mewburn Mitchell Monthomery Mountcastle
-		Newhall
-		Parke Patterson Pimienta Pope Pottinger
-		Ridge
-		Sapa Sapuana Sedgewick Shaw Sheard Sivell Sixkiller Smith Snail Still Strong
-		Taquiri Thompson Timbira Timpson Tinoco Tisdale Torga Traill Trenholme
-		Uliana
-		Vail
-		Walker Walkingstick Wallparrimachi Walshe Wetherald Witko
-		Xavante Xochitl
-		Yahgulanaas
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-nbs_southeast_asian = { # Southeast Asian-New Brunswicker (NBS)
-	color = hsv { 0.41 0.23 0.44 }
-	religion = protestant
-	traits = { southeast_asian_heritage anglophone }
-	male_common_first_names = {
-		Agnes Alice Amelia Aminah
-		Bawk_Ja Berengera Brijida
-		Constance
-		Debsirindra
-		Eleanor Ethelwyn
-		Florence Frances
-		Grizelda
-		Helena Henriette Hortense
-		Jane Julia
-		Kadek Katie Kham-Oun Khampinh
-		Lien Louisa
-		Mai Mai_Loan Matilda Megawati
-		Nadia Nan_Moe_Moe Nang_Khin
-		Pamelia Pearl Pheng Putu
-		Ros Rosanna
-		Supayalat
-		Thanh Tuu
-		Victoria
-		Yayuk
-		Zaleha
-	}
-	female_common_first_names = {
-		Adorndibyanibha Agnes Amelia Amirah Anne Aut
-		Bich
-		Carmen Caroline Clara Clementina Constance
-		Ethelwyn
-		Faridah Fatin
-		Jane Josephine Julia
-		Ketut Khampeng Khampinh
-		Lily Louisa Lucy
-		Martha Mary
-		Nur_Maznah Nyoman
-		Pauline Pearl
-		Rebecca Rosanna
-		Samira Sirikit Siti Supayalat
-		Thao Thaung Thiha
-		Victoria Virna
-		Yaovabha Yen
-		Zaleha
-	}
-	common_last_names = {
-		Akbaruddin Angkat
-		Bada Bagyidaw Bates Bendahara Bernard Bethune Bishop Blewett Bouma Bowell Bradford Brown
-		Corrigan Crawford Currie
-		Diaz_2 Diggs
-		Field Fleming
-		Gajah Graham Guthrie
-		Harrison Holmes Hughes Hutasingha
-		Inswang
-		Jacinto Jikiri Jones
-		Kemp Kennedy Khairuddin King Kitingan Kompyang Kridakorn
-		Lahpai Langkau Langton Lek
-		Mackenzie Maitland Marip McIlwraith McKellar Mewburn Mey Monthomery Morin Muttakin Myo
-		Nawng Neil Newhall Ngakan Nge Nocon
-		Padang Pak Palyama Panet Pelmelay Piers Plata Polphantin Pottinger
-		Rinong Robertson Rogers Ross
-		Saw Sedgewick Sepuh Sieng Sinhaseni Soe Suka Sulau
-		Tajul Thephatsadin Thi Thompson Trenholme
-		Vail Vining
-		Walker Wetherald
-		Ya
 		al-Khairat
 	}
 	ethnicities = {
@@ -48818,69 +47554,64 @@ nbs_southeast_asian = { # Southeast Asian-New Brunswicker (NBS)
 	graphics = european
 }
 
-nbs_indigenous_oceanic = { # Indigenous Oceanic-New Brunswicker (NBS)
-	color = hsv { 0.53 0.02 0.75 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage anglophone }
+quebecois_indigenous_oceanic = { # Indigenous Oceanic-Quebecois (QUE)
+	color = hsv { 0.36 0.95 0.62 }
+	religion = catholic
+	traits = { indigenous_oceanic_heritage francophone }
 	male_common_first_names = {
-		Abigail Agnes Alice
-		Caroline Charlotte
-		Edith Eidukiri Eleanor Elizabeth Eomien Ethelwyn
-		Florence Frances
-		Georgina
-		Haleloke Hana Harriet Henriette
-		Iami
-		Jacinta Jiahui Julia
-		Kahiliopua Kala Kalitiang Katie Kauwa Kekelaokalani Kipa
-		Lanihau Louisa Lucy
-		Margaret Maria Miriama
-		Namahana Noelene
-		Pamelia Pauahi Pearl
-		Rhoda Rosanna
-		Victoria
-		Xinyi
+		Abigail Analea Andrea Anne-Marie Antonia
+		Biho
+		Catherine
+		Dina
+		Eidukiri Elizabeth Ellen Elmire Esther
+		Giwas Grace
+		Helene_2 Henriette Hulijun
+		Iami Inaina
+		Jacqueline Julie
+		Kauwahine
+		Manjula Mareta Marie Marie-Anne Miriama
+		Na_awa
+		Panai Peishan Pierrette
+		Raymonde
+		Salote Sarojini Sophie
+		Ta_Puea Te_Kona
 	}
 	female_common_first_names = {
-		Abigail Ado Agnes Amelia
-		Berengera
-		Caroline Clementina
-		Eidukiri Eleanor Elizabeth Emily
-		Florence
-		Grizelda
-		Hana Harriet Helena Hortense
-		Iami
-		Kahiliopua Katie Kauwa Kekahili
-		Lanihau Laura Lucy
-		Margaret Mary Mary Mele Mona
-		Na_awa Namokuelua Naomi
-		Pamelia Pane Pauline
-		Rebecca Rosanna
-		Salote Sarah Sarojini Sumay
-		Tiahuia
-		Victoria
+		Ahia Analea Andrea Anne-Marie Antonia Antonine Azelie
+		Catherine
+		Dina
+		Edith_2 Eidukiri Elmire Esther
+		Haleloke Helene_2
+		Igay Isabelle
+		Josephine Julie
+		Kahupeka Kina_u
+		Lanihau
+		Mareta Marinda Maxime Mona
+		Na_awa Noelene
+		Pacidal Philloma Pierrette
+		Sarojini
+		Ta_Puea Tain Tarore Te_Tahuna
+		Yamup Yvette
 	}
 	common_last_names = {
-		Akaka Alapai Ataarangikaahu
-		Baiteke Banuve Bates Bauro Beckwith Bishop Bradford Brown Bunurong
-		Caron Churchill Conan Corrigan Crawford Curzon Cushing
-		Deeks Duncan
-		Field Fleming
-		Graham
-		Haili Hakuole Hanaike Herbert Hiwauli Hortense
-		Jones
-		Kaapana Kahanamoku Kanahele Kapena Kauhi Kekumano Kemp Kenena
-		Lahilahi Langton Leprohon
-		Ma_ufanga Mackenzie Makalua Malo McIsaac McKellar Merrick Moengangongo Mountcastle
-		Nahinu Namoriki Napuaelua Nawahi Neil Newhall Noongar Nungurray
-		Palalin Panet Parke Piers Pope Pottinger Pukui Punahoa
-		Qaraniqio
-		Raouparah Robertson Ross Ryuzo
-		Shaw Sheard SiAman Sivell Strong
-		Tawaia Te_Fuli Thompson Tonge Traill Tuabayi
-		Ukeke
-		Vail Vining
-		Waiamau Waipa Walker Wangkatha Windich
-		_I_i
+		Apaka Asselin
+		Banuve
+		Cauchon
+		Danapan Dumouchel
+		Feletoa Fremont
+		Gallant Garneau
+		Hamel Hiwauli Ho_opi_i
+		Iaukea
+		Jalbert
+		Kaai Kaluna Kamauoha Kapena Kauhi Kekumano
+		Lahilahi Lakeba Langevin Laviolette Leblanc Lemesurier
+		Meloche Mercier Momoa Morrin
+		Nawahi
+		Painchaud Parent
+		Robitaille
+		Sasala Shiqatafu
+		Tache Taillon Tanguay Thao Tokatake Tupou
+		Viger
 	}
 	ethnicities = {
 		1 = polynesian
@@ -48888,70 +47619,66 @@ nbs_indigenous_oceanic = { # Indigenous Oceanic-New Brunswicker (NBS)
 	graphics = european
 }
 
-nbs_south_asian = { # South Asian-New Brunswicker (NBS)
-	color = hsv { 0.06 0.38 0.33 }
-	religion = protestant
-	traits = { south_asian_heritage anglophone }
+quebecois_south_asian = { # South Asian-Quebecois (QUE)
+	color = hsv { 0.02 0.25 0.55 }
+	religion = catholic
+	traits = { south_asian_heritage francophone }
 	male_common_first_names = {
-		Agnes Alice Anuradha Asma
-		Berengera
-		Constance
-		Durga
-		Eleanor Emily
-		Fahmida Fateh Fathima Firoza Florence Frances
-		Georgina
-		Henriette Hortense
-		Jane Josephine
+		Andrea Antonia Azelie
+		Bibhusita Blanche
+		Catherine Chindodi Cora
+		Degiri
+		Edith_2 Elise Elmire Esther
+		Firoza
+		Ganga
+		Indira Isabelle
+		Jacqueline
 		Konusana
-		Laila Lata Lucy
-		Mary Maryam Matilda Moran
-		Nidhi
-		Pauline Pearl Pushpalata
-		Rasamanohari Razia Rhoda Rohini Rosanna
-		Sada Selima Sheorajvati Soyarabai
-		Victoria Virna
-		Yakada
+		Louise
+		Maji Malati Marie Marie-Amable Marie-Louise Marjolaine Mehtab
+		Nageswari
+		Pierrette
+		Rama Rani Raymonde Rupamanjari
+		Sanjukta Saraswati Sunita
+		Upendramma
+		Zohra
 	}
 	female_common_first_names = {
-		Agnes Alice Anandibai Anuradha Asha
-		Caroline Chandrakanti Constance
-		Degiri Dimple
-		Eleanor Ellen Emily
-		Florence
-		Giribala
-		Henriette Hortense
-		Iffat
-		Julia
-		Kalsoom Katie Kishore Konusana
-		Lucy
-		Maji Martha Mary Matilda Meena
-		Pamelia Parbati Pauline Pearl Pushpalata
-		Rangammal Ranjana Rasamanohari Rhoda Rosanna
-		Sheorajvati Sitara
-		Tarana
-		Virna
-		Yakada
+		Andrea Anne-Marie Asha Asma Azelie
+		Bhawana Blanche
+		Chaobiton Chindodi
+		Datar Denise Dipali Divyeshwari
+		Edith_2 Elizabeth Ellen Elmire Esther
+		Fahmida
+		Grace
+		Haripriya Helene_2 Henriette
+		Iffat Isabelle
+		Jind Julie
+		Konusana
+		Manjula Marcia Marie-Anne Marinda Marjolaine
+		Nageswari
+		Rangammal Razia
+		Sampat
+		Tehmina
 	}
 	common_last_names = {
-		Acharya Affleck Akaba Appa_Sahib Armour
-		Ballal Ballala Bamzai Beavan Bernard Bethune Bhatti Bhurgari Bibi Bishop Bjaeen Blewett Bora Borden Brown
-		Caron Churchill Clark Coleman Corrigan Crawford Currie Cushing
-		Dalawa Damjee Das Debi Deeks Dickey Diggs Dogoi Dougall Duncan
-		Fleming
-		Gabol Graham Gujar
-		Hanumathu Herbert Holmes
-		Janak Jarasandh Jawansher
-		Kalpar Katzmann Kaur Kemp Kesavadas Krishnamachari
-		Langton
-		Maitland Mallaah McIlwraith McIsaac Merrick Mitchell Monthomery Mountcastle
-		Narendrasimha Nayaka Neupane Newhall
-		Panet Pansara Parvin Phukan Piers Pope
-		Qasim_Ali
-		Rajadhirajasimha Rajpar Rao Rayanna Robertson Rogers
-		Sarfaraz Sarki Sastri Sedgewick Solangi
-		Tajuddin
-		Vaghela Vail Veeresalingam
-		Walker Wetherald Wodeyar
+		Ahluwalia Aideo Alleyn Angers Asselin
+		Babineau Baro Bhandari Bhurgari Bibi Bourassa Brosseau
+		Cauchon
+		Das Debi Deshmukh Dumouchel
+		Garneau Gowda
+		Hebert
+		Jafar Jawansher
+		Kalpar Kesavadas
+		Langelier Laviolette
+		Marchand Masson Mishra Mohaptra
+		Nantel
+		Ouimet
+		Parent Peladeau Pellerin Purnananda
+		Rajapopalachari Rajasimha Ram
+		Senecal Sob
+		Tache Tanguay
+		Veeresalingam
 	}
 	ethnicities = {
 		1 = indian
@@ -48959,79 +47686,63 @@ nbs_south_asian = { # South Asian-New Brunswicker (NBS)
 	graphics = european
 }
 
-nbs_east_asian = { # East Asian-New Brunswicker (NBS)
-	color = hsv { 0.23 0.56 0.46 }
-	religion = protestant
-	traits = { east_asian_heritage anglophone }
+quebecois_east_asian = { # East Asian-Quebecois (QUE)
+	color = hsv { 0.42 0.14 0.01 }
+	religion = catholic
+	traits = { east_asian_heritage francophone }
 	male_common_first_names = {
-		Akew Amelia Anne Asako
-		Bingheogak
-		Charlotte Constance
-		Edith Eleanor Eliza Ethelwyn
-		Florence Frances
-		Georgina Ginko Gyokuran
-		Harriet
-		Josephine
-		Kaho Kei Kin
-		Louisa
-		Margaret Matilda
+		Andrea Antonine Azelie
+		Catherine Charlotte Chikako
+		Denise Dina
+		Edith_2 Elmire
+		Jacqueline Jamyang Jeongildang Jin Josephine Julie
+		Kumehachi
+		Marie Marie-Amable Marie-Anne Marie-Louise Marinda Maxime
 		Ngawang Nobu
-		Oi
-		Pauline Phuntsog
-		Rebecca Rhoda
-		Sanniang Sarah Seonhui Shanziang Shih
-		Teru Toyoko Tsewang Tsuneko
-		Victoria Virna
-		Xiugu
-		Yunjidang
+		Rengetsu
+		Sayoko Sunghee
+		Toyoko Tsewang Tsuneko
+		Xiefen Xiugu Xuanjiao
+		Yeongsuhap Yunjidang Yunmei Yvette
 	}
 	female_common_first_names = {
-		Akew Amelia
-		Berengera Bingheogak
-		Caroline Chikako Clara Clementina Constance
-		Eleanor Ellen
-		Frances
-		Harriet
-		Jamyang Jane Jinhong Julia Junying
-		Katie Kei Kumehachi
-		Lhakpa Lily Louisa Lucy
-		Miki
-		Ngawang Nobu
-		Oi
-		Pamelia Pearl Phuntsog
-		Rhoda Rosanna
-		Seonhui Sunghee
-		Teru Toyoko
-		Victoria Virna
+		Akew Andrea Anne-Marie Antonia Azelie
+		Chikako
+		Elise Ellen Elmire Esther
+		Ginko Grace
+		Helene_2
+		Jacqueline Jamyang Jeanne Junying
+		Kaho Kei Kin Kumehachi
+		Lhakpa Louise
+		Marie-Amable Marie-Louise Marjolaine
+		Ngawang
+		Pierrette
+		Raymonde
+		Sanniang Sayoko Sunghee
+		Taiqing Teru
 		Xiefen Xuanjiao
-		Yu Yunmei
+		Yeongsuhap Yvette
 	}
 	common_last_names = {
-		Akiyama Arisugawa Armour
-		Bates Beavan Beckwith Bishop Bo Bradford
-		Calder Caron Churchill Clark Coleman Conan Currie Curzon
-		Deeks Dickey Diggs Dougall Duncan
-		Fang Fleming
-		Graham
-		Harrison Hasegawa Haung Herbert Huiyin Hyong
-		Ichinohe Itagaki
-		Jennings
-		Kabayama Kanin Kato Katzmann Kemp Kennedy Khanh Kuroki
-		Lefevre
-		Ma Mackenzie Manh McIsaac McKellar Mitchell Mountcastle Muto
-		Nee Newhall Nire Nogi Nozu
-		Okada
-		Panet Pao Phung Pope Pottinger
-		Qiu
-		Ross
-		Sakura Sedgewick Shatra Shen Si Sivell Smith
-		Taek Thompson Thu Tonge Trenholme Trieu
-		Ueda Ugaki Uryu
-		Vue
-		Walker Walshe Wei Wu
-		Xin Xiuquan
-		Yashiro Yong Yui Yunshan
-		Zexu
+		Alleyn Angers Araki Asselin
+		Babineau Bourassa Brosseau
+		Cauchon Ch_ok
+		Dumouchel
+		Faucher
+		Gallant Garneau Guk
+		Hamel Her Hu
+		Kamio Kawamura Khanh
+		Langevin Liangyu Loughry
+		Ma Makino Meloche Minami
+		Nantel Nee
+		Parent
+		Rinpoche Rodier
+		Shimamura
+		Taillon Tanguay Tashi Tessier Thu
+		Uehara
+		Viger
+		Yamakawa Yamamoto Ye
+		Zhiming
 	}
 	ethnicities = {
 		1 = asian
@@ -49039,75 +47750,68 @@ nbs_east_asian = { # East Asian-New Brunswicker (NBS)
 	graphics = european
 }
 
-nbs_african = { # African-New Brunswicker (NBS)
-	color = hsv { 0.85 0.3 0.06 }
-	religion = protestant
-	traits = { african_heritage anglophone }
+quebecois_african = { # African-Quebecois (QUE)
+	color = hsv { 0.76 0.52 0.26 }
+	religion = catholic
+	traits = { african_heritage francophone }
 	male_common_first_names = {
-		Afua Agnes Ahebi Akofa Alice Amelia Anne
-		Basuuta
-		Constance
-		Dandara Delores
-		Edzimbi Eleanor Eliza Ethelwyn
-		Fatima Florence Frances
-		Georgina Grizelda
-		Harriet Helen Henriette
-		Ida
-		Jane Julia Juno
-		Kanuni Katie
-		Loyiroosa
-		Mafory Margaret Matilda Matodzi Melnea Milagros
-		Nyirakabuga
-		Pearl
-		Rebecca Rhoda
-		Sehin_Mikael Shariffa
-		Virginia
-		Zenebework
+		Adesemi Akua Alice Ana Andrea Angelamaria Anne-Marie Assiga Azelie
+		Bertha Blanche
+		Catarina Cora Cristina
+		Denise
+		Elise Esther
+		Fatoumata
+		Grace
+		Henriette
+		Idowu
+		Jacqueline Josephine
+		Marie-Louise Marinda Maxime
+		Nandi Naomi Ndate_Yalla
+		Obeah Octavia
+		Philloma Pierrette
+		Rasendranoro
+		Senate Sophie
+		Teresa
+		Yvette
 	}
 	female_common_first_names = {
-		Ajok Alice Asmau
-		Berengera
-		Cecile Constance
-		Edith Eleanor Eliza Ellen Ethelwyn
-		Florence
-		Hadja Harriet Helena Henriette Hortense
-		Jane Janie Josephine Julia
-		Koudpoko
-		Lily Loyiroosa
-		Mantsebo Martha Matilda Mkabayi
-		Ndate_Yalla Njinga Nozamile Nthatisi Nwametu
-		Pamelia
-		Rebecca Rhoda
-		Salama Saraki Shariffa Siti Sughiya
-		Tshepo
-		Ugboaku
+		Adelia Andrea Antonia Antonine
+		Binao
+		Carolyn Catherine Channa Charlotte Cora
+		Delores
+		Edith_2 Elise Elizabeth Elmire
+		Francoise
+		Grace
+		Hadje Helene_2 Henriette
+		Ifeoma Ilhan Isabelle
+		Jeanne
+		Khalida Koudpoko
+		Louise
+		Mabel Mabela Mafory Marie-Amable Marie-Madeleine Marinda
+		Ramasindrazana
+		Sophie Sughiya
 		Victoria
+		Zahra
 	}
 	common_last_names = {
-		Agidi Akperan Albizu Anyieth Armour Arous Asani
-		Bates Bezon Bishop Blewett Borden Bradford Brown
-		Calder Caron Churchill Clark Corrigan Curzon Cushing
-		Deeks Dickey Diggs Dosini Douglas Dyara
-		Field
-		Gayles Gurey Guthrie Gxarha
-		Herbert Hill Hughes
-		Imara
-		Jones Jones
-		Kanene Katzmann Kemp Khamisi
-		Latimer Lefiami Lerotholi
-		Mackenzie McDonald McIsaac McKellar Merrick Mewburn Mkasiwa Monthomery Mountcastle Muhammad Mukaz Munsensa Mutiwapangome
-		Nogbaisi Nsindi Nujumi Nyembo
-		Ole_Mbatian Oliveira
-		Parke Pennington Pereira Piers Pope Pottinger Preston
-		Qadir
-		Rabihi Rae Robertson Ross
-		Shaw Skivring Smith Stollmeyer Strong
-		Traill
-		Vining
-		Walker Walshe Weems Williams Witbooi
-		Zamor Zedoko
-		bi_Faruku
-		da_Lima
+		Alleyn Angers Arous
+		Babineau Barreto Bell Bezon Brosseau Bucknor
+		Doreh
+		Faucher Fields Fomumbod
+		Gallant Garneau Gbanka
+		Hamel Hanfadhe
+		Issa
+		Jalali Jalbert
+		Khaumab
+		Loughry
+		Manassee Mercier Mgayi Mudimbe Mugosirima
+		Nantel
+		Odingar
+		Painchaud Peladeau Pellerin Pierce
+		Riviere-Herard Robitaille Rodier
+		Senecal Senyamwisa
+		Tache Taillon Tessier Tsiranana
+		Viger
 	}
 	ethnicities = {
 		1 = african
@@ -49115,75 +47819,71 @@ nbs_african = { # African-New Brunswicker (NBS)
 	graphics = european
 }
 
-nbs_north_asian = { # North Asian-New Brunswicker (NBS)
-	color = hsv { 0.26 0.39 0.93 }
-	religion = protestant
-	traits = { north_asian_heritage anglophone }
+quebecois_north_asian = { # North Asian-Quebecois (QUE)
+	color = hsv { 0.83 0.04 0.29 }
+	religion = catholic
+	traits = { north_asian_heritage francophone }
 	male_common_first_names = {
-		Abahai Agnes Amelia Anay-kis Anna
-		Bayartsetseg Borbak-kis
-		Choduraa Chudur Constance
-		Eleanor Eliza Emily Ethelwyn
-		Frances
-		Georgina
-		Helena Henriette Huixing
-		Ider Imekanu
-		Lily Lucy
-		Matilda
+		Anna Anne-Marie Azelie
+		Bayartsetseg Belek Blanche
+		Catherine Charlotte Chudur
+		Dina
+		Elizabeth
+		Huixing
+		Imekanu
+		Jacqueline Julie
+		Kara-Kat Khajidsuren
+		Marcia Marie Marie-Amable Marie-Louise Marinda Marjolaine
 		Natalia
-		Pauline Pearl
-		Shizue
-		Tuyaa
-		Umeko
-		Virna
+		Oyuungerel
+		Pierrette
+		Quejing
+		Sainkho Shizue Sonomyn
+		Tahkonanna
 		Wanrong
-		Yaeko
+		Yvette
 		Zoya
 	}
 	female_common_first_names = {
-		Abahai Anna
-		Belek Belek-maa
-		Caroline Choduraa
-		Emily Ethelwyn
-		Frances
-		Grizelda
-		Harriet Haru Henriette Hortense
-		Imekanu
-		Julia
-		Katie
-		Linggui Lucy
-		Martha Matilda
-		Osku-saar
-		Pamelia Pearl
+		Anay-kis Andrea Anna Antonia Antonine
+		Bayartsetseg Belek Belek-maa Blanche
+		Charlotte Chudur
+		Denise Dina
+		Edith_2 Elise Ellen
+		Haru Helene_2 Henriette
+		Ider
+		Jacqueline
+		Louise
+		Marie Marjolaine
+		Natalia
+		Oyuungerel
+		Pierrette
 		Quejing
-		Rosanna
-		Sainkho Sardana Shizue Sonomyn
+		Shizue Sonomyn
 		Tahkonanna
-		Virna
-		Wanrong
+		Xingzhen
 		Yaeko
+		Zoya
 	}
 	common_last_names = {
-		Affleck Amar Ando
-		Beavan Bowell Bradford
-		Calder Campbell Chagdarjav Clark Conan Corrigan
-		Genden Graham
-		Harukor Hayes
-		Isonash
-		Jennings
-		Kang_an Katzmann Kemp Kennedy Keutoranke Kuular Kuvezin
-		Lawson Leprohon
-		Mackenzie McDonald McIlwraith Murdorj Murray
-		Namtchylak Nemtushkin
-		Ondar
-		Patterson Pinigin Potanin
-		Robertson
-		Sat Sedgewick Shaimiev Shakushine Shangzhi Shoygu Sukhbaatar
-		Thompson Tisdale Toka Tserendorj
-		Walker
-		Xingde
-		Yadrintsev
-		Zhanshan
+		Angers Asselin Aterui
+		Bodoo Bourassa
+		Cauchon Chaoke Choibalsan
+		Damdinbazar
+		Faucher
+		Genden
+		Hebert
+		Jamyan
+		Kang_an Khovalyg Kuular Kuvezin
+		Langelier Langevin Laviolette Lemesurier Linge
+		Marchand Mercier Morrin
+		Nemtushkin
+		Ouimet
+		Painchaud Peladeau Pellerin Pinigin Potanin
+		Robitaille
+		Senecal Shakushine Shashkov Simard Sivtsev Sukhbaatar
+		Tessier Toka Tumat Turushno
+		Viger
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -49191,75 +47891,64 @@ nbs_north_asian = { # North Asian-New Brunswicker (NBS)
 	graphics = european
 }
 
-nbs_middle_eastern = { # Middle Eastern-New Brunswicker (NBS)
-	color = hsv { 0.33 0.98 0.87 }
-	religion = protestant
-	traits = { middle_eastern_heritage anglophone }
+quebecois_middle_eastern = { # Middle Eastern-Quebecois (QUE)
+	color = hsv { 0.38 0.21 0.63 }
+	religion = catholic
+	traits = { middle_eastern_heritage francophone }
 	male_common_first_names = {
-		Agnes Alaviyya Alice Anne Ayse
-		Bethani Brula
-		Clementina Constance
-		Eleanor Ellen Emily
-		Frances
-		Ghazaleh
-		Hamida Harriet Henriette
-		Iffat
-		Josephine Julia
-		Louisa Lucy
-		Martha Maryam Matilda Melek
-		Nada Nahrin Nawal Nazli
-		Pamelia Pearl
-		Rhoda Rosanna
-		Salwa Samira Sarah Sedigheh Shlama Sulafa Sultana
-		Tabitha
-		Walita
-		Zainab
+		Albina Amaliya Antonia Antonine Asieh Ayse
+		Catherine Charlotte
+		Denise
+		Elise Ellen Esther
+		Ghaliyya
+		Helene_2
+		Isabelle
+		Jacqueline Jeanne Josephine
+		Louise
+		Marie-Amable Marie-Anne Marjolaine Mastoureh
+		Nawal Nesrin
+		Philloma
+		Raya
+		Sadika Safinaz Sakina Samira Samiye Shafri Shargiyya Shirin Sultana
+		Yvette
+		Zohra
 	}
 	female_common_first_names = {
-		Agnes Alice Anne
-		Bahira Bahiya
-		Constance
-		Edith Eleanor Eliza Emmita
-		Fayza Florence
-		Georgina Grizelda
-		Haifa Harriet Hortense Huda
-		Iffat
-		Jane Julia
-		Khadija
-		Louisa Lucy
-		Margaret Mariam Matilda Melek
-		Nadia Nahrin Nawal Nesrin Nurefsun
-		Pauline Pearl
-		Rosanna
-		Sadika Seniye Suhaylah Sussan Svetlana
-		Tassadit Touria
-		Victoria
+		Andrea Anne-Marie Asieh Azelie Aziza
+		Blanche
+		Catherine Charlotte
+		Denise
+		Elizabeth Elmire
+		Haifa Hatice Helene_2 Henriette
+		Izzet
+		Jacqueline Josephine Julie
+		Layla
+		Marcia Marjane Marta Mihrengiz
+		Nasiba
+		Philloma Pierrette
+		Raymonde
+		Saffet Sakina Samira Samiye Seniye Suhaylah Sultana Sussan Svetlana
+		Yvette
 	}
 	common_last_names = {
-		#
-		Armour
-		Badirkhan Bajjah Bates Belkadi Bernard Bethune Bin_Mesbah Bishop Butrus
-		Campbell Caron Churchill Clark Coleman Corrigan Cushing
-		Deeks Diggs Dougall Duncan
-		El_Saadawi Esfahani
-		Firnas Fleming
-		Graham Guchev Guthrie
-		Habachy Harrison Hughes
-		Ishaq
-		Jahanbani Jamshidian Jones
-		Karayilan Katzmann Kemp Kennedy King
-		Leprohon
-		Maitland McDonald McKellar Messaoudi Mitchell Moodie
-		Neil
-		Ould_Boulkheir
-		Parke Patterson Piers Pottinger
-		Rae Rogers
-		Sedgewick Shaaban Sheard Shirazi Sivell Smith
-		Tabrizi Tahirzade Talishkhan Tanut Tonge Traill
+		Alleyn Asselin
+		Barzani Belleau Bet_Abram Bourassa Buldan
+		Duval
+		Ercman
+		Faucher Fehmy
+		Ganjavi
+		Hamel
+		Jalbert
+		Langelier Langevin Leblanc Lemesurier
+		Masson Mehmandar Meloche Mercier
+		Painchaud Parent Pellerin
+		Robitaille Ross
+		Sadegh Shafaei Shirazi Simard
+		Tanguay
 		Urabi
-		Walshe Wanly
-		al-Bajuri al-Biblawi al-Binzarti al-Fasi al-Hamawi al-Jazuli al-Majriti al-Nadeem al-Najdi al-Nawawi al-Qayrawani al-Shami al-Shiluhi al-Tahtawi al-Tunusi al-Wujdi
-		ibm_Kamil ibn_Abd_Allah ibn_Fuad ibn_Mustafa ibn_Uthman
+		Zardabi
+		al-Annabi al-Biblawi al-Ghazzawi al-Jaza_iri al-Majriti al-Rahman al-Ribati al-Silawi al-Zarqali
+		ibn_Umar
 	}
 	ethnicities = {
 		1 = arab
@@ -49267,72 +47956,68 @@ nbs_middle_eastern = { # Middle Eastern-New Brunswicker (NBS)
 	graphics = european
 }
 
-nbs_central_asian = { # Central Asian-New Brunswicker (NBS)
-	color = hsv { 0.43 0.74 0.38 }
-	religion = protestant
-	traits = { central_asian_heritage anglophone }
+quebecois_central_asian = { # Central Asian-Quebecois (QUE)
+	color = hsv { 0.38 0.87 0.17 }
+	religion = catholic
+	traits = { central_asian_heritage francophone }
 	male_common_first_names = {
-		Agnes Aksoltan Amelia Asylgul
-		Balzhan
-		Charlotte Clementina
-		Dondogdulam
-		Edith Eliza Ellen Emily
-		Fatema Florence
-		Georgina Ghazala Grizelda Gulnazar Gulrukh
-		Halima Harriet Helena Hortense
-		Ider Irina
-		Katie Kuluypa
-		Lily Louisa
-		Martha Matilda Mohlaroyim
-		Nargiz Nazia Nazokat
-		Rebecca
-		Sabira Sarah Sediqa Semsat Shaima
-		Tattybubu
-		Virna
+		Aisha Antonia Asylgul Azelie
+		Bayan Blanche
+		Catherine
+		Demesh Denise Dilraba
+		Edith_2 Elizabeth
+		Fatema
+		Gulnazar Gulrukh Gulsat
+		Helene_2
+		Isabelle
+		Josephine
+		Khajidsuren
+		Louise
+		Marcia Marie-Amable Marie-Anne Marie-Louise Marjolaine Maxime
+		Nizoramo
+		Pierrette
+		Raymonde
+		Sediqa Shakardokht Sonomyn
+		Tattybubu Toktayum Tursunoy Tuyaa
 		Zamira
 	}
 	female_common_first_names = {
-		Aksoltan
-		Bakhargul Bayan Berengera
-		Caroline Constance
-		Dilraba Dondogdulam
-		Ellen
-		Fatema
-		Georgina Gozel Grizelda Gulnazar
-		Harriet Henriette Hortense
-		Ider
-		Jane Josephine Julia
-		Khajidsuren Khursheda
-		Latofat Louisa Lucy
-		Margaret Martha Mary Matilda Medeniyet
-		Nazia Nazokat Nilofar Nilufar
-		Pauline
-		Rebecca Rosanna
-		Sabira Shakardokht
-		Tattybubu Toktayum Tuyaa
-		Virna
+		Andrea Azelie
+		Balzhan Blanche
+		Cora
+		Denise Dina
+		Edith_2 Ellen Esther
+		Gulimina Guljahon Gulnazar Gulsat
+		Hazrat Henriette
+		Jacqueline Jeanne Josephine Julie
+		Louise
+		Madina Marcia Masrura Medeniyet Mohlaroyim Muza
+		Nizoramo
+		Philloma
+		Raymonde Robina
+		Shahlyla Shaima Sima
+		Tattybubu Tuyaa
+		Yvette
+		Zulfiya
 	}
 	common_last_names = {
-		Armour Aytakov
-		Bahadur Beavan Bishop Boryak Bowell Brown Bugti
-		Calder Campbell Choibalsan Churchill Coleman Corrigan Crawford Curzon
-		Damdinbazar Damolla Deeks Dulatuli Duncan
-		Faysi Field
-		Genden Gizzat Graham Gulkhani Gurmani
-		Hamdan Hayes Holmes
-		Ibrahim Ibraimov
-		Jamyan Jan Jennings
-		Kasym Katzmann Kemp Kennedy Keshtmand Konanbai_uli Kutebar_uli
-		Lawson
-		MacNab Maksum Merrick Mitchell Monthomery Mountcastle
-		Naqshbandi Neil Niyaz Nurali
-		Panet Parke
-		Qasim_uli
-		Rogers
-		Sedgewick Shoshak-ula Sukhbaatar
-		Taunsvi Tinchurin Tisdale Tomorbaatar Tonge Tukay
-		Vanchinbalyn
-		Yamasev
+		Agumov Ahmedani Alleyn Amirkhanov Angers Arif
+		Bahadur Baitursynov Balkhi Belleau Bodoo Boryak Brosseau Bugti
+		Chagdarjav Choibalsan
+		Damolla
+		Faucher Fremont
+		Gallant Garneau
+		Hamdan Hamel Hebert
+		Ibrahim
+		Jalbert
+		Kutebar_uli
+		Langevin Leblanc Lemesurier
+		Marchand Mazari Morrin Muhammad_uli
+		Niyaz
+		Ouimet
+		Painchaud Peladeau
+		Qambari
+		Tache Tanguay Tessier Tomorbaatar Tserendorj
 	}
 	ethnicities = {
 		1 = central_asian

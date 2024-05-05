@@ -303,7 +303,10 @@ special_culture_list = [
                     'HRE', 'RHN']),
     UnitedCultures("American", "yankee",
                    ['USA', 'CSA', 'FSA', 'CAL', 'DES', 'TEX', 'NEN', 'ORG', 'UOM', 'NCR', 'SCR', 'CLI',
-                    'GRG', 'FLR'])
+                    'GRG', 'FLR']),
+    UnitedCultures("Canadian", "anglo_canadian",
+                   ['CAN', 'NEW', 'HBC', 'ONT', 'NBS', 'NVS']),
+    UnitedCultures("Québécois", "franco_canadian", ['QUE'])
 ]
 
 def special_cultures_to_dict(special_culture_list):
@@ -322,7 +325,7 @@ def create_diaspora_cultures(countries, cultures, heritages, special_cultures) -
         source_culture, key, name_suffix = None, "", ""
         if code in special_cultures:
             source_culture = cultures[special_cultures[code].original_culture]
-            key = special_cultures[code].name.lower()
+            key = convert_to_ascii(special_cultures[code].name.lower())
             name_suffix = special_cultures[code].name
         elif len(country['cultures']) > 1:
             source_culture = cultures[country['cultures'][0]]
