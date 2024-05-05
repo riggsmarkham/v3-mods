@@ -1,71 +1,70 @@
-﻿ger_indigenous_american = { # Indigenous American-German (GER)
-	color = hsv { 0.28 0.14 0.07 }
+﻿german_indigenous_american = { # Indigenous American-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.93 0.55 0.92 }
 	religion = protestant
 	traits = { indigenous_american_heritage german_speaking }
 	male_common_first_names = {
-		Adelheid Adolphine Albertine Amalie Anacaona Anna Anna_Dorothea Anna_Erika Aurora
-		Caroline Cecilia Charlotte Christina
-		Dorothea_Sophia
-		Eliza Elvia Ermelina
-		Felicita
-		Geraldine
-		Hazel Hedwig Hilda
-		Juanita Julia
-		Kawisenhawe
-		Louisa
-		Magdalene Margarita Marie_Elisabeth Michele Mineru
-		Rebecca
-		Sigrid Sophie_Albertine
-		Tekarihogen Tuhbenahneequay
-		Vera
-		Wakanmaniwin
+		Adolphine Albertine Angelica Ann Anna_Erika
+		Carola Caroline Cecilia Charlotte Cindoche Clara Claudeen
+		Gowongo
+		Hedwig Helen Henriette Hilda
+		Ingeborg
+		Jadal_q-eganga Johanna
+		Laura Lilah Luise
+		Magdalene Margarethe Marie_Elisabeth Mathilde
+		Nampeyo
+		Otellie
+		Pamahas
+		Rosario
+		Sadie Sigrid
+		Therese
+		Ubalda
+		Wakanmaniwin Weakeah
+		Yulaka
 	}
 	female_common_first_names = {
-		Adolphine Agnes Ahuhwuthtakum Alfonsita Anna Armgard Aurora
-		Beatrix
-		Caroline
-		Dorothea
-		Elisabeth Eliza Erendira Erika
+		Adolphine Agnes Anacaona Anna_Dorothea Anna_Erika Armgard
+		Beatrice
+		Casimira Cecilia Christina Cindoche Clara Claudeen
+		Dorothea Dorothea_Sophia
+		Elisabeth Evelina
 		Friederike
-		Glecia
-		Hedwig
-		Ingeborg
-		Janequeo
-		Kung_Jaadee Kwiigeliones
-		Louise Luise
-		Magdalene Margarethe Maria Marie_Elisabeth Matilde Mitiarjuk
-		Nanawu
-		Ramona Rowena
-		Theresa Toepay
-		Vera Viktoria Violeta
-		Wahnenauhi
+		Georgina Gowongo
+		Hedwig Henriette Hilda
+		Laura Lina Luise
+		Magdalene Marta Martina Mathilde
+		Nilda
+		Omesia
+		Rosa
+		Teresa Topahhdewin Topsannah
+		Viktoria
+		Wakanmaniwin
 	}
 	common_last_names = {
-		Abegg Abinanti Ackermann Alakannuark Alonso Alvarez Arntz Arreak Arriaga Ashoona Aukan Aureoles Ayllapan
-		BO_hler BU_rgers Ballard Baltzer Bardorf Barley Barrientos Bennett Bernal Bernardino Bever Boermel Bravo Briegleb Brill Brito Brockhaus Brunck Buck Buff Bushead
-		Carriere Castilla Cetto Chapella Chickleece Chihuan Chinas Chino Choquehuanca Chuaie Clossett Coa Colonius Cordemann Correa Crants Cratz Cuevas Culemeyer Curumilla
-		Dagardo Dahlmann Depre Detering Dieffenbach Diestel Douglas Downing Dreadfulwater Dresel Droste Dumont
-		Eckert Ehlert Elwert Enuaraq Erichson Estep Ettlinger Evaloarjuk
-		Feyerabend FlU_gge Follis Freudentheil Frisancho
-		Gail Galeano Gallardo Garbe Garifuna Giersberg Glaubrech Gloger Goerdeler Gonzalez Grebe Groener Groth Guaman Guani
-		HO_nninghaus Hardage Harkort Haustein Hecker Hensel Hesse Hestermann Hildebrand Hirschfeld Hoffmann Hoffmann Hoffmann Huallpa Hubbard Humala Humetewa
-		Ilwen Ipeelee Isael Ishii Itehtah_o Ixquiac Ixtlilxochitl
-		Jahn Jeiko Jemison Jones Jordan Jungblutte Junghans Justice
-		KU_hne Katz Keenainak Kempner Kierulff Kinscherf Kirchweger Kloch Knocke Koffka Kriegk Krummnow
-		Lafayet Laist Landfermann Lang Lehne Leonhardt Levinanco Lotheissen Love Lumoulein Lyons
-		MU_lhens Machaca Magana Manecke Manning Marktscheffel Mas Matses Maurer Mays McCray McDaniel Melifilu Mes Millakoyam Montour More Moxo
-		Nahui Naranjo Nateges NettstrA_tter Neuerburg Newport Ni-isyuus Nockman Nohl
-		Oklahombi Olbers
-		Pagenstecher Palacios Panecatl Paniloo Patino Pax Pelz Pfeiffer Pico Plange Plummer Potter PrA_torius Pritchett Proff Puma
-		RO_ssler RU_hl Rael Rain Ramos Rauschenplat Reed Reichensperger Riquelme Rittinghausen Ritz Rivero Roepke Ruddle Ruiz_2
-		Salloee Sarris SchO_ller SchU_renberg Scheidt Schigard SchlU_ter Schleicher Schleiden Schlettwein Schmidt Schnake Schurz ShipakA_kamithagI_ Sisa Stahlschmidt Stapper Stever Stoll Strecker Strom Sumac
-		TU_rke Tanima Teul Thayah Theyssen Thilmany Toryo Toter Towie Trahant Treibe Tucker Tzehe
-		Umbscheiden Unquen Uraliyyu
-		Vann Vogt Vorwerck
-		WahaToya Walepushana Weilhelmi Wesendonck Weydemeyer Wia_ne Wiesner Winneritz Wirtz Witko Wittfeld Woehlert Wuttke
-		Xokieng
-		Yahgulanaas Yllanes Yucra
-		ZO_ller ZachariA_ Zerrahn Zicotencatl Zimmermann
+		Abegg Anger Antowie Antunez Arendt Armstrong Arntz Arredondo Arriaga Aukan Awiakta
+		BO_cking BO_hler Baldridge Bardorf Bauer Bernardino Berryhill Bever Birnbaum BlO_de Blum Borsig Box Brauweiler Briegleb BrockmU_ller Broix Bruce Brunck Buff Bumeatt
+		Caetes Cahoost Cajahuanca Carrera Carriere Caspers Castilla Chacon Chambi Choc Choquehuanca Chuaie Cibecue Clebsch Colonius Cordemann Cratz Crawfeeder Cullake Cunhagatu Cunningham Curruchic Curumilla
+		Dahlmann Davis Depre Detering Diestel Dietze Douglas Dresel Dreyer
+		Eckert Ehlert Eisenstuck Eissengarthen Elwert Emmerling Erichson Eskippakithiki Espejo Evaloarjuk
+		Fields FlU_gge Folsom Forst Foyelkay Freudentheil Friedenthal Frisancho
+		Gail Gallardo Garbe Gerlich Gloger Goerdeler Gomez Grande Grasshopper Grubworm Guaman Guayasamin Guerrero
+		HO_nninghaus Hagen Hallwachs Hardage Harjo Harnage Harriss Hassenpflug Haustein Heldmann Hensel Hewlett Hicks Hightower Hildebrand Hoffmann Hollandt Huachua Humala Humetewa
+		Irgittuq Ishii Israel Itzel
+		Jahn Jicarilla Johnson Johow Jordan
+		Kahlert Kan Katz Keiffenheim Kempner Kierulff Kirchweger Kohkophapi Kriegk Krohn Kullich
+		Lamar Lamberts Landfermann Lang Lasker Le_Shaw Lederer Leisler Leistikow Leonhardt Leue Levinanco Lingmann Lorenzano Lyingfish
+		Maciel Mallmann Manecke Mappes Marcks Martinez Mas Masten Mays McCurtain McDaniel McIntosh Mittwoch Mohr Mongelos Motsai Motso
+		Nahuel Nahui NettstrA_tter Neunzig Noguera
+		Orr
+		Pagenstecher Palacio Palacios Parave Pax Peckuwe Pek Perryman PflU_ger Philippi Picagua Pickens Pierce Pigianigwai Pitschaft Pitts Pogge Pohee Pohle PrA_torius Psday Puma
+		Quispe
+		Rael Rauschenplat Reh Reichensperger Reinartz Rittinghausen Ritz Rivera Ronge Ruddle
+		Saddleback Sanders Sankier SchU_renberg Scheidt Scherer Scherfke SchlO_ffel SchlO_sser SchlU_ter Schleicher Schnabel Schnelle Schnitter Schree Schurz ShipakA_kamithagI_ Smith Sonnenkalb Sosa Souchay Stahlschmidt Steele Stoll Strom Suarez Swimmer
+		TU_rke Tecu Tekapwai Telles Thankja Theyssen Thompson Tiktaalaaq Timbira To_tso_nii Toledo Torga Torres Toter
+		Ungallaq
+		Vargas Varrentrapp Vickory Vorwerck
+		Wachendorf Wahkoh Walkingstick Watt Welcker Wentorp WerlE_ Weydemeyer Wiesner Winneritz Wittfeld Woodard
+		Yaguarete Yoholo
+		ZO_ller Zachai ZachariA_ Zapata Zimmermann Zulauf
 	}
 	ethnicities = {
 		1 = native_american
@@ -73,69 +72,70 @@
 	graphics = european
 }
 
-ger_southeast_asian = { # Southeast Asian-German (GER)
-	color = hsv { 0.91 0.51 0.16 }
+german_southeast_asian = { # Southeast Asian-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.51 0.88 0.54 }
 	religion = protestant
 	traits = { southeast_asian_heritage german_speaking }
 	male_common_first_names = {
-		Adibah Adolphine Adorndibyanibha Agnes Amalie Anna Anna_Dorothea Anna_Erika Aut
-		Bandhavanna Bawk_Ja Beatrix Bismai
-		Caroline Chandra Chudharatana
+		Abbhantripaja Agnes Amalie Anna Anna_Sophia Aurora
+		Caroline Christina
+		Debsirindra
 		Elisabeth Erika
-		Faridah Friederike
-		Ghalia
-		Hedwig Henriette
+		Faridah Fatima Friederike
 		Ingeborg
-		Julia
-		Librada Loan
-		Made Mai Maimunah Margarethe Mathilde
-		Nan_Moe_Moe
-		Prabai
-		Sigrid Sophie Supayalat
-		Zuhur
+		Koming
+		Luise
+		Maria Marie_Elisabeth Mathilde
+		Nan_Moe_Moe Nang_Khin Nengah
+		Rafidah
+		Samathi Samira Sigrid Sirikit Sophie Sophie_Albertine
+		Tahira Tatiek Therese Thiha Thongsy
+		Valaya
+		Wayan
+		Zaleha
 	}
 	female_common_first_names = {
-		Adelheid Adibah Adolphine Adorndibyanibha Amalie Anna_Erika
-		Bawk_Ja Bich
-		Chandra Charlotte Clara
-		Debsirindra Dorothea Dorothea_Sophia
-		Elisabeth
-		Fatin Fatmawati
-		Hedwig Hinh Hsinbyumashin
-		Ingeborg
-		Julia
-		Loan
-		Made Magdalene Maimunah Margarethe Maria Marie_Elisabeth
-		Nang_Khin Nokiang
-		Sigrid Sirabhorn Siti
-		Thao Therese
-		Viktoria
-		Yayuk
+		Adolphine Anna Anna_Dorothea Anna_Erika Anna_Sophia Aurora
+		Beatrix
+		Carmen Catalina Cecilia Chudharatana
+		Dorothea Dorothea_Sophia
+		Erika
+		Faridah Fatima Fatmawati
+		Hilda
+		Johanna Julia
+		Librada Lien
+		Magdalene Mai_Loan Margarethe Marie_Elisabeth Mathilde Mey
+		Nan_Moe_Moe Nengah Nyoman
+		Samira Sari Sirabhorn Sophie
+		Tatiek Trinidad
+		Vichitra
 	}
 	common_last_names = {
-		Aadzam Akbaruddin Alaeddin Ali Anuvong Arendt Arntz
-		BO_cking Bako Baw Behncke Bendahara Berasa Birnbaum Bischoff BlO_de Blum Bolten Borsig Brauweiler Brill Brockhaus Bunnag Bye
-		Cetto Chan Che Cheng Clebsch Cordemann Cratz
-		Dabayin Daukom Depre Diaz_2 Dieffenbach Dimaporo Dizon DuprE_
-		Eckert Eissengarthen Elwert Em Emiruddin Eng Erichson
-		Fabarius Fritsch
-		Gail Gerlach Goerdeler Goetz Groener
-		HO_nninghaus HU_gel Hallwachs Harkort Harych Hassenpflug Hestermann Hkawt Hmu Hollandt
-		Jacinto Jikiri Johow Jordan Jucho
-		KU_hne Kaw Keiffenheim Kempner Khairuddin Kirchweger Knocke Koffka Kompyang Koroh Krohn Kullich Kuman
-		Lahpai Lahtaw Landfermann Langkau Lasker Law_Paw Leistikow Lek Leng Letya Lintz Long Longga Ludendorff
-		MU_lhens Mabini Mangali Maran Marip Maurer Meka Mey Min Mohr Moll Mong Murshidul Myo
-		Nan Ne_Myo NettstrA_tter Neunzig Ngakan Nge Nhkum Nien Ningkan Nitithada Nocon Nohl Non Nurus
-		Oeray Ongkili
-		Pagenstecher Pasi Pattinama Pax Peiser Pelmelay Pfeiffer Pitschaft Polphantin PrA_torius Praband Prinzen Proff
-		Raja_Inu Rewitzer Riayat_Shah Rinong Rittinghausen Rizal Runge
-		Sabran Sahidulla Sali SchO_ller SchU_renberg Schaffrath Scherer Scherfke Schigard SchlO_sser SchlU_ter Schlettwein Schmitz Schneider Schree Schurz Sepuh Sieng Silpikul Sin Sinn Sli Snguon Sonnenkalb Strecker Sulau Sumontame Suriyawongse
-		Than Thilmany Thura Trong_Hiep Tuan
-		U Usman
-		Varrentrapp Venedy Vogt Vong
-		Weckbecker Wuttke
-		Ya Yuktanandana
-		ZachariA_ Zais
+		Abegg Akbaruddin Ali Amin Angkat Anuvong Arellano Asarul
+		BA_hren BU_rgers Bago Barieng Basa Berutu Boermel Bolten Brauweiler Briegleb Brill BrockmU_ller Broix Brunck Bye
+		Carriere Cetto Che Cheng Clebsch Culemeyer Cuong
+		Dabayin Diaz_2 Dietz Dimaporo Djalaluddin Dresel Dreyer DuprE_
+		Eisenstuck Elwert Emiruddin Erichson
+		FlU_gge Freudentheil
+		Gail Glaubrech Gloger Goetz Grebe Groth
+		HO_nninghaus Hagen Hallwachs Han Harych Hecker Heldmann Henkel Herrmann Hestermann Hoffmann Hpu
+		Jastrow Jikiri Jucho Jungbluth
+		Keiffenheim Kempner Kesogihen Khairuddin Kierulff Kinscherf Kitingan Kompyang Kridakorn Krummnow Kye Kyi
+		Lahtaw Landfermann Langkau Law_Paw Lederer Lehne Leistikow Leiwakabessy Lek Lingmann
+		MU_lhens Mabini Mangali Maran Marcks Maung Meka Mien_Lam Min Mong Muadzam Mufakhir Muttakin
+		Nawng Ngakan Nge Nhkum Nien Ningkan Nocon Nurus Nyaring
+		Oeray Oetker Olbers
+		Pagenstecher Palyama Pattinama Pelmelay Pelz Pfeiffer PflU_ger Pitschaft Pohle PrA_torius Praband Pyatin
+		Quang
+		Rabibadhana Rauschenplat Reachea Rehfisch Reichensperger Rinong Ritz Riwut Rizal
+		Sahidulla Sali Saovabha Saraan Saw SchO_ller Schaffrath Scheidt Scherer Scherfke SchlO_ffel SchlO_sser Schlettwein Schmidt Schmitz Schnabel Schnake Schnelle Schurz Sepuh Si Silpikul Sinamo Sinhaseni Sinn Sli Snguon Stapper Steuernagel Suka Sumontame
+		Tendang Than Thephatsadin Thi Thilmany Thura Tong Trombetta Trong_Hiep Tuan
+		U Umbscheiden
+		Vogt Vong
+		Waldschmidt Wendhausen Wiesner Wolfermann
+		Ya
+		ZO_ller ZachariA_ Zimmermann Zulauf
+		al-Khairat
 		del_Pilar
 		vinh_Thuy
 	}
@@ -145,70 +145,70 @@ ger_southeast_asian = { # Southeast Asian-German (GER)
 	graphics = european
 }
 
-ger_indigenous_oceanic = { # Indigenous Oceanic-German (GER)
-	color = hsv { 0.29 0.88 0.54 }
+german_indigenous_oceanic = { # Indigenous Oceanic-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.08 0.5 0.92 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage german_speaking }
 	male_common_first_names = {
-		Abigail Adolphine Ahia Albertine Anna
-		Caroline Cecilia Charlotte
-		Dorothea
-		Eigamoiya Elisabeth
-		Friederike
-		Haleloke Henriette
-		Igay Ingeborg
+		Abigail Agnes Amalie Ana Anna Anna_Dorothea Anna_Sophia Armgard
+		Biho
+		Cecilia Charlotte Christina Clara
+		Dorothea Dorothea_Sophia
+		Elisabeth Erika
+		Gewas
+		Hana Hilda
 		Jacinta Julia
-		Kekelaokalani Kusui
-		Magdalene Maria Mavivo Miriama Mona
-		Pane
-		Ruawehea
-		Salote Sigrid Sophie Sophie_Albertine
-		Ta_Puea Tain Tarore Te_Tahuna Therese
+		Kaha Kala Kauwa Kekahili Kekelaokalani
+		Laura
+		Maria Mayaw Mindup
+		Noelene
+		Rahela
+		Sophie Sophie_Albertine
+		Te_Marama Tiahuia
 		Viktoria
-		Yamup
 	}
 	female_common_first_names = {
-		Adelheid Adolphine Ahia Alanieta Amalie Analea Anna Anna_Dorothea Armgard Aurora
+		Adelheid Adolphine Agnes Ana Anna Anna_Dorothea Anna_Erika
 		Beatrix
-		Clara
-		Dorothea Dorothea_Sophia
-		Elisabeth Elizabeth Eomien
-		Friederike
-		Gewas
-		Hana Henriette Hilda
-		Igay Ingeborg
-		Jacinta Johanna
-		Kacaw Kauwa Kekahili Kina_u
-		Lanihau
-		Pane Pomare
-		Rahela
-		Sophie_Albertine
-		Tarore Te_Tahuna
+		Cecilia Charlotte
+		Dorothea
+		Eidingab Eigamoiya
+		Hariata Hedwig Hilda Hulijun
+		Ingeborg
+		Johanna Julia
+		Kahiliopua
+		Lucy
+		Maile Mareta Mayaw
+		Na_awa Naata Naomi
+		Panai Pomare
+		Sarojini Sigrid Sophie_Albertine
+		Tain Te_Marama Therese
 		Viktoria
+		Xinyi
 	}
 	common_last_names = {
-		Akaka Akina Alapai Anger Apaka Ataarangikaahu
-		BU_rgers Banuve Bardorf Bauro Binoka Bolten Brauweiler Broix Brommy Bunurong
-		Cakobau Ciro Clossett Culemeyer
-		Dieffenbach Dresel
-		Eichelbaum Elwert
-		Feletoa FlU_gge Forst Fritsch
-		Gerlich Grebe Groener
-		HU_gel Hakuole Hassenpflug Haustein Hayung Hecker Hensel Hestermann Hildebrand Hiwauli Hoffmann Hohopa Hortense
-		Ielemia Isqaqavut
-		Jastrow
-		KU_hne Kaai Kahanamoku Kahanawai Kahauolopua Kamakahi Kamakau Kanahele Kapaa Kaunamano Kawelo Kaybaybaw Kehl Kosang
-		Lahilahi Lakeba Lanne Leisler Leistikow Lilikalani Lingmann Lintz Loganimoce
-		Ma_ufanga Makalua Malo Manecke Moll Momoa Mullagh Muolo
-		Nannup Napuaelua NettstrA_tter Nowlein Nungurray
-		Pax Pfeiffer PrA_torius Pua Pukui Punahoa
-		Ramspeck Raouparah Reh Reichensperger Reinganum Ritz Ronge
-		Sapwasap Sasala Scherer SchlO_ffel Schmidt Schurz SiApenKotan Sonnenkalb
-		Tawaia Tuabayi Tuwana Tyuienon
-		Ukeke
-		Wachendorf Waiamau Waipuilani Wangkatha Weilhelmi Wendhausen WerlE_ Weydemeyer Wittfeld Woehlert Wolfermann
-		ZachariA_ Zell Zimmermann
-		_I_i
+		Akaka Akina Apaka Apoliona Ataarangikaahu
+		BA_hren Baiteke Bardorf Binoka Bipikane Bischoff Boyd Brauweiler Briegleb Broix Brunck Buff
+		Caspers Cetto Ciro Cokanauto Compes Cordemann Cropp
+		Depre Dresel
+		Eisenstuck
+		Fabarius Feletoa
+		GU_lich Gerlach
+		HO_nninghaus Haili Hakuole Hallwachs Hammer Harych Haustein Heppendorf Hesse Hiwauli Ho_opi_i Hoffmann Hohopa Hortense
+		Johow
+		KU_hne Kaai Kahanamoku Kahauolopua Kahlert Kaluna Kamakahi Kamakau Kapaa Kapahu Kapena Kauhi Kaunamano Kaybaybaw Kekuku Koffka Krohn Kugler
+		Lakeba Lasker Lehne Lilikalani Loganimoce Lotheissen Ludendorff
+		Maeakafa Maikai Marktscheffel Mittwoch Moengangongo Muolo
+		Nahakuelua NettstrA_tter Ngapora Noongar Nowlein
+		Olbers
+		Pagenstecher Panena Philippi Piianaia Pohle Pua
+		Qaraniqio
+		RU_hl Reichensperger Rewitzer Rudao Runge Ryuzo
+		Sasala SchO_ller SchU_renberg Schimmelfennig SchlO_sser Schnelle Shiqatafu SiAman SiApenKotan Siqeya Sonnenkalb Stever
+		Tao Tawaia Te_Fuli Totonu Treibe Tupou Tuwana
+		Vendegou Vorwerck
+		Weckbecker Wherowhero Wigard Windich Wirtz Wolfermann
+		Zimmermann
 	}
 	ethnicities = {
 		1 = polynesian
@@ -216,72 +216,69 @@ ger_indigenous_oceanic = { # Indigenous Oceanic-German (GER)
 	graphics = european
 }
 
-ger_south_asian = { # South Asian-German (GER)
-	color = hsv { 0.27 0.31 0.54 }
+german_south_asian = { # South Asian-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.13 0.14 0.52 }
 	religion = protestant
 	traits = { south_asian_heritage german_speaking }
 	male_common_first_names = {
-		Adelheid Agnes Ahilyabai Amalie Anna_Dorothea Anna_Erika Armgard Aurora
-		Beatrix
-		Caroline Christina
-		Datar Divyeshwari Dorothea
-		Elisabeth Erika
-		Fateh
-		Gopikabai
-		Henriette Hilda
-		Indira
-		Julia
-		Lata
-		Malati Maria Maryam Mathilde Mehtab
-		Parbati
-		Ranjana Rasamanohari Razia
-		Sanjukta Saraswati Sitara Sudhamani
-		Viktoria
-		Zohra
+		Adelheid Agnes Anna_Dorothea Anna_Sophia Aurora
+		Beatrix Bhawana Bibhusita
+		Chindodi Christina
+		Divyeshwari Dorothea_Sophia
+		Firoza Friederike
+		Gayatri
+		Hedwig Henriette Hilda
+		Iffat Ingeborg
+		Johanna
+		Luise
+		Manjula Margarethe Maria Marudhar Mathilde
+		Radhabai Rangammal Riffat Rohini
+		Saraswati Sheorajvati Sophie_Albertine Sunita Syeda
+		Upendramma
+		Yakada
 	}
 	female_common_first_names = {
-		Adolphine Agnes Albertine Anandibai Anna Asma Aurora
-		Beatrix Bhawana
-		Charlotte Chindodi
-		Dorothea_Sophia
-		Fahmida
-		Gopikabai
-		Henriette Hilda
-		Indira Ingeborg
-		Johanna
-		Kamlesh Kishore Kuranganayani
-		Lakshmi Luise
-		Maji Margarethe Maria Marie_Elisabeth Mathilde
+		Adelheid Adolphine Anuradha Aparna Armgard
+		Beatrix
+		Charlotte
+		Dipali Dorothea Dorothea_Sophia
+		Elisabeth Erika
+		Friederike
+		Gangabai
+		Hilda
+		Julia
+		Kalsoom Kuranganayani
+		Magdalene Malati Manjula Margarethe Maria Marie_Elisabeth Maryam
 		Parbati
-		Rahima Rajini
-		Sanjukta Sophie_Albertine
-		Tehmina Therese
-		Upendramma
+		Rama Razia
+		Sangita Sophie Sophie_Albertine
+		Tehmina Thangamma Therese
+		Yakada Yogmaya Yumsangbi
 		Zohra
 	}
 	common_last_names = {
-		Akaba Alokzai Anger Appa_Sahib
-		Baltzer Bamzai Ban Bardorf Baro Bever Bhatti Bhil Bibi Biedermann Bjaeen Blum Boermel Bowa_Sahib Briegleb BrockmU_ller Broix Bulfati
-		Chandio
-		Dahlmann Daudpota Debi Deshmukh Deva Dharmasurya Diestel Dogoi Doraisami
-		Eckert Ehlert Ettlinger
+		Abegg Acharya Ahluwalia Akaba Ali Ambani Arntz
+		BO_cking Bachittar_Singh Ballal Ban Baro Behncke Bhatti Bhurgari Bibi Bischoff Boermel Bolten Bora Broix Brunck
+		Chandio Colonius Compes Cratz Culemeyer
+		Damjee Debi Deshmukh Detering Deva Dharmasurya Doraisami Droste
+		Eisenstuck Emmerling
 		Frings
-		Garbe Gerlich Gloger Groener Gujar Gupta
-		HO_nninghaus HU_gel Hirschfeld Hoffmann
-		Jafar Janak Jawansher
-		Kapoor Kehl Keiffenheim Kesavadas Kinscherf Kirchweger Krishnamachari Kullich Kunwar
-		Lingmann Lintz Lotheissen
-		Mal Manecke Marcks Modhvadia Mohaptra Moll Muhammad Mulraj
-		Naidu Nayudu Nohl
-		Oetker
-		Peters Phadnis Pogge Pohle
-		Qaim
-		RO_ssler Rajadhirajasimha Rajapopalachari Rajasimha Rajpar Ramgarhia Ramspeck Rani Rauschenplat Rauschers Rawat Raya Rayanna Runge
-		Sarki Schigard SchlO_ffel SchlO_sser Schneider Schwarzenberg Shekha Singh Sob Solanki Sriramulu Stahlschmidt Stapper Stedmann Strom
-		Tajuddin
-		Vaghela Valmiki
-		Wendhausen Weydemeyer Wiesner Wittfeld Wodeyar
-		ur_Rahman
+		GU_lich Gabol Gowda Grebe Groener
+		Hanumathu Hesse Hoffmann
+		Jafar
+		Kahlert Kalash Kattabomman Kaur Khomba Koffka Kullich
+		Lasker
+		MU_lhens Mal Mallaah Mappes Mittwoch Modhvadia Mohite Mudaliar Mulraj
+		Naidu Najabut Narendrasimha Nayaka Nayudu Neuerburg Neupane Nohl
+		Olbers
+		Pagenstecher Pansara Parvin Pax Pfeiffer Prinzen Purnananda
+		Qasim_Ali
+		RO_ssler RU_ckert Rajapopalachari Ramgarhia Rani Rao Rauschers Reh Ritz Ronge
+		Sarfaraz Sastri Scherer Schigard SchlO_sser Schlettwein Schwarzenberg Sitaramaraju Sob Solanki Souchay Sriramulu Stapper
+		TU_rke Tajuddin Theyssen Tiwana
+		Vaghela Veeresalingam Vogt
+		WerlE_ Wesendonck Winneritz Wolfermann
+		ZachariA_
 	}
 	ethnicities = {
 		1 = indian
@@ -289,73 +286,74 @@ ger_south_asian = { # South Asian-German (GER)
 	graphics = european
 }
 
-ger_east_asian = { # East Asian-German (GER)
-	color = hsv { 0.67 0.81 0.11 }
+german_east_asian = { # East Asian-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.59 0.67 0.26 }
 	religion = protestant
 	traits = { east_asian_heritage german_speaking }
 	male_common_first_names = {
-		Albertine Anna Anna_Dorothea Anna_Erika Anna_Sophia
-		Caroline Charlotte Christina Clara
+		Adolphine Agnes Albertine Anna Anna_Dorothea Anna_Erika Aurora
+		Beatrix Bingheogak
+		Caroline Chikako Clara
 		Dorothea_Sophia
-		Elisabeth
 		Ginko Gyokuran
-		Hilda Hwahyeop
+		Henriette
 		Ingeborg
-		Jeongildang Jin Jinhong Johanna Junying
-		Kin Kumehachi
-		Margarethe Maria
-		Natsu Nobu
+		Jamyang Jeongildang
+		Lhakpa
+		Magdalene Marie_Elisabeth
+		Natsu
 		Oi
-		Sophie Sophie_Albertine Sunghee
-		Therese Toyoko Tsewang Tsuneko
-		Xiugu Xuanjiao
-		Yeongsuhap
+		Qingtang
+		Sanniang Shih Sophie Sophie_Albertine Sunghee
+		Taiqing Therese Tsewang
+		Viktoria
+		Xiefen
+		Yeongsuhap Yu Yunjidang
 	}
 	female_common_first_names = {
-		Albertine Amalie Anna_Erika Armgard
-		Bingheogak
-		Cecilia Charlotte Christina Clara
-		Dorothea Dorothea_Sophia
-		Erika
-		Friederike
-		Gyokuran
-		Hedwig
-		Jamyang Johanna Julia Junying
-		Kei Kin Kumehachi
-		Magdalene Marie_Elisabeth Miki
-		Natsu
+		Anna_Dorothea Anna_Erika Anna_Sophia Armgard Asako Aurora
+		Beatrix
+		Charlotte Christina
+		Dorothea
+		Elisabeth Erika
+		Ginko Gyokuran
+		Ingeborg
+		Jin Johanna Junying
+		Kaho Kei Kumehachi
+		Magdalene Maria Marie_Elisabeth Masako
+		Natsu Ngawang
 		Qingtang
-		Rengetsu
-		Sanniang Sayoko Shanziang Shih Sigrid Sinjeong Sunghee
+		Shanziang Shih Sigrid Sinjeong Sophie_Albertine
 		Teru Therese
-		Yunmei
+		Xiefen Xiugu
+		Yu
 	}
 	common_last_names = {
-		Araki Arendt Arisugawa
-		BA_hren BO_hler Baltzer Baochen Baozhen Bever Biedermann Bischoff BlO_de Blum Boermel Borsig Briegleb Brill Broix Brunck
-		Cao Chophel Chung Cordemann
-		Dahlmann Debang Den Dieffenbach Diestel Dreyer Droste DuprE_ Dzasa
-		Eckert Eissengarthen Elwert Emmerling Enomoto
-		Fengjia Feyerabend Frings Fu
-		Garbe Guk Gyu
-		Hagen Hasegawa Hau Hecker Heppendorf Hildebrand Honjo
-		Ichinohe
-		Jiang Jip Jucho
-		Kataoka Katsu Katsura Khanh Kido Kinscherf Kloch Kodama Krummnow
-		Laist Leonhardt Lo Lungshar
-		MU_lhens Masaki Minami Mohr Moua
-		Nai-siong Nakamuta NettstrA_tter Nogi
-		Okada Oku Omura Osumi Oyama
-		PflU_ger Phach Phung Pitschaft Pogge Proff
-		RU_ckert Reinartz Rengan Rinpoche Roepke
-		Saigo Sakura Sato SchU_renberg Scheidt Scherer Schigard SchlU_ter Schmitz Schnabel Schneider Seon Shatra Shen Shinjong Sonnenkalb Souchay Stahlschmidt Stapper Stever Strecker Sun
-		Takasugi Tamon Tashi Terauchi Thao Tian Ting Trieu Tsuboi
-		Ueda Uehara
-		Venedy
-		Waldschmidt Wangyal Wei Weilhelmi Wendhausen WerlE_ Wiesner Wippermann Woehlert Wolfermann Wu
-		Xin Xiuquan
-		Yamagata Yamakawa Yatsen Yong Yunshan
-		Zais Zell Zexu
+		Akiyama Araki
+		Baochen Biedermann Birnbaum Bischoff Blum
+		Cao Ch_ok Chung Compes
+		Dahlmann Debang Dewa Dietz Dresel Dreyer Droste Dzasa
+		Enomoto Erichson Ettlinger
+		Fabarius Fang Freudentheil Fu
+		Gail Gerlach Groener Groth Gyu
+		HO_nninghaus HU_gel Hammer Hasegawa Hassenpflug Hau Haung Her Herrmann Hu Huiyin Hyong
+		Ichinohe Itagaki
+		Jordan
+		Kabayama Kamimura Kanin Kataoka Kato Katsu Kehl Kirchweger Kodama Koffka Krummnow Kugler Kuroki
+		Lasker Lederer Lehne Leonhardt Leue Liangyu Lingmann Lintz Lu Lyfoung
+		Makino Manecke Minckwitz Mittwoch
+		Nai-siong Nakamuta Nee NettstrA_tter
+		Oetker Oku
+		Pax Pelz Peng Phach Phung Pitschaft Pogge
+		RU_ckert RU_hl Reinartz Rewitzer Ronge Runge
+		Sakura Sao SchlO_sser SchlU_ter Schleicher Schleiden Schlettwein Schnake Schnitter Schree Schurz Seo Shibayama Shimamura Si Sonnenkalb Souchay Steuernagel Strecker Sun Suzuki
+		Tachibana Taek Takashima Tashi Thilmany Thu Tian Ting
+		Ueda Uryu
+		Venedy Vue
+		Wangyal Wei Welcker Wendhausen Wentorp Wiesner Wigard Wippermann Woehlert Wu
+		Xin
+		Yamagata Yamakawa Yamamoto Yamashita Yashiro Yatsen Yong Yucheng Yui
+		Zell Zhao Zicai
 	}
 	ethnicities = {
 		1 = asian
@@ -363,72 +361,76 @@ ger_east_asian = { # East Asian-German (GER)
 	graphics = european
 }
 
-ger_african = { # African-German (GER)
-	color = hsv { 0.32 0.65 0.35 }
+german_african = { # African-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.34 0.75 0.51 }
 	religion = protestant
 	traits = { african_heritage german_speaking }
 	male_common_first_names = {
-		Adolphine Agnes Aissa Albertine Anna_Erika Aurora
-		Balgada
-		Charlotte Christine Clara Clara
-		Dorothea_Sophia
-		Elisabeth Elizabeth Erika
+		Adelheid Agnes Albertine Anna_Dorothea Anna_Erika Antoinette Araminta Armgard Aurora
+		Beatrix
+		Carmen Charlotte Christina
+		Dandara Dorothea_Sophia
+		Esiteri Euphemie
 		Friederike
-		Hedwig
-		Inankinso
-		Jokate Josefina Julia
-		Laakeeri Lucy Luise
-		Mabamba Magdalene Magogo Marie_Elisabeth Menen_Asfaw
-		Nalubowa Narcisa Nwametu
-		Rasendranoro
-		Samia Sigrid Sophie_Albertine Sy
-		Viktoria
+		Gwolyoowa
+		Hangbe Hedwig Helen Hilda
+		Ifeoma Igirgi Ingeborg
+		Luise
+		Magdalene Malika Maria Marie_Elisabeth Masika Mussasa Musue
+		Nizpah
+		Opondo
+		Thobeka Turai
 	}
 	female_common_first_names = {
-		Adolphine Albertine Amalie Aminata Anna Anna_Dorothea Anna_Sophia Aurora
-		Carmen Caroline Christina Clara
-		Daisy Dorothea
-		Elisabeth Emilia Emose
+		Akofa Anna_Dorothea Anna_Erika Anna_Sophia Aurora
+		Beatrix
+		Caroline Charlotte Chima
+		Dorothea
+		Elisabeth
 		Friederike
-		Hadiza Hilda
-		Ingeborg
-		Jilfidan Jokate Julia
-		Marie_Elisabeth Mathilde Moza
-		Ndate_Yalla Neema Nolitha Nyiramakomali
-		Olive
-		Safia Soraya
-		Tejumade Therese Turai
-		Veridiana
+		Henriette Hilda
+		Idowu
+		Jane Johanna Julia
+		Magdalene Margarethe Marie_Elisabeth Mathilde
+		Nalunga Nawaguma Neshani Nolitha Ntlo-Kholo Nwametu
+		Regina
+		Sigrid Siti Suzanne
+		Trinidad
+		Veridiana Viktoria Virginia
+		Yaa_Akyaa
+		Zahra
 	}
 	common_last_names = {
-		Abagba Abasama Abegg Akengbedo Ali_Ibrahimu Anger Arendt Arol Asiba Atangana Auguste Avumbe
-		BO_cking BU_rgers Balete Baltzer Banguro Banna Bardorf Bever Beyala Biedermann Birnbaum Bischoff Bokote Bol Bongandu Borsig Boyer Briegleb Brockhaus BrockmU_ller Broh Broix Brommy Brunck Brutus Buff
-		Carriere Caspers Chadakogundo Cinene Clebsch Clossett Coleman Colonius Cordemann Cropp Culemeyer Cuney
-		Dale Delaney Depre Derret_ibn_Jawda Detering Dieffenbach Dietz Dillard Diogo Doreh Douglas Dresel Dyan
-		Eabisa Eckert Eisenstuck Eissengarthen El-Fadl Elwert Emmerling Ene Erichson Ermanala
-		Fabarius Flo Forten Fortu Freudentheil Frings
-		Gaach Gardiner Gayles Giersberg Gloucester Glover Groener Guerrier
-		HO_nninghaus Hagos Haingura Hammer Harkort Harrison Hassenpflug Heldmann Hensel Heppendorf Heri Herrmann Hesse Hestermann Hoffmann Hoffmann Hollandt Horse Horton Houston Hungbo
-		Isot
-		Jaabi Jahidi Janvier Johow Jorrin Jucho Julian Juma Jungbluth Juuk
-		Kahlert Kalagho Kandie Katsuva Kehl Khaari Khalid Kierulff Kilgour Kinscherf Kiplagat Kirchweger Kloch Knocke Konkola Kriegk Kukaya Kulei Kullich Kwenda
-		Lamberts Lederer Lehmkuhl Lehne Leistikow Leon Leue Leyva Lingmann Lintz Lotheissen
-		Manassee Manduti Manecke Mappes Marave Marcks Marktscheffel Maryam Mathathi Mikael Moerane Mohr Moll Mosi Mpemvu Muhigirwa Mukaz Muteba
-		N_Dyaye Nakhomab Ndemi Ndunduma NettstrA_tter Neuerburg Newby Ngonge Nimi Njuguna Nkutu Nsungu Nyirambarato
-		O-Naimab Ole_Segi Overall Oyo
-		Pagenstecher Panyin Pax Perry Peters Pfeiffer Pogge Pohle PrA_torius Preusser Price Priest
-		RO_ssler RU_hl Rabihi Raja Rauschenplat Rauschers Reh Rehfisch Rewitzer Riche Riviere-Herard Roberts Roy Runge Rwogera
-		Samba SchO_ller SchU_renberg Schaffrath Scherer Schleicher Schlettwein Schmidt Schnabel Schnake Schnelle Schomburg Schuchart Schurz Schwetschke Shadd Sidibe Smith Snowden Solee Sonnenkalb Stahlschmidt Stapper Stedmann Steuernagel Strom
-		Teasman Thilmany Tofa Treibe
-		Udene
-		Vanderpool Volhard Vorwerck
-		Wachendorf Waldschmidt Ward Weilhelmi WerlE_ Wesendonck Weydemeyer Williams Wolfermann
-		Yaago Yessous Yohannes Younga
-		ZO_ller ZachariA_ Zangwa Zell Zimmermann Zulauf
-		de_Benguela dos_Palmares dos_Santos
-		ole_Tameno
-		vaKuvale
-		wad_Kwadker wad_Yor
+		Adeer Afrah Ageerdit Akperan Alowolodu Anger Ardouin Atangana Auguste Avumbe
+		BA_hren BU_rgers Bagby Bakgatla Bakri Banks Barreto Bauza Behncke Best Bever Biedermann Birnbaum BlO_de Blum Boakai Bongandu Bonnet Borsig Boyer Brauweiler Briegleb BrockmU_ller Broix Brutus Bulgu Butama Butiyi
+		Cebolt Cetto Chadakogundo Cham Chizimu Cilemo Clebsch Cordemann Cretzschmar Cropp
+		Dahlmann Dartiguenave Dengese Depre Diaz_2 Diestel Dietz Dietze Digna Dior Douglas Downing DuprE_
+		Ehlert Eichelbaum Eissengarthen El-Fadl Equiano
+		Felsing Findley Fodio Fofie Fomumbod Forst Friedenthal Fritsch Fupi
+		Gaach Gail Galloway Gerlach Glaubrech Gloger Goerdeler Goetz Grebe
+		Hamaria Hanamab Hano Harkort Harych Hassenpflug Haustein Hecker Heldmann Henkel Heppendorf Herrmann Hesse Hestermann Higgins Hilton Hirschfeld Hoffmann Holland Hollandt Horse Hubatsch
+		Imara
+		Jahn James Jasper Junghans
+		KU_hne Kandie Karanja Kehl Kempner Kiapungo Kinscherf Kinyanjui Kiplagat Kivuli Kloch Kriegk Krohn Kugler Kukaya Kumong
+		Laist Landfermann Lasker Lederer Lehne Leisler Likaylik Lingmann Lintz Ludendorff Luwum
+		Maduna Maduot Mahammitt Maharero Mallmann Manassee Marcks Matsaba Mbewe Mbole Mbwana McCoy Minckwitz Minika Mittwoch Mkunkhuntha MoC_ambique Moll Mpanzu Muhammad_Raja Muhigirwa Murray Musinga Mutamo Muyila Mwaita
+		N_Dyaye Nabushi Naluma Ngatansou Ngo Ngwale Njenga Nta
+		O-Naimab Oasmab Oetker Oneko Oyo
+		Pagenstecher Pandeiro Pecanha Peiser Pelz Perry Peters Pfeiffer PflU_ger Pinn Plange Plessy Pohle PrA_torius Preston Preusser Price Priest Prinzen Proff
+		RO_ssler RU_ckert RU_hl Ratsimandrava Rauschenplat Rauschers Reh Rehfisch Rice Ritz Roberts Roepke Ronge Russell
+		Sachi Santos Saxon SchU_renberg Schaffrath Schigard Schimmelfennig SchlU_ter Schleicher Schleiden Schmitz Schnabel Schree Schwarzenberg Schwetschke Sengele Seyoum Sikhosana Silva Smith Souchay Stahlschmidt Stedmann Steuernagel Stever Stoll Stollmeyer Sylvester
+		Thiik Thilmany Treibe Trombetta
+		Umbscheiden Uthman
+		Volhard
+		Wachendorf Weckbecker Welcker Wentorp Wescott Weydemeyer Wigard Winneritz Wirtz Woldetinsae Wossen Wuttke
+		Yancy
+		ZO_ller Zaki Zamnagawa Zerrahn Zulauf Zumaw
+		al-Mahdi
+		bi_Faruku
+		dan_Tyeba
+		ibn_Ali
+		kaMaphitha kaMpande
+		zaki
 	}
 	ethnicities = {
 		1 = african
@@ -436,69 +438,72 @@ ger_african = { # African-German (GER)
 	graphics = european
 }
 
-ger_north_asian = { # North Asian-German (GER)
-	color = hsv { 0.05 0.09 0.63 }
+german_north_asian = { # North Asian-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.02 0.8 0.67 }
 	religion = protestant
 	traits = { north_asian_heritage german_speaking }
 	male_common_first_names = {
-		Abahai Adolphine Anna Anna_Sophia Aurora
-		Bayartsetseg Beatrix Belek Belek-maa Borbak-kis
-		Caroline Charlotte Choduraa Christina
-		Dorothea_Sophia
+		Abahai Agnes Amalie Anna_Erika Aurora
+		Bayartsetseg Beatrix Belek-maa Borbak-kis
+		Caroline Clara
+		Dondogdulam Dorothea Dorothea_Sophia
 		Erika
-		Friederike
 		Galina
-		Hedwig
-		Ider
-		Johanna Julia
-		Kara-Kat Khertek
-		Margarethe Marie_Elisabeth
+		Haru Henriette Hilda
+		Ider Ingeborg
+		Julia
+		Linggui Luise
+		Magdalene
 		Natalia
-		Sardana Sonomyn Sophie_Albertine
-		Therese
+		Osku-saar Oyuungerel
+		Quejing
+		Sigrid
 		Umeko
-		Wengjing
-		Zoya
+		Wanrong
+		Xingzhen
+		Yaeko
 	}
 	female_common_first_names = {
-		Adelheid Adolphine Albertine Anna Anna_Dorothea Aurora
-		Beatrix Belek Belek-maa Borbak-kis
-		Caroline Cecilia Charlotte Chudur Clara
-		Dorothea_Sophia
-		Elisabeth
-		Galina
-		Hedwig Hilda Huixing
-		Imekanu
-		Linggui
-		Maria
-		Natalia
-		Osku-saar
+		Adolphine Anna Anna_Dorothea
+		Belek-maa
+		Caroline Clara
+		Dondogdulam Dorothea_Sophia
+		Haru Hedwig Henriette Huixing
+		Ider Imekanu Ingeborg
+		Johanna Julia
+		Kara-Kat Khertek
+		Luise
+		Magdalene Margarethe Mathilde
 		Quejing
-		Sainkho Sophie
+		Sainkho Sardana Sonomyn Sophie_Albertine
 		Tahkonanna Therese
-		Umeko
-		Wengjing
+		Wanrong Wengjing
+		Xingzhen
 		Yaeko
 	}
 	common_last_names = {
-		Amar Ando Aterui
-		Behncke Bodoo Brommy
-		Cetto Chaoke Choibalsan
-		Fabarius Frings
-		Genden Gerlich Groener
-		Hassenpflug
-		Jastrow Jungblutte
-		Kang_an Keutoranke Koffka Kriegk Kullich Kuvezin
-		Lotheissen
+		Amar Anchimaa
+		Bauer Bilyaletdinov Bodoo Brommy
+		Chaoke
+		Damdinbazar
+		FlU_gge
+		Genden Giersberg Grebe
+		Hammer Harukor Hassenpflug
+		Jamyan
+		Keutoranke Kirchweger
+		Lederer Lehne
 		Murdorj
-		Namtchylak Nulgynet
-		Okhlopkov Ondar
-		Pinigin Plange Pogge Potanin
-		Rehfisch Rittinghausen
-		Sat Scheidt Schleicher Schnake Schwetschke Shtyrov Sivtsev Souchay Stahlschmidt Strecker Sukhbaatar
-		Tiemei Toka Treibe Tserendorj Tumat
-		Xingde
-		Zais Zhanshan
+		Namtchylak Nemtushkin Nulgynet
+		Olbers
+		Peters Pogge Potanin
+		Rewitzer
+		Sat Scheidt Scherer Schimmelfennig SchlO_ffel SchlO_sser Schleicher Schuchart Shaimiev Shishigin Shoygu Shtyrov Sivtsev Steuernagel Sukhbaatar
+		Trombetta Tumat
+		Vanchinbalyn Venedy Volhard
+		Weydemeyer
+		Xiangying
+		Yadrintsev
+		Zerrahn Zhanshan
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -506,72 +511,68 @@ ger_north_asian = { # North Asian-German (GER)
 	graphics = european
 }
 
-ger_middle_eastern = { # Middle Eastern-German (GER)
-	color = hsv { 0.8 0.21 0.13 }
+german_middle_eastern = { # Middle Eastern-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.77 0.09 0.24 }
 	religion = protestant
 	traits = { middle_eastern_heritage german_speaking }
 	male_common_first_names = {
-		Adelheid Agnes Alaviyya Albertine Amalie Anna Anna_Erika Anna_Sophia Aurora Aziza
-		Cecilia Charlotte
-		Fatma Friederike
-		Ghaliyya
-		Hediya Henriette Hilda Huda
-		Istir
-		Julia
-		Khalida Khannah
-		Magdalene Maria Marie_Elisabeth Maryam Mathilde
-		Nada
-		Saffet Sefika Svetlana
-		Tabitha Talitha Therese
+		Agnes Albina Amalie Anna_Erika
+		Bayan Beatrix Bethani
+		Caroline Cecilia Charlotte Clara
+		Dorothea_Sophia Dwura
+		Elisabeth Emina
+		Friederike
+		Jilfidan Johanna Julia
+		Magdalene Maha Marie_Elisabeth Marta Mathilde
+		Nada Nadia Nahrin Nour Noura Nurefsun
+		Salwa Shamura Sigrid Svetlana
+		Therese
 		Viktoria
-		Wardiya
-		Zohra
+		Zainab Zeina
 	}
 	female_common_first_names = {
-		Agnes Albina Amalie Anna Anna_Sophia Arram Aurora
-		Batoul Beatrix Bibi_Khatoom Brula
-		Caroline Cecilia Christina
-		Dorothea_Sophia
+		Adelheid Albina Anna_Dorothea Anna_Erika Anoush Armgard Aziza
+		Bahiya Batoul Beatrix Bibi_Khatoom
+		Cecilia Charlotte Christina Clara
 		Erika
-		Ghalia
-		Hamida Hedwig Hilda
-		Ingeborg Insoph
-		Johanna
-		Layla
-		Magdalene Maria
-		Nahrin Nour
-		Shafri Sophie Suhaylah Sulafa
-		Therese
-		Walita
-		Zarah Zehra Zeina Zina
+		Fatma
+		Hatice Hediya Henriette Hilda Huda
+		Istir
+		Jamila
+		Luise
+		Magdalene Malika
+		Samiye Sayyida Seniye Sigrid Sophie Sophie_Albertine Suhaylah
+		Therese Touria
+		Viktoria
+		Zeina
 	}
 	common_last_names = {
-		Abd_al-Rahman Abraham Abu_Shadi Akbarzade Ansari Arntz
-		BO_hler Badirkhan Bahgoury Bajjah Bardorf Barzani Bauer Belkadi Bin_Mesbah Bischoff BlO_de Broix Brommy Brunck
-		Cakin Chemiakin Clebsch Colonius Cropp
-		Dahlmann Deneche Diestel Dresel DuprE_
-		Edigar Ehlert Eisenstuck Ercman Erichson
-		Fabarius Felsing Firnas FlU_gge Forst Freudentheil Fritsch
-		GU_lich Ganjavi Gloger Goetz Gorgi
-		HU_gel Habachy Hammer Hasagasi Hassenpflug Hecker Heldmann Heppendorf Herrmann Hesse Hirschfeld Hoffmann Hollandt Hubatsch
-		Iftaten
-		Jamshidian Jucho Jungbluth Jungblutte Junghans
-		Kamil Kosalay
-		Landfermann Lang Lasker Leisler Leistikow Leue Lingmann Ludendorff
-		Mallmann Manecke Marcks Maurer Mehmandar Messaoudi Mikhail Minckwitz Mollah Mukrani
-		Nagi
-		Ocalan Oezal
-		Pagenstecher Peiser Pesyan Pitschaft Pohle PrA_torius Preusser
+		Abegg Abu_Shadi Akbas Ansari Ayrum
+		BA_hren BO_cking Badirkhan Bahgoury Baltzer Bardorf Barzani Bever Bey Bin_Mesbah Birnbaum Blum Brockhaus Buff Buldan
+		Caspers Cetto Chemiakin Colonius Compes Cratz Cropp
+		Davallu Detering Dietze Digna Dreyer
+		Eckert Edigar Eisenstuck Engineri Ercman Esfahani Ettlinger
+		Fabarius FlU_gge
+		Gail Ganjavi Giersberg Gloger
+		HU_gel Harkort Hassenpflug Hecker Heldmann Hensel Herrmann Hildebrand Hoffmann Hollandt
+		Iftaten Imalayen Ishaq
+		Jahanbani Jamshidian Johow
+		Kahlert Kamangar Kamil Karayilan Kierulff Kloch Kriegk Krohn Krummnow Kullich
+		Laist Lang Lehne Lingmann Lintz Ludendorff
+		Mallmann Manecke Mehmandar Meshhedi Messaoudi Mittwoch Mohr Mokarzel Moll Mukrani Mulos
+		Nafash Nagi Nakhchevani Nakhchivani Neunzig
+		Ocalan Oezal Olbers Ould_Boulkheir
+		Pagenstecher Pesyan Pfeiffer Plange Preusser
 		Qasimzade
-		RU_hl Rasulzade Rehfisch Reichensperger Reinganum Rewitzer Rokni Rowil Runge
-		Sabiri SchO_ller Schaffrath Scherfke Schigard Schleicher Schleiden Schlettwein Schmidt Schmitz Schnake Schneider Shafaei Shilak Shirazi Soltani Sonnenkalb Souchay Stapper Steuernagel Strom
-		Tabrizi Tahmasebi Talishkhan Tanut Tufail
-		Venedy Vogt Vorwerck
-		Waldschmidt Wanly Weilhelmi Wendhausen Wentorp Wippermann Wirtz Wislicenus
-		Yalaz
-		ZachariA_ Zahedi Zell
-		al-Askari al-Baitar al-Basri al-Bishri al-Faransawi al-Fasi al-Ghazzawi al-Halabi al-Hamawi al-Hijazi al-Himsi al-Idrisi al-Jaza_iri al-Majriti al-Maraghi al-Mawsili al-Miknasi al-Misurati al-Murrakushi al-Nablusi al-Najdi al-Qabisi al-Qalasadi al-Ribati al-Rifi al-Safaqisi al-Sahrawi al-Shami al-Shiluhi al-Tahtawi al-Tilimsani al-Wahrani al-Wujdi al-Zarqali
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Halil ibn_Hisham ibn_Ja_far ibn_Umar ibn_Uthman ibn_Yusuf
+		RO_ssler RU_ckert Ramspeck Rauschers Reh Rokni Rowil Runge
+		Sadegh SchU_renberg Scheidt Scherer Scherfke Schigard SchlU_ter Schleicher Schlettwein Schree Schwarzenberg Shahbakhti Sharvit Shilak Shirazi Soltani Sonnenkalb Souchay Stahlschmidt Stever Strom
+		Tabrizi Tanut Theyssen Treibe Trombetta
+		Vogt Volhard
+		Wachendorf Weilhelmi Weydemeyer Wiesner Wislicenus Wolfermann
+		Yalaz Yohannan
+		ZO_ller ZachariA_ Zais Zuhr
+		al-Araishi al-Arusi al-Baghdadi al-Binzarti al-Bishri al-Faransawi al-Habashiya al-Halabi al-Hasi al-Himsi al-Maraghi al-Miknasi al-Nadeem al-Nawawi al-Qabisi al-Qalasadi al-Qayrawani al-Qudsi al-Ribati al-Rifi al-Sahrawi al-Shami al-Shawiyyati al-Silawi al-Susawi al-Tatwani al-Trablusi al-Wujdi al-Zanatawi
+		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Halil ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
 	}
 	ethnicities = {
 		1 = arab
@@ -579,68 +580,68 @@ ger_middle_eastern = { # Middle Eastern-German (GER)
 	graphics = european
 }
 
-ger_central_asian = { # Central Asian-German (GER)
-	color = hsv { 0.28 0.25 0.71 }
+german_central_asian = { # Central Asian-German (GER PRU WES POM AUS ANH BAD BAV BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX WUR NGF SGF COB MEI WEI SCW HEK LIP SCM MST HOH WLD SCH RHE HRE RHN)
+	color = hsv { 0.24 0.4 0.64 }
 	religion = protestant
 	traits = { central_asian_heritage german_speaking }
 	male_common_first_names = {
-		Adolphine Agnes Aisha Aksoltan Anna Anna_Erika Aurora
-		Bayan Beatrix
-		Cecilia Charlotte Clara
-		Dondogdulam
-		Elisabeth
-		Fatema Friederike
-		Halima Hazrat Henriette Hilda
-		Ingeborg
-		Madina Magdalene Mathilde Mavjuda
-		Nilufar Nizoramo
-		Riza Roza
-		Samal Shakardokht Sigrid Sophie
-		Therese Toktayum Tuyaa
-		Zamira Zilola
+		Adolphine Aksoltan Anna Anna_Erika
+		Bakhargul Bayan Beatrix
+		Cecilia Clara
+		Friederike
+		Gulshat
+		Hedwig Hilda
+		Ider
+		Johanna Julia
+		Kiran
+		Luise
+		Margarethe Marie_Elisabeth Masrura Mathilde Mohlaroyim Muza
+		Nargiz Nilofar Nilufar
+		Roza
+		Shahlyla Shakardokht Sigrid Sima Sophie
+		Therese Toktayum Tursunoy Tuyaa
+		Viktoria
 	}
 	female_common_first_names = {
-		Adolphine Aisha Anna Anna_Erika Anna_Sophia
-		Bakhargul Bayartsetseg
-		Caroline Cecilia Charlotte Christina Clara
-		Dorothea
-		Elisabeth Erika
-		Fatema Friederike
-		Ghazala Gozel Guljahon Gulsat
-		Hedwig Hilda
+		Adelheid Adolphine Agnes Aisha Aksoltan Anna Anna_Dorothea Armgard Asylgul
+		Bakhargul
+		Cecilia Christina
+		Dorothea_Sophia
+		Friederike
+		Gozel Gulshat
+		Halima Hedwig Henriette Hilda
 		Ingeborg
-		Khajidsuren Kuluypa
-		Latofat
-		Magdalene Masrura Muza
-		Nilofar
-		Oyuungerel
-		Riza Roza
-		Sigrid Sophie_Albertine
-		Toktayum
-		Zilola
+		Johanna
+		Magdalene Masrura Mohlaroyim Muza
+		Nilufar
+		Robina Roza
+		Sediqa Semsat Shakardokht Sigrid Sophie Sophie_Albertine
+		Yulduz
+		Zamira Zulfiya
 	}
 	common_last_names = {
-		Agumov Ahmedani Amirkhanov Aytakov
-		Babajan Baitursynov Balkhi Baltzer Bayramov Borhan Brill
-		Chagdarjav Choibalsan Clossett
-		Depre Detering Dulatuli
-		Genden Gerlich Gizzat Gurmani
-		Heldmann Herrmann Hydyr
-		Ibragimov Ibraimov
-		Jan Jastrow
-		Kamal Keiffenheim Keshtmand Khoja Kloch Koffka Konanbai_uli Kutebar_uli
-		Landfermann Lasker
-		Maksum Mallmann Maurer Mittwoch
-		Naqshbandi Niyaz
-		Pelz Pfeiffer Pitschaft PrA_torius Prinzen
-		Qasim_uli
-		RU_hl Reh Roepke
-		Schaffrath SchlU_ter Schmitz Shinwari Shoshak-ula Souchay Stapper Sukhbaatar
-		Taunsvi Tomorbaatar
-		Varrentrapp
-		Wiesner Wislicenus Wittfeld
-		Yanbayev Yazdani
-		Zell
+		Abdulbaqi Agumov Aytakov
+		Balkhi Borhan Borsig Brauweiler Brill
+		Choibalsan Cordemann
+		Damdinbazar Dietz Dulatuli
+		Ettlinger
+		Genden Gerlach Glaubrech Gulkhani Gurmani
+		HU_gel Hamdan Harkort Haustein Hildebrand
+		Ibragimov
+		Jahn Javed
+		Kasym Katz Keshtmand Khoja Khusainov Koffka
+		Leue Ludendorff
+		Maksum Mallmann Masanchi Mazari Moll Muhammad_uli
+		Niyaz Nurali
+		Pitschaft
+		Qasim_uli Qurbani
+		Rauschenplat Rewitzer
+		SchU_renberg Schleicher Schmidt Schnake Schneider Schurz Schwarzenberg Stahlschmidt Stapper Sukhbaatar Sultan-Galiev
+		Taunsvi Tinchurin Tore Tserendorj Tukay
+		Volhard Vorwerck
+		Waxitov Wislicenus
+		Yanbayev
+		Zerrahn
 	}
 	ethnicities = {
 		1 = central_asian
@@ -3325,1260 +3326,6 @@ french_central_asian = { # Central Asian-French (FRA PRC)
 		Vanchinbalyn Voilquin
 		Waxitov Winant
 		de_Montaignac
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-north_german_indigenous_american = { # Indigenous American-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.04 0.59 0.68 }
-	religion = protestant
-	traits = { indigenous_american_heritage german_speaking }
-	male_common_first_names = {
-		Adolphine Agnes Amanda Ann Anna_Dorothea Anna_Erika Aurelia
-		Beatrice Beatrix
-		Candida Caroline Cecilia Charlotte Christina Clara
-		Delfina Dorothea_Sophia
-		Elisabeth Emilia Erika Eva
-		Hedwig Hilda
-		Isani
-		Jacqueline Jadal_q-eganga Juanita
-		Luise
-		Margaret Mineru
-		Pamahas
-		Ramita Rigoberta
-		Sophie Sophie_Albertine
-		Therese
-		Viktoria
-		Wenega
-	}
-	female_common_first_names = {
-		Agnes Albertine Amalie Ana Anna Anna_Dorothea Anna_Erika Anna_Sophia
-		Bartolina Blanca Blance
-		Caroline Catarina Cecilia Christina
-		Delfina
-		Elena
-		Felipa
-		Gladys Glecia
-		Hedwig Heyoon_Yoyikt
-		Ingeborg Irene
-		Johanna
-		Khapkhaponimi
-		Laurencita
-		Maria Marie_Elisabeth
-		Rosalie Rosalyn
-		Shirley Sigrid Sophie
-		Tekakwitha Therese
-		Viktoria Virginia
-	}
-	common_last_names = {
-		Ackermann Alvarez_2 Anderson Anger Arendt Arguedas Arntz Arredondo Aureoles Awiakta
-		BA_hren Badiano Barreiro Bernal Bever Biedermann BlO_de Blum Boermel Boggs Borsig Box Bravo Brockhaus Broix Brommy Brunck
-		Camba Canchata Cano Caspers Cetto Ch_ilhanjini Chiguay Chinas Chino Choc Colonius Coppinger Corahua Coulson Coyotl Crants Cratz Cropp Cuautlaxahue Cuevas Cunhagatu Cunningham Cusurichi
-		Daggett Dahlmann Deerhead Depre Dick Diestel Dietz Dietze Douglas Dresel Dreyer
-		Eichelbaum Eissengarthen Elwert Eskippakithiki Euker Evaloarjuk
-		Fabarius Falling Fernandez FlU_gge Freudentheil Friedenthal Frings Fritsch
-		Gail Gamarra Garbe Garcia Gerlich Gibson Giersberg Gilbreath Gleska Goerdeler Gomez Grass Graves Groth Guaiquil
-		HU_gel Hallwachs Hammer Hassenpflug Haustein Haymond Hecker Henkel Heppendorf Hill Hoffmann Hoffmann Honyestewa Hubatsch Huichaman
-		Ilwen Isael
-		Jahn Jastrow Johnson Johow Jopara Jucho
-		Kaingang Kamakan Katz Kehl Kempner Kierulff Kirchweger Kloch Knocke Koffka Kriegk Krummnow Kugler Kumlafken Kvlapi
-		Lafayet Laist Lamberts Landfermann Landrum Lang Lasker Lasley Lazarte Lehne Leisler Leonhardt Leue Lincoman Lintz Lomahaftewa Ludendorff Lyingfish
-		Manecke Manzanero Marcks Matses Maxakali McCray McCurtain McIntosh McQueen Medrano Mendez Millapani Mohr
-		Nateges Neal Neuerburg Neunzig Nohl
-		Oetker Orr
-		Pae_z Paillacar Palacios Paniloo Pax Pek Pelz Perryman PflU_ger Pickens Pillancar Pitschaft Plange Potiguara PrA_torius Prinzen Pudluk Puk Pym
-		RU_hl Rael Ramos Rauschers Redcloud Reh Rehfisch Reinganum Ridge Rittinghausen Ritz Rivero Roepke Ruddle
-		Salterfield Sandoval SchO_ller SchU_renberg Schaffrath Scheidt Schigard Schimmelfennig SchlO_ffel SchlO_sser Schlettwein Schmitz Schnabel Schnelle Schwetschke Seneca ShipakA_kamithagI_ Sinnes Sivuarapik Sixkiller Sonnenkalb Stapper Stedmann Stever Still Stoll Sumac
-		TU_rke Tarayu Tecu Telles Teton Teul Theyssen Thompson Tiktaalaaq Tillohash Tinoco Tlaxca Toryo Treibe Trombetta Tucker Tzehe
-		Ungallaq
-		Vann Venedy Vichido Vorwerck
-		Waikimill Waldschmidt Walepushana Walkingstick Wallparrimachi Weilhelmi Wendhausen Wentorp Wiesner Winneritz Wippermann Wislicenus Wolf Wolfermann Wood Wuttke
-		Xavante Xerente
-		Yankvleufu Yucra
-		Zah Zendejas Zerrahn Zulauf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-north_german_southeast_asian = { # Southeast Asian-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.45 0.59 0.79 }
-	religion = protestant
-	traits = { southeast_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Adibah Anna Anna_Sophia Aurora Aut
-		Beatrix Bismai
-		Caroline Christina Clara
-		Dorothea
-		Erika
-		Fatima Friederike
-		Hinh Hsinbyumashin
-		Ingeborg
-		Johanna Julia
-		Leona Luise
-		Made Maimunah Maria Marie_Elisabeth Mathilde Megawati
-		Nadia Nur_Maznah
-		Ros
-		Sirabhorn Siti Sophie
-		Teodora Trinidad Tuu
-		Yen
-	}
-	female_common_first_names = {
-		Adelheid Adolphine Agnes Albertine Amanah Anna_Sophia Atiqah
-		Caroline Christina
-		Dorothea
-		Erika
-		Fatin Friederike
-		Hedwig Henriette
-		Ingeborg
-		Johanna Julia
-		Khamune
-		Luise
-		Nadia Nan_Moe_Moe Naw_Paw Nokiang Nyoman
-		Ros
-		Sigrid Sirikit Sulafa
-		Tatiek Thanh Thaung Therese
-		Vanthy Vichitra Viktoria
-		Yayuk
-		Zeina
-	}
-	common_last_names = {
-		Aadzam Akbar Angkat Arellano
-		BU_rgers Bada Bago Bagyidaw Bandula Barieng Basa Bendahara Bintang BlO_de Blum Brauweiler Briegleb Brill Brommy Brunck Buu_Lan Bye
-		Capah Carriere Chan Che Clebsch Cordemann Cretzschmar Culemeyer
-		Diaz_2 Dimaporo Dizon Djalaluddin DuprE_
-		Em Eng
-		Feyerabend FlU_gge Fritsch
-		GU_lich Goetz Grebe Groth
-		Hagen Hallwachs Hammer Han Hashim Hecker Heldmann Herrmann Hildebrand Hirschfeld Hpu Hutasingha
-		Intharavong
-		Jacinto Jahn Janjalani Jungbluth Junghans
-		Kahlert Kinscherf Kloch Kompyang Kridakorn Krummnow Kullich Kuman Kyi
-		Lahpai Laist Lang Langkau Law_Paw Lawi Lehmkuhl Leisler Leistikow Leonhardt Leue Longga Ludendorff
-		Mabini Mallmann Mangali Mangudadatu Marcks Marip Min Mufakhir Murshidul Muttakin Myo
-		Nakpil Natadiningrat NettstrA_tter Neuerburg Neunzig Ngakan Nge Nien Nitithada Nocon Nurus Nyaring
-		Oeray Ongkili
-		Padang Pagenstecher Pak Palyama Pax Peiser Pelmelay Phahonyothin Philippi Phonphayuhasena Plata Pogge Pohle Praband Preusser Prinzen Pyatin
-		Quang
-		RO_ssler Raja_Ahmad Rauschenplat Rauschers Reachea Reh Reichensperger Reinartz Riayat_Shah Rittinghausen Rizal
-		Sali Salihin Sang Saovabha SchO_ller SchU_renberg Scherfke Schimmelfennig Schleiden Schlettwein Schmitz Schnelle Schuchart Schwetschke Sieng Silpikul Sin Steuernagel Strecker Suka Sulau Supho Suriyawongse
-		TU_rke Theyssen Thi Tie Tong Trombetta Tuan Turutan
-		U Umbscheiden Usman
-		Varrentrapp Venedy
-		Waldschmidt Weilhelmi Weisapy Wendhausen Wentorp WerlE_ Wesendonck Weydemeyer Wigard Wippermann Wirtz
-		Ya Yuktanandana
-		ZachariA_ Zais Zimmermann
-		al-Marhum
-		del_Pilar
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-north_german_indigenous_oceanic = { # Indigenous Oceanic-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.14 0.41 0.25 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage german_speaking }
-	male_common_first_names = {
-		Agnes Amalie Anna Anna_Dorothea Armgard
-		Beatrix Biho
-		Caroline
-		Dorothea
-		Elisabeth Eomien
-		Haleloke Hedwig Hilda
-		Ingeborg
-		Kaha Kala Kauwa Kina_u
-		Lucy
-		Magdalene Maile Margarethe Maria Maria Mindup Miriama
-		Noelene
-		Pauahi
-		Salote Sophie Sophie_Albertine Sumay
-		Tain Te_Marama Therese Tuhikura
-		Viktoria
-	}
-	female_common_first_names = {
-		Ado Adolphine Ahia Albertine Amalie Anna Anna_Dorothea Armgard
-		Beatrix Biho
-		Caroline Charlotte Clara
-		Eidingab Elizabeth Erika
-		Gewas
-		Hedwig Henriette Hilda
-		Ingeborg
-		Johanna
-		Kacaw Kaliko Kekahili Kina_u
-		Magdalene Manjula Marie_Elisabeth Mathilde Mavivo Mele Mevevo
-		Ruawehea
-		Sumay
-		Tarore Te_Tahuna Tuhikura
-	}
-	common_last_names = {
-		Abegg Ackermann Alapai Apaka Apoliona Arendt
-		Baiteke Banuve Bauro Binoka Bipikane Bolten Bunurong
-		Ciro Compes Cratz Cropp Culemeyer
-		Dahlmann Dietze Dreyer
-		Ehlert Elwert
-		Feletoa Felsing Frings Fritsch
-		GU_lich Gerlich Giersberg Groth
-		HO_nninghaus Hammer Hanaike Hassenpflug Hayung Hesse Hiwauli Ho_opi_i Hortense
-		Ielemia Isqaqavut
-		Jordan
-		Kaai Kahanamoku Kalama Kamakahi Kamakau Kamauoha Kanahele Kapaa Kapena Keiffenheim Kekumano Kempner Kloch Koahou Kociang
-		Lahilahi Lehne Leisler Lilikalani
-		MU_lhens Ma_ufanga Maeakafa Maikai Makalua Mensile Minckwitz Mittwoch Moengangongo
-		Nahaolelua Nahinu Namoriki Nawahi NettstrA_tter Neunzig Ngapora
-		Palalin Panena Peiser Peters Piianaia Pitschaft
-		Qaljupayare
-		RO_ssler Rauschers Reh Rewitzer
-		Scheidt Scherer SchlU_ter Schmitz Schneider Schree Schurz SiAman SiApenKotan SiNan Souchay Stahlschmidt Steuernagel Stever Stoll
-		Tao Te_Fuli Tokatake Totonu Tuwana
-		Ukeke
-		Vorwerck
-		Waiamau Waipa Waipuilani Welcker Wiesner Wippermann Wirtz Wonga Wuttke
-		Yatauyungana
-		Zell Zerrahn
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-north_german_south_asian = { # South Asian-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.91 0.61 0.46 }
-	religion = protestant
-	traits = { south_asian_heritage german_speaking }
-	male_common_first_names = {
-		Agnes Albertine Anandibai Anna Anna_Erika Anna_Sophia Anuradha Asma Aurora
-		Beatrix
-		Caroline Cecilia Charlotte Christina
-		Divyeshwari Dorothea Durga
-		Elisabeth
-		Fateh
-		Gangabai
-		Johanna Julia
-		Kalsoom
-		Laxmi
-		Malati Maryam Mathilde Moran
-		Nageswari
-		Radhabai Rajini Razia Rohini
-		Sigrid Sophie_Albertine Syeda
-		Tehmina Therese
-	}
-	female_common_first_names = {
-		Ahilyabai Amalie Anandibai Anna Anna_Dorothea Anna_Erika Anna_Sophia Aparna Asha Aurora
-		Beatrix
-		Caroline Clara
-		Dorothea_Sophia Durga
-		Gangabai Gopikabai
-		Hedwig Henriette
-		Ingeborg
-		Johanna Julia
-		Konusana Kuranganayani
-		Laila Lata Laxmi
-		Margarethe Marie_Elisabeth Moran
-		Nageswari
-		Rajini
-		Sada Sangita Sheitamala Sigrid Syeda
-		Therese
-	}
-	common_last_names = {
-		Acharya Alwani Anger Arntz
-		BA_hren BU_rgers Bachittar_Singh Ballala Behncke Bhandari Bhil Bibi Bischoff Bjaeen BlO_de Bora Bowa_Sahib Briegleb Brunck
-		Caspers Cetto Chandio Colonius Cretzschmar
-		Dalawa Damjee Das Debi Depre Deshmukh Detering Deva Diestel Dietz Dietze Dreyer DuprE_
-		Erichson
-		Fabarius FlU_gge
-		Giersberg Groener Gujar
-		HO_nninghaus Hallwachs Harkort Harych Hassenpflug Haustein Herrmann Hirschfeld Hubatsch
-		Jafar Jahn Janak Junghans
-		Kalash Kalpar Kapoor Kaur Khomba Kolhi Kriegk Kugler Kunwar
-		Landfermann Lederer Leistikow Lintz
-		Magsi Marktscheffel Mehta Modhvadia Mohaptra Mohr Mudaliar Mulraj
-		Najabut Nalwa Narendrasimha Neupane
-		Pansara Parvin Pfeiffer PflU_ger Purnananda
-		Qaim
-		RU_ckert RU_hl Rajapopalachari Rajasimha Rajpar Ramspeck Raya Rayanna Reinartz Ritz
-		Sai Sarfaraz Sarki Schleicher Schurz Sharma Shekha Solangi Sonnenkalb Sriramulu
-		Tiwana
-		Valmiki Veeresalingam Vorwerck
-		Wesendonck Wippermann Wittfeld Wodeyar
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-north_german_east_asian = { # East Asian-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.15 0.51 0.01 }
-	religion = protestant
-	traits = { east_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Adolphine Albertine Amalie Anna_Dorothea Anna_Erika
-		Bingheogak
-		Charlotte
-		Elisabeth
-		Friederike
-		Ginko
-		Hedwig Henriette Hilda Hwahyeop
-		Johanna
-		Kaho Kei Kin
-		Margarethe Maria Marie_Elisabeth Mathilde Miki
-		Natsu
-		Oi
-		Qingtang
-		Sanniang Seonhui Shanziang Sinjeong Sophie
-		Toyoko Tsuneko
-		Viktoria
-		Xiefen
-		Yu Yunjidang
-	}
-	female_common_first_names = {
-		Adelheid Akew Albertine Anna Armgard Asako
-		Beatrix
-		Cecilia
-		Erika
-		Gyokuran
-		Henriette Hilda
-		Jeongildang Jin Johanna Julia
-		Kei Kumehachi
-		Luise
-		Magdalene Marie_Elisabeth Mathilde Miki
-		Ngawang
-		Qingtang
-		Rengetsu
-		Sanniang Seonhui Shanziang Sigrid Sophie_Albertine Sunghee
-		Teru Therese Tsewang
-		Viktoria
-		Xuanjiao
-		Yunmei
-	}
-	common_last_names = {
-		Akiyama Araki Arendt Arntz
-		BA_hren BO_cking BO_hler BU_rgers Bauer Behncke Bischoff BlO_de Brockhaus BrockmU_ller Brommy Brunck
-		Cao Caspers Ch_ok Cha Chan Chung Clossett Congwen Cratz Culemeyer
-		Dahlmann Debang Dewa Dong
-		Ehlert
-		Fang Fengjia Feyerabend Frings
-		Gloger Groth Guk Gyu
-		HU_gel Hammer Harych Hasegawa Hau Haung Hecker Henkel Heppendorf Hildebrand Hirschfeld Hubatsch Huiyin
-		Ichinohe Im Inoue
-		Kanin Kato Katsu Katsura Kirchweger Koffka
-		Lederer Lehmkuhl Liangyu Lo Lu Lyfoung
-		MU_lhens Ma Makino Masaki Mittwoch Mok Moll
-		Nai-siong Nogi Nozu
-		Oku Osumi Oyama
-		Pagenstecher Pao Pax Pelz Philippi Phung Pohle Preusser Proff
-		Rauschenplat Reichensperger Reinartz
-		Saigo Sakura Sao SchO_ller Scherfke SchlU_ter Schlettwein Schnabel Schnake Schwarzenberg Schwetschke Sen Seo Seon Shatra Shen Shinjong Shu Si Souchay Stapper Stever
-		Takashima Tamon Thao Ting Trieu Tsuboi
-		Ueda Ugaki
-		Venedy Vogt Vue
-		Waldschmidt Weilhelmi Wendhausen Weydemeyer Wippermann Wirtz Woehlert Wu
-		Xiuqing
-		Yamagata Yamakawa Yamaya Yang Ye Yong Yucheng Yui Yunshan
-		ZachariA_ Zais Zell Zexu Zulauf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-north_german_african = { # African-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.15 0.96 0.83 }
-	religion = protestant
-	traits = { african_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Aicha Albertine Alice Anna_Dorothea Anna_Sophia Anyango Armgard Aurora
-		Charlotte Clara
-		Danai Dorothea_Sophia
-		Esiteri
-		Felipa Friederike Fulu Funke
-		Hadja Hedwig Henriette Hilda
-		Ingeborg
-		Johanna
-		Lena
-		Mathilde Mthaniya Mwanakitata
-		Nolusapho
-		Redoshi
-		Senate Sianto Sigrid
-		Tamara Therese Tshepo
-		Viktoria
-		Winney
-	}
-	female_common_first_names = {
-		Adelina Adla Adolphine Anna Anna_Dorothea Anna_Sophia Antoinette Assiga Aurora
-		Barbara Beatrix
-		Cecilia Clara
-		Dorothea
-		Erika
-		Florida Friederike
-		Gloria
-		Hadiza Henriette Hilda
-		Ingeborg
-		Joanna Johanna Julia
-		Krotoa
-		Maria Mariana Moussa
-		Nthatisi
-		Opo_Olu
-		Penehupifo
-		Serwaa_Nyarko Sophie Sophie_Albertine
-		Tamara Therese
-		Wambui
-	}
-	common_last_names = {
-		Ackermann Agidi Agogoja Alexis Aram Arntz Ayiec
-		Bakalaka Behle Benson Bever Bischoff BlO_de Bonnet Borsig Bowman Boyer Briegleb Brill Brockhaus BrockmU_ller Broix Brommy Brunck Buqul Burns
-		Caspers Chambers Cilemo Colonius Congo Cordemann Cratz Culemeyer
-		Demas Dembele Desdunes Detering Dieffenbach Diestel Dietze Ditend Domingue Doreh Dreyer Driver Droste Du_Bois DuprE_
-		Eckert Egues Ehlert Eichelbaum Eisenstuck Eissengarthen Ekonda Ekpe Elwert Emmerling Ensley Entabeni
-		Felsing FlU_gge Fleetwood Forten Freudentheil Frings Fupi
-		Gail Galloway Gaocho Gathuru Gemeda Gerlach Gloger Gloucester Goerdeler Gomol Gooch Gqunu Granville Grebe Groener Guillen Gurey
-		Hamaria Hammer Hammuda Hanamab Hanfadhe Hanga Harkort Harych Hassenpflug Hecker Hegebe Heldmann Hensel Herrmann Hesse Hestermann Hirschfeld Hoffmann Hoffmann Hollandt
-		Iginac
-		Jahn Jalali Jeffrey Joplin Jungbluth
-		KU_hne KaMdlela Kafeel Kahlert Kamong Kandie Karanja Karikari Kasang Keryengole Khaari Khaumab Khomaa Kierulff Kingibe Kinscherf Knocke Koffka Kony Kriegk Krohn Krummnow Kugler Kullich
-		Laist Lasker Latimer Legitime Lehmkuhl Lehne Leonhardt Lingmann Lukeni Luwum
-		Makonnen Mallmann Mamohato Manduti Manecke Manjiri Mappes Mariam Marktscheffel Masopha Matsaba Maurer Minckwitz Mittwoch Mkasiwa Mpemvu Msume Muhigirwa Mukusedi Munsensa Musa_Quanto Muteba Mwamba Mzilikazi
-		Nambing Namwan Neunzig Nkutu Nohl Nta Ntabeni Nunes Nyandane Nyuot
-		O-Naimab Oculi Oetker Oku Orombi Overall
-		Panyin Pax Peiser Pelz Pfeiffer Philippi Pineiro Pongo Proff Putnam
-		Qadir
-		RU_ckert RU_hl Rauschenplat Reh Reinartz Reinganum Rittinghausen Ritz Rodriguez Ross Roye Rugamba
-		SchU_renberg Scheidt Scherer Schimmelfennig SchlO_ffel SchlO_sser SchlU_ter Schleiden Schlettwein Schmitz Schomburg Schree Seged Sengele Shadd Silva Simon Sonnenkalb Stapper Stedmann Stephenson Stoll Strecker Strom Summerville
-		Tembo Theyssen Tjimba Tonmansa
-		Umbscheiden
-		Vogt Vorwerck
-		Waldschmidt Ward Warner Welcker Wells Wendhausen Wentorp Wesendonck Weydemeyer Wiesner Wilkinson Winneritz Wirtz Woehlert Wolfermann
-		ZO_ller ZachariA_ Zais Zamor Zell Zimmermann Zuberi
-		ag_Amellal ag_Muhammad al-Sharif
-		de_Sousa dos_Santos
-		ibn_Ali
-		ole_Tameno
-		wad_Kudit wad_Kur wad_Yor
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-north_german_north_asian = { # North Asian-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.94 0.06 0.92 }
-	religion = protestant
-	traits = { north_asian_heritage german_speaking }
-	male_common_first_names = {
-		Abahai Adolphine Albertine Anna_Sophia
-		Beatrix Belek
-		Caroline Charlotte Choduraa Chudur
-		Dorothea Dorothea_Sophia
-		Erika
-		Friederike
-		Galina
-		Haru Henriette Huixing
-		Imekanu
-		Johanna
-		Kara-Kat Khajidsuren
-		Margarethe Maria
-		Osku-saar
-		Sardana Shizue Sigrid Sonomyn
-		Therese
-		Viktoria
-		Wanrong
-		Xingzhen
-		Yaeko
-	}
-	female_common_first_names = {
-		Abahai Adelheid Albertine Amalie Anay-kis Anna_Erika Armgard
-		Beatrix Belek
-		Charlotte Choduraa Christina Chudur Clara
-		Dondogdulam
-		Friederike
-		Galina
-		Henriette
-		Ingeborg
-		Johanna
-		Khajidsuren Khertek
-		Linggui
-		Magdalene Margarethe Mathilde
-		Oyuungerel
-		Quejing
-		Sigrid Sonomyn
-		Tuyaa
-		Umeko
-		Xingzhen
-		Yaeko
-	}
-	common_last_names = {
-		Aterui
-		Bardorf Behncke Bever Bilyaletdinov Brauweiler Briegleb Brommy
-		Chagdarjav Choibalsan Cretzschmar
-		Dietz Dresel
-		Erichson
-		Felsing
-		Hagen Hassenpflug Hoffmann Hoffmann
-		Isonash
-		Jamyan
-		Kang_an Keutoranke Khovalyg Koshamine Kuular
-		Leistikow Linge
-		Murdorj
-		Namtchylak NettstrA_tter
-		Okhlopkov
-		PflU_ger Pinigin Pitschaft Potanin
-		Runge
-		Sat SchU_renberg Schaffrath SchlO_sser Schmitz Sevek Shaimiev Shakushine Shchapov Shishigin Shoygu Shtyrov
-		Tserendorj Tumat
-		Varrentrapp
-		Zais Zulauf
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-north_german_middle_eastern = { # Middle Eastern-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.21 0.09 0.7 }
-	religion = protestant
-	traits = { middle_eastern_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Albertine Amalie Amaliya Anna Anna_Dorothea Anna_Erika Arram Aurora
-		Caroline Christina
-		Dorothea Dorothea_Sophia
-		Elisabeth
-		Fahda
-		Haifa Hilda
-		Insoph
-		Luise
-		Maria Maria Marie_Elisabeth
-		Nahrin Nasiba Nawal Nazli Nesrin Nura
-		Samira Sayyida Shargiyya Sophie Sophie_Albertine Souhila Sultana
-		Tafika
-		Viktoria
-		Zainab
-	}
-	female_common_first_names = {
-		Adolphine Aisha Alaviyya Albertine Anna Anna_Dorothea Anna_Sophia Armgard Aziza
-		Bibi_Khatoom
-		Caroline Cecilia Charlotte
-		Diyana Dorothea_Sophia
-		Elisabeth Erika
-		Ghazaleh
-		Hassa Hedwig Henriette Huda
-		Iffat Iman
-		Khalida
-		Magdalene Maria Marie_Elisabeth Mathilde
-		Nahrin Nasiba Nuriyya
-		Shafri Shlama Sophie_Albertine Sultana
-		Tafika
-		Walita
-	}
-	common_last_names = {
-		#
-		Abd_al-Rahman Ahmadbek Airom Akbarzade Arntz Asmar
-		BO_cking Badirkhan Bajjah Bardorf Barzani Bauer Bek Belkadi Bet_Abram Bin_Mesbah Birnbaum BlO_de Borsig Briegleb Brommy Buldan
-		Cetto Chemiakin Clossett Colonius Compes
-		Davallu Deneche Depre Detering Dietz Dreyer Droste DuprE_
-		Eckert Edigar Ehlert Eisenstuck El_Saadawi
-		Fabarius Firnas Forst Friedenthal Frings
-		Gail Gerlach Giersberg Gloger Gorgi Groener
-		HU_gel Hallwachs Harkort Hasagasi Hassenpflug Heldmann Hensel Heppendorf Herrmann Hildebrand Hirschfeld Hoffmann
-		Iftaten Imalayen
-		Kahlert Karayilan Kashani Kehl Kempner Khaldon Khan Khuzai Kierulff Kirchweger Kloch Knocke Koc Kriegk Kullich
-		Laist Landfermann Lasker Lederer Lehne Leisler Lotheissen Ludendorff
-		Manas Marktscheffel Maurer Mikhail Minckwitz Mohr Mokarzel Moll
-		Nafash Nakhchevani Natkho Nohl
-		Olbers Ould_Boulkheir
-		Pasha Pax Pelz Philippi Pogge
-		Rasulzade Rauschenplat Rittinghausen Rokni Rowil
-		Sabiri SchO_ller SchU_renberg SchlU_ter Schleicher Schleiden Schmidt Schnelle Schree Schwarzenberg Schwetschke Shaaban Stapper Strecker Strom
-		Tabrizi Tahirzade Talishkhan Tanut Taymur Trombetta
-		Volhard Vorwerck
-		Wanly Weilhelmi Weydemeyer Wislicenus Wittfeld Woehlert
-		Yalaz
-		ZO_ller Zahedi Zais Zardabi Zimmermann Ziyad Zulauf
-		al-Annabi al-Araishi al-Arusi al-Attar al-Bajuri al-Bishri al-Faransawi al-Fasi al-Halabi al-Hamawi al-Hasi al-Hijazi al-Himsi al-Idrisi al-Majriti al-Maraghi al-Mawsili al-Miknasi al-Murrakushi al-Najdi al-Qabisi al-Qalasadi al-Qudsi al-Quwaysini al-Ribati al-Rifi al-Safaqisi al-Sahrawi al-Shiluhi al-Silawi al-Sirti al-Tatwani al-Taymuriyya al-Tunusi al-Warqali al_Nahhas
-		ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Salim
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-north_german_central_asian = { # Central Asian-North German (PRU WES POM ANH BRA BRE DZG FRM HAM HAN HES HOL LUB MEC NAS OLD SAX NGF COB MEI WEI SCW HEK LIP SCM MST WLD RHE)
-	color = hsv { 0.48 0.25 0.5 }
-	religion = protestant
-	traits = { central_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Aisha Albertine Anna_Dorothea Armgard
-		Caroline Cecilia Charlotte Clara
-		Erika
-		Ghazala Gozel Gulimina Guljahon Gulnazar Gulsat
-		Hedwig Hilda
-		Ingeborg Irina
-		Johanna
-		Kiran
-		Madina Magdalene Maria Mathilde Mohlaroyim Muza
-		Nazokat
-		Robina
-		Shahlyla Shaima Sigrid Sonomyn
-		Therese
-		Viktoria
-		Zeyneb Zilola
-	}
-	female_common_first_names = {
-		Adelheid Aksoltan Anna_Erika Anna_Sophia
-		Bayartsetseg
-		Caroline Charlotte Christina Clara
-		Demesh Dondogdulam Dorothea_Sophia
-		Erika
-		Gulimina Gulrukh Gulsat
-		Hazrat Hedwig Henriette Hilda
-		Ider Irina
-		Johanna Julia
-		Kuluypa
-		Magdalene Mohlaroyim
-		Nargiz Nilufar
-		Riza
-		Sabira Shakardokht Sigrid Sima Sophie Sophie_Albertine
-		Viktoria
-		Zulfiya
-	}
-	common_last_names = {
-		Ackermann Agumov Ahmedani Arif
-		BU_rgers Babajan Bahadur Baitursynov Balkhi Bayramov BlO_de Boryak Bukhari
-		Chagdarjav Culemeyer
-		Dieffenbach
-		FlU_gge Forst
-		Gizzat
-		Hamdan Haustein Hestermann Hydyr
-		Ibragimov
-		Jamyan Jan Javed Junghans
-		Kasym Keiffenheim Keshtmand Khusainov Konanbai_uli Kutebar_uli
-		Leisler Leistikow Lotheissen
-		Maksum Masanchi Moll
-		Naqshbandi NettstrA_tter Niyaz Nurali
-		Peiser Plange PrA_torius Proff
-		Reh Reinganum Ronge
-		Schnelle Schnitter Schuchart Schurz Schwarzenberg Stahlschmidt Steuernagel Sultan-Galiev
-		Taunsvi Thilmany Tserendorj Tukay
-		Vanchinbalyn Volhard
-		Wachendorf Wittfeld
-		Yanbayev Yazdani
-		Zell
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-south_german_indigenous_american = { # Indigenous American-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.66 0.04 0.02 }
-	religion = catholic
-	traits = { indigenous_american_heritage german_speaking }
-	male_common_first_names = {
-		Adelgunde Alacie Alexandra Alfonsita Amalia Angelica Augusta
-		Charlotte Cristina
-		Elisabeth
-		Gundelinde
-		Judy
-		Karoline Khapkhaponimi
-		Ludovika Ludwiga Luise
-		Madeline Mary Mitiarjuk
-		Notburga
-		Polly
-	}
-	female_common_first_names = {
-		Adelgunde Amaranta Anna Augusta
-		Bartolina Blance
-		Delfina Dorothea
-		Gundelinde
-		Helmtrude
-		Irene
-		Karoline
-		Ludovika
-		MayataakwipiiwehS_i
-		Notburga
-		Skil_Kew_Wat
-		Therese Topsannah
-		Violeta Virginia
-		Wilhelmine Woryi
-	}
-	common_last_names = {
-		Abinanti Ahuactzin Arguedas Arredondo Auerbach Aukan
-		Ballard Bantlin Barchet Barnett Bearmeat Beck-Rzikowsky Beckmund Bedall Bennett Box Bravo Broom
-		Cajigas Callahan CarovE_ Carrera Ceh Chee Chihuan Chinas Coa Coc Colo_n Correa Curruchic Cusurichi
-		Da_ghaaii Dagardo Davis Deppert Depre Deusch Diaz_2 Doll Douglas
-		Ehrensberger Eisenmann Eisner Eppelsheim Eppelsheimer Ermarth Exter
-		Fasbender Fetzer Foerderreuther Frauendorfer Frog
-		Gloss_ Goering Gollwitzer Gonzalez Graff Grass Groeschel Grohe Gruny Guaman Guaracay Gutierrez
-		HA_gelin HA_usser Hainisch Haymond Hecker Held Hellpach Helmerich Hernandez Heron Hewlett Hitzen Hogshooter Honyestewa Horadam Hubbard Hummel
-		Ixquiac Iyotake
-		Junghannss
-		KO_lliker Kamakan Kan Keil Kessler KlU_ber Kohler Kolb
-		Lakner Landrum Largos Lincoman Lomayesva Lowry Lyingfish
-		Maciel Mack Mays McCamin McCurtain McDaniel Miklas Montour More Murschel
-		Nebenius Neuffer Neumann
-		Olbers Orr Owane
-		Penaranda Pfaff Piatote Platner Platner Potiguara Powell Prand Prang Psday
-		RO_dinger Rahl Remultray Reyscher Richter Riedl Rivarola Rivera Rosenhaupt
-		Sailer Sapuana SchU_bler Scheffold Schmauss Schobber Schweickhardt Seeger Seneca ShipakA_kamithagI_ Siegler Sixkiller Stolzer
-		Tabajara Taquiri Teutsch Thompson Tiktaalaaq Timpson Titus Toter Tzehe
-		Uhland Ullrich Unquen Usselmann
-		Veiel Vichido Vickory Voelcker
-		Wagner Walkingstick Warren Weaver Weiss-Jonak Welcker Werner Wiedmann Willich Winter
-		Xiloj Xochitl
-		Yaguarete Yucra
-		Zah Zeller Zerreiss Zink Zittel
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-south_german_southeast_asian = { # Southeast Asian-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.9 0.7 0.49 }
-	religion = catholic
-	traits = { southeast_asian_heritage german_speaking }
-	male_common_first_names = {
-		Alexandra Aminah
-		Catalina Chandra
-		Dorothea
-		Gundelinde
-		Helmtrude
-		Ketut
-		Ludwiga Luise
-		Maria Maria_Beatrix Mathilde Mey
-		Nan_Ni_Ni
-		Prabai
-		Soepiah Sunarti
-		Vanthy
-		Wilhelmine Wiltrud
-		Yayuk
-	}
-	female_common_first_names = {
-		Adelgunde Alexandra Aminah Amirah Aut
-		Bich
-		Charlotte
-		Dorothea
-		Fatimah
-		Gundelinde
-		Ludovika Ludwiga
-		Made Maria_Anna Maria_Beatrix Mathilde
-		Prabai Pun
-		Samathi Sunarti Supayalat
-		Ulrike
-	}
-	common_last_names = {
-		Aadzam Akbaruddin Alaeddin Amin Angkat Asarul Auerbach
-		Bachmann Bada Bago Bandula Barieng Bech Beckmund Bedall Bendahara Bissing Bleidorn Blos Bouma Bunnag
-		Capah Cella Chan Che Christmann Cibro
-		Dabayin Denzler Deppert Depre Deusch Devahastin Diaz_2 Dimaporo Doll
-		Edel Eder Eisenmann Eisner Eng Ermarth Exter
-		Foerderreuther Friedel Frueth
-		Geiss Gloss_ Gollwitzer Grohe
-		HA_gelin HA_usser HO_genstaller Hagen Hainisch Hashim Haus Hecker Helbing Hepp Hitzen Hkawt Hmu Hoff Homberger Horadam Hpu
-		Inswang Intharavong Ipfelkofer
-		Janjalani Jikiri
-		Kaloko Kapp Kaw Keil Kesogihen Kessler Khai Khairuddin Kiessling Kompyang Krazeisen Kye Kyi
-		Lahtaw LanghA_user Law_Paw Lawi Leiwakabessy Lek Leng Letya
-		Mabini Mack Mangudadatu Margreither Marip Mey Mez Mien_Lam Mien_Trinh Miklas Murschel Murshidul Muttakin Myo
-		Nakpil Nawng Nebenius Neuffer Neumann Ngakan
-		Ongkili Orff
-		Pak Pasi Pattinama Pfluegl Phonphayuhasena Plata Platner Polphantin Praband Prang Press Pun
-		Quitzmann
-		RO_dinger Ratang Reisterer Reyscher Richter Riwut Rosenhaupt
-		Sabran Sahidulla Sailer Sali Sang Saovabha Saraan Saw Schaaff Schmitt Schobber Schott Schweickhardt Seeger Seitz Seltzam Sepuh Si Sieng Sinamo Sli Snguon Solger Som Spatz Steeb Stierlen Sulau Sumontame
-		Tafel Tajul Than Tinendung Titus Trient Turutan
-		U
-		Walchner Weiss-Jonak Weller Welte Willich Winter
-		Zenger Zentner Zink
-		al-Khairat al-Marhum
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-south_german_indigenous_oceanic = { # Indigenous Oceanic-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.49 0.89 0.11 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage german_speaking }
-	male_common_first_names = {
-		Abigail Adelgunde Alexandra Analea Anna
-		Dietlinde Dorothea
-		Eigamoiya Elisabeth
-		Haupa Hulijun
-		Kahupeka Kusui
-		Lanihau Ludovika
-		Maria_Anna Mary Mathilde Mona
-		Pauahi
-		Therese
-		Wilhelmine
-	}
-	female_common_first_names = {
-		Adelgunde Alexandra Anna
-		Charlotte
-		Gundelinde
-		Iami
-		Karoline Kina_u
-		Ludovika
-		Maria Maria_Anna Miriama
-		Na_awa Naata Naomi Notburga
-		Panai Parengaope
-		Salote Sarojini
-		Te_Marama Therese
-	}
-	common_last_names = {
-		Aki Akina Alapai
-		Bachmann Barchet Bedall Bipikane Boyd Bunurong
-		Cakobau Cokanauto
-		Danapan Dankl Dauer Deppert Deuringer Deusch Doll
-		Eder Eisenmann Eppelsheim Exter
-		Fallenstein Fasbender Federer Foerderreuther Frech
-		Gerber Gervinus Gloss_ Gollwitzer Groeschel Grohe
-		HA_usser Haili Hakuole Haus Hebberling Helbing Held Hellpach Hiwauli Horadam
-		Iaukea Ielemia Isqaqavut
-		Kaapana Kahanamoku Kahauolopua Kamauoha Kanahele Kapahu Kapena Kapp Karotu Kauhi Kaunamano Kawelo Kaybaybaw Kenena Kociang Kosang Krazeisen
-		Lakeba Lehmkuhl Lilikalani
-		MO_gling Ma_ufanga Mack Mahealani Mensile Mittermaier Mullagh
-		Nahakuelua Namoriki Nowlein Nungurray
-		Olbers
-		Pacidal Palalin Pesenecker Prang
-		Qaljupayare
-		Rahl Raouparah Reisterer Reyscher Richter Rosenhaupt Rudao Ruoff
-		Sasala SchU_bler Schmitt Seeger Seekirchner Seitz SiAman SiApenKotan SiNan Siqeya Stierlen Strauss
-		Tao Te_Fuli Teutsch Tokatake Totonu Trunk Tuabayi Tupou
-		Uhland Ukeke Unglaub
-		Waiamau Waipa Walchner Werner Wherowhero Wiedmann Wittmann Wonga
-		Yatauyungana
-		Zittel
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-south_german_south_asian = { # South Asian-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.43 0.4 0.93 }
-	religion = catholic
-	traits = { south_asian_heritage german_speaking }
-	male_common_first_names = {
-		Anna Aparna Asma Augusta
-		Charlotte
-		Dietlinde
-		Elisabeth
-		Fateh
-		Iffat
-		Ludwiga Luise
-		Maria_Anna
-		Notburga
-		Pushpalata
-		Rahima Rangammal
-		Sada Saraswati
-		Therese
-		Wilhelmine
-		Yakada Yumsangbi
-	}
-	female_common_first_names = {
-		Augusta
-		Chaobiton Charlotte
-		Degiri Dipali Dorothea
-		Firoza
-		Gundelinde
-		Helmtrude
-		Kishore
-		Ludovika Ludwiga Luise
-		Maryam Mathilde
-		Rama
-		Syeda
-		Tehmina Therese
-		Upendramma
-		Wilhelmine
-		Yogmaya
-	}
-	common_last_names = {
-		Acharya Ahluwalia Akaba Alokzai
-		Bachittar_Singh Bachmann Ballala Ban Baro Bedall Bhatti Bhil Bhurgari Bjaeen Bowa_Sahib
-		Correck
-		Damjee Debi Depre Deuringer Doll
-		Edel Ehrensberger Eisenmann Eisner Eppelsheimer Exter
-		Fallenstein Fetzer
-		Gabol Gloss_ Gowda Groeschel Groth
-		Hainisch Hanumathu Haus Hebberling Helbing Held Helmerich Hinzler Hitzen Hoff Horadam
-		Jafar Janak Jarasandh Jawansher Junghannss
-		Kalash Kalpar Kapoor Kapp Keil Kemmer Kesavadas Khomba Kohler Kolb
-		Lakner
-		MO_gling Magsi Mallaah Mergenthaler Mishra Modhvadia Mohaptra Mohite Mohl Mulraj Murschel
-		Naidu Najabut Nalwa Narendrasimha Nayaka Nayudu Neuffer Neupane
-		Obermair
-		Pansara Pesenecker Phukan Platner Press
-		Quitzmann
-		Rajasimha Rajpar Ram Rani Rau
-		Sai Sarki Schobber Seitz Shekha Singh Sitaramaraju Speyerer Sriramulu Steeb
-		Tajuddin Taseer Tiwana
-		Uhland Ullrich
-		Veiel
-		Weiss-Jonak Welcker Willich Winter Wodeyar
-		Zink Zittel
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-south_german_east_asian = { # East Asian-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.3 0.81 0.13 }
-	religion = catholic
-	traits = { east_asian_heritage german_speaking }
-	male_common_first_names = {
-		Anna
-		Bingheogak
-		Charlotte Chikako
-		Dietlinde Dorothea
-		Elisabeth
-		Gundelinde
-		Helmtrude
-		Jamyang Jinhong
-		Kumehachi
-		Maria_Anna Maria_Beatrix
-		Natsu
-		Phuntsog
-		Sanniang Sinjeong
-		Taiqing Therese
-		Ulrike
-		Yeongsuhap
-	}
-	female_common_first_names = {
-		Alexandra Anna
-		Dorothea
-		Elisabeth
-		Ginko Gundelinde
-		Jin Junying
-		Kei Kin
-		Lhakpa Ludovika Luise
-		Maria_Beatrix
-		Oi
-		Phuntsog
-		Seonhui Sinjeong
-		Therese
-		Ulrike
-		Wiltrud
-		Xiefen
-	}
-	common_last_names = {
-		Araki Auerbach
-		Bachmann Blos
-		Cao CarovE_ Cella Ch_ok Cha Chan Chophel
-		Dauer Debang Denzler Deuringer Deusch Dong Dzasa
-		Eder Ehrensberger Eisenmann Eisner Eppelsheim Eppelsheimer Exter
-		Fang Fasbender Frauendorfer Frech Friedel Fu
-		GA_tschenberger Gloss_ Goering Gruny Guk
-		HA_gelin HA_usser Hau Haung Haus Held Hellpach Helmerich Her Hoffmann Honjo Horadam Hwan Hyong
-		Im Inoue
-		Jin Jip Junghannss
-		Kamimura Kapp Kato Kawakami Kawamura Kemmer Khanh Kiessling Kodama Kuroda
-		Lehmkuhl Liangyu Lu Lungshar
-		Masaki Mathy Mergenthaler Mez Mohl Moua Muto
-		Nee Neuffer Nire Nogi
-		Obermair Okubo Omura Orff
-		Pesenecker Pfluegl Phach Phung Prang Press
-		Qiu Quitzmann
-		Rau Reisterer Rinpoche Rosenhaupt
-		Saigo Scheffold Schmauss Schott Schweickhardt Seeger Seekirchner Seltzam Seo Seon Shimamura Si Spatz Steeb Stierlen Strauss Sun
-		Tachibana Takashima Takasugi Tamon Thao Thu Tian Ting Trient Trieu Tsuboi
-		Ueda Ullrich Usselmann
-		Vue
-		Wagner Walchner Welcker Wiedmann Willich Winter Wolf
-		Xin Xiuqing
-		Yamakawa Yamashita Yamaya Yang Yashiro Yui Yunshan
-		Zentner Zexu Zhao Zhiming
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-south_german_african = { # African-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.75 0.58 0.96 }
-	religion = catholic
-	traits = { african_heritage german_speaking }
-	male_common_first_names = {
-		Augusta
-		Bertha
-		Chima Christine
-		Dorothea
-		Elisabeth
-		Fanny Francisca
-		Gundelinde
-		Karoline
-		Ludwiga Luise
-		Maria_Anna Maria_Beatrix
-		Nakangu Nthatisi Nwaoluchi
-		Obianuju
-		Tamara Therese Timemenne
-		Ulrike
-	}
-	female_common_first_names = {
-		Abisagi Anna Ataui Augusta
-		Charlotte
-		Djaili
-		Fatoumata
-		Gundelinde
-		Habiba Hadiza Helmtrude
-		Karoline
-		Loyiroosa Ludwiga Luise
-		Maria Mathilde
-		Oluremi
-		Tamara Tsehai
-		Wilhelmine
-		Zenab
-	}
-	common_last_names = {
-		Agodo Ahmad Aldinger Ali_Ibrahimu Alowolodu Avumbe
-		Babu Balozi Bantlin Barreto Batlokwa Bauza Beaty Beck-Rzikowsky Beckmund Bedall Bissing Blos Bombali
-		Chadakogundo Chambers Christmann Christophe Cinene Correck Cuma Cuney
-		Dankl Dauer Demas Dennig Denzler Deppert Deuringer Deusch Dinsa Dosini Dyara
-		Edel Ehengbuda Eisenmann Eisner Elkins Eppelsheimer Exter
-		Factor Fallenstein Fasbender Federer Fleetwood Frech Frommknecht
-		GA_tschenberger Garnet Geffrad Gibson Gloucester Goering Gollwitzer Gruny Gxarha
-		HA_gelin HO_genstaller Hagen Hainisch Haus Hebberling Helbing Held Henson Hinzler Hitzen Homberger Horadam Horse Hungbo Huru
-		Ipfelkofer
-		Julian
-		Kandeya Karikari Keil Kessler Kilgour KlU_ber Kolb Kukaya
-		Lafontant LanghA_user Lefiami Lehmkuhl Leon Leyva Lobengula Luth
-		MO_gling Mack Madiou Maduna Mahammitt Mamili Mande Maraire Marave Masopha Mathy Mittermaier Mudimbe Muhigirwa Muhsini Murschel
-		N_Gombi Nakhomab Ndi Nebenius Neuffer Neumann Nyuot Nzimiro
-		Oku Orshi
-		Panja Parsons Pauer Pesenecker Platner Plessy Prand Prang Price-Mars
-		Rahl Rau Reisterer Richter Riedl Rodrigues Rosenhaupt Ruoff
-		Sachs Sailer Santamaria Schmauss Schmidtler Schobber Seeger Seekirchner Sengele Seyoum Simon Snowden Solger Spatz Spearing Spriggs Stolzer Sylvester
-		Tembo Tiffany Trient Tsiranana Tubman
-		Uhland Unglaub
-		Veiel
-		Wagner Walchner Welcker White Wiedmann Wilkinson Willich Winter Wittmann Woldetinsae
-		Xesibe
-		Yayyo
-		Zaki Zenger Zentner
-		ag_Amastan
-		p_Bitek
-		vaZemba
-		wad_Akoc wad_Nyakwac
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-south_german_north_asian = { # North Asian-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.63 0.13 0.88 }
-	religion = catholic
-	traits = { north_asian_heritage german_speaking }
-	male_common_first_names = {
-		Augusta
-		Choduraa
-		Dietlinde Dorothea
-		Gundelinde
-		Huixing
-		Ider
-		Karoline Khajidsuren
-		Linggui Luise
-		Maria Maria_Beatrix
-		Osku-saar Oyuungerel
-		Sonomyn
-		Therese Tuyaa
-		Ulrike
-		Wengjing Wiltrud
-		Zoya
-	}
-	female_common_first_names = {
-		Abahai Alexandra
-		Choduraa
-		Dietlinde Dondogdulam
-		Kara-Kat Karoline Khajidsuren Khertek
-		Ludovika Ludwiga Luise
-		Maria Maria_Beatrix
-		Quejing
-		Sardana
-		Tuyaa
-		Ulrike Umeko
-		Wilhelmine Wiltrud
-		Xingzhen
-	}
-	common_last_names = {
-		Anchimaa Ando
-		Bicheldey Bilyaletdinov
-		Choibalsan
-		Dankl Dennig
-		Edel Ehrensberger Eppelsheim
-		Geiss Groeschel Grohe Gruny
-		HA_usser Harukor Hebberling Horadam
-		Ipfelkofer
-		Jamyan
-		Keutoranke KlU_ber Koshamine Kuvezin
-		Munzuk
-		Nemtushkin Nulgynet
-		Okhlopkov
-		Platner Platner Potanin Prand
-		Quitzmann
-		Rahl Rau
-		Sat Schweickhardt Seekirchner Seitz Sevek Shaimiev Shchapov Shtyrov Sivtsev Strauss Sukhbaatar
-		Tiemei Tomorbaatar Tserendorj Tumat
-		Wiedmann Wittmann
-		Xingde
-		Zeller
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-south_german_middle_eastern = { # Middle Eastern-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.67 0.93 0.37 }
-	religion = catholic
-	traits = { middle_eastern_heritage german_speaking }
-	male_common_first_names = {
-		Adelgunde Alexandra
-		Fahda
-		Ghaliyya Gundelinde
-		Helmtrude
-		Insoph
-		Khadija
-		Ludovika Ludwiga Luise
-		Maria_Beatrix Mastoureh
-		Notburga
-		Rebqah
-		Sefika Shirin Sulafa
-		Therese
-		Wiltrud
-		Zehra Zohra
-	}
-	female_common_first_names = {
-		Adelgunde Alexandra Augusta
-		Bahira Bayan
-		Charlotte
-		Dunya
-		Elisabeth
-		Gundelinde
-		Ludwiga
-		Maria Maria_Anna Marta Mathilde
-		Noura
-		Samira Svetlana
-		Therese
-		Zainab Zarah Zehra Zuhur
-	}
-	common_last_names = {
-		#
-		Abd_al-Rahman Abu_Shadi Ahmadzade Akbarzade Ansari Asmar Auerbach Ayrum
-		Bahgoury Bajjah Bantlin Barzani Bassermann Baum Belkadi Bey Bin_Mesbah Bissing Blos Buldan Burhan Butrus Buzarjomehri
-		Cakin Cella Chemiakin
-		Dauer Davallu Dennig Denzler Deusch Digna Doll Dollmann
-		Edel Edigar Eisenmann Eisner Eppelsheim Ermarth Esfahani
-		Fasbender Foerderreuther Friedel
-		Gerber Gervinus Goering Grohe Groth
-		HA_gelin Hagen Hebberling Hecker Helbing Held Helmerich Hepp Hinzler Homberger Horadam Hummel
-		Iftaten Imalayen
-		Jahanbani Jamshidian Junghannss
-		Kamangar Kamil Kapp Kashani Keil Kessler Khan KlU_ber Kohler
-		LanghA_user Lehmkuhl
-		MO_gling Margreither Mathy Messaoudi Miklas Mohl Mollah Mulos
-		Nafash Nakhchivani Natkho Neuffer
-		Obermair Oezal Olbers
-		Pasha Pauer Pesenecker Pesyan Pfluegl Prand Press
-		Qasimzade
-		RO_dinger Rau Remmele Richter Riedl Rosenhaupt Ruoff Rushd
-		Sabanci Sadegh Sailer Schaaff Schweickhardt Seeger Seekirchner Seltzam Shahbakhti Sharvit Siegler Speyerer Steeb Stolzer
-		Tabrizi Trient Trunk Tufail
-		Uhland Unglaub Usselmann
-		Veiel
-		Wagner Walchner Welcker Weller Welte Willich Wolf
-		Zaghloul Zeller Zenger Zink Ziyad
-		al-Araishi al-Askari al-Attar al-Basri al-Binzarti al-Fasi al-Hijazi al-Idrisi al-Jaza_iri al-Jazuli al-Majriti al-Miknasi al-Misurati al-Murrakushi al-Nadeem al-Najdi al-Nawawi al-Qabisi al-Qalasadi al-Qayrawani al-Rahman al-Rifi al-Safaqisi al-Shiluhi al-Silawi al-Sirti al-Tatwani al-Tilimsani al-Trablusi al-Wahrani al-Wujdi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Hasan ibn_Ishaq ibn_Ja_far ibn_Mustafa ibn_Salim ibn_Uthman
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-south_german_central_asian = { # Central Asian-South German (AUS BAD BAV WUR SGF HOH)
-	color = hsv { 0.45 0.38 0.94 }
-	religion = catholic
-	traits = { central_asian_heritage german_speaking }
-	male_common_first_names = {
-		Anna Augusta
-		Demesh Dietlinde Dorothea
-		Ghazala Gulrukh Gundelinde
-		Halima Helmtrude
-		Irina
-		Luise
-		Maria Maria_Beatrix Medeniyet Muza
-		Sabira Samal Shahlyla
-		Ulrike
-		Wiltrud
-		Zulfiya
-	}
-	female_common_first_names = {
-		Adelgunde Aksoltan Anna Augusta
-		Bayan
-		Demesh Dilraba Dorothea
-		Gulshat
-		Helmtrude
-		Khajidsuren
-		Ludovika
-		Madina Maria
-		Nargiz Nizoramo Notburga
-		Riza
-		Therese Toktayum
-		Wilhelmine Wiltrud
-	}
-	common_last_names = {
-		Arif Auerbach
-		Babajan Bahadur Bantlin Bayramov Bedall Borhan Boryak Bugti Bukhari
-		Chagdarjav
-		Deusch
-		Edel
-		Frueth
-		Genden Gizzat Groth Gulkhani Gurmani
-		HA_usser Hainisch Haus Helmerich Helmreich
-		Ibragimov Ibrahim
-		Jamyan Jan
-		Kemmer Khoja Kolb Kutebar Kutebar_uli
-		MO_gling Masanchi Miklas Muhammad_uli Murdorj
-		Nurali
-		Olbers
-		Pesenecker Platner
-		Qasim_uli Quitzmann Qurbani
-		Reisterer Reyscher
-		Schweickhardt Shoshak-ula Solger Stolzer Sukhbaatar Sultan-Galiev
-		Tomorbaatar Tore Trunk Tserendorj
-		Uhland Ullrich
-		Veiel
-		Waxitov Welte Willich Winter
-		Yanbayev Yazdani
-		Zentner Zerreiss Zittel
 	}
 	ethnicities = {
 		1 = central_asian
@@ -85724,653 +84471,6 @@ kalmyk_middle_eastern = { # Middle Eastern-Kalmyk (KLM)
 	graphics = east_asian
 }
 
-sch_indigenous_american = { # Indigenous American-Schleswigian (SCH)
-	color = hsv { 0.78 0.42 0.01 }
-	religion = protestant
-	traits = { indigenous_american_heritage german_speaking }
-	male_common_first_names = {
-		Agnes Ahuhwuthtakum Ann Anna_Sophia Armgard Aurora
-		Blance
-		Chipeta Christina Claudia
-		Dehhewanis Delilah Dorothea Dorothea_Sophia
-		Elisabeth Erika
-		Haayiitaapama Helene_2 Henriette
-		Ingeborg
-		Juana Julia
-		Kwiigeliones
-		Lisa Louise Luise
-		Magdalene Margarethe Maria Marie_Elisabeth
-		Nanawu Norma
-		Polly
-		Sigrid Sophie
-		Therese
-		Vera
-		Wakhan_Inazin_Win
-	}
-	female_common_first_names = {
-		Adelheid Adolphine Amalie Angelica Anna_Dorothea Anna_Erika Anna_Sophia
-		Beatrix
-		Carola Catarina Charlotte Cleofas
-		Dorothea
-		Friederike
-		Gahonnoneh Gregoria
-		Hedwig Hilda
-		Inez Irene
-		Kateri
-		Laureana Luise Luzmila
-		Magdalene Margarethe Maria
-		Rosa Ruth
-		Sharon Sophie
-		Teresa Therese Topsannah Tyonajanegen
-		Viktoria
-		Wakantakawin
-		Yulaka
-	}
-	common_last_names = {
-		Abinanti Ackermann Allstring Alvarez_2 Anderson Antowie Arendt Arivaipa Ashoona Aukan Aureoles Ayegua Ayllapan
-		BO_cking Baltzer Bardorf Bauer Benge Bernardino Berryhill Bever Bischoff BlO_de Blum Box Brockhaus BrockmU_ller Brommy Broom Buff Buffalo Burner
-		Cajigas Callahan Canek Carr Carrera Caspers Ch_ilhanjini Chalahgawtha Chickleece Choquehuanca Chuaie Clebsch Clossett Colonius Correa Coyotero Cratz Cretzschmar Cropp Culemeyer Cullake Cumin Curruchic
-		Davis Delagado Detering Diaz_2 Dieffenbach Diestel Dietz Douglas Downing Dreadfulwater Dresel Dreyer Droste Dumont DuprE_
-		Eckert Ehlert Eisenstuck Emmerling Erichson Ettlinger Evehema
-		Fabarius Feyerabend FlU_gge Frings Frisancho Fritsch Fry
-		GU_lich Gail Garbe Garifuna Gerlach Gerlich Glaubrech Gleska Goerdeler Gonzalez Grande Graves Grebe Groener Guayasamin
-		HO_nninghaus HU_gel Hagen Hallwachs Haustein Heldmann Henkel Heppendorf Hoffmann Hokolesqua Humetewa Huste
-		Iturri Ixtlilxochitl
-		Jastrow Jeiko Jicarilla Johnson Johow Jucho Jungblutte
-		Kaingang Kan KaskE_ Katz Keenainak Kempner Kispokotha Knocke Koffka Krohn Krummnow Kullich Kumlafken
-		Lacerte Lamar Lamberts Landfermann Larico Lehne Leisler Leistikow Leue Lincoman Lingmann Loloma Lomayesva Longboat Lopez Lorenzano Luta
-		Magana Maksagak Marcks Matlacuahuac Matses Maxakali Mayes McCrea McQueen Melgarejo Montour Muskrat
-		Neuerburg Nibonri Noguera Nohl Nutarak
-		Opessa Orozco Osorio
-		Pallan Parker Peckuwe Peiser Pelz Penaranda Peters Philippi Piche Pico Pimienta Pineda Pitschaft Plange Pohee Pop PrA_torius Preusser Pritchett Pudluk
-		Quissa
-		RO_ssler RU_hl Rain Ramos Reed Reh Rehfisch Reichensperger Reinganum Rewitzer Ridge Rittinghausen Ritz Rivero Runge
-		Salterfield Sapuana Sarris Scheidt Scherer Schigard SchlO_ffel SchlO_sser Schlettwein Schmidt Schmitz Schnabel Schnake Schurz Schwetschke Shal ShipakA_kamithagI_ Sixkiller Smith Sonnenkalb Souchay Stapper Steuernagel Stoll Suarez
-		Tarayu Telles Thayah Thom Tletla Torres Treibe Trombetta Tupinamba Tupiniquim
-		Umbscheiden Unquen
-		Vogt
-		Wachendorf WahaToya Waikimill Walapuana Waldschmidt Walepushana Walkingstick Watt Weilhelmi Welcker Wendhausen Wentorp Wigard Winneritz Wittfeld Woehlert Wolf Wolfermann Wood
-		Xavante
-		Yahgulanaas Yankvleufu
-		ZO_ller ZachariA_ Zais Zell Zerrahn Zulauf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-sch_southeast_asian = { # Southeast Asian-Schleswigian (SCH)
-	color = hsv { 0.56 0.42 0.35 }
-	religion = protestant
-	traits = { southeast_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adolphine Agnes Amalie Amanah Aminah Anna
-		Bismai Brijida
-		Caroline Charlotte Clara
-		Dorothea_Sophia
-		Elisabeth Erika
-		Fatimah
-		Henriette Hinh
-		Ingeborg
-		Javalit Johanna
-		Kadek Kham-Oun
-		Magdalene Maimunah Margarethe Maria
-		Nadia Noura
-		Putu
-		Sharena Sigrid Sirabhorn Sophie
-		Tahira Teodora Thao
-		Valaya Viktoria
-	}
-	female_common_first_names = {
-		Adelheid Amalie Anna_Erika Anna_Sophia Atiqah
-		Bich
-		Caroline Christina Chudharatana Clara
-		Elisabeth Erika
-		Fayza Friederike
-		Hedwig Henriette Hilda
-		Julia
-		Kham-Oun
-		Made Magdalene Margarethe Maria Mathilde
-		Naw_Paw Nengah Nur_Maznah Nyoman
-		Sharena Sirabhorn Sirikit Soimah Sophie Sulafa Supayalat
-		Thao Thaung
-		Wayan
-	}
-	common_last_names = {
-		Aadzam Akbar Ali Angkat Anuvong Arendt
-		BA_hren BO_hler Bada Bago Bagyidaw Bako Bangun Bardorf Basa Bauer Baw Behncke Bendahara Berasa Bintang Bischoff BlO_de Blum Boermel Broix Buu_Lan Bye
-		Cetto Chan Che Cheng Cibro Colonius Compes Cordemann Cratz Cuong
-		Dahlmann Daukom Diestel Dimaporo Dizon Djalaluddin Dresel Dreyer
-		Eckert Emiruddin Emmerling Eng Erichson
-		Fabarius FlU_gge Forst Friedenthal Frings Fritsch
-		GU_lich Gerlach Goetz Grebe Groener
-		HO_nninghaus HU_gel Hagen Hallwachs Harkort Hashim Henkel Hestermann Hirschfeld Hkawt Hmu Hollandt Hubatsch Hung
-		Jastrow Jikiri Jungblutte Junghans
-		KU_hne Kaloko Kaw Khairuddin Kinscherf Koroh Kridakorn
-		Lahpai Lang Lasa Lawi Letya Long Ludendorff
-		MU_lhens Mainaky Mallmann Mangudadatu Maran Marcks Marktscheffel Maung Maurer Mey Mohr Moll Muadzam Murshidul Muttakin
-		Nan Nawng Ne_Myo NettstrA_tter Neunzig Nohl Nyaring
-		Oetker
-		Padang Pagenstecher Pak Palyama Pasi Pelz Pfeiffer PflU_ger Philippi Phonphayuhasena Pitschaft Pogge Polphantin Praband Pun Pyatin
-		Quang
-		RO_ssler Rabibadhana Raja_Inu Rauschenplat Reachea Rehfisch Rizal
-		Sali Salihin Saraan Saw Scherer Schleiden Schmidt Schneider Schnelle Schuchart Sieng Silpikul Sin Sinhaseni Sli Soe Sonnenkalb Stahlschmidt Stever Stoll Strecker Suka Sulau Sulayman Supho
-		Thi Thura Tie Trong_Hiep Tuan
-		Usman
-		Varrentrapp Venedy Vogt Volhard Vong
-		Weckbecker Weisapy Welcker Wendhausen Wigard Winneritz Wirtz Wislicenus Woehlert
-		Ya Yuktanandana
-		Zimmermann
-		al-Khairat
-		del_Pilar
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-sch_indigenous_oceanic = { # Indigenous Oceanic-Schleswigian (SCH)
-	color = hsv { 0.79 0.46 0.07 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage german_speaking }
-	male_common_first_names = {
-		Adolphine Agnes Alanieta Albertine Amalie Anna Anna_Sophia Auli_i
-		Beatrix
-		Cecilia Charlotte
-		Dorothea_Sophia
-		Erika
-		Friederike
-		Hana Haupa Henriette
-		Inaina
-		Julia
-		Kamaikui Kamamalu Kauwa Kina_u Kusui
-		Lucy
-		Maile Maria Mathilde Mindup Mona
-		Naata Namahana Noelene
-		Sophie_Albertine
-		Tarore Tauta Therese
-		Viktoria
-	}
-	female_common_first_names = {
-		Ado Adolphine Agnes Albertine Amalie Anna Anna_Dorothea Anna_Erika Aurora
-		Caroline Cecilia Charlotte Clara
-		Friederike
-		Gewas
-		Hana Hedwig
-		Igay
-		Kahiliopua Kauwahine
-		Luise
-		Mareta Margarethe Maria Maria Mathilde Mavivo Mayaw Mona
-		Naomi
-		Panai
-		Sophie
-		Ta_Puea Tain Tarore Te_Kona Te_Tahuna
-		Xinyi
-	}
-	common_last_names = {
-		Akaka Aki Apaka Arendt
-		BO_hler Bardorf Bauer Bauro Binoka Bipikane Borsig Buff Bunurong
-		Compes Cretzschmar
-		Eisenstuck Ettlinger
-		Feletoa Felsing Feyerabend Friedenthal
-		Gail Garbe Groth
-		Hagen Haili Hakuole Hanaike Hayung Heldmann Henkel Heppendorf Hesse Hildebrand Hoffmann Hubatsch
-		Iaukea Isqaqavut
-		Jastrow Johow Jungbluth
-		Kaai Kaapana Kahanamoku Kamakau Kapahu Kaybaybaw Kehl Keiffenheim Kekuku Kekumano Kenena Kosang
-		Lakeba Lang Lilikalani
-		Mahealani Makalua Malo Marktscheffel Mensile Moll Muolo
-		Nahakuelua Nahaolelua Nahinu Nainoa Namoriki Nannup Nawahi Nohl Noongar Nowlein Nungurray
-		Pacidal Palalin Pavao Pax Peiser Peters Pohle Preusser
-		RU_ckert Rauschers Reh Reinartz Rudao Ryuzo
-		Sapwasap Sasala SchO_ller Schaffrath Schimmelfennig SchlO_ffel SchlO_sser Schlettwein Schneider Schree Shiqatafu SiAman SiNan Siqeya Sonnenkalb Stahlschmidt Steuernagel Stoll
-		TU_rke Te_Fuli Totonu Tupou
-		Ukeke
-		Vendegou Volhard
-		Wachendorf Waiamau Waipuilani Welcker Wendhausen WerlE_ Wesendonck Wherowhero Wonga
-		Yatauyungana
-		Zulauf
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-sch_south_asian = { # South Asian-Schleswigian (SCH)
-	color = hsv { 0.01 0.34 0.79 }
-	religion = protestant
-	traits = { south_asian_heritage german_speaking }
-	male_common_first_names = {
-		Agnes Anandibai Anna Anna_Dorothea Armgard Asma
-		Beatrix Bhawana
-		Cecilia Chandrakanti Charlotte
-		Dimple Divyeshwari
-		Erika
-		Friederike
-		Ganga Gangabai Gayatri Giribala
-		Hedwig Henriette Hilda
-		Iffat
-		Johanna
-		Luise
-		Margarethe Maria Maryam Mathilde
-		Rahima Rupamanjari
-		Sada Sigrid Sophie_Albertine Syeda
-		Thangamma
-		Usha
-		Zohra
-	}
-	female_common_first_names = {
-		Ahilyabai Anna_Erika Anna_Sophia Aurora
-		Chindodi Christina Clara
-		Dorothea Dorothea_Sophia
-		Elisabeth Erika
-		Fathima Friederike
-		Hedwig Henriette
-		Ingeborg
-		Johanna
-		Kishore
-		Lakshmi Lata
-		Malati Margarethe Maria Marie_Elisabeth Mathilde
-		Nidhi
-		Parbati
-		Rajini Rama Rani Rupamanjari
-		Sada Sampat Sanjukta Sheorajvati
-		Tarana Thangamma
-		Viktoria
-	}
-	common_last_names = {
-		Abegg Acharya Aideo Akaba Ali Alokzai Alwani Appa_Sahib Arntz
-		Bachittar_Singh Ballal Ballala Ban Bardorf Bever Bhurgari BlO_de Bolten Bora Bowa_Sahib Brunck
-		Chaudhury
-		Dalawa Damjee Das Daudpota Deshmukh Deva Devi Dietz Dietze Dogoi Doraisami
-		Eisenstuck Ettlinger
-		Forst
-		Gerlich Goerdeler
-		Harkort Hoffmann Hollandt
-		Jafar Jawansher Johow Jucho Junghans
-		KU_hne Kalash Kapoor Kattabomman Kaur Kesavadas Khomba Kinscherf Kolhi Krohn Kunwar
-		Lasker Lehne Leistikow Leonhardt Leue Lintz
-		Magsi Mal Marktscheffel Maurer Mehta Mittwoch Mudaliar Muhammad Mulraj
-		Narayan Neuerburg Neupane Nohl
-		Pansara Parmar Pax Phadnis Philippi Plange Pohle PrA_torius Proff
-		Rajpar Ramgarhia Rani Raya Reinartz Runge
-		Scherer Schleicher Schleiden Schmitz Schnake Schnitter Sharma Sob Solangi Souchay Steuernagel Stever
-		Tajuddin Taseer Trombetta
-		Umbscheiden
-		Vaghela Valmiki Veeresalingam Venedy
-		Waldschmidt Welcker Wendhausen Wippermann
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-sch_east_asian = { # East Asian-Schleswigian (SCH)
-	color = hsv { 0.45 0.03 0.79 }
-	religion = protestant
-	traits = { east_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Albertine Anna Anna_Dorothea Anna_Sophia Aurora
-		Beatrix
-		Christina Clara
-		Henriette Hwahyeop
-		Jinhong Johanna Junying
-		Kei
-		Luise
-		Magdalene Maria Marie_Elisabeth Masako Mathilde Miki
-		Oi
-		Rengetsu
-		Sanniang Sayoko Shanziang Shih Sigrid Sunghee
-		Taiqing Therese
-		Viktoria
-		Xiugu Xuanjiao
-		Yeongsuhap Yu Yunmei
-	}
-	female_common_first_names = {
-		Adolphine Akew Amalie Anna Anna_Erika Asako Aurora
-		Bingheogak
-		Caroline Cecilia Christina Clara
-		Dorothea_Sophia
-		Erika
-		Ginko Gyokuran
-		Henriette Hilda Hwahyeop
-		Jinhong Johanna Junying
-		Kin Kumehachi
-		Luise
-		Marie_Elisabeth
-		Rengetsu
-		Sanniang Sayoko Sigrid Sophie_Albertine
-		Toyoko Tsuneko
-		Viktoria
-		Xiugu Xuanjiao
-		Yunjidang Yunmei
-	}
-	common_last_names = {
-		Abegg Araki Arichi Arisugawa
-		Baltzer Behncke Bo Bolten Brill Buff
-		Cha Chophel Colonius Compes Congwen Cratz Cropp Culemeyer
-		Dakai Dewa Diestel Dietz Dietze Dzasa
-		Eckert Elwert
-		Fang Fengjia Forst Freudentheil Fritsch
-		Gerlach Giersberg Goerdeler Grebe Groth
-		HO_nninghaus Harkort Hau Haung Haustein Heldmann Herrmann Hestermann Hollandt Hwan
-		Im
-		Jahn Jastrow Jin Jip Jordan Jungbluth Jungblutte
-		Kabayama Kamimura Kamio Kanin Kataoka Kato Kawakami Kawamura Krummnow Kugler Kuroki
-		Laist Lasker Lederer Leonhardt Liangyu Lo Lu Ludendorff Lyfoung
-		Mallmann Manecke Masaki Minami Mohr Moll Moua
-		Nai-siong Nakamuta Nee Neunzig
-		Oetker Okada Olbers Omura Osumi
-		Peng Phach Phung Plange Preusser Prinzen Proff
-		Reh Roepke Ronge
-		Sakura SchO_ller Schaffrath Scheidt Schnake Schnelle Sen Seo Shatra Shen Shibayama Shinjong Shirakawa Si Souchay Strom Sun
-		TU_rke Taek Takashima Tamon Tashi Terauchi Thao Theyssen Tian Ting
-		Uehara Ugaki Umbscheiden
-		Venedy Vogt Vue
-		WerlE_ Wesendonck Wolfermann
-		Yamamoto Yamaya Yang Yatsen Yong Yui Yunshan
-		ZO_ller ZachariA_ Zexu Zhiming Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-sch_african = { # African-Schleswigian (SCH)
-	color = hsv { 0.89 0.3 0.64 }
-	religion = protestant
-	traits = { african_heritage german_speaking }
-	male_common_first_names = {
-		Adolphine Ajok Albertine Anna_Erika Antoinette Asmau Aurora
-		Caroline Cecilia Charlotte Cristina
-		Dorothea
-		Erika Euphemie
-		Fatuma Friederike
-		Henriette
-		Johanna Julia
-		Luise
-		Margarethe Marie-Louise Marie_Elisabeth Mathilde Musue
-		Ndate_Yalla Niara Niyakire Nondwe Nwametu
-		Ramasindrazana Ririkumutima
-		Sadie Safia Sophie_Albertine
-		Tapiwa
-		Viktoria
-		Wambui
-	}
-	female_common_first_names = {
-		Adelheid Adolphine Afua Aissa Albertine Anna_Dorothea Anna_Erika Aurora
-		Beatrix
-		Caroline Charlotte Clara
-		Dorothea
-		Friederike
-		Gloria
-		Hadje
-		Kouta
-		Magdalene Margaretta Maria Marie_Elisabeth Martha Mathilde
-		Nalunga Narcisa Neema Niyakire Noura
-		Olive
-		Ramasindrazana
-		Safiya Sigrid Simone Sophie Sophie_Albertine Sughiya
-		Touty
-		Vera
-	}
-	common_last_names = {
-		Abbott Abegg Amadu Anger Aragao Aram Arntz Atangana
-		BO_cking BU_rgers Bakri Bakwna Balete Baltzer Banguro Bardorf Batawana Behncke Bira Birnbaum BlO_de Boakai Bolten Borsig Bowman Brauweiler Briegleb Brill Broh Broix Brommy Brunck Bucknor
-		Caspers Cetto Chadakogundo Chakwera Clebsch Clossett Colonius Compes Cook Cratz Culemeyer
-		Delaney Depre Desdunes Diestel Dietz Du_Bois
-		Eckert Edmonson Eichelbaum Eisenstuck Emmerling Equiano Erichson Ettlinger Eyamba
-		Fabarius Fairbanks Filho Findley Fomumbod Forst Friedenthal Frings
-		GU_lich Gail Gana Gathuru Gerlach Gerlich Gibson Gil Gitau Glaubrech Gloucester Goerdeler Gomes Grebe Griffin Groener
-		Hagen Hanga Harkort Harrison Harych Hassenpflug Heldmann Hensel Heppendorf Hestermann Hildebrand Hilton Holder Hollandt Hundungulu Husani
-		Jacobs James Jastrow Johnson Johow Jordan Jungblutte Junghans
-		Kacingangu Kalimakudzulu Kalong Kama Kayuni Keenadiid Keiffenheim Keita Kiarie Kierulff Kinyanjui Kirchweger Kloch Koffka Kony Koro Kriegk Kuai Kugler Kwenda
-		Laist Laleau Lam Landfermann Lang Lasker Lehmkuhl Lehne Leonhardt Lingmann Lintz Lotheissen Lovelace Ludendorff Luth
-		Manecke Mappes Maraire Marrs Maurer Mbangu Mbewe Meachum Mengesha Mikael Minckwitz Mmamba Mohammed More Morel Mpemvu Muhammad_Raja Mujahid Murray Muyila
-		Namwan Naweej Ncuthu Nechocho Neuerburg Ngwale Njoroge Nohl Ntabeni Ntayitunda Nyambe Nyondo Nze_Nzoughe Nzimiro
-		Oetker Ohuhu Oladigbolu Olbers Ole_Mbatian Ole_Segi Oliveira Orhogbua Orombi
-		Paim Parsons Pax Peiser Pelz Pendleton Pfeiffer PflU_ger Philippi Pierce Pitschaft Prempeh Preusser
-		RO_ssler RU_ckert RU_hl Ramspeck Ratsiraka Rauschenplat Razafindramary Reh Reinganum Rice Riche Rittinghausen Roepke Rugamba Runge
-		Samba Saxon SchU_renberg Schaffrath Scheidt Scherer SchlO_ffel SchlU_ter Schleiden Schmitz Schneider Schnitter Schurz Shadd Sherocho Shixiri Sidibe Simbwaye Singleton Skivring Sonnenkalb Steuernagel Stoll Strecker Strom
-		TU_rke Tam Tembo Theyssen Tona Tonkomo Torkula Toure Turnsaa
-		Umbscheiden Usufu
-		Varrentrapp Vasovava Vorwerck
-		Weems Wendhausen Wesendonck Whitehurst Wigard Wirtz Wittfeld Woldetinsae
-		Yaago
-		ZO_ller Zais Zedoko Zerrahn Zimmermann
-		ag_Amastan al-Tasashi al-Walid
-		bi_Salifu
-		dan_Tyeba
-		p_Bitek
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-sch_north_asian = { # North Asian-Schleswigian (SCH)
-	color = hsv { 0.69 0.26 0.11 }
-	religion = protestant
-	traits = { north_asian_heritage german_speaking }
-	male_common_first_names = {
-		Abahai Agnes Amalie Anna_Erika
-		Bayartsetseg Beatrix Belek-maa Borbak-kis
-		Charlotte Chudur Clara
-		Dorothea Dorothea_Sophia
-		Erika
-		Friederike
-		Hedwig Huixing
-		Ider Ingeborg
-		Julia
-		Linggui
-		Margarethe Mathilde
-		Natalia
-		Oyuungerel
-		Quejing
-		Sainkho Sardana Sonomyn
-		Therese Tuyaa
-		Viktoria
-		Wengjing
-		Xingzhen
-	}
-	female_common_first_names = {
-		Adolphine Agnes Albertine Amalie Anna Anna_Sophia Aurora
-		Bayartsetseg Belek Borbak-kis
-		Caroline Charlotte Chudur
-		Dondogdulam Dorothea
-		Elisabeth
-		Henriette Hilda Huixing
-		Ider
-		Kara-Kat Khertek
-		Magdalene Maria
-		Osku-saar
-		Quejing
-		Sainkho Sigrid Sonomyn
-		Tahkonanna Therese Tuyaa
-		Wanrong
-		Xingzhen
-	}
-	common_last_names = {
-		Arendt Arntz Aterui
-		Bilyaletdinov Blum Bodoo Brunck Buff
-		Clossett
-		Damdinbazar Depre Droste
-		Eckert Elwert
-		Freudentheil
-		Genden
-		Harkort Heppendorf
-		Isonash
-		Jamyan Jastrow
-		Kehl Keiffenheim Keutoranke Krakovetsky
-		Lehne Linge Ludendorff
-		Marcks Marktscheffel Murdorj
-		Namtchylak Nemtushkin Nulgynet
-		Peiser Pfeiffer
-		Ramspeck
-		Sat Scheidt Shangzhi Shashkov Shchapov Sukhbaatar
-		Tiemei Toka Tomorbaatar Tserendorj Tumat Turushno
-		Vanchinbalyn Vorwerck
-		Wentorp
-		Yadrintsev
-		ZO_ller
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-sch_middle_eastern = { # Middle Eastern-Schleswigian (SCH)
-	color = hsv { 0.72 0.02 0.76 }
-	religion = protestant
-	traits = { middle_eastern_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Albertine Anna Anna_Dorothea Anna_Sophia Armgard
-		Bagiyeh
-		Caroline Cecilia Charlotte Clara
-		Erika
-		Hassa Hatice Hawah Henriette Hilda
-		Jilfidan Julia
-		Khalida
-		Luise
-		Magdalene Marie_Elisabeth Marta Munavvar
-		Nada Nour Nuriyya
-		Sedigheh Shafira Shafri Shirin Sigrid Sophie_Albertine Svetlana
-		Wardiya
-		Zeina Zeliha
-	}
-	female_common_first_names = {
-		Amalie Anna Anna_Dorothea Anna_Sophia Armgard Aurora
-		Bahira Beatrix
-		Charlotte Clara
-		Diyana Dorothea Dunya
-		Erika
-		Hatice Hediya Henriette
-		Iman
-		Johanna
-		Kap-Ipha Khannah
-		Leyla Lolwah Luise
-		Maha Margarethe Marjane Marsha Marta Mathilde
-		Noura Nurefsun
-		Shargiyya Sigrid Sophie_Albertine Souhila
-		Viktoria
-		Zuhur
-	}
-	common_last_names = {
-		#
-		Abraham Abu_Shadi Ahmadbek Ahmadzade Airom Akbarzade Arendt Asmar Ayrum
-		Bajjah Barzani Belkadi Bet_Abram Bolten Borsig Brauweiler Brommy Burhan Butrus
-		Cakin Caspers Chemiakin Clossett Colonius Compes
-		Davallu Dieffenbach DuprE_
-		Edigar Eichelbaum Eisenstuck Eissengarthen El_Saadawi Elbaroudy Elwert Emmerling Engineri Ercman Esfahani
-		Farhani FlU_gge Frings Fritsch
-		Ganjavi Gerlach Glaubrech Goerdeler Grebe Groth
-		HU_gel Habachy Hagen Hammer Hassenpflug Hecker Heldmann Henkel Hensel Heppendorf Hildebrand Hirschfeld Hoffmann
-		Ishaq
-		Jahn Jamshidian Jordan Jungbluth Jungblutte
-		Kamangar Kamil Kehl Khaldon Kierulff Kinscherf Kirchweger Kloch Kosalay Kugler Kullich
-		Laist Lang Lehmkuhl Leisler Leue Lingmann Lintz Ludendorff
-		MU_lhens Mallmann Manas Manecke Maurer Mehmandar Meshhedi Moll Mollah
-		Nafash Nagi Nakhchevani Natkho NettstrA_tter Neuerburg Nohl
-		Oezal
-		Pasha Pax Peiser Peters Philippi Preusser Proff
-		RO_ssler RU_ckert Rasulzade Rauschers Ritz Roepke Rokni Rushd
-		Sabiri Schimmelfennig SchlO_ffel Schleiden Schlettwein Schmitz Schree Schuchart Schwarzenberg Schwetschke Shafaei Sharvit Soltani Stapper Stedmann Stever
-		Tabrizi Tahmasebi Tanut Theyssen Tisbaa Trombetta
-		Urabi
-		Vogt Volhard
-		Wanly Weilhelmi Wentorp Wislicenus Wittfeld Woehlert Wolfermann
-		ZO_ller Zahedi Zuhr
-		al-Arusi al-Askari al-Baghdadi al-Bajuri al-Binzarti al-Hamawi al-Hijazi al-Idrisi al-Jazuli al-Misurati al-Najdi al-Qabisi al-Qalasadi al-Qayrawani al-Rahman al-Ribati al-Safaqisi al-Sahrawi al-Shami al-Shiluhi al-Sirti al-Tahtawi al-Tanjawi al-Taymuriyya al-Wahrani al-Warqali al_Nahhas
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-sch_central_asian = { # Central Asian-Schleswigian (SCH)
-	color = hsv { 0.05 0.78 0.2 }
-	religion = protestant
-	traits = { central_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Adolphine Agnes Aksoltan Amalie Anna_Dorothea Anna_Erika Aurora
-		Bakhargul Bayan Beatrix
-		Caroline Cecilia Charlotte Clara
-		Dilraba
-		Erika
-		Ghazala Gulnazar Gulsat Gulshat
-		Halima Hedwig
-		Ider
-		Julia
-		Kiran
-		Margarethe Maria Mavjuda
-		Nilofar Nizoramo
-		Sediqa Sigrid Sima
-		Tattybubu
-		Viktoria
-		Zamira Zeyneb
-	}
-	female_common_first_names = {
-		Adelheid Albertine Anna
-		Balzhan Bayartsetseg
-		Caroline Charlotte Christina
-		Dondogdulam
-		Elisabeth
-		Ghazala Guljahon
-		Halima Henriette Hilda
-		Ider Irina
-		Julia
-		Khursheda Kiran
-		Latofat Luise
-		Magdalene Margarethe Maria Marie_Elisabeth Mathilde
-		Nilofar
-		Robina Roza
-		Sediqa Semsat Shahlyla Shaima Sigrid Sophie_Albertine
-		Toktayum
-		Viktoria
-	}
-	common_last_names = {
-		Agumov Ahmedani
-		Bayramov BlO_de Bolten Borhan Boryak Brunck Bugti Bukhari
-		Carriere Culemeyer
-		Damolla Diestel
-		Eisenstuck Emmerling Ettlinger
-		Faysi Feyerabend
-		Gizzat Goerdeler Gulkhani Gurmani
-		Hamdan Hestermann Hildebrand Hoffmann Hydyr
-		Ibragimov Ibraimov
-		Jamyan Jan
-		KU_hne Kasym Kehl Khusainov Konanbai_uli Kriegk Kutebar_uli
-		Laist
-		Mazari Muhammad_uli Murdorj
-		Nurali
-		Pfeiffer Philippi Pogge Prinzen Proff
-		Qambari Qasim_uli Qurbani
-		Reinganum Rittinghausen Runge
-		Schnabel Schurz Shinwari Strecker Sukhbaatar Sultan-Galiev
-		Tomorbaatar Trombetta Tukay
-		Umbscheiden
-		Vogt
-		Wiesner Wippermann
-		Yazdani
-		ZO_ller
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 cau_indigenous_american = { # Indigenous American-Transcaucasian (CAU)
 	color = hsv { 0.8 0.08 0.02 }
 	religion = shiite
@@ -88878,652 +86978,6 @@ fnd_central_asian = { # Central Asian-Andean (FND)
 	graphics = european
 }
 
-hre_indigenous_american = { # Indigenous American-Central European (HRE)
-	color = hsv { 0.97 0.0 0.67 }
-	religion = protestant
-	traits = { indigenous_american_heritage german_speaking }
-	male_common_first_names = {
-		Agnes Albertine Anna Anna_Erika Anna_Sophia Armgard
-		Bartolina Beatrice Beatrix
-		Caroline Chipeta
-		Dorothea_Sophia
-		Elisabeth Erika
-		Friederike
-		Hedwig Helene_2 Hercilia Heyoon_Yoyikt Hilda
-		Joana
-		Kecharte Khapkhaponimi
-		Louise
-		Magdalene Maria Marie_Elisabeth MayataakwipiiwehS_i Mercedes
-		Owanah
-		Ramita
-		Samantha Sophie_Albertine
-		Therese Tishynah
-		Wakanmaniwin Woryi
-		Yuisa
-	}
-	female_common_first_names = {
-		Adelheid Adolphine Agnes Anna Anna_Dorothea Anna_Erika Anna_Sophia
-		Bartira Blanca
-		Catarina Cecilia Charlotte Clara
-		Dorothea
-		Eliza Elizabeth
-		Henriette
-		Ingeborg Isabel
-		Jenny Joana Jovita
-		Kateri
-		Laurencita Louise Luise Lydia
-		Margarethe Maria Martina
-		Otellie
-		Polikissut
-		Ramita
-		Shirley Sigrid
-		Therese
-		Ubalda
-		Viktoria
-	}
-	common_last_names = {
-		Abegg Abjaisu Ak_ab_al Alakannuark Aliwen Almonte Anderson Anger Antunez Arivaipa Ashoona Ayllapan
-		BO_cking BO_hler BU_rgers Baldridge Ballard Baltzer Bauer Bearmeat Bechunter Behncke Benge BlO_de Boermel Bolten Borsig Brant Brauweiler Bravo Brockhaus BrockmU_ller Brommy Bruce Buffalo
-		Cal Calisaya Carriere Caspers Ceh Cetto Ch_ilhanjini Chee Chihuan Clarence Clossett Coa Colonius Cowart Cratz Crawfeeder Cretzschmar Culemeyer Cullake Curumilla
-		Daggett Dieffenbach Diestel Douglas Dresel Dreyer Dumont DuprE_
-		Ehlert Eirakajaule Eisenstuck Enuaraq Espejo Esquivel
-		Falling Feyerabend Folsom Freudentheil Frings Fry
-		Galeana Gamboa Garbe Gerlach Gilbreath Glaubrech Goetz Grass Graves Groener Groth Grubworm Guaman Guayana Gutierrez Guzman
-		HU_gel Hagen Hak Hall Hallwachs Hammer Harkort Harych Hecker Heldmann Herrmann Hildebrand Hill Hokolesqua Honyestewa Hubatsch Humala Humetewa
-		Itehtah_o Iyotake
-		Jahn Jastrow Jicarilla Johow Jones Jucho Jungbluth Jungblutte Jupe Justice
-		KU_hne Kahlert Karaja Kayapo Kayupi Keiffenheim Kempner Kinscherf Kloch Krohn Kugler Kullich
-		Laist Lamberts Landfermann Larico Lasley Lauchee Lederer Lehmkuhl Lehne Lomayesva Lorenzano Ludendorff
-		MU_lhens Marcks Marktscheffel Martinez Masten Mays McCamin McCray McIntosh Mecoce Melifilu Mendez Millapani Minckwitz Mohr Moll Motso Muskrat
-		Naat_aa Nahuel Nateges NettstrA_tter Neuerburg Neunzig Nibonri Noguera Nohl
-		Osorio
-		Pagenstecher Palacios Parave Peiser Perez Perryman Peters Pfeiffer Picagua Pitchlynn Pitschaft Pitts Plummer Pogge Pohle PrA_torius Puma
-		Quelin Quilca
-		RO_ssler RU_ckert Rael Ramspeck Rauschers Reed Rehfisch Reichensperger Reinartz Riquelme Ritz Rivarola Rivero Rodas Rodriguez Roepke
-		Sanders Sarris SchO_ller Schaffrath Schigard Schleiden Schlettwein Schmidt Schmitz Schnabel Schneider Schnelle Schnitter Schwetschke Shine Sixkiller Stahlschmidt Stedmann Steuernagel Stever Still Stoll Strecker
-		Tabajara Tamoios Taquiri Tecu Tehee Temimino Theyssen Thilmany Thom Tiktaalaaq Tletla Towie Trahant Treibe Tupiniquim
-		Uliyuu Umbscheiden
-		Vann Venedy Vorwerck
-		Wahkoh Waikimill Waldschmidt Walkingstick Wallparrimachi Wentorp Wiesner Winneritz Wirtz Wislicenus Wittfeld Woehlert Wolfermann
-		Xaxalpa Xochitl
-		Yaguarete
-		ZO_ller Zachai Zicotencatl Zimmermann Zulauf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-hre_southeast_asian = { # Southeast Asian-Central European (HRE)
-	color = hsv { 0.77 0.49 0.57 }
-	religion = protestant
-	traits = { southeast_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Agnes Amalie Amanah Anna_Dorothea Anna_Erika Anna_Sophia Atiqah
-		Bawk_Ja Bellaetrix Brijida
-		Cecilia Christina Chudharatana Clara
-		Di
-		Elisabeth
-		Fatimah
-		Hedwig
-		Julia
-		Leona Luise
-		Magdalene Maria Marie_Elisabeth Mathilde Megawati
-		Nan_Ni_Ni Nang_Khin Naw_Ohn
-		Prabai
-		Soimah Sophie
-		Thanh Thao Thaung
-		Valaya Viktoria
-	}
-	female_common_first_names = {
-		Adelheid Adolphine Adorndibyanibha Agnes Aishah Albertine Aminah Anna_Erika Armgard
-		Bandhavanna
-		Cecilia Chandra
-		Dorothea
-		Elisabeth Erika
-		Fatmawati Friederike
-		Hearn Hilda
-		Johanna Julia
-		Margarethe Marie_Elisabeth
-		Nadia Nan_Ni_Ni Nang_Khin Nokiang
-		Prabai
-		Sigrid Sophie
-		Thanh Thiha
-		Viktoria
-		Wayan Wayan_Balik
-		Yen
-		Zaleha Zeina
-	}
-	common_last_names = {
-		Aadzam Abegg Akbar Amin Angkat Anuvong Arendt Arntz Asarul
-		BO_hler BU_rgers Bada Bago Bagyidaw Bako Bangun Baw Behncke Berutu Biedermann Bischoff Boermel Bolten Borsig Briegleb BrockmU_ller Broix Bun Bunnag
-		Capah Che Cheng Compes Cordemann Cropp
-		Daukom Detering Diwa Dizon Djalaluddin Dresel Dreyer DuprE_
-		Ehlert Eichelbaum Elwert Em Eng Erichson
-		Feyerabend Frings Fritsch
-		Garbe Gloger Goerdeler Grebe
-		Han Harkort Harych Henkel Herrmann Hesse Hirschfeld Hoffmann Hubatsch Hung
-		Intharavong
-		Jacinto Jahn Janjalani Jungbluth Junghans
-		Kahlert Kesogihen Khai Khairuddin Kierulff Kirchweger Kitingan Koroh Kridakorn Kullich Kuman Kyi
-		Lahpai Lasker Law_Paw Lawi Lederer Lehmkuhl Lehne Lek Leue Lilipaly Lingmann Lintz Long Ludendorff
-		MU_lhens Mainaky Mallmann Mangali Mangudadatu Mappes Maran Meka Mey Mien_Lam Mien_Trinh Mong Mufakhir Murshidul
-		Nakpil Nan Ne_Myo Neunzig Ngakan Nocon Nohl Non Nurus
-		Oetker Ongkili
-		Pak Palyama Pasi Pattinama Pax Pfeiffer Philippi Plange Polphantin Praband Pun
-		Raja_Ahmad Raja_Inu Ratang Rehfisch Riayat_Shah Ritz Riwut Rizal Roepke Ronge
-		Saovabha Saraan SchU_renberg Scheidt Schigard SchlU_ter Schleicher Schnabel Silpikul Sin Sinamo Sinn Snguon Som Souchay Stapper Steuernagel Sulau Sumontame Supho
-		TU_rke Tendang Thephatsadin Thi Tong Treibe Tuan Turutan
-		Umbscheiden
-		Varrentrapp Venedy Volhard Vong
-		Waldschmidt Weckbecker Weisapy Wendhausen Wentorp WerlE_ Wiesner Winneritz Wolfermann Wuttke
-		Yuktanandana
-		Zais Zell Zulauf
-		del_Pilar
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-hre_indigenous_oceanic = { # Indigenous Oceanic-Central European (HRE)
-	color = hsv { 0.25 0.63 0.81 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage german_speaking }
-	male_common_first_names = {
-		Adolphine Albertine Analea Anna Armgard
-		Beatrix
-		Caroline Cecilia Charlotte
-		Dorothea
-		Eidingab Eidukiri
-		Haleloke Haupa Hedwig Henriette
-		Jacinta Johanna Julia
-		Kacaw Kaha Kala Kauwahine
-		Lucy Luise
-		Mareta Maria Marie_Elisabeth Mary Miriama
-		Pane Pomare
-		Sophie_Albertine Sumay
-		Ta_Puea Therese Tuhikura
-		Viktoria
-	}
-	female_common_first_names = {
-		Abigail Agnes Alanieta Anna_Sophia Armgard Aurora
-		Christina
-		Dorothea_Sophia
-		Elisabeth Elizabeth Erika
-		Friederike
-		Hariata Hedwig Henriette Hilda
-		Johanna Julia
-		Kacaw Kamamalu Kauwahine Kipa
-		Laura
-		Maile Margarethe Marie_Elisabeth Mona
-		Na_awa Naata Naomi
-		Pacidal
-		Rahela
-		Sophie_Albertine
-		Ta_Puea Tain Therese
-		Viktoria
-		Yamup
-	}
-	common_last_names = {
-		Abegg Akaka Alapai Anger Ataarangikaahu
-		BA_hren BO_cking BU_rgers Baiteke Bipikane Bischoff Bunurong
-		Cakobau Colonius Cratz
-		Dahlmann Danapan Detering Droste DuprE_
-		Eckert Ehlert Eissengarthen Emmerling Erichson
-		Fabarius FlU_gge Friedenthal Frings Fritsch
-		Giersberg Groener
-		Haili Hallwachs Hoffmann Hohopa
-		Jahn Jordan
-		Kaapana Kahanawai Kahauolopua Kaluna Kamakau Kapahu Karotu Kauhi Kaunamano Kawelo Kaybaybaw Kekuku Kekumano Kenena Kierulff Kinscherf Kirchweger Kociang Krohn
-		Lanne Loganimoce
-		Maikai Makalua Manecke Marcks Maurer Moengangongo Momoa Mullagh
-		Nahakuelua Nahaolelua Nainoa Namoriki Nannup Napuaelua Nawahi NettstrA_tter Noongar Nungurray
-		Pacidal Palalin Pavao Pax Piianaia Pitschaft Proff Pukui
-		Qaljupayare
-		RO_ssler Raouparah Reichensperger Reinartz Reinganum
-		Sapwasap SchU_renberg Schaffrath SchlU_ter Schmidt Schnelle Schree Schwarzenberg Shiqatafu Siqeya Stahlschmidt Strecker
-		Tao Te_Fuli Thao Thilmany Tuabayi Tupou Tuwana
-		Ukeke
-		Vorwerck
-		Waldschmidt Wangkatha Welcker WerlE_ Windich Wippermann Woehlert Wonga Wuttke
-		Yatauyungana
-		ZachariA_ Zimmermann
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-hre_south_asian = { # South Asian-Central European (HRE)
-	color = hsv { 0.65 0.47 0.17 }
-	religion = protestant
-	traits = { south_asian_heritage german_speaking }
-	male_common_first_names = {
-		Amalie Anandibai Anna Anna_Dorothea Anna_Erika Anna_Sophia Aurora
-		Beatrix
-		Caroline Cecilia Clara
-		Datar Dimple Dipali Dorothea
-		Erika
-		Fathima Friederike
-		Gangabai
-		Henriette
-		Iffat
-		Kalsoom
-		Lata
-		Manjula Mathilde
-		Nageswari
-		Pushpalata
-		Radhabai Riffat
-		Sampat Saraswati Savita Sigrid Sophie Sophie_Albertine
-		Tehmina
-		Usha
-		Viktoria
-	}
-	female_common_first_names = {
-		Adelheid Albertine Anandibai Anna Anna_Sophia Anuradha Aparna Armgard Aurora
-		Beatrix
-		Cecilia Charlotte Chindodi Clara
-		Divyeshwari Durga
-		Erika
-		Ganga Gangabai Gopikabai
-		Hedwig Hilda
-		Indira Ingeborg
-		Jind Julia
-		Laila
-		Maji Malati Margarethe Marie_Elisabeth Mehtab
-		Rangammal Razia
-		Sigrid Sophie_Albertine
-		Yakada
-		Zohra
-	}
-	common_last_names = {
-		Acharya Akaba Anger Appa_Sahib
-		BA_hren Bachittar_Singh Bamzai Ban Baro Bauer Behncke Bhandari Bhurgari Bibi Broix Brommy Bulfati
-		Chaudhury Clossett Cratz Cretzschmar
-		Dalawa Das Daudpota Debi Depre Deshmukh Deva Dharmasurya Dhillon Dogoi Doraisami
-		Eichelbaum Ettlinger
-		Feyerabend FlU_gge Frings
-		Gabol Garbe Glaubrech Goetz Gowda Gujar
-		HU_gel Heldmann
-		Jafar Jawansher Jungbluth Junghans
-		Kahlert Katz Kaur Khomba Kinscherf Kirchweger Kolhi Kriegk Krummnow Kullich Kunwar
-		Lehmkuhl Lingmann
-		Magsi Mallaah Mallmann Manecke Marktscheffel Maurer Mittwoch Modhvadia Mohr Mulraj
-		Narendrasimha Nayaka Neunzig Neupane
-		Pansara Parmar Peters Phadnis Phukan Purnananda
-		Qaim
-		RU_hl Rajapopalachari Ram Rani Rayanna Reh Reinganum Runge
-		Sarfaraz Sastri SchU_renberg Schaffrath Scheidt Schigard SchlO_ffel SchlU_ter Schleiden Schmitz Schnake Schwarzenberg Sirki Sitaramaraju Sob Solangi Sriramulu Stahlschmidt Strom
-		Tajuddin
-		Weckbecker Wendhausen Wodeyar
-		ZachariA_
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-hre_east_asian = { # East Asian-Central European (HRE)
-	color = hsv { 0.42 0.27 0.13 }
-	religion = protestant
-	traits = { east_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Albertine Anna_Erika Armgard Asako
-		Caroline Cecilia Charlotte
-		Dorothea
-		Ginko Gyokuran
-		Hedwig Henriette Hilda Hwahyeop
-		Ingeborg
-		Jeongildang Jinhong Johanna Junying
-		Kei Kumehachi
-		Lhakpa Luise
-		Magdalene Masako Mathilde
-		Natsu Ngawang
-		Oi
-		Rengetsu
-		Sinjeong Sophie Sophie_Albertine
-		Taiqing
-		Viktoria
-		Yeongsuhap Yu
-	}
-	female_common_first_names = {
-		Adelheid Akew Anna Anna_Dorothea Armgard Asako Aurora
-		Beatrix
-		Cecilia Charlotte Clara
-		Elisabeth Erika
-		Hilda
-		Junying
-		Kaho Kin
-		Lhakpa Luise
-		Magdalene Maria
-		Natsu Ngawang Nobu
-		Oi
-		Phuntsog
-		Qingtang
-		Shih Sigrid Sophie Sunghee
-		Taiqing Therese Toyoko
-		Viktoria
-		Xiefen Xuanjiao
-		Yunjidang
-	}
-	common_last_names = {
-		Abegg Arisugawa Arntz
-		Baochen Birnbaum Boermel Bolten
-		Cao Ch_ok Cha Chan Chung Congwen
-		Dakai Den Dewa DuprE_ Dzasa
-		Ehlert Eisenstuck Eissengarthen
-		Fang FlU_gge Forst Freudentheil Friedenthal Frings Fu
-		GU_lich Garbe Gerlach Giersberg Gloger Gyu
-		HO_nninghaus HU_gel Hallwachs Hammer Harkort Haung Haustein Hesse Honjo Hu Huiyin Hwan Hyong
-		Ichinohe Itagaki
-		Jahn Jip Junghans
-		Kabayama Kamio Kataoka Katsu Kawakami Kinscherf Knocke Krummnow Kugler Kuroda Kuroki
-		Lasker Lederer Lehmkuhl Leisler Leistikow Leue Lingmann Lintz Lo
-		Mallmann Marcks Maurer Mittwoch Mok
-		Nai-siong Nakamuta Nogi Nozu
-		Oetker Okada Osumi Oyama
-		Peiser PflU_ger Phach Phung Preusser
-		Qiu
-		RU_ckert Reichensperger Reinartz Roepke Ronge Runge
-		Sakura Scherer Schimmelfennig SchlO_ffel Schlettwein Schmitz Schnelle Schnitter Sen Seon Shatra Shen Shimamura Shinjong Shirakawa Si Souchay Stedmann Stever Strecker Suzuki
-		TU_rke Tachibana Taek Takashima Takasugi Tashi Thilmany Ting Treibe Trieu Tsuboi
-		Uehara Umbscheiden
-		Venedy
-		Wangyal Wei WerlE_ Wiesner Wirtz Wu
-		Xin Xiuquan
-		Yamakawa Yamamoto Yamashita Yashiro Ye Yucheng
-		ZachariA_ Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-hre_african = { # African-Central European (HRE)
-	color = hsv { 0.82 0.47 0.41 }
-	religion = protestant
-	traits = { african_heritage german_speaking }
-	male_common_first_names = {
-		Adeline Adolphine Aicha Anna Anna_Dorothea Armgard Aurora
-		Callie Cecilia Celia Charlotte
-		Dadji Djaili Dorothea Dorothea_Sophia
-		Elisabeth Erika
-		Folashade
-		Henriette
-		Julia
-		Lena Loyiroosa Lucy Luise
-		Maria Mathilde Muganzirwazzaza Mussasa
-		Nina Nolitha Nwaoluchi Nyiramakomali
-		Samali Sigrid Silass Sophie
-		Viktoria
-		Winney
-	}
-	female_common_first_names = {
-		Adolphine Agnes Albertine Anna Anna_Sophia Armgard
-		Caroline Charlotte Christina Clara
-		Elisabeth
-		Fatoumata Fatuma Friederike
-		Henriette
-		Luise
-		Mabamba Malika Maria Marie_Elisabeth Mathilde Matodzi Matuka Mawuena
-		Nakijoba Narcisa Njinga
-		Oluremi
-		Regina
-		Shariffa Sigrid Sophie Sophie_Albertine Sy
-		Taonere Tshepo
-		Vanessa Viktoria
-	}
-	common_last_names = {
-		Abd_al-Aziz Abegg Ackermann Adeer Ageerdit Ahmed Akook Albizu Amadu Anger Anyieth Arendt Arntz Atabong Auguste
-		BO_hler Bahia Bakgalakgadi Baltzer Banguro Banks Barolong Batawana Baumfree Beri Bever Bischoff BlO_de Blaize Blum Boermel Boisrond-Canal Bol Borges Boyer Brander Briegleb Brill BrockmU_ller Broix Brown Butama
-		Camakama Carriere Caspers Cass Cetto Chandler Colonius Compes Cordemann Coulibaly Cratz Cretzschmar Cuney
-		Demas Depre Detering Diestel Dietze Digna Djimasta Doreh Dosini Douglas Dresel Dreyer
-		Eckert Eichelbaum Elwert Emmerling Ensley Erichson
-		Fabarius Feindouno Fossett Franklin Friedenthal Frings Fritsch
-		GU_lich Gaocho Gemeda Giersberg Goerdeler Goetz Gomol Gonzalez Grebe Groener Guerrier Guillen
-		HU_gel Haingura Hakawona Hano Harkort Harlan Harmon Harych Hassenpflug Henkel Heppendorf Hildebrand Hilton Hishima Hoffmann Horton Hundungulu Hurtado
-		Ibn_Tabl
-		Jahn Jastrow Jeffrey Johow Jones Jucho Junghans
-		KU_hne Kahlert Kallon Kayuni Keryengole Khomaa Kiarie Kierulff Kinscherf Kodu Kriegk Krohn Kumong
-		Laleau Lamberts Lang Lasker Lederer Lehmkuhl Lehne Leistikow Leonhardt Leue Lherisson Lingmann Lintz Lobengula Lopez
-		Maceo Machado_de_Assis Maduna Mahammitt Maina Makonnen Mallmann Manecke Mappes Maraire Maurer Melekot Minika Mkunkhuntha Moorman Moshoeshoe Moungar Mwamba
-		Nakhomab Naluma Namwan Ndahindurwa Neunzig Ngonge Nohl Nseenene Ntabeni Nyambe Nyandane Nyondo Nzimiro
-		Olbers Ole_Parasayip Opobo Orhogbua
-		Paim Panja Pax Peiser Pelz Pennington Peters Petros Peya Pfeiffer PflU_ger Philippi Pierce Pogge Pohle Pozo PrA_torius Preusser Price Proff
-		Qadi
-		RO_ssler RU_ckert RU_hl Raja Ramanantsoa Rauschenplat Razafindramary Reh Reinartz Ritz Ronge Roumain Runge Rwogera
-		Schaffrath Scherer Schimmelfennig SchlO_ffel SchlU_ter Schleicher Schlettwein Schnake Schnitter Schree Schwetschke Silva Simbwaye Simon Smith Soshangane Spearing Steuernagel Stever Strecker Strom
-		TU_rke Talbert Tetela-Kusu Thilmany Tjavikwa Treibe Trombetta
-		Udene Umbscheiden
-		Varrentrapp Venedy Vogt Volhard Vorwerck
-		Weckbecker Weilhelmi Weiu Wesendonck Wesley White Wigard Woehlert Wossen
-		Yaago
-		Zerrahn Zimmermann Zulauf
-		ag_Amellal as-Saghir
-		bi_Salifu
-		de_Souza dos_Santos
-		kaMvundlana kaZikhala
-		waMswati
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-hre_north_asian = { # North Asian-Central European (HRE)
-	color = hsv { 0.69 0.17 0.87 }
-	religion = protestant
-	traits = { north_asian_heritage german_speaking }
-	male_common_first_names = {
-		Abahai Adelheid Agnes Albertine Anay-kis Anna_Dorothea Anna_Sophia
-		Belek
-		Charlotte Chudur Clara
-		Dondogdulam Dorothea_Sophia
-		Haru Hilda Huixing
-		Ider Imekanu
-		Julia
-		Kara-Kat Khajidsuren Khertek
-		Linggui Luise
-		Margarethe Maria
-		Natalia
-		Osku-saar Oyuungerel
-		Sigrid Sophie Sophie_Albertine
-		Therese
-		Zoya
-	}
-	female_common_first_names = {
-		Adolphine Albertine Anay-kis Anna Anna_Dorothea
-		Bayartsetseg Belek Borbak-kis
-		Christina
-		Friederike
-		Hedwig Henriette Hilda Huixing
-		Ider Imekanu Ingeborg
-		Julia
-		Luise
-		Marie_Elisabeth Mathilde
-		Natalia
-		Oyuungerel
-		Sardana Shizue Sonomyn Sophie_Albertine
-		Tahkonanna Therese
-		Umeko
-		Viktoria
-		Wanrong Wengjing
-		Yaeko
-	}
-	common_last_names = {
-		Amar Anchimaa Ando Aterui
-		Bilyaletdinov Birnbaum Bodoo BrockmU_ller
-		Cetto Chaoke Choibalsan
-		Damdinbazar Dietz
-		Eichelbaum
-		Feyerabend
-		Genden Gloger
-		Hagen Herrmann
-		Jordan Jucho
-		Kang_an Koshamine Kuular
-		Lamberts Lang Lehmkuhl Lintz
-		Mohr Murdorj
-		Nemtushkin
-		Oetker Okhlopkov Ondar
-		Pinigin Pogge PrA_torius Prinzen
-		Reinartz Rewitzer
-		Sat Schigard Schleiden Shangzhi Shashkov Shchapov Sukhbaatar
-		TU_rke Tomorbaatar Turushno
-		Vorwerck
-		Wislicenus
-		Xiangying Xingde
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-hre_middle_eastern = { # Middle Eastern-Central European (HRE)
-	color = hsv { 0.88 0.11 0.19 }
-	religion = protestant
-	traits = { middle_eastern_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Albertine Amalie Anna_Erika Anna_Sophia Ayse
-		Bahira Beatrix Bibi_Khatoom
-		Caroline Cecilia Christina Clara
-		Dorothea Dorothea_Sophia
-		Fatma
-		Hedwig Heyran Hilda Huda
-		Ingeborg
-		Johanna
-		Margarethe Mariam Marie_Elisabeth Mastoureh
-		Nada Nazli Nuriyya
-		Sadika Saffet Salwa Sedigheh
-		Viktoria
-		Wardiya
-		Zeina Zohra Zuhur
-	}
-	female_common_first_names = {
-		Aaliyah Adelheid Adolphine Albina Amalie Amina Anna_Erika Anna_Sophia Anoush Aurora
-		Bagiyeh Bayan Beatrix Bethani Brula
-		Cecilia Christina Clara
-		Dunya
-		Erika
-		Friederike
-		Izzet
-		Johanna Julia
-		Lolwah Luise
-		Magdalene Maria Marie_Elisabeth Melek Munavvar
-		Nazli
-		Sakina Samiye Shafira Shlama Sophie
-		Talitha
-	}
-	common_last_names = {
-		#
-		Abd_al-Rahman Abraham Ackermann Ahmadzade Airom Ansari Arntz Ayrum
-		BA_hren BO_hler Baltzer Behncke Bek Belkadi Bey Bin_Mesbah Bischoff BlO_de Boermel Borsig Briegleb Brockhaus BrockmU_ller Brommy Burhan Buzarjomehri
-		Carriere Caspers Chemiakin Clossett Colonius Cordemann
-		Deneche Dieffenbach Dietz Digna Dresel Droste DuprE_
-		Eczacibashi Edigar Eissengarthen El_Saadawi Elbaroudy Esfahani
-		Farhani Feyerabend Firnas FlU_gge Forst Frings Fritsch
-		Gail Garbe Gerlich Gloger Goerdeler Gorgi
-		Hagen Harkort Hensel Hildebrand Hoffmann
-		Iftaten Imalayen Ishaq
-		Jahanbani Jungbluth
-		Kamangar Kamil Karayilan Kashani Keiffenheim Kempner Kirchweger Kloch Krummnow Kugler Kullich
-		Lang Lasker Lederer Lehne Leisler Leonhardt Lotheissen
-		Manas Mappes Marktscheffel Mehmandar Mikhail Mittwoch Mokarzel Mollah Mukrani Mulos
-		Nakhchivani NettstrA_tter
-		Oetker
-		Pax Pelz Pesyan Pfeiffer PflU_ger Pitschaft Pogge
-		Rauschenplat Reh Reichensperger Reinartz Rewitzer Rokni Rowil
-		Sabiri Schaffrath Scherer Scherfke SchlO_ffel Schleiden Schmitz Schnelle Sharvit Shilak Soltani Stedmann Stever
-		Tabrizi Tahmasebi Talishkhan
-		Urabi
-		Varrentrapp Volhard Vorwerck
-		Wanly Weckbecker Wentorp WerlE_ Wesendonck Weydemeyer Wiesner Winneritz Wippermann Wittfeld Wuttke
-		Yalaz Yohannan
-		ZO_ller ZachariA_ Zahedi Zais Zerrahn Ziyad Zuhr
-		al-Annabi al-Araishi al-Asfawi al-Askari al-Attar al-Bajuri al-Binzarti al-Ghazzawi al-Halabi al-Hamawi al-Hasi al-Idrisi al-Jaza_iri al-Miknasi al-Misurati al-Murrakushi al-Nadeem al-Najdi al-Qudsi al-Quwaysini al-Safaqisi al-Sahrawi al-Silawi al-Sirti al-Susawi al-Tilimsani al-Trablusi al-Warqali al-Zarqali al_Nahhas
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Hasan ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-hre_central_asian = { # Central Asian-Central European (HRE)
-	color = hsv { 0.51 0.73 0.05 }
-	religion = protestant
-	traits = { central_asian_heritage german_speaking }
-	male_common_first_names = {
-		Agnes Aksoltan Albertine Anna_Dorothea Armgard Aurora
-		Bakhargul
-		Cecilia Christina
-		Dorothea_Sophia
-		Elisabeth
-		Gozel Gulrukh Gulsat
-		Halima Hazrat Hedwig Henriette
-		Ingeborg
-		Julia
-		Khajidsuren Khursheda
-		Magdalene Marie_Elisabeth Mathilde Mavjuda
-		Riza Robina
-		Sediqa Shaima Shakardokht Sigrid Sima Sonomyn Sophie Sophie_Albertine
-		Toktayum
-		Yulduz
-	}
-	female_common_first_names = {
-		Agnes Albertine Amalie Anna_Erika Armgard
-		Bakhargul Balzhan Bayartsetseg Beatrix
-		Cecilia Christina
-		Elisabeth
-		Friederike
-		Gulimina Guljahon Gulnazar Gulrukh
-		Hilda
-		Johanna
-		Khursheda Kuluypa
-		Magdalene Maria Marie_Elisabeth Masrura Mathilde Medeniyet
-		Riza
-		Sabira Sediqa Shaima Sima Sonomyn Sophie Sophie_Albertine
-		Therese
-		Zeyneb Zilola
-	}
-	common_last_names = {
-		Abdulbaqi Amar Arif Aytakov
-		Baitursynov Bardorf Bauer Bayramov Biedermann Bodoo Bolten Boryak BrockmU_ller Bukhari
-		Chagdarjav
-		Damolla Diestel Dulatuli
-		Emmerling
-		Faysi Forst
-		Goerdeler Goetz Gulkhani
-		Hagen Hydyr
-		Ibragimov Ibrahim
-		Kehl Khoja Khusainov Konanbai_uli Kutebar
-		Lehmkuhl Lingmann
-		Maksum Marcks Marktscheffel Maurer Mazari Muhammad_uli
-		Naqshbandi
-		Olbers
-		Pax Peiser Preusser
-		Qasim Qurbani
-		Rehfisch Reichensperger Rittinghausen Runge
-		SchlO_ffel SchlO_sser Schmitz Schnabel Schnitter Schree Shinwari Sonnenkalb Sultan-Galiev
-		Thilmany Tserendorj Tukay
-		Vanchinbalyn Vorwerck
-		Waxitov Wirtz
-		Yanbayev Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 unl_indigenous_american = { # Indigenous American-Dutch (UNL)
 	color = hsv { 0.95 0.78 0.55 }
 	religion = protestant
@@ -90152,649 +87606,6 @@ unl_central_asian = { # Central Asian-Dutch (UNL)
 		Yanbayev Yazdani
 		de_Moor
 		van_Braam_Houckgeest van_Dambenoy van_Duivenvoorde van_Geen van_Ham van_Heemskerck van_Ilpendam van_Marnix van_Noort van_Pallandt van_Raephorst van_Rechteren van_Rossum van_Walbeeck van_Wijngaarden van_der_Does van_der_Heijden
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-rhn_indigenous_american = { # Indigenous American-Rhenish (RHN)
-	color = hsv { 0.26 0.77 0.58 }
-	religion = protestant
-	traits = { indigenous_american_heritage german_speaking }
-	male_common_first_names = {
-		Amalie Amaranta Amelia Anna Anna_Dorothea Ansnaq Aurora
-		Barbara Bartira
-		Charlotte Christina Clara Cleofas Crucita
-		Dehhewanis Dorothea Dorothea_Sophia
-		Erika Ermelina Evelina
-		Gowongo Gregoria
-		Hedwig
-		Joana Johanna
-		Kaniehtiio
-		Lilah Luise
-		Magdalene Maria Mathilde
-		Rowena
-		Sophie Sophie_Albertine
-		Therese Tishynah
-		Viktoria
-		Wakhan_Inazin_Win
-	}
-	female_common_first_names = {
-		Adelheid Albertine Alfonsita Alliquippa Anna_Dorothea Aurora
-		Beatrix
-		Carola Casiguaya Catarina Charlotte
-		Elisabeth Erika
-		Friederike
-		Haayiitaapama
-		Ingeborg
-		Johanna Julie
-		Kung_Jaadee
-		Laura Luise Lydia Lyndia
-		Magdalene Maria Maria Marie_Elisabeth Mathilde Matilde Mineru
-		Pamahas Pearl
-		Ramona
-		Sigrid
-		Therese Tonarcy Tyonajanegen
-		Viktoria
-	}
-	common_last_names = {
-		Abegg Ackermann Ahuactzin Almonte Arguedas Arthur Atlanteco Aukan
-		BA_hren BU_rgers Baltazar Baltzer Bardorf Barley Barreiro Bever Biedermann Birnbaum Bischoff Blum Boermel Box Briegleb Brockhaus BrockmU_ller Broix Bruce Buffington Bumeatt Burner Bushead
-		Cajahuanca Camba Canchata Cardenas Carrillo Ch_ilhanjini Chee Cheek Chino Choquehuanca Chuaie Cibecue Clarence Coa Coc Colonius Compes Condori Coppinger Corahua Cordemann Coulson Coyotl Crants Cratz Cumin Cunhagatu
-		Davis Depre Diestel Dietze Dimas Dreadfulwater Droste DuprE_
-		Eichelbaum Eissengarthen Emmerling Ettlinger
-		Fabarius Felsing Fernandez Fields FlU_gge Folsom Forst Freudentheil Frings Fritsch
-		GU_lich Gail Galeano Garbe Garifuna Ge Gerlich Giersberg Gilbreath Goetz Gonzalez Grasshopper Grebe Groener Guayana Guayasamin
-		HU_gel Hallwachs Hardage Harjo Harkort Harris Haustein Heldmann Henkel Hensel Hesse Hildebrand Hill Hirschfeld Hoffmann Hoffmann Hoffmann Huachua Hubatsch Humetewa
-		Ilwen Irgittuq Iturri Ixquiac
-		Johnson Jones Jordan Jucho Jungblutte
-		Katz Kayupi Keenainak Keiffenheim Ketahtoh Kinscherf Kloch Koffka Krohn Krummnow Kugler Kullich Kvlapi
-		Lacerte Landfermann Lang Lasker Lauchee Lederer Leisler Leistikow Leonhardt Loloma Lomahaftewa Lopez Lotheissen
-		MU_lhens Machaca Maciel Maksagak Mallmann Manning Mas Maurer Maxakali McCamin McCurtain Medrano Mexias Millakoyam Mittwoch Mohr Morales
-		Nahuel Nayeli Nohl
-		Ocelotl
-		Pagenstecher Palacio Panecatl Parave Pausayuu Peiser Pek Pfeiffer PflU_ger Philippi Pickens Pico Pigianigwai Pitts Piugattuk Plange Pohee Powell Preusser Pritchett Proff Pudluk Puma Puri
-		RO_ssler Rauschers Reh Rehfisch Rittinghausen Ritz Rivarola Rivera Rodas Roepke Ruddle Ruiz_2 Runge
-		Saddleback Salterfield Sankier Sapuana SchU_renberg Schaffrath Scheidt Schimmelfennig SchlO_ffel SchlO_sser Schleicher Schleiden Schmidt Schnabel Schnelle Schnitter Schree Schuchart Schurz Schwarzenberg Schwetschke Scrimsher Sivuarapik Sixkiller Stahlschmidt Stapper Stoll Strecker Strom
-		Tamoios Temimino Theyssen Tiktaalaaq Timbira Tletla Torga Torres Toter Towie Treibe Tuyuc
-		Uliana
-		Velazquez Venedy Volhard
-		WahaToya Weckbecker Wendhausen Wia_ne Wigard Wirtz Wolfermann Wuttke
-		Xavante Xicara
-		Yankvleufu Yoholo
-		ZO_ller Zachai Zais Zell Zerrahn Zulauf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-rhn_southeast_asian = { # Southeast Asian-Rhenish (RHN)
-	color = hsv { 0.41 0.88 0.79 }
-	religion = protestant
-	traits = { southeast_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Adibah Adolphine Amalie Amanah Anna Armgard Atiqah Aurora
-		Bawk_Ja Beatrix
-		Cecilia Charlotte Charm
-		Dorothea Dorothea_Sophia
-		Elisabeth
-		Fatin Fayza
-		Hearn Hilda
-		Ingeborg
-		Julia
-		Librada Lien
-		Made Mai_Loan Marie_Elisabeth
-		Nan_Ni_Ni
-		Pheng
-		Ros
-		Samathi Sophie Sophie_Albertine
-		Vara Viktoria
-		Yaovabha Yayuk
-	}
-	female_common_first_names = {
-		Adelheid Adolphine Agnes Albertine Amalie Anna Armgard Aurora
-		Bahira Bandhavanna Bawk_Ja Beatrix Bismai
-		Catalina Charlotte Chudharatana
-		Debsirindra Di Dorothea_Sophia
-		Fatima Friederike
-		Hedwig Henriette
-		Ingeborg
-		Johanna
-		Lien Luise
-		Margarethe Megawati
-		Noura
-		Prabha
-		Sari Sirabhorn Sirikit
-		Tatiek Therese
-		Vara
-		Zuhur
-	}
-	common_last_names = {
-		Abegg Akbar Akbaruddin Ali Amin Asarul
-		BA_hren BU_rgers Bangun Bardorf Basa Bauer Bendahara Berasa Berutu Bever Bischoff Borsig Brommy Brunck Buff Bun Bunnag Buu_Lan Bye
-		Capah Carriere Cetto Che Cheng Colonius Cordemann Cretzschmar Cuong
-		Depre Detering Devahastin Diestel Dietz Dimaporo Diwa Dizon Dreyer
-		Ehlert Elwert Em Eng Erichson Ettlinger
-		Fabarius Felsing Feyerabend Friedenthal Fritsch
-		Garbe Glaubrech Gloger Goerdeler Goetz Grebe
-		HU_gel Hafiedz Hallwachs Harych Hassenpflug Hecker Hestermann Hildebrand Hpu Hung Hutasingha
-		Inswang
-		Jacinto Janjalani Jastrow Jungbluth
-		KU_hne Kahlert Kehl Kesogihen Khai Kinscherf Kloch Kompyang Koroh Kye Kyi
-		Lamberts Lasa Lehne Leiwakabessy Lilipaly Lintz Long
-		Manecke Mangali Mangudadatu Marip Marktscheffel Maung Mey Mien_Lam Mong Mufakhir Murshidul Muttakin
-		Natadiningrat Ne_Myo Nge Nien Nitithada Nocon
-		Oeray Oetker Ongkili
-		Pak Palyama Pattinama Pax Peiser Pelz Pohle PrA_torius Prinzen Proff Pun
-		Quang
-		RU_ckert Rabibadhana Raja_Ahmad Raja_Inu Ratang Rauschenplat Rehfisch Reichensperger Ronge
-		Sahidulla Sali Sang Saovabha Saraan Scheidt Scherer Scherfke Schimmelfennig SchlO_ffel SchlO_sser Schleicher Schlettwein Schmidt Schmitz Schneider Schwarzenberg Si Sieng Silpikul Sin Sinamo Sli Snguon Som Sonnenkalb Stapper Steuernagel Stever Strecker Suka Sulayman Suriyawongse
-		TU_rke Tajul Than Thilmany Thura Tie Tong Trong_Hiep
-		Umbscheiden Usman
-		Volhard Vong
-		Weilhelmi WerlE_ Wiesner Wigard Wolfermann Wuttke
-		ZO_ller
-		al-Khairat al-Marhum
-		del_Pilar
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-rhn_indigenous_oceanic = { # Indigenous Oceanic-Rhenish (RHN)
-	color = hsv { 0.52 0.78 0.63 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage german_speaking }
-	male_common_first_names = {
-		Ado Amalie Anna_Erika Armgard Aurora
-		Beatrix Biho
-		Charlotte Christina Clara
-		Dorothea
-		Erika
-		Friederike
-		Hedwig Henriette Hilda
-		Inaina
-		Jacinta
-		Kahupeka Kamaikui Kekelaokalani
-		Laura
-		Maria Maria Marie_Elisabeth Mele
-		Na_awa Naata Naomi
-		Pauahi
-		Ruawehea
-		Sarojini Sigrid Sorong
-		Tauta Therese Tuhikura
-		Viktoria
-	}
-	female_common_first_names = {
-		Adelheid Ahia Albertine Amalie Analea Anna_Dorothea Armgard Aurora
-		Beatrix
-		Charlotte
-		Dorothea Dorothea_Sophia
-		Eomien
-		Hariata Hedwig Henriette
-		Jacinta Jiahui Johanna Julia
-		Kacaw Kahupeka
-		Lucy Luise
-		Magdalene Manjula Miriama Mona
-		Namahana Naomi Noelene
-		Rahela
-		Salote Sigrid Sophie
-		Te_Kona Therese
-		Whakaawi
-	}
-	common_last_names = {
-		Akaka Aki Akina Ataarangikaahu
-		BO_cking BU_rgers Baiteke Banuve Bauer Behncke Bipikane Bischoff BlO_de Boermel Borsig Boyd Briegleb Bunurong
-		Ciro Cokanauto Cropp
-		Dahlmann Dietz Dreyer DuprE_
-		Feletoa Feyerabend
-		Garbe Giersberg Grebe
-		HU_gel Haili Harych Hesse Ho_opi_i Hoffmann Hohopa
-		Iaukea Ielemia Isqaqavut
-		Jastrow Jordan Jungblutte
-		Kahanamoku Kahlert Kamakahi Kamakau Kamauoha Kapaa Kapahu Kapena Karotu Kauhi Kehl Kekumano Kosang Krohn
-		Lahilahi Lanne Lasker Lederer Leistikow Ludendorff
-		Maeakafa Mahealani Maikai Mallmann Maurer Mensile Mittwoch Moengangongo Momoa
-		Nahakuelua Nahaolelua Nawahi Neunzig Nohl Nowlein
-		Olbers
-		Palalin Panena Pavao PflU_ger Piianaia Pitschaft Pua Pukui Punahoa
-		RU_hl Raouparah Reh Reichensperger Rewitzer Runge Ryuzo
-		Schaffrath SchlO_ffel Schmitz Schnake Schnelle Schwetschke SiAman SiNan Siqeya Stoll Strecker
-		TU_rke Tawaia Te_Fuli Tokatake Totonu Treibe
-		Vendegou
-		Waipuilani Weckbecker Welcker Wesendonck Windich Wolfermann Wonga Wuttke
-		ZO_ller Zimmermann
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-rhn_south_asian = { # South Asian-Rhenish (RHN)
-	color = hsv { 0.77 0.51 0.06 }
-	religion = protestant
-	traits = { south_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Adolphine Agnes Albertine Anna Anna_Erika Armgard
-		Beatrix
-		Caroline Chandrakanti Charlotte Chindodi
-		Datar Dimple Dorothea_Sophia
-		Erika
-		Fathima
-		Gayatri Gopikabai
-		Henriette Hilda
-		Ingeborg
-		Johanna
-		Kuranganayani
-		Laila Laxmi
-		Malati Manjula Mathilde
-		Rahima Razia Rohini
-		Sigrid Sitara
-		Tarana Tehmina Thangamma Therese
-	}
-	female_common_first_names = {
-		Adelheid Ahilyabai Albertine Amalie Anna_Dorothea Armgard
-		Beatrix Bhawana Bibhusita
-		Caroline Christina Clara
-		Dorothea
-		Elisabeth
-		Friederike
-		Gangabai Giribala
-		Haripriya Hedwig Hilda
-		Ingeborg
-		Julia
-		Konusana Kuranganayani
-		Magdalene Maji Marie_Elisabeth Mehtab
-		Rangammal Ranjana Razia Rohini
-		Sanjukta Selima Sophie_Albertine Syeda
-		Tehmina
-		Upendramma
-	}
-	common_last_names = {
-		Abegg Acharya Aideo Akaba Alwani Ambani Appa_Sahib
-		Baro Bhandari Bhatti Bhil Bhurgari Bibi Bjaeen BlO_de Bora Brauweiler Broix Brommy
-		Clebsch Colonius
-		Dalawa Das Debi Deva Devi Dhillon Dietze Doraisami Dreyer
-		Fabarius Fritsch
-		Gabol Gowda Groener Groth Gujar
-		Hammer Harych Haustein Heldmann Hensel Hoffmann
-		Jahn Janak Jarasandh Jastrow Jawansher
-		Kalpar Kapoor Katz Kaur Khomba Koffka Krishnamachari Krohn Krummnow Kunwar
-		Landfermann Leisler Leue
-		Mal Mappes Mittwoch Modhvadia Mohite Mohr Mudaliar
-		Naidu Narayan Narendrasimha Nayaka Nayudu Nohl
-		Oetker Olbers
-		Pansara Parvin
-		Rajadhirajasimha Rajapopalachari Ramgarhia Ramspeck Rani Rawat Reichensperger Rittinghausen Roepke Ronge
-		Sarki Sastri SchU_renberg Scherer SchlO_sser Schnake Schwarzenberg Schwetschke Sharma Singh Sirki Sonnenkalb Sriramulu Stever Stoll
-		Tajuddin Theyssen Trombetta
-		Valmiki
-		Wachendorf Weckbecker Weydemeyer Wiesner Wippermann Wodeyar
-		ZO_ller ZachariA_ Zell
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-rhn_east_asian = { # East Asian-Rhenish (RHN)
-	color = hsv { 0.06 0.84 0.48 }
-	religion = protestant
-	traits = { east_asian_heritage german_speaking }
-	male_common_first_names = {
-		Agnes Akew Albertine Amalie Anna_Dorothea Anna_Erika Aurora
-		Caroline Charlotte Chikako Christina
-		Elisabeth Erika
-		Henriette Hilda Hwahyeop
-		Jeongildang Jinhong
-		Kaho Kumehachi
-		Luise
-		Magdalene Marie_Elisabeth Masako
-		Natsu Ngawang
-		Oi
-		Rengetsu
-		Sayoko Shanziang Sinjeong Sophie Sophie_Albertine
-		Teru Toyoko
-		Viktoria
-		Xiugu
-		Yunmei
-	}
-	female_common_first_names = {
-		Adelheid Agnes Akew Albertine Aurora
-		Beatrix
-		Cecilia Clara
-		Dorothea
-		Friederike
-		Henriette Hilda
-		Johanna Junying
-		Kumehachi
-		Magdalene Margarethe Maria Marie_Elisabeth Miki
-		Ngawang
-		Qingtang
-		Rengetsu
-		Sanniang Sayoko Shanziang Shih Sigrid Sophie Sunghee
-		Taiqing Toyoko Tsewang
-		Viktoria
-		Xuanjiao
-		Yeongsuhap Yu Yunjidang
-	}
-	common_last_names = {
-		Abegg Anger Arendt
-		BA_hren Baltzer Baozhen Bever Birnbaum Borsig Brill BrockmU_ller Broix
-		Cetto Ch_ok Cha Chan Chung Clebsch Congwen Cordemann Cratz
-		Dahlmann Den Depre Dietz
-		Ehlert Eissengarthen Emmerling
-		Fengjia Fritsch
-		Goetz Guk Gyu
-		Hammer Harych Hau Haung Hestermann Hildebrand Hoffmann Hollandt Honjo Hyong
-		Ichinohe Im
-		Jin
-		Kabayama Kanin Kataoka Kato Katsura Kawamura Kehl Kodama Kullich Kuroki
-		Leue Ludendorff Lyfoung
-		Ma Makino Manh Masaki Minckwitz Mittwoch Mohr Mok Muto
-		Nai-siong Nakamuta Nee Nire Nohl
-		Omura Oyama
-		Pfeiffer Phung Pitschaft Plange Pogge PrA_torius Prinzen
-		Qiu
-		Rauschenplat Reichensperger Reinartz Reinganum Rengan Rewitzer Ritz Roepke Ronge
-		Sao SchO_ller Scheidt SchlO_ffel SchlO_sser SchlU_ter Schleiden Schree Sen Seo Seon Shakabpa Shibayama Shimamura Shinjong Si Souchay Suzuki
-		TU_rke Tachibana Tamon Terauchi Thu Tian Ting Treibe Trieu
-		Uehara Uryu
-		Vogt Vorwerck Vue
-		Waldschmidt Weckbecker Wei Welcker Wesendonck Weydemeyer Wigard Wittfeld Wu
-		Xin Xiuqing
-		Yamagata Yamakawa Yamamoto Yamaya Yatsen Ye Yui
-		ZachariA_ Zell Zerrahn Zhao Zicai Zimmermann
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-rhn_african = { # African-Rhenish (RHN)
-	color = hsv { 0.61 0.44 0.4 }
-	religion = protestant
-	traits = { african_heritage german_speaking }
-	male_common_first_names = {
-		Abisagi Adolphine Amalie Anna Anna_Dorothea Anna_Sophia Armgard Aurora
-		Caroline Cecilia Charlotte Cristina
-		Dorothea_Sophia
-		Elisabeth Ella Emtithal
-		Faduma Fatoumata Felipa
-		Gwolyoowa
-		Ingeborg
-		Josefina
-		Luise
-		Marie_Elisabeth Maritcha Melnea Milagros Mthaniya Musette
-		Nakangu Neshani Nizpah Nyamazana
-		Sigrid Sophie_Albertine
-		Therese Tshepo
-		Viktoria
-	}
-	female_common_first_names = {
-		Adelheid Adelia Adelina Adolphine Aisha Akua Amalie Anna_Sophia Armgard
-		Beatrix
-		Charlotte Christina Clara
-		Dorothea Dorothea_Sophia Dossou
-		Elisabeth
-		Folashade
-		Harriet Hedwig
-		Jane Johanna
-		Luise
-		Margarethe Maria Marie-Rose Moussa
-		Ndate_Yalla Ngina Nogaweni Nolitha Nolusapho
-		Sigrid
-		Tahina Therese Touty Tsakane
-		Viktoria
-	}
-	common_last_names = {
-		Abegg Ahmad Akengbedo Alexis Anyieth Arendt Arntz Asani Atasa
-		BA_hren BO_cking BO_hler Bardorf Baumfree Behncke Biedermann Birnbaum Bischoff Blum Boermel Bolia Bowlegs Briegleb BrockmU_ller Broix Brommy Brunck Buff Bulungute
-		Cheeseman Clebsch Crummell Culemeyer
-		Dartiguenave Dekiye Dieffenbach Diestel Dietze Dinar Ditend Driver Droste Dumor DuprE_ Dwomo
-		Eato Eckert Ehlert Eisenstuck Eissengarthen Ekonda Erichson
-		Farhenga Felsing Fofie Forst Fossett Friedenthal Frings Fupi
-		GU_lich Gaach Gahindiro Gail Gana Garbe Gardiner Gayles Gerlach Gerlich Gessesse Glaubrech Gloger Goerdeler Goetz Gonzalez Groth Gutierrez
-		Hagos Hallwachs Hamaria Hano Harkort Harych Hecker Heldmann Hensel Heppendorf Herrmann Hesse Higgins Hishima Horton
-		Ibada Ibn_Badi Ibrahim Iregi
-		Jammeh Jastrow Jeune Jiagge Jones Joplin Jucho Julian
-		KU_hne Kabe Kacingangu Kahlert Kalagho Kamong Kanene Katz Keiffenheim Kempner Khaari Khumalo Kierulff Kingibe Kinuthia Koffka Kriegk Krohn Kugler Kumong
-		Laist Lamberts Landfermann Lang Leabua Lederer Lehne Leonhardt Ludendorff Lumbwi
-		MU_lhens Machado_de_Assis Machupa Madiou Mallmann Mamili Mamohato Manecke Marktscheffel Marrs Matou Maurer Mbole Mbugua McCoy Melekot Minckwitz Mink Minkins Mkasiwa Mohr Moorman Morel Moru Moungar Muhigirwa Musinga Mwamba Mzilikazi
-		Ndemi Ndunduma NettstrA_tter Ngonge Nsungu Nujumi
-		O-Naimab Oetker Ole_Lenana Ole_Parasayip Oneko
-		Pagenstecher Panja Pax Payne Pelz Penda Penick Peters Pfeiffer Philippi Pineiro Pitanga Pogge Pohle PrA_torius
-		Raja Ramogi Ramspeck Rauschenplat Reh Rhadebe Riche Ritz Roepke Ross Roye Runge
-		Sa_id_Tall Saghanughu Salehe Sanders Saxon Schaffrath Scheidt Scherfke Schigard Schimmelfennig SchlO_sser SchlU_ter Schleicher Schleiden Schlettwein Schmidt Schmitz Schnabel Schnake Schree Schwarzenberg Simon Simpson Sims Sonnenkalb Souchay Spearing Stahlschmidt Stedmann Steuernagel Stever Stollmeyer Sungilanga
-		Tetela-Kusu Theyssen Tonmansa Top Trombetta
-		Udene Umbscheiden Umkubu_Muntu
-		Varrentrapp Vogt
-		Waldschmidt Waring Weilhelmi Wentorp Wesendonck Weydemeyer Williams Winneritz Wislicenus Witbooi Wittfeld Woldetinsae Wolfermann
-		Yabarow Yohannes Young
-		ZO_ller Zangwa Zimmermann
-		as-Sarhir
-		de_Lima_Barreto
-		nyasoro
-		wad_Akwot wad_Kudit wad_Nyakwac wad_Rajab wad_Yor
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-rhn_north_asian = { # North Asian-Rhenish (RHN)
-	color = hsv { 0.08 0.58 0.42 }
-	religion = protestant
-	traits = { north_asian_heritage german_speaking }
-	male_common_first_names = {
-		Abahai Adelheid Agnes Albertine Anna_Dorothea Anna_Erika Anna_Sophia
-		Bayartsetseg Belek-maa Borbak-kis
-		Caroline Chudur
-		Dondogdulam
-		Galina
-		Haru Hedwig Hilda
-		Ider Imekanu Ingeborg
-		Johanna
-		Kara-Kat
-		Magdalene Maria Marie_Elisabeth
-		Sardana Sigrid Sonomyn
-		Therese Tuyaa
-		Umeko
-		Viktoria
-		Wengjing
-		Xingzhen
-	}
-	female_common_first_names = {
-		Adolphine Anay-kis Anna Anna_Erika Armgard Aurora
-		Belek Belek-maa Borbak-kis
-		Choduraa Clara
-		Dondogdulam Dorothea Dorothea_Sophia
-		Erika
-		Hedwig
-		Ider Imekanu Ingeborg
-		Johanna
-		Kara-Kat
-		Linggui Luise
-		Margarethe Marie_Elisabeth Mathilde
-		Natalia
-		Osku-saar Oyuungerel
-		Sardana
-		Therese Tuyaa
-		Umeko
-		Yaeko
-	}
-	common_last_names = {
-		Amar Ando Aterui
-		BO_cking BO_hler Bauer Birnbaum Blum Bodoo
-		Carriere Caspers Chagdarjav Chaoke
-		Damdinbazar Dietze
-		Erichson
-		Feyerabend
-		Gail Genden
-		Hallwachs Hildebrand
-		Jahn Jamyan
-		Kang_an Kempner Kierulff
-		Laist Lederer Lingmann
-		Murdorj
-		Namtchylak NettstrA_tter
-		Oetker Okhlopkov Ondar
-		SchlU_ter Schmidt Shakushine Shangzhi Shashkov Shchapov Shishigin Shtyrov Stoll Sukhbaatar
-		Toka Tomorbaatar Tserendorj Tumat Turushno
-		Vanchinbalyn
-		Wendhausen Wesendonck Wolfermann
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-rhn_middle_eastern = { # Middle Eastern-Rhenish (RHN)
-	color = hsv { 0.5 0.06 0.76 }
-	religion = protestant
-	traits = { middle_eastern_heritage german_speaking }
-	male_common_first_names = {
-		Adolphine Agnes Amalie Amira Anna_Sophia Asieh
-		Beatrix
-		Caroline Cecilia Charlotte
-		Dorothea Dorothea_Sophia Dunya Dwura
-		Emmita
-		Fatma Fayza
-		Hagigat Hedwig
-		Julia
-		Khannah
-		Latifa Luise
-		Magdalene Maria Marie_Elisabeth Marjane
-		Nada Nazli Noura
-		Raya
-		Sakina Sophie Sophie_Albertine Sulafa
-		Tamara Therese
-		Zehra
-	}
-	female_common_first_names = {
-		Adelheid Adolphine Albertine Amalie Anna Anna_Dorothea Anna_Sophia Aurora
-		Batoul Bayan Beatrix
-		Cecilia Christina Clara
-		Dorothea Dorothea_Sophia
-		Elisabeth
-		Fadhma Friederike
-		Ingeborg
-		Jilfidan Johanna
-		Mihrengiz
-		Nurefsun Nuriyya
-		Rebqah
-		Safinaz Sedigheh Shirin Sophie_Albertine Sussan Svetlana
-		Tabitha Talitha Touria
-		Zina Zohra Zuhur
-	}
-	common_last_names = {
-		Abd_al-Rahman Abraham Ahmadbek Ahmadzade Akbarzade Akbas
-		BO_cking Bajjah Baltzer Barzani Bauer Bet_Abram Bever Bin_Mesbah Bolten Briegleb Brockhaus Broix Buff Buldan Burhan Butrus
-		Caspers Chemiakin Cretzschmar Culemeyer
-		Dahlmann Davallu Deneche Diestel Dietz Digna Droste DuprE_
-		Eczacibashi Edigar Ehlert Eisenstuck Ercman
-		Firnas Frings Fritsch
-		GU_lich Ganjavi Giersberg Gloger Goerdeler Gorgi Guchev
-		HO_nninghaus Habachy Hagen Hasagasi Hassenpflug Heppendorf Herrmann Hesse Hollandt Hubatsch
-		Ildyrym
-		Jahanbani Johow Jungbluth Jungblutte
-		Kahlert Kamangar Karayilan Kehl Keiffenheim Kempner Khaldon Krohn Krummnow Kullich
-		Lehmkuhl Lehne Leisler Leistikow Leonhardt Lingmann
-		Mallmann Manas Mappes Mehmandar Meshhedi Mikhail Mokarzel Mollah Mukrani Mulos
-		Nafash Nagi Nakhchevani Nakhchivani Natkho Neuerburg Neunzig Nohl
-		Ocalan Olbers
-		Pasha Peters Pfeiffer PflU_ger Philippi Pogge Pohle Prinzen
-		Qasimzade
-		RO_ssler RU_ckert Ramspeck Rauschenplat Rauschers Reh Reinganum Rokni Runge
-		SchO_ller SchU_renberg Schaffrath Scherer Scherfke Schigard SchlO_sser Schnabel Schuchart Shafaei Shirazi Sonnenkalb Stapper Stedmann Steuernagel Strecker
-		Tabrizi Tahirzade Tahmasebi Tanut Taymur Tisbaa Treibe Tufail
-		Umbscheiden
-		Vorwerck
-		Wachendorf Wanly Weckbecker Welcker Wendhausen Weydemeyer Wiesner Wigard Winneritz Wolfermann
-		ZachariA_ Zahedi Zardabi Ziyad
-		al-Arusi al-Askari al-Attar al-Baghdadi al-Basri al-Biblawi al-Faransawi al-Fasi al-Gharyani al-Halabi al-Hasi al-Idrisi al-Jazuli al-Maraghi al-Mawsili al-Misurati al-Najdi al-Nawawi al-Qalasadi al-Rahman al-Ribati al-Rifi al-Safaqisi al-Sahrawi al-Sirti al-Susawi al-Tatwani al-Tilimsani al-Tunusi al_Nahhas
-		ibm_Kamil ibn_Ahmad ibn_Ali ibn_Hasan ibn_Khalid ibn_Umar
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-rhn_central_asian = { # Central Asian-Rhenish (RHN)
-	color = hsv { 0.4 0.23 0.61 }
-	religion = protestant
-	traits = { central_asian_heritage german_speaking }
-	male_common_first_names = {
-		Adelheid Adolphine Aksoltan Albertine Anna_Erika Anna_Sophia Asylgul
-		Bakhargul Balzhan Bayartsetseg Beatrix
-		Caroline Cecilia
-		Elisabeth Erika
-		Ghazala Gulimina Guljahon
-		Hilda
-		Ingeborg
-		Julia
-		Khursheda Kiran Kuluypa
-		Madina Margarethe Marie_Elisabeth Masrura Mavjuda
-		Nazokat Nilofar
-		Oyuungerel
-		Shaima Sophie Sophie_Albertine
-		Therese
-		Viktoria
-		Zamira
-	}
-	female_common_first_names = {
-		Adolphine Agnes Albertine Amalie Anna_Dorothea Anna_Sophia
-		Caroline
-		Dorothea Dorothea_Sophia
-		Guljahon Gulrukh
-		Hilda
-		Ider Ingeborg Irina
-		Johanna Julia
-		Kiran Kuluypa
-		Latofat
-		Maria Marie_Elisabeth Medeniyet Mohlaroyim
-		Nilufar
-		Roza
-		Shakardokht Sonomyn Sophie Sophie_Albertine
-		Tattybubu Therese Toktayum Tursunoy Tuyaa
-		Viktoria
-		Zeyneb Zulfiya
-	}
-	common_last_names = {
-		Abdulbaqi Abegg
-		BO_hler Bahadur Bayramov Behncke Bever BlO_de Bodoo Borhan Briegleb Broix Bugti Bukhari
-		Chagdarjav Cordemann
-		Dresel Droste
-		Eissengarthen
-		Faysi FlU_gge Friedenthal
-		Genden Gerlich Goetz Grebe Gulkhani Gurmani
-		Harkort Hassenpflug Heldmann Hildebrand Hirschfeld
-		Ibrahim Ibraimov
-		Jastrow
-		Kamal Katz Keiffenheim Kempner Keshtmand Khusainov Knocke Kutebar
-		Lehmkuhl Leue
-		Masanchi Mazari Muhammad_uli Murdorj
-		Naqshbandi
-		Peiser
-		Qambari Qasim Qasim_uli Qurbani
-		Reichensperger
-		SchlO_ffel Schnake Shinwari Souchay Sukhbaatar Sultan-Galiev
-		Tomorbaatar Trombetta Tserendorj
-		Umbscheiden
-		Yamasev Yanbayev Yazdani
 	}
 	ethnicities = {
 		1 = central_asian

@@ -295,7 +295,12 @@ special_culture_list = [
     UnitedCultures("Italian", "north_italian",
                    ['ITA', 'LOM', 'LUC', 'MOD', 'PAP', 'PAR', 'SAR', 'TRE', 'TUS', 'VEN', 'RSM', 'SIC']),
     UnitedCultures("British", "british",
-                   ['GBR', 'ENG', 'COL', 'BIC', 'CNW', 'SCO', 'ULS'])
+                   ['GBR', 'ENG', 'COL', 'BIC', 'CNW', 'SCO', 'ULS']),
+    UnitedCultures("German", "north_german",
+                   ['GER', 'PRU', 'WES', 'POM', 'ANH', 'BRA', 'BRE', 'DZG', 'FRM', 'HAM', 'HAN', 'HES',
+                    'HOL', 'LUB', 'MEC', 'NAS', 'OLD', 'SAX', 'NGF', 'COB', 'MEI', 'WEI', 'SCW', 'HEK',
+                    'LIP', 'SCM', 'MST', 'WLD', 'RHE', 'AUS', 'BAD', 'BAV', 'WUR', 'SGF', 'HOH', 'SCH',
+                    'HRE', 'RHN'])
 ]
 
 def special_cultures_to_dict(special_culture_list):
