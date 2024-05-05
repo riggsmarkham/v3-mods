@@ -648,85 +648,84 @@ ger_central_asian = { # Central Asian-German (GER)
 	graphics = european
 }
 
-gbr_indigenous_american = { # Indigenous American-British (GBR)
-	color = hsv { 0.51 0.89 0.11 }
+british_indigenous_american = { # Indigenous American-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.89 0.24 0.84 }
 	religion = protestant
 	traits = { indigenous_american_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Adelaide Agnes Ahuhwuthtakum Alice Amalia Ana Anacaona Anna Anne Annot Antonia Augusta
-		Barbarina Bartira Beatrice Bertha
-		Camilla Caroline Casiguaya Catherine Celsa Christabel Clara
-		Delilah
-		Edith Eleanor Ella Emilia Emma Emmeline Eufrosina Euphemia
-		Favell Florence
-		Georgina Gertrude Glecia Grace
-		Harriet Harriette Hazel Helen Helene_2 Henrietta
-		Ines Isabella Isani
-		Jacqueline Jane Joana Joanna Julia
-		Kecharte
-		Laetitia Laurencita Lilah Louisa Louise Lucy Lyndia
-		Margaret Marie-Anne Martina May Menella Modesta
-		Nilda
-		Omesia
-		Pablita Pauline Pearl Phoebe
-		Rachel Regina Rosalie Rosella Rosina Ruth Ruth
-		Savina Selina Shawsheen Sibella Skil_Kew_Wat Sofia Sophia Susan
-		Thelma Theodora Theresa
-		Violet Virginia
-		Wakanmaniwin Wakhan_Inazin_Win Wilhelmine
-		Ximena
+		Adela Adelaide Akat Alfonsita Alice Alliquippa Amabel Amelia Amelia Anne Annot Arabella Augusta
+		Barbara Barbara Bartira Beatrice Beatrice
+		Camilla Casimira Cayetana Christina Clementina Constance Cristina
+		Diana Dorothea
+		Edith Eleanor Emilia Esther
+		Favell Felipa Flora
+		Geronima Gertrude
+		Harriette Haya Helene_2 Henrietta
+		Ines
+		Joanna Josephine Josephine Josephte Judy Julia Julia
+		Kung_Jaadee
+		Laetitia Laura Laura Lilah Lindaura Lisa Lydia
+		Madeleine Margaret Margarida Marianne Mary Maxima May Menella Mina Mineru Mitiarjuk
+		Nampeyo Nona
+		Paula Pauline Peahchepeahso Polly
+		Rachel Rhoda Rigoberta Rosario Rosina Ruth
+		Samantha Selina Shirley Sibella Sophia Susan
+		Tishynah Tonarcy Topahhdewin Topsannah
+		Veronica Violet Violeta Virginia
+		Wakhan_Inazin_Win Wilhelmine
+		Yuisa
 	}
 	female_common_first_names = {
-		Adela Adela Adelaide Agnes Akat Alice Amabel Amaranta Amelia Ana Anne
-		Barbara Beatrice
-		Camilla Catherine Cecilia Charlotte Charlotte Christabel Christina Clara Clementina Concepcion
-		Dahteste Dehhewanis
-		Eliza Eliza Emma Ermelina Esther Eufrosina
-		Florence Frances Frances Freda
-		Geraldine Grisell
-		Hannah Harriette Hazel Henrietta Heyoon_Yoyikt
-		Inez Isabel Ivy
-		Jacqueline Janequeo Jenny Joanna Josephine Julia
-		Laetitia Laura Laura Laureana Lina Lisa Lucy Lucy Luzmila Lydia Lydia
-		Madeleine Mary May Methoataske Michele
-		Naduah Nampeyo
-		Omesia
-		Paula
-		Rachel Ramita Rhoda Rosalie Rosaline Rosario Rosina Ruth
-		Sarah Selina Sharon Sibella Sofia
-		Tekarihogen Teresa Theodora Tishynah Tonarcy Topsannah
-		Violet Violeta Virginia
-		Wakantakawin Wenega Wilhelmine
+		Adelaide Alacie Alethea Alice Amabel Ana Anacaona Angelica Ann Annot Antonia Augusta Aurelia
+		Barbara Barbe Bartira Bertha Blanca
+		Camilla Caroline Catherine Charlotte Charlotte Chony Cleofas
+		Dehhewanis Delfina Delilah
+		Edith Eliza Emilia Emmeline Ermelina Eufrosina Evelina
+		Felicia Felipa Flora Florence
+		Geraldine Geraldine Gregoria Grisell
+		Haayiitaapama Hannah Harriet Harriette Henrietta
+		Ines Isabella
+		Janet Jenny Joanna Josephine Julia Julia
+		K-woiyang Khapkhaponimi Kung_Jaadee
+		Laura Lido Lillian Lucy Luzmila
+		Madeleine Margaret Margarita Maria Mariana Marianne Martha Matilde May Menella Modesta
+		Nampeyo Nora
+		Pablita Phoebe Polikissut
+		Rachel Rhoda Rosaline
+		Samantha Sarah Sibella
+		Theodora Tinima Topahhdewin
+		Verna Victoria Violet Virginia
+		Wakanmaniwin Wakantakawin Wilhelmine
 	}
 	common_last_names = {
-		Abercromby Abinanti Acland Ahuactzin Ak_ab_al Akroyd Allen Allenby Almonte Amcotts Amherst Anstruther Arawak Arkwright Arriaga Arthur Ashoona Ashtola Assiniwi Ayllapan Aytoun
-		Backhouse Badiano Baillie Baines Baltazar Barbauld Barley Barnett Barrientos Barrington Bass Bateson Bazley Beauclerk Beaumont Beaver Bennett Benyon Bernardino Bewick Biddulph Bingham Birley Boggs Borthwick Bosanquet Bourke Brand Broderip Broughton Bruce Buller Bumeatt Burdon Burner
-		Cadogan Cahoost Cajahuanca Calthorpe Cameron Canul Cardwell Carnegie Carrillo Castilla Chacon Chaplin Chee Cheek Chihuan Chinas Chino Cibecue Clarence Clay Clive Coc Cogan Cole Coleridge Colo_n Conolly Conroy Corahua Corrance Correa Cory Courtney Coward Cowart Cowper Coyotero Coyotl Crane Craufurd Croft Cross Cuevas Curruchic Cusurichi
-		Da_ghaaii Daaxan Dagardo Dalglish Dalway Davis Davison Dease Denison Dilke Dillwyn Dilson Dixon Dowse Dreadfulwater Duff Dyott
-		Eastwick Eaton Edge Elcho Elliot Euker
-		Fagan Falling Fanshawe Fernandez Fetherstonhaugh Finnie Fletcher Flores Flowerdew Fordyce Forster Fothergill Frisancho Fullteron
-		Gamarra Gamboa Ge Geeska Gibson Gilpin Glass Goldney Gooch Greenwell Grieve Grimstead Guaracay Guarani Guayana Guayasamin Guerrero Guzman
-		Hak Hanmer Hardcastle Harjo Harnage Harriss Hass Henderson Heron Hibbert Hick Hoare Hodgkinson Holford Holmesdale Hornby Hubbard Hughes Hughes Huichaman Humala Hurst Huste Hutton
-		Illingworth Inchbald Ingelow Ipeelee Irby Irgittuq Isaac Itehtah_o
-		Jemison Jessel Jicarilla Jimenez Johnson Jones Jones
-		Kaingang Kamakan Kan Kanakantui Kary Kayupi Kekewich Kempthorne Kennard Keown Kohkophapi Kramarae Kvlapi
-		Lacerte Lafayet Lamar Lane Largos Larwood Lauchee Letby Levinanco Llanero Loloma Longboat Lorenzano Lovelace Lowe Lowen Lowther Luduena Lyingfish
-		Macfarlane Machaca Mackintosh Maguire Majendie Mamani Manners Manning Marifil Marindin Matheson Matses Matus Maxse Mayes McBean McCray McCrea McDaniel McDermond McEvoy McLagan McMahon McQueen Mecoce Melgarejo Merida Merry Miller Mitford Moncreiff Mongelos Monk Montour Moore Morales More Morla Motso Mouat Moxo Muntz Murphy
-		Nahuel Nanku Napier Nappaaluk Naranjo Nateges Neal Newdegate Newport Ni-isyuus Nicol Nockman Northcote Norwood
-		Ogilvy Otway
-		Paillacar Palliser Palmer Pardon Paredes Pausayuu Pecan_Wakpa Peckuwe Pek Pennington Peppercorn Perez Piche Pierce Pigianigwai Pillancar Pim Pineda Pitblado Pitchlynn Pitts Piugattuk Plimsoll Ponsonby Potiguara Prince Pudluk Puk Pym
-		Quispe
-		Raikes Ramage Rawlinson Rebow Richards Ridding Ridley Ripley Riquelme Rivera Robinson Rodriguez Ruddle Rumbold
-		Salomons Salterfield Samuelson Sandbach Sandoval Sapa Sartoris Scratchley Seely Selkirk Sellon Shaftoe Shal Shaw Shields ShipakA_kamithagI_ Sibthorp Sisa Sivuarapik Smith Snodgrass Sosa Sparks Squire Stacpoole Stanger Stansfeld Stapleton Starkie Steele Stephenson Still
-		Talbot Tamoios Tanima Taquiri Taylor Tecu Tehee Telles Thompson Thornycroft Tiktaalaaq Tinoco To_tso_nii Torga Torrens Toryo Tottenhame Tremayne Troubridge Trudell Tupinamba
-		Uliana Underdown Uraliyyu
-		Vandal Vandeleur
-		Waterlow Waugh Wedderburn Weguelin Wheatley Wia_ne Wickliff Wingate Winterbotham Wisden Wolf Wood Woodard Wyllie
-		Xavante Xerente Xiloj Xokieng
-		Yaguarete Yankvleufu
+		Acland Adair Aguilar Ahuactzin Aliwen Almonte Amcotts Amuylifko Annesley Antowie Antunez Arawa Arkwright Armistead Armstrong Arriaga Arthur Ashoona Ashtola Ashton Assheton Atlanteco Aureoles Awiakta Aytoun
+		Badiano Bagge Baillie Baldridge Barbauld Barrie Bass Bateson Bathurst Beach Beauclerk Beaumont Beaver Beevor Bennett Bentall Benyon Berryhill Biddulph Birley Boggs Bolckow Borthwick Bosanquet Bourke Bousfield Bowring Box Brand Brant Brassey Bravo Brewer Bright Brightwen Brinckman Brocklehurst Broughton Buck Buffalo Buller
+		Cabrera Caetes Cahoost Cajigas Callahan Callan Cameron Canek Cano Cardenas Carrera Cartwright Cave Chalahgawtha Chapella Cheek Chickleece Chinas Chino Choquehuanca Clay Coa Coleridge Condori Conolly Conroy Coppinger Corrance Courtney Coward Cowell Croft Cross Cumin Cunhagatu
+		Daaxan Dagardo Dalglish Dalrymple Dalway Darter Davison Dawson Dease Diaz_2 Dick Dickson Dilke Dillwyn Dilson Dow Downing Dyott
+		Eastwick Eaton Eddowes Edge Eirakajaule Elliot Enuaraq Esquivel Estep Estrada Euker Evehema
+		Finnie Fixico Fleming Fletcher Flowerdew Follows Folsom Fordyce Forster Fortescue Fowler Frisancho Fry Fullteron
+		Galeana Gallardo Gamarra Gilpin Gimbert Gonzalez Gooch Grenfell Gresley Grieve Grimmett Grimstead Guaiquil Guaracay Guarani Guayana Guayasamin
+		Haig Hak Hall Hanmer Hardcastle Harjo Harris Harris Harriss Haymond Headlam Hernandez Hewlett Heygate Hibbert Hicks Hightower Hoare Hogshooter Holms Holt Hope Huallpa Hubbard Hughes Hughes Huichaman Hurst Huste
+		Illingworth Ilwen Ipeelee Irby Ishii Itehtah_o Iturri Ivatt
+		Jackson Jardine Jayaliyuu Jicarilla Johnson Johnston Jones Jones Jusayuu Justice
+		Kanakantui Kayapo Kekewich Kempthorne Keown Kinnaird Kispokotha Knox Kunuk
+		Lafayet Lamar Lambert Lasley Lauchee Lennox Leslie Lesperance Letby Llanero Lomahaftewa Lopes Love Lovelace Lowe Lowther Lyingfish
+		Macfarlane Macfie Machaca Mackintosh Maguire Mankiller Mansfield Marling Martinez Mas Masten Matheson Matlacuahuac Matus Maxakali Mayahuel McArthur McCorrie McCurtain McDermond McMurdo McQueen McWheeney Melgarejo Melifilu Mes Mexias Millakoyam Miller Moore Morales Motsai Moynihan Muntz Muskrat
+		Naat_aa Nahuel Nanku Napier Naranjo Nateges Neal Newport Nockman North Northcote Norwood Nutarak
+		Onslow Opessa Orozco Owane Owens
+		Pahnaixte Palacio Pallan Palmer Pardon Pease Pelham Pennefather Pennington Perez Perryman Piatote Piche Pim Pohee Powell Primrose Pritchett Psday
+		Rael Ramage Ramos Ramsden Rawlinson Rebow Reed Remultray Richards Ridding Ripley Robertson Rodas Rojas Ross Rowlands Rumbold Russell
+		Salterfield Sandbach Sanders Sapa Sellon Seymour Shal Sheridan Shields ShipakA_kamithagI_ Sho Sidebottom Smith Snodgrass Squire Stacpoole Stapleton Staveley Steele Stephenson Strutt Suarez Swimmer Synan
+		Tanima Tehee Tekapwai Temple Templeton Tenawa Teul Thankja Thayah Thompson Tiktaalaaq Timbira Tite Titmus Tlaxca Toledo Tolman Torga Torrens Toter Tottenhame Trevelyan Tucker Tyldesley
+		Uliana Uliyuu
+		Valeriano Vandal Vandeleur Vann Vargas Vichido Vickory Vivian
+		Wallparrimachi Walsh Warren Waterhouse Waterlow Weaver Wethered Wheatley Wheelhouse Whitbread Whitmore Whitworth Willan Wingate Winterbotham Wisden Witko Wyllie
+		Xiloj Xokieng
+		Yaguarete Yahgulanaas Yoholo Young
+		Zapotitla
 	}
 	ethnicities = {
 		1 = native_american
@@ -734,86 +733,86 @@ gbr_indigenous_american = { # Indigenous American-British (GBR)
 	graphics = european
 }
 
-gbr_southeast_asian = { # Southeast Asian-British (GBR)
-	color = hsv { 0.65 0.55 0.59 }
+british_southeast_asian = { # Southeast Asian-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.13 0.99 0.25 }
 	religion = protestant
 	traits = { southeast_asian_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Ada Adela Adelaide Adorndibyanibha Alethea Amirah Annot Arabella Aut
-		Bahira Bandhavanna Barbara Bellaetrix Bertha Bismai Brijida
-		Camilla Catherine Cecilia Chandra Christina Clara
-		Di Diana
-		Eliza Ella Esther Euphemia
-		Faridah Fatimah Fatin Favell Florence Frances
-		Georgia Georgiana Geraldine Gertrude Ghalia Grace Grisell
-		Harriet Harriette Henrietta
-		Janet Jeanette Joanna
-		Khampinh Koming
-		Laura Lien Lucy
-		Made Mai Mai_Loan Maimunah Margaret Mary Mathilde
-		Nan_Ni_Ni Naw_Paw Nengah Nokiang
-		Pauline
-		Rafidah Regina Rhoda Ros Rosaline Rosina Ruth
-		Samathi Samira Selina Sharena Sirabhorn Sirikit Soimah Sulafa Supayalat
-		Tahira Teodora Thanh Thao Thaung Thin Trinidad Tuu
-		Vichitra Victoria Virginia
-		Wayan Wayan_Balik Wilhelmine
-		Yaovabha
-		Zaleha
+		Agnes Aishah Alethea Amabel Amelia
+		Bahira Barbara Barbarina Bellaetrix Bismai Brijida
+		Camilla Carmen Caroline Catalina Cecilia Chandra Charm Christina Chudharatana Clara
+		Di Dorothea
+		Eleanor Eliza Elizabeth Ella Esther
+		Fatin Felicia
+		Georgia Geraldine Gertrude Ghalia
+		Hannah Henrietta
+		Ivy
+		Janet Javalit Joanna Julia
+		Ketut Khampeng Khampinh
+		Laetitia Laisa Laura Leona Lien Loan Lydia
+		Made Mai_Loan Marian Marianne May Megawati Menella
+		Nadia Nang_Khin Nokiang Nona Nora Noura
+		Olivia
+		Prabha Pun
+		Regina Rhoda Ros Rosaline Rosina
+		Sarah Selina Sharena Sirabhorn Siti Soimah Sunarti Susan
+		Tatiek Thaung Thiha Thongsy
+		Valaya Vanthy Victoria Violet Virginia
+		Wayan Wilhelmine
+		Yaovabha Yayuk Yen
+		Zaharah Zaleha
 	}
 	female_common_first_names = {
-		Alethea Alice Amabel Aminah Amirah Anne Annot Arabella Atiqah Augusta Aut
-		Bahira Bellaetrix Bunlei
-		Catalina Catherine Cecilia Chandra Charm Christina Chudharatana Clara
-		Di Diana Dorothea
-		Eleanor Eliza Elizabeth Emma Emmeline
-		Fatima Fatin Favell Felicia Flora Florence
-		Georgia Georgiana Geraldine Grace
-		Hannah
-		Ivy
-		Janet Jeanette Joanna Josephine Julia
-		Kham-Oun Khampeng Khamune
-		Laura Leona Lien Lillian Louisa
-		Made Madeleine Maimunah Mathilde May
-		Nan_Ni_Ni Nang_Khin Naw_Paw Nengah Nokiang Nona Nyoman
+		Abbhantripaja Ada Adela Adibah Agnes Alice Amabel Amanah Amelia Aminah Amirah Annot Augusta
+		Barbara Bawk_Ja Bellaetrix Bertha Bich Brijida
+		Caroline Catherine Cecilia Chandra Charlotte Charm Christina Chudharatana
+		Debsirindra Diana
+		Eliza Ella Emmeline Euphemia
+		Fatimah Fatmawati Favell Florence Frances
+		Ghalia
+		Hannah Harriette Henrietta
+		Jane Janet Javalit Joanna Julia
+		Kham-Oun Khampinh Khamune
+		Laetitia Laisa Laura Leona Lillian Lucy
+		Made Madeleine Mai_Loan Maimunah Mathilde Megawati Menella
+		Nang_Khin Nengah Noura
 		Olivia
-		Phoebe Prabha Pun Putu
-		Regina Ros Rosaline Ruth
-		Samathi Sarah Sharena Soepiah Sophia Sulafa Supayalat
-		Tatiek Teodora Thanh Thao Thaung Theodora Thin
-		Vara Vichitra
-		Wayan_Balik
+		Pauline Phoebe Prabai Prabha Pun Putu
+		Rachel Regina Rhoda Rosina
+		Samira Sari Selina Sirikit Siti Soimah Sulafa
+		Thao Theodora Thin Thongsy Tuu
+		Valaya Virginia
+		Wayan_Balik Wilhelmine
 		Yayuk Yen
-		Zaleha
+		Zeina
 	}
 	common_last_names = {
-		Acland Alaeddin Ali Allen Allenby Amin Anuvong Arellano
-		Backhouse Bada Bagyidaw Baillie Baines Bako Bandula Barnard Basa Bass Bayly Beach Beaumont Beevor Bendahara Berasa Bintang Bloomfield Bourke Brown Budden Bunnag Buu_Lan
-		Capah Cardwell Castlerosse Chard Che Cheng Chichalerm Cholmeley Clay Conroy Cory Cotton Cowell Croft
-		Dalway Daukom Davison Dease Devahastin Diaz_2 Dimaporo Dimsdale Diwa Dizon Djalaluddin Downing
-		Eddowes Edge Edwards Em
-		Fagan Fellowes Fetherstonhaugh
-		Gajah Gooch Greenwell Grieve Grimstead
-		Hafiedz Hanmer Hardcastle Harris Hashim Hodgkinson Holmesdale Hung Hutt
-		Inchbald Inglis Intharavong
-		Jacinto Jessel Jikiri Johnston Jolliffe
-		Kavanagh Kaw Kennard Kesogihen Kuman Kye
-		Lahpai Lane Langkau Law_Paw Lawi Leatham Legh Lek Leng Letya
-		Mabini Macfarlane Mainaky Mansfield Matthews Maxse McCorrie McDermond Mey Mien_Lam Mien_Trinh Miller Mong Moore Moynihan Mufakhir Murshidul Muttakin Myo
-		Nan Nawng Ne_Myo Nien Ningkan Nitithada Nurus
-		Padang Palliser Palyama Pasi Pease Pelmelay Phahonyothin Phonphayuhasena Pitblado Plata Plimsoll Plunket Praband
-		Quang
-		Rabibadhana Raja_Inu Ratang Reachea Reed Ridding Rinong Riwut
-		Sabran Sahidulla Salihin Saovabha Saw Scratchley Sepuh Seymour Shaftoe Shaw Sheridan Sibthorp Silpikul Sinhaseni Sinn Stansfeld Stapleton Suka Sullivan Supho
-		Tajul Teesdale Than Thornycroft Thura Tollemache Tong Tremayne Trong_Hiep Troubridge
-		Underdown
-		Verner Vinh_San Vivian
-		Waterhouse Wethered Wheatley Whitelaw Whitworth Wingate
-		Yuktanandana
-		vinh_Thuy
+		Akbar Alaeddin Ali Amin Archdale Arellano Armistead Asarul
+		Bada Bagyidaw Balfour Bandula Bangun Baring Barrington Barttelot Basa Bendahara Bentall Berasa Bewick Bintang Birley Bolckow Bouma Bourke Bousfield Bowring Brewer Broughton Buu_Lan
+		Cadogan Capah Chan Che Clive Collins Conroy Coward Cowell Cuong
+		Dalglish Daukom Davison Denison Devahastin Diaz_2 Dilke Dimaporo Dimsdale Diwa Djalaluddin Dow Dowse Duff
+		Edwards Elcho Em Emiruddin Eng
+		Fellowes Finnie Fordyce
+		Gajah Gardener Gimbert Glass Gooch Goschen Grimstead
+		Hafiedz Haig Han Hashim Hkawt Hoare Hodgkinson Holt Hope Hutasingha Hutt
+		Illingworth
+		Jessel Jikiri Johnston
+		Kavanagh Kaw Kesogihen Khairuddin Knightley Knox Kompyang
+		Lahtaw Langkau Lawi Leiwakabessy Leng Lennox Leslie Letby Letya Lilipaly Long Lovelace Lowe Lusk
+		Mabini Macfarlane Maguire Mainaky Mangudadatu Maran Marip Matthews Maung Merry Mey Mufakhir Muntz Murphy
+		Nakpil Nan Nge Nien Ningkan Nocon Non North Notcott Nurus Nyaring
+		Ogilvy Ongkili
+		Padang Pardon Phonphayuhasena Pim Primrose Pun Pyatin
+		Rabibadhana Raja_Inu Riayat_Shah Ridding Ridley Riwut Rizal Robertson Ross
+		Sahidulla Sali Sandbach Si Sibthorp Sieng Silpikul Sinhaseni Sli Smith Soe Som Staveley Strutt Suka Sulayman Sullivan Sumontame
+		Taylor Teesdale Tendang Thura Tinendung Titmus Tong Tottenhame Trevelyan Trong_Hiep Tuan
+		U
+		Vance Vandeleur Vong
+		Waterlow Wedderburn Whatman Wheelhouse Whitbread Whitelaw Whitworth Williamson Woollcombe
+		al-Khairat
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -821,80 +820,82 @@ gbr_southeast_asian = { # Southeast Asian-British (GBR)
 	graphics = european
 }
 
-gbr_indigenous_oceanic = { # Indigenous Oceanic-British (GBR)
-	color = hsv { 0.06 0.74 0.77 }
+british_indigenous_oceanic = { # Indigenous Oceanic-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.94 0.61 0.62 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Adela Agnes Ahia Alanieta Alethea Alice Ana Arabella
-		Barbara Beatrice Bertha
-		Catherine Cecilia Christabel Christina
-		Eibiaun Eidingab Eleanor Elizabeth Ella Emma Esther
-		Favell Florence Frances
-		Georgiana Gertrude Gewas Grace
-		Haleloke Harriet Haupa Henrietta
-		Iami Ivy
-		Jacinta Jane Janet Josephine
-		Kacaw Kaha Kala Kaliko Kalitiang Kamamalu Kauwa Kauwahine Kekelaokalani Kina_u Kusui
-		Laetitia Laura Louisa Lucy
-		Madeleine Maile Mareta Margaret Maria Mariana Marianne Mary Mathilde Mavivo Mayaw Menella Mevevo Mindup
-		Na_awa Namokuelua Naomi Noelene Nona
-		Pacidal Pauahi Pauline Pomare
-		Rachel Rhoda Ruth
-		Salote Sorong Sumay
-		Ta_Puea Te_Tahuna
-		Victoria Violet
-		Wilhelmine
+		Abigail Adela Ado Ahia Alanieta Alice Amelia Analea Arabella
+		Barbara
+		Catherine Charlotte Christabel Christina Clara Constance
+		Diana
+		Eibiaun Elizabeth Emma Eomien Esther
+		Favell Felicia
+		Georgiana Gewas Grace Grisell
+		Hannah Harriette Haupa
+		Inaina Isabella Ivy
+		Jacinta Jane Jeanette Jiahui Julia
+		Kaha Kahiliopua Kalitiang Kamamalu Kauwahine Kekelaokalani Kipa
+		Laetitia Lanihau Laura Laura Lillian Lydia
+		Manjula Maria Marian Marianne Mary Mavivo May Mayaw Mele Menella Mona
+		Na_awa Namahana Naomi Nona
+		Pane Parengaope Peishan Phoebe
+		Rahela Rosaline Rosina Ruth
+		Sarah Sarojini Sibella Susan
+		Tain Tarore Tauta Te_Kona Theodora Tiahuia Tuhikura
+		Whakaawi Wilhelmine
 		Xinyi
 		Yamup
 	}
 	female_common_first_names = {
-		Abigail Ada Ahia Auli_i
-		Bertha Biho
-		Catherine Cecilia Charlotte Clara Clementina
-		Diana
-		Edith Eidukiri Eigamoiya Elizabeth Ella Emma Esther Euphemia
-		Flora
-		Georgiana Geraldine Gertrude Grace
-		Haleloke Hana Hariata Harriet Harriette Haupa
-		Iami Igay Ivy
-		Jacinta Janet Jeanette Julia
-		Kahiliopua Kahupeka Kala Kalukuna Kamaikui Kekahili Kipa Kusui
-		Lanihau Laura Lillian Lucy Lucy Lydia
-		Manjula Margaret Marian Mary Mathilde Mele Menella Mevevo Mindup Mona
-		Na_awa Naata Namokuelua Naomi
-		Olivia
-		Panai Pane Papapaunauapu Parengaope Pauahi Pauline Peishan Phoebe Pomare
-		Regina Rhoda Rosaline Rosina Ruawehea
-		Sarojini Sophia Sorong
-		Ta_Puea Te_Marama Theodora
-		Victoria Violet Virginia
+		Abigail Ado Agnes Alanieta Alice Ana Anne Annot Arabella
+		Beatrice Biho
+		Caroline Catherine Charlotte Christabel Clara
+		Diana Dorothea
+		Eidukiri Eleanor Eliza Elizabeth Emmeline Eomien Euphemia
+		Flora Florence Frances
+		Georgiana Gewas Giwas Grisell
+		Hana Hariata Harriette Haupa Henrietta Hulijun
+		Igay Isabella
+		Jacinta Janet Jeanette Jiahui Joanna Josephine Julia
+		Kaha Kahupeka Kala Kaliko Kamaikui Kekahili Kekelaokalani Kina_u Kipa Kusui
+		Laura Laura Louisa Lucy
+		Maile Manjula Margaret Maria Marian Marianne Mary Mathilde Mavivo Miriama
+		Na_awa Noelene
+		Papapaunauapu Pauline
+		Rahela Regina Rhoda Rosaline
+		Selina Sibella
+		Tarore Tauta Te_Marama Te_Tahuna Tiahuia
+		Virginia
+		Whakaawi Wilhelmine
+		Yamup
 	}
 	common_last_names = {
-		Abercromby Akaka Akina Alapai Anderson Anstruther Apoliona Archdale Ataarangikaahu
-		Backhouse Bailey Baiteke Bauro Bayly Beevor Bingham Bourne Brand Bright Brinckman Budden Bunurong
-		Cakobau Ciro Clive Coleridge Corrance Craufurd
-		Despard Dimsdale Dow
-		Eaton Elcho
-		Feletoa Fetherstonhaugh Fleming Fordyce Forster Fothergill
-		Gooch
-		Haili Hakuole Hanaike Hayung Headlam Heygate Hiwauli Ho_opi_i Hoare Hohopa Holms Holt Hope Hurst Hutt
-		Iaukea
-		Kaapana Kahanamoku Kahanawai Kalama Kaluna Kamakau Kamauoha Kanahele Kapaa Karotu Kauhi Kaunamano Kinglake
-		Lahilahi Leatham Letby Lilikalani Loganimoce
-		Ma_ufanga Mahealani Makalua Matheson McEvoy Merry Moengangongo Momoa Moncreiff Muntz
-		Nahaolelua Nannup Napuaelua Nawahi Nicol Nungurray
-		Ogilvy Ord
-		Palalin Pavao Peppercorn Piianaia Plimsoll Ponsonby Pua Pukui
-		Qaraniqio
-		Raouparah Richards Rudao Russell
-		Sapwasap Seymour SiNan Siqeya Sullivan Synan
-		Taylor Te_Fuli Thao Tokatake Tollemache
-		Vendegou Verner
-		Waiamau Waipuilani Waugh Wethered Windich Wisden
+		Akaka Alapai Archdale Arkwright Ashton
+		Backhouse Bagge Bailey Banuve Barttelot Bauro Beerbohm Bellairs Borthwick Bourke Brassey Bright Bromhead Buxton
+		Carnegie Cartwright Cave Chambers Colebrooke Cotton
+		Fagan Feilden Fellowes
+		Gilbert Gilpin
+		Haili Hanaike Headlam Ho_opi_i Hohopa Hughes Hutton
+		Iaukea Irby
+		Jackson
+		Kaapana Kahanamoku Kalama Kamakahi Kamakau Kamauoha Kanahele Kapena Karotu Kaybaybaw Kenena Knox Kociang
+		Lahilahi Laird Lakeba Lanne Lawson Lilikalani Lopes
+		Ma_ufanga Macfarlane Mahealani Maikai Malo Marindin Maxse McMahon Merry Miller Moengangongo Momoa Mullagh
+		Nahaolelua Nahinu Namoriki Napier Napuaelua Nawahi Ngapora North
+		Owens
+		Pacidal Pakington Palalin Pardon Piianaia Plimsoll Ponsonby Pukui Punahoa
+		Qaljupayare Qaraniqio
+		Raouparah Ripley Rudao Ryuzo
+		Sartoris Sellon Shute SiAman SiApenKotan SiNan
+		Talbot Tawaia Te_Fuli Tetabo Tokatake Totonu Trehawke Tuabayi
+		Ukeke
+		Vicars
+		Waipa Waterlow Wedderburn Weguelin Wheelhouse Wherowhero Whitbread Whitelaw Wingate Wonga
+		Yatauyungana
 	}
 	ethnicities = {
 		1 = polynesian
@@ -902,83 +903,82 @@ gbr_indigenous_oceanic = { # Indigenous Oceanic-British (GBR)
 	graphics = european
 }
 
-gbr_south_asian = { # South Asian-British (GBR)
-	color = hsv { 0.02 0.35 0.66 }
+british_south_asian = { # South Asian-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.34 0.02 0.84 }
 	religion = protestant
 	traits = { south_asian_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Adela Adelaide Ahilyabai Alethea Alice Anandibai Anuradha Asma Augusta
-		Bertha Bhawana Bibhusita
-		Caroline Cecilia Chindodi Christina Clara
-		Datar Dipali
-		Eleanor Eliza Ella Emma Esther
-		Fahmida Favell Felicia Flora Florence Frances
-		Ganga Gangabai Gertrude Grisell
-		Hannah
-		Isabella
-		Jane Janet Jeanette Julia
-		Kalsoom Kamlesh Kishore
-		Laetitia Laila Lata Laura Louisa
-		Maji Malati Margaret Marian Mariana Maryam Mathilde Meena Mehtab Moran
-		Nidhi Nona Nora
-		Olivia
-		Parbati Phoebe Pushpalata
-		Ranjana Rasamanohari Razia Rohini Rosaline Ruth
-		Sampat Sangita Sanjukta Saraswati Sheorajvati Sibella Sophia Sunita Syeda
-		Tarana Thangamma
-		Umabai
-		Virginia
-		Yakada Yogmaya Yumsangbi
-		Zohra
+		Ada Adela Ahilyabai Amabel Anandibai Anjali Anne Anuradha Asma Augusta
+		Bertha Bhawana
+		Chandrakanti Chaobiton Christabel Christina
+		Degiri Dipali Divyeshwari Durga
+		Emmeline Euphemia
+		Fahmida Fateh Favell Felicia Flora Frances
+		Ganga Gangabai Grace
+		Hannah Harriet Henrietta
+		Iffat Ivy
+		Jane Janet Jeanette Jind Joanna Josephine
+		Konusana
+		Laetitia Laila Lata Laura Lucy Lydia
+		Margaret Mariana Marianne Marudhar Mary May Meena Menella Moran
+		Nidhi Nora
+		Pauline Phoebe Pushpalata
+		Rachel Radhabai Rahima Rangammal Rani Ranjana Rhoda Riffat Rohini Rosina
+		Sampat Sangita Saraswati Savita Selina Sibella Sitara Soyarabai
+		Tarana Tehmina
+		Upendramma Usha
+		Victoria
+		Wilhelmine
+		Yumsangbi
 	}
 	female_common_first_names = {
-		Ada Adela Agnes Ahilyabai Alethea Alice Annot Anuradha Arabella Asma Augusta
-		Barbara
-		Cecilia Chandrakanti Chaobiton Charlotte Clara Constance
-		Dimple
-		Elizabeth Ella Emma
-		Fahmida Fathima Flora Florence Frances
-		Gangabai Gayatri Georgiana Geraldine Gertrude Giribala Grace
-		Haripriya
-		Iffat
-		Janet Jeanette
+		Ada Agnes Ahilyabai Alice Amabel Amelia Anandibai Anjali Anne Anuradha Arabella Asha
+		Bibhusita
+		Camilla Catherine Cecilia Constance
+		Datar Diana Dipali Dorothea
+		Edith Eliza Ella Emmeline Esther
+		Fahmida Fathima
+		Ganga Gayatri Georgiana Geraldine Grace
+		Harriet
+		Iffat Indira
+		Janet Jeanette Joanna
 		Kalsoom Kamlesh Kishore
-		Laetitia Laila Lakshmi Lata Laxmi Louisa Lydia
-		Madeleine Maji Malati Manjula Margaret Mariana Marianne Mary Mathilde May Mehtab
-		Nageswari Nidhi Nona
-		Pauline Phoebe
-		Rachel Rasamanohari Regina Riffat Rohini Rosina Rupamanjari
-		Sampat Sangita Savita Sheitamala Sheorajvati Sitara Sophia Sudhamani Sunita Syeda
-		Tarana
-		Umabai Usha
-		Victoria Violet
+		Laetitia Laila Lakshmi Lata Laxmi Lillian Lucy Lydia
+		Malati Manjula Margaret Maryam Mathilde Menella
+		Nageswari Nidhi Nona Nora
+		Parbati Pauline Phoebe Pushpalata
+		Rachel Radhabai Rajini Ranjana Regina Rhoda Rohini Rosaline Ruth
+		Sanjukta Saraswati Savita Selina Sheitamala Sheorajvati Syeda
+		Tarana Thangamma
+		Umabai
+		Victoria Virginia
 		Yogmaya Yumsangbi
+		Zohra
 	}
 	common_last_names = {
-		Abercromby Acharya Ahluwalia Ali Ambani Amcotts Anstruther Appa_Sahib
-		Bachittar_Singh Ballal Barnard Bathurst Bayly Beach Beaumont Bhandari Borradaile Borthwick Bourne
-		Chard Chaudhury Cole Cowell
-		Dalawa Damjee Das Debi Denison Deshmukh Dhillon Dickson Dillwyn Dogoi Dow Downing
-		Eddowes Ennis
-		Fellowes Fortescue Fullteron
-		Gabol Gowda Graham Gujar Gupta
-		Haig Hanumathu Harris Hodgkinson Hurst
-		Jafar Jarasandh Jessel
-		Kalash Kalpar Kaur Keown Khomba Kinglake Knightley Kolhi
-		Lusk
-		Magsi Mal Merry Modhvadia Mohaptra Mohite Mudaliar Muhammad Mulraj
-		Najabut Nalwa Napier Nayaka Nayudu Neupane Nicol
-		Ogilvy Onslow
-		Parvin Pennington Phukan Pitblado Plunket Potter Primrose
-		Raikes Rajapopalachari Rajasimha Rao Rawat Rebow Robertson Ross
-		Sarfaraz Sarki Shaftoe Sharma Shekha Singh Sirki Sitaramaraju Snodgrass Solangi Solanki
-		Thornycroft Tolman
-		Vaghela Valmiki Veitch
-		Willan Williamson Wisden Woollcombe
-		Young
+		Akaba Ali Alokzai Anstruther
+		Bachittar_Singh Bailey Ballal Ballala Ban Baro Beerbohm Bentall Bhil Blagden Bloomfield Bowa_Sahib Brightwell Burdon Buxton
+		Cave Chambers Chandio Chaudhury Cochrane Cory Craufurd
+		Dalawa Das Daudpota Debi Deshmukh Dharmasurya Dhillon Dickson Dixon Dogoi Doraisami Dow
+		Eaton
+		Fanshawe Fletcher Follows Forster Fothergill
+		Gabol Gardener Graham Grenfell Grimstead
+		Haig Heygate Hick Hoare Hurst
+		Jawansher
+		Kalpar Kapoor Khomba
+		Legh Lopes Lowther
+		Majendie Mal Mallaah Markham Mehta Mishra Modhvadia Mohite Muhammad
+		Najabut Narayan Narendrasimha Nayaka Nayudu Neupane Nightall
+		Pansara Parmar Pelham Pennefather Pennington Phukan Plimsoll Price Purnananda
+		Rajadhirajasimha Rajapopalachari Rajasimha Ramage Rani Rao Rawat Raya Rayanna
+		Sarki Sharma Singh Sirki Smith Stapleton Starkie Stronge
+		Tajuddin Tiwana Tolman Trehawke
+		Upton
+		Vance Veeresalingam
+		Walsh Waugh Wethered Whitelaw Willan Williamson
 	}
 	ethnicities = {
 		1 = indian
@@ -986,80 +986,81 @@ gbr_south_asian = { # South Asian-British (GBR)
 	graphics = european
 }
 
-gbr_east_asian = { # East Asian-British (GBR)
-	color = hsv { 0.34 0.83 0.26 }
+british_east_asian = { # East Asian-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.28 0.54 0.32 }
 	religion = protestant
 	traits = { east_asian_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Ada Agnes Akew Alice
-		Bingheogak
-		Catherine Chikako Clara Clementina Constance
-		Diana
-		Ella Emma
-		Frances
-		Georgia Georgiana Grace Gyokuran
-		Hwahyeop
-		Jamyang Janet Jeongildang
-		Kaho Kin
-		Lhakpa Lillian Lydia
-		Marian Masako
-		Natsu Ngawang Nona Nora
-		Phoebe
+		Ada Akew Alice Arabella Asako
+		Barbarina Beatrice Bingheogak
+		Catherine Chikako Christina Clementina
+		Eliza Ella Emmeline
+		Flora
+		Georgiana Geraldine
+		Henrietta Hwahyeop
+		Jamyang Jinhong Josephine Junying
+		Kin
+		Lydia
+		Madeleine Margaret
+		Natsu Ngawang
+		Olivia
+		Phuntsog
 		Qingtang
-		Rengetsu
-		Shanziang Sinjeong Susan
-		Tsuneko
-		Xiugu
+		Sayoko Sinjeong Sophia Sunghee
+		Virginia
+		Xiefen Xiugu Xuanjiao
 		Yu Yunjidang Yunmei
 	}
 	female_common_first_names = {
-		Ada Akew
-		Cecilia Christabel Clara
-		Edith Eliza Elizabeth Esther
-		Flora Frances
-		Georgiana Gertrude Ginko
+		Akew Augusta
+		Bingheogak
+		Camilla Catherine Charlotte Chikako Clementina
+		Diana
+		Elizabeth
+		Favell
+		Gertrude Ginko Grisell Gyokuran
 		Hwahyeop
-		Isabella Ivy
-		Jin Jinhong
-		Kaho Kei Kin Kumehachi
+		Jamyang Janet Jeongildang Jinhong Josephine Junying
+		Kaho Kei Kin
 		Lhakpa Lucy
-		Madeleine Mariana Masako Menella Miki
-		Natsu Nobu
-		Olivia
-		Seonhui Sibella Sinjeong Sophia Sunghee
-		Taiqing Teru Toyoko
-		Violet
-		Yunjidang Yunmei
+		Mariana Mathilde Menella
+		Ngawang Nora
+		Oi
+		Phuntsog
+		Regina Ruth
+		Sarah Sunghee Susan
+		Taiqing Theodora Toyoko Tsuneko
+		Xuanjiao
 	}
 	common_last_names = {
-		Akiyama Amcotts Araki Arisugawa Ashton
-		Bagwell Baozhen Barrie Barttelot Bateson Bloomfield Bo Bolckow Borradaile Brightwen Brocklehurst Bromhead Buller
-		Callan Cartwright Castlerosse Ch_ok Cha Chan Cholmeley Chophel Chung Clive Congwen Conolly Croft
-		Darter Denison Dow
-		Eastwick Ennis
-		Fang Fleming Follows
-		Gardener Gilbert Goschen Greenwell
-		Hasegawa Hau Hope Huiyin Hwan
-		Itagaki
-		Jackson Jin Jones
-		Kamimura Kamio Kawamura Kodama Kuroki
-		Larwood Leatham Legh Liangyu Lo Lungshar
-		Macfie Maguire Manh Manners Masaki McDermond McEvoy McMahon Miller Moncreiff Moore Muto
-		Nai-siong Nakamuta Nee Northcote Nozu
-		Okada Oku Okubo Osumi
-		Pease Peng Pennington Phach Plimsoll Potter Primrose
-		Rebow Ridding
-		Sakura Sao Saunderson Sellon Seon Shakabpa Shen Shimamura Shirakawa Shu Si Smith Stanger Stephenson Stronge Sun
-		Taek Takashima Takasugi Tamon Tashi Taylor Teesdale Terauchi Thu Tian Titmus Tottenhame Trehawke Tsuboi
-		Ueda Uehara Underdown
-		Vicars Vivian
-		Wedgwood Willan Wingate Winterbotham Woollcombe Wu
-		Xiuqing Xiuquan
-		Yamamoto Yamaya Yang Yashiro Yatsen Ye Yong Young Yucheng Yunshan
-		Zexu Zhao
+		Akiyama Amherst
+		Bagge Barbauld Barrie Bathurst Beaumont Benyon Bo Brewer Brightwell Buller Buxton
+		Ch_ok Cha Chambers Chan Clay Colebrooke Coleridge Colthurst
+		Den Dewa Dowse Dyott
+		Eaton Enomoto
+		Fagan Fengjia Fleming Fu
+		Grieve
+		Haig Hardcastle Headlam Heygate Hick Hodgkinson Holmesdale Hope Hu Hughes Huiyin Hutt Hutton Hwan Hyong
+		Inoue Ivatt
+		Jiang Jip
+		Kabayama Kamimura Kamio Kanin Kataoka Katsu Katsura Kawakami Khanh Kinnaird Kuroda Kuroki
+		Larwood Lawson Lo Lu Lungshar
+		Ma Majendie Merry Minami Mok Moncreiff Muto
+		Nee Newdegate Nicol Nightall Norwood Nozu
+		Ogilvy Okubo Omura Osumi Oyama
+		Pao Pelham Pennington Peppercorn Phung Playfair Plunket Primrose
+		Qiu
+		Raines Rengan Rinpoche Robertson Rumbold
+		Saunderson Scratchley Seely Selkirk Seo Seon Shakabpa Shatra Shen Shimamura Shu Shute Si Sibthorp Sidebottom Stacpoole Sullivan Suzuki
+		Tachibana Taek Takasugi Tamon Tashi Teesdale Terauchi Tian Ting Tite Tolman Tottenhame Traill Tsuboi
+		Ugaki
+		Vue
+		Walsh Wedgwood Wheatley Whitelaw Wisden Woollcombe Wu
+		Yamashita Yashiro Yongfu Yucheng Yui Yunshan
+		Zhiming
 	}
 	ethnicities = {
 		1 = asian
@@ -1067,92 +1068,87 @@ gbr_east_asian = { # East Asian-British (GBR)
 	graphics = european
 }
 
-gbr_african = { # African-British (GBR)
-	color = hsv { 0.87 0.25 0.12 }
+british_african = { # African-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.92 0.81 0.38 }
 	religion = protestant
 	traits = { african_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Ada Adebumi Adesemi Agnes Ahebi Aisha Alice Amabel Amethyste Amy Annot Athenais Augusta
-		Baghis Beatriz Bertha
-		Catherine Celestina Charlotte Christina Clara Constance
-		Diana
-		Edzimbi Eleanor Eliza Emmeline Erna
-		Favell Frances Francisca
-		Georgia Gertrude Grace Gwolyoowa
-		Hannah Harriet Harriette Henrietta Henrietta Hwanjile
-		Idowu Ifeoma Inankinso Irene Isabel Isabella
-		Jane Janet Janie Jokate Josefina Julia
-		Kabon Kanuni Katana Krotoa
-		Laetitia Laura Lillian
-		Madeleine Malika Mantsebo Margaretta Maria Mariana Marianne Mary Mathilde Mercedes Mukashema Musette Musue
-		Naomi Ndate_Yalla Ngqumbazi Nolusapho Nona Nora Nyiraburunga
-		Olivia
-		Pauline
-		Regina Regina Rhoda Rosaline
-		Saraki Sibella Sophia Sughiya Susan
-		Thandi
-		Victoria Virginia Vuyiswa
-		Wilhelmine
+		Ada Adela Adelaide Adla Agnes Ana Anna Anne Assiga Augusta
+		Basuuta Beatrice Bertha Bulanda
+		Camilla Carolyn Catherine Celia Channa Charlotte Christabel
+		Danai Diana Dossou
+		Edith Eleanor Elizabeth Emilia Emma Esther Euphemia
+		Faduma Fatoumata Favell Flora Florence Frances Fuambai
+		Georgia Gertrude Grisell
+		Habiba Hannah Harriette Henrietta
+		Ilhan Inaviposa Isabella
+		Jane Jilfidan Josefina Josephine Julia Juno
+		Kabon Kajala Kanuni Kavidi Khalila
+		Lucy
+		Mabamba Mahawa Margaret Mariana Marianne Marie Mary Mary Masika May Menella Moussa Muganzirwazzaza
+		Nina Nolusapho Nondwe Nora
+		Pauline Penehupifo
+		Raketaka Regina Rhoda Rosina
+		Safiya Sibella Sophia Susan
+		Tahina Tejumade Touty Tsakana Tsakane
+		Violanta Violet
+		Wangu Wawira
 	}
 	female_common_first_names = {
-		Adebumi Adelaide Akofa Alethea Alice Amabel Anne Annot Arabella Araminta
-		Barbarina Bertha
-		Camilla Caroline Catherine Cecilia Clara Clementina
-		Edith Elizabeth Emma Emmeline Esther
-		Fatima Felicia Florence Frances Francoise Fulu
-		Georgia Georgiana Gloria
-		Hannah Harriette Henrietta
-		Inankinso Ivy
-		Jane Jane Josephine Julia
-		Kalsoume Kavidi Khadija Khalo Kouta
-		Mabela Margaretta Marian Mariana Marianne Marie-Claire Mary Medina Mudima Mussasa
-		Nalubowa Nandi Ngina Ngqumbazi Njinga Nora Nozamile Nthatisi Ntlo-Kholo Nyandeng
-		Opondo Orrorro
-		Pauline Phoebe
-		Rachel Ramasindrazana Redoshi Regina Rhoda Ririkumutima Rosaline Rosina
-		Safia Samali Sarah Selina Sianto Sibusile Silass Siti Sophia Soraya Susan
-		Tahina Theodora Timemenne
-		Violet Virginia
-		Wema Wilhelmine
+		Abibatu Adela Adelia Adeline Agnes Aisha Ajok Akousua Alethea Alice Amabel Amethyste Angelamaria Anne Annot Anyango Awkusaku
+		Beatrice Belaynesh
+		Carlota Caroline Cecile Cecilia Christabel Christina Cubah
+		Danai Diana
+		Edith Eliza Emma Esther Euphemie
+		Fatuma Favell Felipa Flora
+		Georgia Georgiana Gertrude Grace Gwolyoowa
+		Harriet Harriette Helen Hersilie
+		Isabella Ivy
+		Josephine Julia
+		Kajala Kovambo
+		Laetitia Laura Lucy Lucy
+		Mabela Margaret Margaretta Mariana Mariana Marianne Maritcha Mawuena May Menella Moussa Mudima
+		Nakangu Nakijoba Ndate_Yalla Ngenzahayo Njinga Nogaweni Nolitha Ntlo-Kholo
+		Olive Olivia Opo_Olu
+		Pauline Pauline Phoebe
+		Rachel Rosaline Rosina Ruth
+		Salama Samia Sianto Sibella Sibusile Sughiya Susan
+		Tsakana
+		Victoria Violet
 	}
 	common_last_names = {
-		Abercromby Acland Agogoja Ahmed Akroyd Allen Allenby Amcotts Amherst Amiri Anya-Nya Archdale Arkwright Arol Assheton Aydahis Aytoun
-		Baba Bagwell Baines Baki Balfour Banguro Barbauld Barclay Barnard Barolong Barrie Barrington Bass Bateson Bauza Baxter Beauclerk Beerbohm Behle Bellairs Benyon Beri Bewick Bezon Bihamba Birley Black Boakai Bokote Borges Borradaile Borthwick Bosanquet Bourke Brand Brewer Bright Brightwen Brinckman Broderip Bucknor Buller
-		Calthorpe Cameron Cardwell Carnegie Cartwright Catto Cave Chaplin Chard Chimai Ciira Cimtunga Cipfumba Cogan Coleridge Colthurst Congo Conolly Conroy Cory Cotton Courtney Coward Cowell Cowen Croft Cromwell Cross
-		Darter Darweshi Davison Dease Delaney Delorme Dickson Dillwyn Dinsa Diogo Dixon Domingue Downing Dudu Dyott
-		Eato Eddowes Elcho Elliot
-		Factor Fagan Fairbanks Fanshawe Farhenga Feilden Fetherstonhaugh Fidalgo Fields Fleetwood Fletcher Flo Flowerdew Fofie Fomumbod Fothergill Fox Franklin Fupi
-		Gaach Galaal Galloway Gardener Gibson Gilbert Gimbert Goddard Goldney Gomes Gqunu Graham Grenfell Grimstead
-		Haingura Hakawona Hamaria Hanga Hanmer Harris Headlam Henson Heygate Hibbert Hick Hilton Hirsi Hodgson Holford Holmesdale Holms Hood Hope Hornby Horton Houston Howard Hughes Hutt Hutton
-		Iginac Inchbald Ingelow Inglis Irby Iregi Ivatt
-		Jasper Jolliffe
-		Kabale Kabe Kafeel Kalagho Kandeya Kapusukusu Kavanagh Kekewich Kempthorne Kennard Keown Keryengole Khaari Khawatu Kifimbo Kingscote Kinnaird Kivuli Knox Kwenda Kwira
-		Laird Lane Larwood Latimer Lefiami Legitime Leon Lerotholi Leslie Letby Loguen Lopes Lovelace Lowther Lusk Luth
-		Ma_N_Sangou Ma_Nombo Macfie Mackintosh Madogugu Maduna Maduot Maguire Malokotela Mamba Mamohato Manassee Maraire Marindin Marling Masopha Matheson Maxse Mbangu Mbugua McBean McCarroll McDermond McEvoy McLagan McMahon Mgayi Mideksa Mirambo Mitford Mlimo Moerane Moncreiff Monk Mosby Mpanzu Msemwa Mtemi Muhammad Muhuru Mutara Mwale
-		N_Dyaye Nakhomab Naweej Ncuthu Ndiga Newby Nganga Nggam Ngo Ngonge Ngwale Njovu Nogbaisi North Ntayitunda Ntomba Nujumi Nurse Nyandane Nze_Nzoughe
-		Obote Oculi Ole_Koyati Ole_Lenana Ole_Mbatian Onslow Onyeso Orombi Orshi Otway Owens
-		Paate Pakington Palliser Panyin Pennefather Peraza Pierce Planchet Plimsoll Plumptre Ponsonby Price Primrose
-		Qadi
-		Raines Ramogi Ramsden Ratsiraka Rawlinson Reed Ridley Robertson Rodrigues Ross Roumain Round Rowlands Roxborough Roy Rumbold Russell
-		Sachi Saget Saghanughu Salomons Samba Samuelson Sanders Sartoris Scargill Scottron Scratchley Sekyere Senyamwisa Serushambo Seymour Shaftoe Sheridan Shields Shirley Shixiri Sibthorp Sikhosana Silva Singleton Snodgrass Songomeno Soshangane Stanhope Stapleton Stephenson Stronge Strutt Sullivan Sungilanga
-		Talbot Teasman Templeton Tene Tetela-Kusu Thornycroft Tiffany Titmus Tjavikwa Tollemache Tona Tonyon Torkula Toure Traill Trehawke Tremayne Troubridge Tubman Tyldesley
-		Underdown
-		Vandeleur Vasovava Verner Vincent Vivian
-		Walsh Warner Wedderburn Wedgwood Whatman Whitmore Wilkinson Willan Williams Willyams Wingate Winterbotham Wisden Woollcombe Wossen
-		Xasan Xesibe
-		Yabarow Young
-		Zamnagawa Zedoko
-		ag_Muhammad al-Kanemi al-Mahdi
-		bi_Saydu
-		dos_Palmares
-		ibn_Ali
-		kaMahole kaSihayo
-		ole_Tameno
-		p_Bitek
-		wad_Kur wad_Kwadker
+		Abagba Abd_al-Aziz Acland Adair Agidi Agogoja Ahmad Akenzua Akook Akperan Akroyd Alexis Ali_Ibrahimu Allen Allenby Amherst Anderson Annesley Anstruther Arkwright Armistead Arol Asani Ashton Assheton Atabong Atangana Atasa Ayiec Aytoun Ayuel
+		Babu Bailey Baillie Baines Bakgatla Balfour Bamangwato Banks Banna Barbauld Barbosa Barolong Barrington Basagla Bass Batawana Bathurst Bazley Beaumont Behle Bentall Benyon Birley Blackstone Blagden Bloomfield Bol Bolckow Bombali Bourne Bowman Bowring Brand Brewer Brightwell Brinckman Broh Broughton Bruce Budden Buller Butama Butiyi Buxton
+		Cadogan Callan Calthorpe Cameron Catto Chambers Chaplin Chard Cheeseman Cholmeley Cimininyambo Collins Congo Conroy Cook Coulibaly Cowell Cowen Craft Cromwell
+		Dadi Dalglish Dalrymple Dalton Darter Darweshi Davison Dawson Delorme Demba Dickson Dimsdale Diogo Dior Dudu Dyan Dyott
+		Eastwick Edge Edmonson Edwards Ehengbuda Ekonda Ekpe Elcho Elliot Ene Ensley Eyamba
+		Fairbanks Farhenga Fellowes Fetherstonhaugh Fields Findley Firmin Fleming Flowerdew Fordyce Forster Fortescue Fothergill Fowler Fullteron Fupi
+		Gaach Gahindiro Garay Gardener Gilbert Gilpin Gisabo Glass Goldney Gomol Gonzalez Gooch Goodridge Graham Greenwell Grieve Grosvenor Gurey Gxarha
+		Haig Hanamab Hano Hardcastle Harris Hawkins Henderson Heri Hibbert Hill Hirsi Hlatshwayo Hoare Holford Holt Hood Hornby Howard Hughes Hughes Hurst
+		Ibn_Badi Ibn_Tabl Ingelow
+		Jabari Jardine Jasper Johnston Jones Jones Julian
+		KaMdlela Kabale Kalimakudzulu Kallon Kalong Kanene Kanneh Kanta Karanja Kasang Kat Kazadi Kekewich Kempthorne Kennard Keown Keyna Khamisi Khaumab Khumalo Kilgour Kingscote Kinnaird Kivuli Knightley Kuai
+		Lafontant Laird Lambert Lawton Leabua Leconte Lefroy Legh Lennox Leslie Letby Leyva Likaylik Little Lopes Lovelace Lowe Lukeni Lumbwi Lusk
+		Ma_N_Sangou Machupa Mackintosh Makonnen Malual Mamili Manjiri Marling Maryam Matthews Mbikije McBean McCorrie McEvoy McLagan McMahon McMurdo McWheeney Merry Miller Minkins Mitford More Mouat Mpemvu Msemwa Mtemi Mukaz Mukusedi Muntz Musa_Quanto Muzinga Mvemba
+		N_Gombi Ndi Newdegate Ngatansou Ngombe Ngonge Nimi Njenga Njeuma Njuguna North Norwood Notcott Nsungu Nta Nujumi Nunes Nyambe Nyembo Nzimiro
+		O-Naimab Oasmab Oculi Ogilvy Ole_Koyati Onslow Orshi Otelo Overton Owens Oyo
+		Pakington Pennefather Pennington Perry Pierrot Pim Pinchback Pineiro Pitblado Playfair Plessy Plunket Pongo Postlewaite Potter Pozo Preston Price-Mars Purvis
+		Raikes Ramage Rebow Repilado Rhadebe Richards Riche Ridding Ripley Ross Roy Russell Rwogera
+		Saghanughu Salomon Samuelson Scargill Schomburg Selkirk Shaftoe Sheridan Shirley Shute Sidebottom Simon Smith Snodgrass Spearing Squire Stacpoole Stanhope Staveley Stronge Strutt Sullivan Summerville Suso Synan
+		Talbot Taylor Tayrab Templeton Thornycroft Tjavikwa Tomline Tonyon Tremayne Trevelyan Tsiranana Tubman Tyldesley
+		Umkubu_Muntu Upton
+		Vandeleur Verner Vivian
+		Walsh Waring Waterlow Wedderburn Wedgwood Weeks Weguelin Wethered Whatman Wheelhouse White Whitelaw Whitmore Wiggins Willan Williamson Willyams Wingate Winterbotham Woollcombe
+		Xesibe
+		Yaava Yale Yessous Yohannes Yuh
+		al-Hajj as-Saghir as-Sarhir
+		bi_Isa
+		de_Cruz_e_Sousa
+		vaKuvale
+		wad_Nyidok
 	}
 	ethnicities = {
 		1 = african
@@ -1160,73 +1156,79 @@ gbr_african = { # African-British (GBR)
 	graphics = european
 }
 
-gbr_north_asian = { # North Asian-British (GBR)
-	color = hsv { 0.13 0.71 0.31 }
+british_north_asian = { # North Asian-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.47 0.88 0.18 }
 	religion = protestant
 	traits = { north_asian_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Abahai Agnes Anna
-		Barbara Bayartsetseg Borbak-kis
-		Christabel
+		Anay-kis Anne
+		Barbarina Bayartsetseg
+		Caroline Choduraa Chudur Constance
 		Dondogdulam
-		Ella Esther
-		Galina Georgia
-		Harriette Haru
-		Ider Imekanu
-		Josephine Julia
-		Laura
-		Mariana Marianne Menella
+		Eleanor Emmeline
+		Frances
+		Geraldine
+		Hannah Harriet Haru Henrietta Huixing
+		Imekanu
+		Jane Julia
+		Kara-Kat
+		Mathilde
 		Natalia Nora
+		Oyuungerel
 		Quejing
-		Rosina
-		Sainkho Shizue Sibella Sonomyn
-		Tahkonanna Tuyaa
-		Violet
-		Wengjing
+		Ruth
+		Sardana Sibella
+		Umeko
+		Wanrong Wengjing
+		Yaeko
 	}
 	female_common_first_names = {
-		Agnes Anay-kis
-		Belek Belek-maa Borbak-kis
-		Cecilia Charlotte Choduraa Chudur Clementina
+		Amelia Anay-kis Anne
+		Bayartsetseg Belek-maa
+		Camilla Caroline Christabel Christina Chudur Constance
 		Dondogdulam
-		Eliza
-		Galina Grace Grisell
-		Henrietta Huixing
-		Imekanu
-		Jane Joanna
-		Kara-Kat Khertek
-		Lydia
-		Marianne Mathilde
+		Eleanor Elizabeth
+		Georgiana
+		Huixing
+		Janet Julia
+		Khajidsuren
+		Laura Linggui
 		Natalia Nona
+		Oyuungerel
+		Phoebe
 		Quejing
-		Rosina
-		Sarah Shizue Sophia
+		Rachel
+		Sainkho Shizue
+		Tahkonanna
 		Umeko
+		Victoria
 		Xingzhen
+		Zoya
 	}
 	common_last_names = {
-		Amar Amherst Anchimaa
-		Backhouse Baring Bateson Bicheldey Bilyaletdinov Birley Buller
-		Choibalsan
-		Damdinbazar Dunnell
-		Eaton Eddowes
-		Fellowes
-		Harukor Hoare
-		Jamyan
-		Kang_an Keutoranke Koshamine Kuular
-		Linge
-		Majendie Mouat
-		Napier Newdegate
-		Ord
-		Pakington Pinigin Potanin
-		Ramsden
-		Salomons Sargent Sat Sevek Shaimiev Shakushine Shangzhi Shashkov Shirley Shoygu Shtyrov Starkie
-		Temple Toka Tomline Traill Tserendorj Turushno
-		Whitbread Wyllie
-		Xiangying
+		Allen Allenby Aterui
+		Bentall Bodoo Bolckow Broderip Buxton
+		Calthorpe Chagdarjav
+		Damdinbazar
+		Fagan Fullteron
+		Genden Goschen
+		Hardcastle Hoare Hope
+		Jamyan Jardine
+		Kang_an Keutoranke Koshamine Krakovetsky Kuular
+		Lefroy Linge
+		Maxse Mitford Munzuk Murdorj
+		Namtchylak
+		Okhlopkov Otway
+		Peppercorn Potanin
+		Robertson Russell
+		Samuelson Sellon Sevek Shakushine Shashkov Shchapov Shoygu Sivtsev Sukhbaatar
+		Taylor Toka Tomorbaatar
+		Vandeleur Veitch
+		Waterlow
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -1234,86 +1236,85 @@ gbr_north_asian = { # North Asian-British (GBR)
 	graphics = european
 }
 
-gbr_middle_eastern = { # Middle Eastern-British (GBR)
-	color = hsv { 0.12 0.62 0.01 }
+british_middle_eastern = { # Middle Eastern-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.67 0.64 0.89 }
 	religion = protestant
 	traits = { middle_eastern_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Ada Adelaide Agnes Albina Alice Amaliya Annot Anoush Arabella Augusta
-		Barbara Bertha Bibi_Khatoom Brula
-		Camilla Caroline Cecilia Charlotte Christina Clara
-		Dorothea Dunya Dwura
-		Edith Eleanor Ella Emma Emmita Esther Euphemia
-		Fahda Fatima Felicia Flora Florence Frances
-		Ghazaleh Grace Grisell
-		Hamida Hannah Harriet Hassa Hatice
-		Iman Insoph
-		Jamila Jane Janet Joanna Julia
-		Kap-Ipha
-		Latifa Laura Layla Lillian Lydia
-		Marbita Mariam Marian Marianne Marta Mary Maryam Mastoureh Mathilde May
-		Nada Nadia Nasiba Nawal Nora Nour Nura
-		Rhoda Rosaline
-		Sadika Saffet Sakina Samiye Seniye Shafira Shamura Shargiyya Suhaylah Sultana Susan Svetlana
-		Talitha Tamara Touria
+		Adela Adelaide Agnes Aicha Aisha Alice Amaliya Amina Amira Arram Asieh
+		Barbara Barbarina Batoul Bayan Bertha Bethani Bibi_Khatoom
+		Catherine Cecilia Christabel Clementina Constance
+		Dorothea Dwura
+		Edith Eleanor Ella Emina Emma Emmeline Euphemia
+		Fatima Fatma Fayza Flora Florence Frances
+		Georgiana Gertrude Ghalia Ghaliyya Grisell
+		Hagigat Harriet Hawah Henrietta Huda
+		Iman Isabella Izzet
+		Jamila Jane Janet Jeanette Joanna Josephine
+		Kap-Ipha Khadija
+		Leyla Lillian Lydia
+		Madeleine Maha Malika Marbita Mariam Marian Marianne Marsha Marta Maryam May Menella
+		Nada Nadia Nazli Nona Nour
+		Olivia
+		Raya Rhoda Rosina
+		Safinaz Sakina Samira Shirin Sibella Suhaylah Sussan
+		Tafika Tassadit
 		Violet Virginia
-		Walita
-		Zeina Zohra
+		Wilhelmine
+		Zina
 	}
 	female_common_first_names = {
-		Adelaide Aicha Aisha Alaviyya Alice Amabel Amelia Amira
-		Bagiyeh Barbarina Beatrice Bethani Bibi_Khatoom
-		Camilla Cecilia Constance
-		Dwura
-		Eleanor Emmeline
-		Fatma Felicia Flora Florence Frances
-		Geraldine Gertrude Ghaliyya Ghazaleh Grace Grisell
-		Hannah Harriet Hediya Henrietta
-		Iman Insoph Irina Izzet
-		Jane Janet Jeanette Joanna Josephine Julia
-		Kap-Ipha
-		Latifa Laura Lillian Lolwah Louisa Lucy Lydia
-		Malika Marian Marsha Mastoureh Mathilde Menella Munavvar
-		Nawal Nesrin Nora Nour Noura Nura
+		Adela Adelaide Alaviyya Amabel Amina Amira Anne Annot Arabella Augusta Ayse Aziza
+		Bahiya Batoul Bayan
+		Caroline Catherine Clara Clementina Constance
+		Diana Diyana
+		Edith Elizabeth Emina Emmeline Esther Euphemia
+		Flora Florence
+		Georgia Gertrude Ghalia Ghazaleh Grisell
+		Harriet Hawah Henrietta Huda
+		Iman Isabella Istir
+		Jane Jilfidan Josephine
+		Khannah
+		Laetitia Latifa Laura Leyla Lucy
+		Maha Malika Marbita Margaret Maria Mariam Marianne Marsha Marta Maryam Mathilde May Melek Menella Munavvar
+		Nahrin Nawal Nona Nuriyya
 		Olivia
-		Pauline
-		Rhoda Rosaline Rosina Ruth
-		Saffet Safinaz Sakina Salwa Sarah Sefika Selina Seniye Shafira Shamura Shlama Sultana Sussan Svetlana
-		Tabitha Tafika
-		Violet Virginia
-		Walita Wardiya Wilhelmine
-		Zehra Zeina Zeliha Zuhur
+		Phoebe
+		Rachel Rhoda
+		Sakina Sarah Sayyida Shafira Shafri Shirin Sibella Sophia Suhaylah Susan Sussan
+		Tabitha Talitha Tamara Tassadit Theodora
+		Victoria
+		Walita Wilhelmine
+		Zeina Zohra Zuhur
 	}
 	common_last_names = {
-		#
-		Abd_al-Rahman Abercromby Abraham Adair Airom Akbas Akroyd Ansari Armistead Asmar
-		Bahgoury Bajjah Barrie Barrington Barttelot Barzani Bek Bet_Abram Bewick Bey Birley Blennerhassett Bolckow Booth Borthwick Bourke Bowring Brand Brinckman Bruce Buldan Burhan Buxton Buzarjomehri
-		Cakin Castlerosse Cave Cochrane Colebrooke Collins Corrance Coward Cowell Craufurd Cross
-		Davallu Deneche Dimsdale Downing
-		Eastwick Eaton Eddowes Edge Elbaroudy Elcho Engineri
-		Firnas Follows
-		Gardener Glass Gorgi Goschen Grimstead Grosvenor
-		Henderson Heygate Hodgkinson Hodgson Holford Holmesdale Holt Howard Hughes Hughes
-		Jahanbani
-		Kamangar Kamil Kavanagh Khuzai Kinglake Koc Kosalay
-		Larwood Leatham Lovelace Lowe
-		Macfie Mackintosh Manas Mansfield McBean McMahon Mehmandar Merry Moncreiff Mulos
-		Nafash Nagi
-		Ocalan
-		Pease Pennington Pesyan Plunket Primrose
-		Rawlinson Reed Ripley Ross Round Rushd Russell
-		Sabanci Seely Shafaei Shahbakhti Sheridan Shields Shirazi Shirley Snodgrass Stanger Stansfeld Staveley Stephenson
-		Tabrizi Talishkhan Teesdale Thornycroft Tisbaa Titmus Tomline Tottenhame Trehawke Tufail
-		Urabi
-		Verner
-		Whatman Wheelhouse Whitelaw Whitworth Williamson
-		Yohannan Young
+		Abu_Shadi Acland Ahmadbek Ahmadzade Airom Akbarzade Allen Allenby Anderson Ansari Armistead
+		Badirkhan Bahgoury Bajjah Baring Barttelot Bass Bateson Bathurst Beauclerk Bek Belkadi Bellairs Bey Bin_Mesbah Borradaile Bosanquet Bourke Bourne Brassey Bromhead Budden Buller Burhan Butrus Buzarjomehri
+		Calthorpe Cartwright Cole Cory Cowell Cowper Craufurd
+		Dalway Davallu Day Deneche Despard Dowse Duff
+		Eddowes Elliot Engineri Ercman Esfahani
+		Farhani Fetherstonhaugh Firnas Flowerdew Follows Forster Fullteron
+		Grosvenor
+		Hardcastle Harris Hasagasi Headlam Holt Howard Hughes Hughes
+		Iftaten Ildyrym Illingworth Ivatt
+		Kamil Khaldon Khan Khuzai Kingscote Kosalay
+		Lane Larwood Lefroy Letby Lovelace Lowe Lowther
+		Manners Matheson Matthews McBean McLagan McMahon Mehmandar Mukrani Mulos Muntz
+		Nakhchevani Natkho Northcote
+		Otway
+		Pardon Pasha Pelham Pennington Peppercorn Pesyan
+		Ramsden Rawlinson Rebow Richards Rokni Ross Round Rowil Rushd
+		Sabanci Sabiri Seely Sellon Shaaban Shaftoe Sharvit Shilak Soltani Sparks Stanger Stanhope Stronge Strutt Sullivan
+		Tanut Taymur Tisbaa Trehawke Tremayne Tufail
+		Underdown Urabi
+		Wanly Waugh Wedderburn Wheatley Whitmore Willan Winterbotham Woollcombe Wyllie
+		Yalaz Young
 		Zardabi Zuhr
-		al-Araishi al-Asfawi al-Askari al-Baghdadi al-Bajuri al-Basri al-Biblawi al-Binzarti al-Bishri al-Faransawi al-Fasi al-Ghazzawi al-Habashiya al-Halabi al-Hasi al-Himsi al-Idrisi al-Jaza_iri al-Jazuli al-Maraghi al-Mawsili al-Nablusi al-Nadeem al-Nawawi al-Qabisi al-Qalasadi al-Qudsi al-Rahman al-Ribati al-Rifi al-Safaqisi al-Shami al-Shawiyyati al-Silawi al-Susawi al-Tahtawi al-Tanjawi al-Taymuriyya al-Tunusi al-Wujdi al_Nahhas
-		ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Hasan ibn_Ja_far ibn_Salim ibn_Umar
+		al-Arusi al-Asfawi al-Attar al-Baghdadi al-Baitar al-Bajuri al-Basri al-Biblawi al-Fasi al-Gharyani al-Habashiya al-Halabi al-Hamawi al-Hasi al-Hijazi al-Himsi al-Jazuli al-Majriti al-Maraghi al-Miknasi al-Misurati al-Nablusi al-Nadeem al-Qalasadi al-Quwaysini al-Safaqisi al-Sahrawi al-Shami al-Shiluhi al-Sirti al-Susawi al-Tahtawi al-Taymuriyya al-Trablusi al-Zanatawi al_Nahhas
+		ibm_Kamil ibn_Fuad ibn_Khalid ibn_Mustafa ibn_Yusuf
 	}
 	ethnicities = {
 		1 = arab
@@ -1321,79 +1322,73 @@ gbr_middle_eastern = { # Middle Eastern-British (GBR)
 	graphics = european
 }
 
-gbr_central_asian = { # Central Asian-British (GBR)
-	color = hsv { 0.56 0.89 0.47 }
+british_central_asian = { # Central Asian-British (GBR SCO ENG ULS COL BIC CNW)
+	color = hsv { 0.66 0.83 0.71 }
 	religion = protestant
 	traits = { central_asian_heritage anglophone }
 	obsessions = {
 		tea
 	}
 	male_common_first_names = {
-		Adela Aisha Aksoltan Alethea Amelia
-		Balzhan Barbarina
-		Camilla Cecilia Charlotte Christina Constance
-		Demesh
-		Edith Elizabeth
-		Favell Felicia Frances
-		Geraldine Gulimina Gulnazar Gulrukh Gulsat
-		Hannah
-		Ider
-		Jane Janet Joanna Julia
-		Kuluypa
-		Latofat Lillian Lydia
-		Madeleine Madina Masrura Mathilde Muza
-		Nazokat Nora
-		Oyuungerel
-		Robina Rosina
-		Sabira Samal Sarah Selina Shahlyla Shaima Shakardokht Sima Sonomyn Sophia
-		Tattybubu Theodora Toktayum
-		Violet
-		Yulduz
-		Zamira Zeyneb Zilola Zulfiya
+		Adela Adelaide Aisha Annot Arabella Asylgul Augusta
+		Bayan Bertha
+		Catherine Cecilia Constance
+		Demesh Diana Dondogdulam
+		Emma Euphemia
+		Fatema Felicia Flora
+		Georgia Grisell Guljahon Gulshat
+		Halima Hannah Hazrat
+		Ider Ivy
+		Jane Janet Josephine
+		Latofat Lucy
+		Madina Mary Masrura Mavjuda Medeniyet Menella Mohlaroyim
+		Nazia Nazokat Nilufar
+		Rhoda Roza
+		Samal Sediqa Selina Shaima Shakardokht Sophia Susan
+		Tattybubu Theodora Toktayum Tuyaa
+		Victoria Violet
+		Zeyneb Zilola Zulfiya
 	}
 	female_common_first_names = {
-		Adela Agnes Amelia Annot Augusta
-		Balzhan Bayartsetseg
-		Catherine Charlotte
-		Dorothea
-		Eleanor Elizabeth Emmeline Esther
-		Fatema Favell
-		Ghazala Gozel Grisell Guljahon Gulnazar Gulrukh Gulsat
-		Halima Hannah Harriet Harriette
-		Isabella
-		Josephine Julia
-		Khajidsuren Khursheda Kiran Kuluypa
-		Latofat Lillian Louisa
-		Mariana Mavjuda Medeniyet Menella
-		Nargiz Nazokat Nilofar Nona
-		Olivia Oyuungerel
-		Pauline
-		Riza Robina Rosaline Rosina
-		Sabira Samal Sediqa Selina Shakardokht Sonomyn
-		Tattybubu Tursunoy Tuyaa
-		Wilhelmine
+		Adela Adelaide Agnes Aisha Alethea Alice Amabel Anne Annot Asylgul
+		Bakhargul Balzhan
+		Camilla Cecilia Clara Clementina Constance
+		Diana Dondogdulam
+		Felicia Florence Frances
+		Georgiana Ghazala Gozel Grisell Gulnazar Gulrukh Gulsat Gulshat
+		Hazrat
+		Ider
+		Jane
+		Kiran
+		Laetitia Latofat Louisa
+		Mariana Marianne Mary Masrura Mathilde Mohlaroyim Muza
+		Nargiz Nazokat Nilofar Nilufar Nona Nora
+		Oyuungerel
+		Rosina Ruth
+		Sabira Sediqa Semsat Shahlyla Shaima
+		Theodora Toktayum
+		Yulduz
+		Zilola
 	}
 	common_last_names = {
-		Abdulbaqi Agumov Akroyd Amirkhanov Aytakov Aytoun
-		Bahadur Baitursynov Bayly Bayramov Borhan Bousfield Brocklehurst Bromhead Broughton Bugti Bukhari
-		Cave Choibalsan Corrance
-		Dashtyari
-		Fanshawe Faysi Fullteron
-		Genden Gizzat
-		Hick Hodgson
-		Ibragimov Ibraimov Ivatt
-		Javed
-		Kasym Khusainov Kinnaird Konanbai_uli Kutebar
-		Laird Lowe
-		Maksum Masanchi Matheson McWheeney Mouat Moynihan Muhammad_uli Murdorj
-		Naqshbandi Notcott
-		Palliser Pardon
-		Qasim_uli Qurbani
-		Sandbach Shinwari Shoshak-ula Sidebottom Stanger Starkie Sultan-Galiev
-		Teesdale Temple Tollemache Trevelyan Tyldesley
-		Vanchinbalyn
-		Waxitov Wedderburn Willan
-		Yanbayev
+		Abdulbaqi Agumov Ahmedani Amar Anderson
+		Babajan Bahadur Bailey Baitursynov Balkhi Bathurst Bolckow Boryak Bugti Burdon
+		Choibalsan Cochrane Craufurd
+		Damolla Dashtyari Davison Dulatuli Dyott
+		Genden Gizzat Gulkhani Gurmani
+		Hamdan Hardcastle Henderson Hoare Holford Hornby Hutt
+		Ingelow
+		Jan Javed
+		Kasym Keshtmand Konanbai_uli Kutebar Kutebar_uli
+		Lovelace
+		Macfie McDermond McMahon Moncreiff Muntz
+		Naqshbandi Niyaz
+		Qambari
+		Ramsden Rawlinson Reed Richards
+		Salomons Sartoris Shinwari
+		Taunsvi Templeton Tinchurin Tite Tore Torrens Tukay
+		Vanchinbalyn Verner
+		Whitworth Willan Wingate
 	}
 	ethnicities = {
 		1 = central_asian
@@ -14848,2139 +14843,6 @@ portuguese_central_asian = { # Central Asian-Portuguese (POR)
 		Teixeira Tinchurin
 		Yamasev Yanbayev Yazdani
 		de_Arriaga de_Mesquita de_Moura de_Noronha dos_Santos
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-scottish_indigenous_american = { # Indigenous American-Scottish (SCO)
-	color = hsv { 0.17 0.28 0.0 }
-	religion = protestant
-	traits = { indigenous_american_heritage anglophone }
-	male_common_first_names = {
-		Agnes Aiofe Alacie Alexandra Alexandrina Alfonsita Alison Amelia Arabella
-		Barbara Barbara
-		Candida Carolina Casiguaya Cecilia Charlotte Charlotte Christina Clare Constance Cristina
-		Delilah Dinah Dorothea
-		Emilia Eufrosina Eva
-		Flora Frances Freda
-		Geronima Gregoria
-		Harriet Haya Helen
-		Ines Isani
-		Jacobina Jane Judy
-		Laurencita Lydia Lydia
-		Mabel Madeline Margarita Maria Mary Micael Millicent Monica
-		Niamh
-		Qawkuna
-		Rachel
-		Sadie Samantha Shirley Susan
-		Tekarihogen Topsannah
-		Vera
-		Weakeah
-	}
-	female_common_first_names = {
-		Alexandra Alexandrina Alice Alma Amelia Ansnaq
-		Bartira Blanca
-		Casimira Christina Claudeen Cristina
-		Edith Eliza Elizabeth Emily Ermelina Eufrosina Evelyn
-		Flora Florence
-		Grace Grizel
-		Helen
-		Ines Isabel Isabella
-		Jacobina Jemima Josephine Juanita Julie
-		Kateri Katherine
-		Louisa Luzmila Lydia Lyndia
-		Mabel Mahchettawookey Marie-Anne Marion Mary Matilda Maxima MayataakwipiiwehS_i Millicent Mitiarjuk Monica
-		Nanawu
-		Rachel Ramita Rosaline Rose
-		Sadie Skil_Kew_Wat Sophie Susan
-		Theresa Tuhbenahneequay
-		Violeta
-		Ximena
-	}
-	common_last_names = {
-		Aguilar Aitken Almon Almonte Alonso Anderson Annandale Arawak Arguedas Arnott Arreak Arthur Asher Awiakta Ayme
-		Badiano Baikie Baildon Ballard Banyacya Barbour Barnett Begbie Benge Bernal Berryhill Beugo Blair Bonnar Boyd Brightwen Brito Brogan Bruce Bruce Bryce Buck Buffalo
-		Cabrera Caetes Cajigas Cantlie Carmichael Carrillo Carruthers Ceh Ch_ilhanjini Chacon Chapman Cheek Chesser Chihuan Chinas Christison Cibecue Clark Clouston Coc Cockburn Coghill Colo_n Combe Connor Copland Cousin Cowie Coyotl Crawfeeder Crawfurd Cullake Cumin Cunningham Curruchic
-		Da_ghaaii Daaxan Decoteau Deerhead Dickson Dimas Dixon Douglas Doyle Drummond Dunlop Duta
-		Elmslie Ennis Esarosavit Euker Evaloarjuk Ewing
-		Fairbairn Fairlie Fenton Ferrier Ferusson Fish Fleming Flett Flores Forbes Frog Fyfe
-		Galeano Ge Geeska Gilchrist Gildard Gillespie Glenie Graham Gray Guaiquil Guayana Gunn
-		Halliday Hamilton Hay Heron Hicks Hume Humetewa Hunter Hutchison
-		Imlach Ishii Iturri Ixquiac Iyotake
-		Jackson Jameson Jamieson Jeiko Jopara Jupe Justice
-		Kalley Kamakan KaskE_ Kayapo Keenainak Keith Ketahtoh Kinnear Kirk Kiskiyew Kramarae Kumlafken
-		Lambie Lazarte Lindsay Littlejohn Lomayesva Longboat Lovi Luduena Luta
-		MacAlister MacGillivray MacGregor MacKintosh MacLaren Macfie Machaca Macintyre Mackay Mackenzie Mackinnon Maclae Maclagan Macleod Macnish Magana Main Mair Manson Manson Marifil Martinez Mas Matlacuahuac Maule Maxakali Mays McAldowie McDaniel McGill McIntosh McKendrick McLachlan McNeill McRae McWilliam Melgarejo Mena Menchu Mes Millakoyam Millar Mitchell Moir Monro Montour Morham Mouat Muir Murdoch
-		Nahui Nasmuth Neale Newlands Newport Nicholson Niven
-		Opessa Ortiz Oudney
-		Pahnaixte Parave Parker Paterson Paton Pausayuu Peck Peckuwe Peddie Pekowi Penaranda Piatote Pickens Pirie Pitcairn Pitchlynn Pohee Pop Potter
-		Quissa
-		Rain Redcloud Reid Rhind Ritchie Rivarola Robertson Rochead Ross Russell Rutherford
-		Saddleback Sapa Sapuana Sarris Saunders Selkirk Seller Seneca Shal Shepherd Shortt Simpson Sinnes Sivuarapik Skirving Smellie Smith Spittal Steell Stevenson Struthers Swimmer
-		Tabajara Tecu Tekapwai Temimino Teyoc Thayah Tillohash Timpson Tinoco Todd Torga Tosh Toter Towers Towie Traquair Trudell Tuyuc Tzehe
-		Uliyuu Uraliyyu Ure Urie Usher
-		Valeriano
-		WahaToya Wahkoh Walkingstick Wallparrimachi Wia_ne Wise Wohoi Wood Wright
-		Xavante Xicara Xokieng
-		Yaguarete Yllanes Young
-		Zendejas Zicotencatl
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-scottish_southeast_asian = { # Southeast Asian-Scottish (SCO)
-	color = hsv { 0.47 0.65 0.61 }
-	religion = protestant
-	traits = { southeast_asian_heritage anglophone }
-	male_common_first_names = {
-		Abbhantripaja Adibah Aiofe Alexandra Alexandrina Alice Alice Aminah Arabella Aut
-		Bismai Bunlei
-		Carmen Cecilia Christina Constance
-		Debsirindra Di Dorothea
-		Edith Elizabeth Elsie Ethel Eva Evelyn
-		Faridah Fatimah Flora
-		Grizel
-		Harriet Hsinbyumashin
-		Ida
-		Jacobina Jane
-		Ketut Kham-Oun Khamune Koming
-		Leona Louisa Lydia
-		Mai Marion Martha Mary Megawati Mey
-		Nadia Nan_Moe_Moe Nan_Ni_Ni Nyoman
-		Pheng
-		Rachel Ros
-		Samathi Sarah Sharena Soimah Sophie
-		Vara Victoria
-		Yaovabha
-	}
-	female_common_first_names = {
-		Aiofe Aishah Alexandrina Alice Alice Alison Alma Amelia Aminah Arabella
-		Barbara Bawk_Ja Bich Bismai
-		Carolina Catalina Cecilia Charlotte Christina Clare
-		Dinah
-		Elizabeth Elsie Eva
-		Flora
-		Georgina
-		Helen Hinh Hsinbyumashin
-		Isabella
-		Jacobina
-		Kadek Ketut
-		Librada
-		Mabel Mai Margaret Marion Martha Matilda Mey
-		Nan_Moe_Moe Naw_Paw Nengah Noura
-		Prabai Prabha Pun
-		Rachel Ros Rose
-		Samathi Sirabhorn Sunarti Susan
-		Tatiek Thaung
-		Valaya
-		Wayan_Balik
-		Yayuk
-		Zaharah Zuhur
-	}
-	common_last_names = {
-		Abercrombie Aitchison Akbaruddin Ali Angkat Anuvong Arellano Asarul Asher
-		Bago Bagyidaw Bako Ballingall Basa Begbie Berasa Berutu Beugo Blair Bovell Brogan Bruce Bunnag Burn Burnet Buu_Lan Bye
-		Cadell Chan Chapman Che Cheng Chichalerm Chisholm Cibro Clark Clerk Cockburn Colledge Connor Cousin Cunningham Cuong
-		Dabayin Daukom Dickson Dimaporo Dizon Djalaluddin Dudeon Dumbreck Dyer
-		Elmslie Em Emiruddin
-		Fenton Fleming Flett Foggo Fraiser Fulton
-		Gildard Gray Grieve Guy
-		Hafiedz Hamilton Hashim Hastie Hay Hepburn Hkawt Hmu Holmes Hpu Hunter Hutasingha
-		Inswang
-		Jackson Janjalani Johnston
-		Kaw Keith Kirk Kitingan Kridakorn Kuman
-		Lahtaw Langkau Law_Paw Lawi Lek Leng Letya Lilipaly Littlejohn Lochead Long Lorimer Lovi
-		Mabini MacGregor MacLaurin MacPhail Macaulay Macewen Mackay Mackinnon Macleod Mainaky Manson Maran Marip Maung McAldowie McGrigor McVail Meka Mien_Lam Millar Milroy Min Montgomery Moorhead Mouat Muadzam Mufakhir Muir
-		Nakpil Nasmuth Ngakan Nge Ningkan Non Nurus
-		Ongkili Oswald
-		Padang Parker Paton Pattinama Pettigrew Pirie Plata Pringle Pun
-		Rabibadhana Raeburn Raja_Inu Ratang Riayat_Shah Rinong Robertson Rutherford
-		Sang Saraan Saw Shepherd Si Sibbald Sin Sinhaseni Skirving Smart Smith Soe Somerville Souttar Spittal Sturrock
-		Tajul Than Thephatsadin Thura Tie Tinendung Tod Tong Towers Traill Trong_Hiep Trotter Tuan Tweedie
-		U
-		Vinh_San
-		Wardrop Watson Weisapy Wright
-		del_Pilar
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-scottish_indigenous_oceanic = { # Indigenous Oceanic-Scottish (SCO)
-	color = hsv { 0.29 0.93 0.58 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage anglophone }
-	male_common_first_names = {
-		Ahia Aiofe Alexandra Alison Alma Ann Annot
-		Carolina Charlotte Clare Constance
-		Dorothea
-		Eibiaun Eigamoiya Eilidh Ella Elsie Emily Eomien Eva
-		Frances
-		Haleloke Hana
-		Inaina
-		Jacobina
-		Kacaw Kalukuna Kamaikui Kamamalu Katherine Kauwa Kauwahine Kipa
-		Lucy
-		Margaret Maria Marion Marjorie Martha Mavivo Mindup Mona Monica
-		Na_awa Naata Namahana Namokuelua Niamh Noelene
-		Pane Papapaunauapu
-		Rachel Rosaline Rose
-		Salote Sarah Sumay Susan
-		Ta_Puea Tauta Tuhikura
-		Victoria
-	}
-	female_common_first_names = {
-		Abigail Ado Aiofe Alice Alma Ana Analea Annot
-		Carolina Cecilia Christina Clare
-		Edith Eidingab Elizabeth Ella Elsie Emily Ethel Eva Evelyn
-		Florence Frances
-		Georgina Giwas Grace
-		Harriet
-		Iami Isabella
-		Jacobina Jane Jemima
-		Kacaw Kamamalu Katherine Kauwahine Kekahili Kekelaokalani Kipa Kusui
-		Laura
-		Mevevo Millicent
-		Namahana Niamh
-		Pacidal Pane Parengaope Pauahi Peishan Pomare
-		Rosaline Rose Ruawehea
-		Sarah
-		Tain Tarore Tauta Te_Kona Tiahuia
-		Victoria
-		Yamup
-	}
-	common_last_names = {
-		Adamson Aitken Aki Apoliona
-		Baiteke Barnes Bauro Beatson Bell Binoka Bipikane Blair Bovell Boyd Boyd Brown Bunurong Burt
-		Cakobau Carson Christison Collie Copland Cousin Craig Crawfurd Cumin
-		Danapan Dickie Dickson Dunbar Dyer
-		Fairbairn Finlay Foggo Fulton
-		Graham Gray
-		Haili Hakuole Hanaike Handyside Ho_opi_i
-		Iaukea Ielemia Imlach Irving
-		Kahauolopua Kamakahi Kamauoha Kapahu Kapena Kawelo Kaybaybaw Kekumano Kenena Kennedy Kociang
-		Lahilahi Lakeba Lessels Lindsay Loganimoce
-		MacGregor MacPhail Macaulay Macfie Maclagan Macleod Maikai Makalua Malo McIntosh McKellar Mitchell Moengangongo Muolo
-		Nahakuelua Nahaolelua Napuaelua Nawahi Niven Noongar Nowlein
-		Pacidal Pagan Panena Philip Piianaia Poole Prentice Pua
-		Qaljupayare Qaraniqio
-		Ross Rudao
-		Sasala Selkirk Sellars Shepherd SiAman Siqeya Skae Somerville Spittal Stewart Struthers
-		Tao Tawaia Te_Fuli Thao Tokatake Towers Tuabayi
-		Ukeke Ure Urie Usher
-		Waipa Wangkatha Wardrop Wherowhero Windich
-		Yatauyungana
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-scottish_south_asian = { # South Asian-Scottish (SCO)
-	color = hsv { 0.51 0.38 0.22 }
-	religion = protestant
-	traits = { south_asian_heritage anglophone }
-	male_common_first_names = {
-		Agnes Ahilyabai Aiofe Alexandrina Alice Amelia Anjali Ann Annot Anuradha Aparna Arabella Asha Asma
-		Bhawana
-		Chandrakanti Chindodi Christina Constance
-		Dimple Divyeshwari
-		Eilidh Elizabeth Ella Elsie Emily Ethel
-		Fateh Flora Florence
-		Gangabai Georgina Giribala Gopikabai Grizel
-		Harriet
-		Isabella
-		Jacobina
-		Kamlesh Kishore Konusana
-		Lata Louisa Lydia
-		Manjula Marjorie Mary Maryam Millicent Monica
-		Niamh
-		Rajini Rangammal Rohini Rosaline
-		Sada Sanjukta Syeda
-		Thangamma
-		Umabai Upendramma
-		Yogmaya
-	}
-	female_common_first_names = {
-		Agnes Ahilyabai Alexandra Alison Anandibai Anjali Ann Annot Aparna
-		Barbara
-		Carolina Cecilia Chaobiton Christina
-		Dipali Divyeshwari
-		Eilidh Elizabeth Ella Elsie Emily Eva Evelyn
-		Firoza Frances
-		Gangabai Gayatri Grizel
-		Helen
-		Indira Isabella
-		Jacobina Jane
-		Kalsoom Kishore Kuranganayani
-		Lydia
-		Malati Marjorie Martha Marudhar Maryam Matilda Monica Moran
-		Rachel Rajini Rama Rani Ranjana Rosaline
-		Sampat Sangita Sarah Savita Selima Sheorajvati Sophie
-		Tehmina
-		Upendramma
-		Yogmaya
-		Zohra
-	}
-	common_last_names = {
-		Adamson Aideo Akaba
-		Bachittar_Singh Baikie Baird Ballal Bamzai Beatson Beugo Bhandari Bhurgari Bibi Bramwell Bulfati
-		Carmichael Chesser Chisholm Collie Cowie Craig Crawfurd Cunningham
-		Dalawa Damjee Das Deshmukh Deva Devi Dewar Dhillon Dogoi Doraisami
-		Edmondston
-		Fenton
-		Gabol Gildard Glenie Gowda Gujar
-		Haldane Hamilton Hanumathu Hastie Higgins
-		Irving
-		Jafar Jarasandh
-		Kalash Kalpar Kapoor Kattabomman Kaur Keiller Kerr Khomba Kolhi
-		Lessels
-		MacKintosh MacNair Maclae Magsi Main McKendrick McRae McWilliam Mehta Millar Milroy Mishra Modhvadia Mohaptra Mudaliar Muhammad
-		Naidu Najabut Nalwa Narayan Nasmuth Newlands Nicholson Niven
-		Parmar Peddie Philip Purnananda
-		Qaim Qasim_Ali
-		Rajapopalachari Rajpar Rani Rawat Rhind Robertson Robson Ross
-		Sai Sarki Selkirk Sellars Seller Shepherd Sibbald Singh Smart Solangi Solanki Swanwick
-		Tiwana Tosh Towers
-		Vaghela
-		Walker Wilson Wodeyar Wood
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-scottish_east_asian = { # East Asian-Scottish (SCO)
-	color = hsv { 0.36 0.76 0.72 }
-	religion = protestant
-	traits = { east_asian_heritage anglophone }
-	male_common_first_names = {
-		Akew Alexandra Amelia Arabella
-		Barbara
-		Charlotte Chikako Christina Constance
-		Dinah
-		Ethel Eva
-		Ginko Grace Grizel Gyokuran
-		Ida
-		Jeongildang Junying
-		Kei
-		Lhakpa Lydia
-		Marion Marjorie Matilda Miki Monica
-		Niamh Nobu
-		Qingtang
-		Rachel Rengetsu Rose
-		Sarah Sunghee
-		Teru Toyoko Tsewang Tsuneko
-		Xiefen Xiugu
-		Yeongsuhap Yunjidang Yunmei
-	}
-	female_common_first_names = {
-		Agnes Akew Alexandrina Alice Alice Amelia Ann Arabella Asako
-		Bingheogak
-		Constance
-		Dinah
-		Edith Eilidh Ethel Evelyn
-		Ginko Grace Grizel
-		Hwahyeop
-		Ida
-		Jamyang Jane Jemima Jinhong
-		Kei Kumehachi
-		Lhakpa Lydia
-		Matilda Miki Monica
-		Nobu
-		Oi
-		Phuntsog
-		Qingtang
-		Sayoko Shanziang Sunghee Susan
-		Teru Tsewang
-		Xiugu
-		Yunjidang
-	}
-	common_last_names = {
-		Akiyama Araki Arichi Arisugawa
-		Cadell Carruthers Ch_ok Chan Chophel Clark Cleghorn Coghill Coldstream Colledge Collie Congwen Connor Copland Cowie Cream
-		Dakai Den Dewar Dickson Dong
-		Edington Ennis Enomoto Ewing
-		Ferusson Finlay Flett Fulton
-		Glenie Graham Grieve Guy
-		Handyside Hasegawa Hay Her Honjo Hu Huiyin
-		Ichinohe Im Inoue Itagaki
-		Jackson
-		Kalley Kamio Katsura Kawakami Kawamura Keiller Keith Kerr Kinnear Kodama Kuroda
-		Lambie Lessels Lindsay Lo Lorimer Lu Lungshar
-		MacAlister MacPhail Macewen Macintyre Mackenzie Mackinnon Maclean Makino Manh Manson McNab Milroy Moir Montgomery Moua Muto
-		Nai-siong Nakamuta Nozu
-		Oku Omura Oudney Oyama
-		Pao Parker Paterson Peng Phach Philip Phung Pirie Poole Prentice
-		Rae Reid Rengan Ritchie Rochead Russell Rutherford
-		Saigo Sakura Sellars Seo Shen Shirakawa Shu Si Sibbald Skirving Stewart Stirling Sutherland Suzuki
-		Tachibana Taek Takashima Tamon Tashi Taylor Terauchi Ting Tosh Traquair Tsuboi Tweedie
-		Ure
-		Vue
-		Whigham Wu
-		Xiuqing
-		Yamagata Yamamoto Yamashita Yang Ye Yong Yui
-		Zhao Zhiming Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-scottish_african = { # African-Scottish (SCO)
-	color = hsv { 0.55 0.29 0.61 }
-	religion = protestant
-	traits = { african_heritage anglophone }
-	male_common_first_names = {
-		Adelina Adla Agnes Ahebi Aiofe Alice Alma Aluat Ann Annot Assiga
-		Barbara
-		Caroline Celia Charlotte Chima Christina Clare
-		Dinah Dorothea
-		Eilidh Elizabeth
-		Fanny Flora Francisca Fulu
-		Gertrudes Gwolyoowa
-		Hasna Helen Hester
-		Igirgi Inankinso Isabella
-		Jacobina Jane Jemima Jokate Juno
-		Kamboi Kankazi
-		Lydia
-		Mabel Margaret Marion Martha Monica Moza
-		Nandi Ngqumbazi Niamh Nozamile Nyiramakomali
-		Opo_Olu
-		Rose
-		Sarah Sophie Susan
-		Touty Trinidad
-		Victoria
-		Zenab
-	}
-	female_common_first_names = {
-		Agnes Alexandrina Alice Alma Annot Araminta
-		Beatriz Bintou Bukelwa
-		Carolina Carolyn Charlotte Christina Claire Constance
-		Dinah Djaili Dorothea
-		Elizabeth Elsie Emily Erna Ethel Eva Evelyn
-		Frances
-		Georgina Grace
-		Hadja Harriet Harriet Helen
-		Ida Ida
-		Jacobina Jalila Jane
-		Kameria Kovambo
-		Louisa Lydia
-		Margaretta Martha Mary Medina Mferri
-		Ngenzahayo Nwametu Nwaoluchi
-		Olive
-		Rachel Rosaline
-		Salama Sarah Sidibe Sophie Susan
-		Tamara Trinidad
-		Wambui Wangu
-		Zenab
-	}
-	common_last_names = {
-		Abda_al-Karim Abercrombie Ageerdit Agogoja Ahmed Aitchison Annandale Aragao Arnott Asani
-		Baba Baikie Baildon Balete Bangwaketse Bari Bari_Bwana Barnes Batlokwa Batsapong Baumfree Begbie Bell Beyala Bihamba Bokote Bolia Borges Bramwell Brightwen Brogan Brown Brutus Burnet
-		Cadell Campbell Carne-Ross Carruthers Chakwera Chapman Christie Christison Christophe Cinene Clark Cleghorn Clerk Clouston Coldstream Colledge Collie Congo Connor Copland Cormack Coulibaly Cousin Crawfurd Cream Crichton Cunningham
-		Davidson Dekiye Delaney Demas Dickie Dickson Dickson Dipcharima Domingue Douglas Doyle Driver Drummond Dudeon Dudu Dunbar Dunlop Dyer
-		Egues Ekpe Ewing Ewuare
-		Factor Fairbanks Fairlie Fellowes Ferusson Finlay Fleming Forbes Fulton Fyfe
-		Garang Garay Gardner Gbanka Gibson Gilchrist Gillespie Glenie Gooch Goodridge Goodsir Gqunu Graham Grahamn Granville Gray Gregan Grieve Guy Gwaza_Jere
-		Haldane Hamilton Handyside Harmon Hastie Hepburn Hill Hood Hume Husani
-		Ibada Ibrahim Imlach
-		Jaabi Jamieson Johnson
-		Kalley Kaura Kayuni Keiller Kennedy Keppie Keryengole Keyna Khaari Khalid Khawatu Khomaa Khoza Kiarie Kilgour Konneh Kumong
-		Lauder Leabua Leconte Lefiami Lessels Liddell Lieth Likaylik Littlejohn Lochead Lorimer Lovi Luwum
-		MacAlister MacGillivray MacGregor MacKintosh MacLaren MacPhail Macartney Macaulay Macfie Mackay Mackenzie Mackie Macleod Maina Manson Manson Marshall Maryam Matheson McGill McKellar McKendrick McLachlan McNeill McVail McWilliam Milroy Mitchell Mkasiwa MoC_ambique Montgomery Moorhead Morham Morison Mouat Muhammad_Raja Muhigirwa Muhsini Muir Mujahid Munsensa Murdoch Murray Musa_Quanto Musinga Muwayi Muzinga
-		Ndunduma Neale Ngabi Nganga Ngonge Nisbet Niven Njenga Njovu Njuguna Ntayitunda Nyambe Nyandane Nze_Nzoughe Nzimiro
-		Oku Ole_Lenana Ole_Mbatian Ole_Parasayip Orhogbua Oudney Oyo
-		Paim Parker Parsons Paton Penda Perez Pettigrew Pilkington Pirie Poole Price-Mars Pringle
-		Qadir Quiwonkpa
-		Raja Ratsimandrava Rhind Riche Riddell Riviere-Herard Roberton Roberts Robertson Rochead Rodriguez Rushatsi Russell Rutherford
-		Saghanughu Santos Sayfawa Seged Selkirk Sellars Seller Seyon Shaw Shepherd Shortt Singleton Skae Skirving Smith Somerville Soshangane Souttar Spriggs Stevenson Stirling Summerville Swanwick
-		Talbert Teixeira Teklehaymanot Tetela-Kusu Thiik Thomson Tonkomo Traquair Tweedie
-		Udene Underhill Uthman
-		Vasovava
-		Wesley Whigham Wise Witbooi Woldetinsae Wood
-		Yaago
-		Zamor
-		ag_Sidi al-Kabir al-Walid
-		bi_Isa bi_Sori
-		de_Benguela de_Cruz_e_Sousa de_Ouro dos_Reis dos_Santos
-		ibn_Nul
-		wad_Yor
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-scottish_north_asian = { # North Asian-Scottish (SCO)
-	color = hsv { 0.45 0.72 0.26 }
-	religion = protestant
-	traits = { north_asian_heritage anglophone }
-	male_common_first_names = {
-		Agnes Alexandra Alice
-		Barbara Bayartsetseg Belek-maa Borbak-kis
-		Carolina Charlotte
-		Edith Ethel
-		Frances
-		Galina
-		Huixing
-		Isabella
-		Jane
-		Kara-Kat Katherine Khajidsuren Khertek
-		Margaret Mary Millicent Monica
-		Natalia
-		Osku-saar Oyuungerel
-		Shizue Sonomyn Sophie
-		Tuyaa
-		Wengjing
-		Xingzhen
-		Yaeko
-	}
-	female_common_first_names = {
-		Alexandrina Alice Anay-kis Ann
-		Carolina Constance
-		Dondogdulam
-		Eilidh Elizabeth Ella
-		Florence Frances
-		Harriet Haru
-		Ida
-		Jemima
-		Kara-Kat Khajidsuren Khertek
-		Linggui
-		Matilda Millicent
-		Natalia
-		Quejing
-		Sainkho Shizue Sonomyn Susan
-		Tahkonanna
-		Umeko
-		Victoria
-		Xingzhen
-		Yaeko
-		Zoya
-	}
-	common_last_names = {
-		Anchimaa Ando
-		Barclay Bodoo
-		Carruthers Chagdarjav Choibalsan Corson
-		Edington
-		Finlayson Fyfe
-		Genden Gillespie Grieve Gunn
-		Haldane Harukor Holmes
-		Imlach Isonash
-		Jamyan
-		Kang_an Kennedy Kerr Keutoranke Krakovetsky
-		Liddell Linge
-		MacNair Mackenzie
-		Nemtushkin Nulgynet
-		Okhlopkov Ondar
-		Paton Potanin
-		Rhind Robson
-		Selkirk Sevek Shaimiev Shangzhi Shishigin Sivtsev Skae Swanwick
-		Tiemei Tosh Traquair Tumat
-		Ure Urie
-		Vanchinbalyn
-		Zhanshan
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-scottish_middle_eastern = { # Middle Eastern-Scottish (SCO)
-	color = hsv { 0.64 0.86 0.91 }
-	religion = protestant
-	traits = { middle_eastern_heritage anglophone }
-	male_common_first_names = {
-		Aaliyah Aicha Albina Alexandrina Alison Amelia Ann Arabella
-		Bagiyeh Bahira Bahiya Barbara
-		Cecilia Charlotte Christina Clare
-		Dinah Diyana
-		Edith Elizabeth Elsie Emily Emmita Ethel Evelyn
-		Fatima Florence
-		Grace
-		Hassa Heyran
-		Irina Isabella
-		Jemima Jilfidan
-		Katherine Khalida
-		Latifa Louisa
-		Mabel Maha Marbita Margaret Maria Mariam Marion Marjorie Matilda Melek Millicent
-		Nazli Niamh Noura Nurefsun Nuriyya
-		Sadika Samira Sarah Sayyida Shlama Svetlana
-		Walita
-		Zehra
-	}
-	female_common_first_names = {
-		Aaliyah Aiofe Aisha Albina Alison Alma Amelia Annot
-		Bagiyeh Bethani
-		Charlotte Christina
-		Dinah Dorothea
-		Edith Ella Elsie Emily Emmita Eva Evelyn
-		Fatma Flora Florence
-		Georgina Grace Grizel
-		Haifa Harriet Helen Huda
-		Iman Istir Izzet
-		Jamila
-		Lydia
-		Margaret Marion Marjane Mary Maryam Mastoureh Matilda Mihrengiz Millicent Monica
-		Nadia Niamh
-		Rachel Rebqah
-		Sadika Salwa Sayyida Shlama Suhaylah Sultana Sussan
-		Talitha Tassadit
-		Walita
-		Zeina Zohra
-	}
-	common_last_names = {
-		Abraham Abu_Shadi Adamson Airom Aitchison Akbas Ansari Asher Ayrum
-		Baikie Bajjah Ballantyne Barzani Begbie Belkadi Beugo Bey Bin_Mesbah Bonnar Bovell Brown Buldan Burhan Butrus Buzarjomehri
-		Cadell Cakin Campbell Chalmers Chisholm Clark Cleghorn Cockburn Coghill Collie Cormack Corson Crawfurd Cumin
-		Dickie Douglas Dumbreck Dunsmure
-		Eczacibashi El_Saadawi Elbaroudy Engineri Ennis Ercman Ewing
-		Farhani Fellowes Finlay Finlayson Foggo Forbes Fraiser Fulton
-		Gildard Gray Grieve Guchev
-		Haldane Hamilton Harley Hasagasi Hume
-		Ishaq
-		Jahanbani Jameson
-		Kalley Kamangar Kashani Kerr Khan Khuzai Koc Kosalay
-		Lauder Liddell Littlejohn Lovi
-		Macartney Macewen Mackay Mackenzie Mackie Maclae Main Mair Manson Manson McAldowie McGrigor McKendrick McNeill McRae Mehmandar Meshhedi Mollah Morham Muir Mukrani
-		Nagi Natkho Newlands Nisbet Niven
-		Oezal Oudney Ould_Boulkheir
-		Pagan Peddie Philip Pilkington
-		Qasimzade
-		Raeburn Rhind Roberton Rochead Rokni
-		Saunders Seller Shafaei Shahbakhti Simpson Skae Skirving Smellie Smith Soltani Struthers Swanwick
-		Tabrizi Tahirzade Talbert Tanut Thom Thomson Tisbaa Todd Tosh Traill
-		Urabi
-		Wise Wood
-		Young
-		Zaghloul Ziyad
-		al-Annabi al-Askari al-Attar al-Baghdadi al-Bajuri al-Basri al-Binzarti al-Fasi al-Gharyani al-Hamawi al-Hasi al-Hijazi al-Majriti al-Maraghi al-Mawsili al-Misurati al-Nablusi al-Najdi al-Nawawi al-Qabisi al-Qalasadi al-Qayrawani al-Qudsi al-Rifi al-Safaqisi al-Sahrawi al-Shami al-Shiluhi al-Silawi al-Tatwani al-Trablusi al-Wahrani al-Warqali al-Wujdi al-Zanatawi al-Zarqali
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Salim ibn_Yusuf
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-scottish_central_asian = { # Central Asian-Scottish (SCO)
-	color = hsv { 0.23 0.92 0.89 }
-	religion = protestant
-	traits = { central_asian_heritage anglophone }
-	male_common_first_names = {
-		Agnes Aisha Alexandra Alexandrina Alice Alison Alma Ann Asylgul
-		Bakhargul Balzhan Bayan
-		Carolina
-		Demesh Dondogdulam
-		Edith Elsie Emily Ethel
-		Flora Florence Frances
-		Georgina Ghazala Gozel Grace Gulimina Guljahon Gulnazar Gulrukh Gulsat
-		Halima
-		Irina Isabella
-		Jane
-		Katherine Khajidsuren Khursheda Kuluypa
-		Latofat Louisa Lydia
-		Madina Marjorie Martha Mary Masrura Matilda Mavjuda Millicent Mohlaroyim Muza
-		Nazia Nazokat Niamh
-		Rachel Riza
-		Shakardokht Susan
-		Tursunoy
-		Victoria
-		Zulfiya
-	}
-	female_common_first_names = {
-		Agnes Aisha Aksoltan Alexandrina Alice Alice Alison Amelia Ann Arabella Asylgul
-		Bakhargul Barbara Bayartsetseg
-		Cecilia Charlotte Christina
-		Demesh Dilraba Dinah
-		Eilidh Elizabeth Ella Elsie Emily Ethel
-		Ghazala Gozel Grace Gulimina Gulrukh Gulsat
-		Harriet Hazrat Helen
-		Irina Isabella
-		Jemima
-		Katherine Kiran Kuluypa
-		Madina Margaret Marjorie Mary Mohlaroyim Muza
-		Nargiz Nazia Niamh Nilufar Nizoramo
-		Oyuungerel
-		Robina Rosaline
-		Shahlyla Sonomyn Sophie
-		Tursunoy Tuyaa
-		Yulduz
-		Zeyneb
-	}
-	common_last_names = {
-		Annandale Arif Arnott Aytakov
-		Babajan Baitursynov Balkhi Bayramov Beugo Boryak Bramwell Brown Bryce Bugti
-		Chagdarjav Christie Connor
-		Damdinbazar Damolla Dashtyari Dulatuli
-		Gizzat Grieve
-		Ibragimov Ibrahim Ibraimov Irving
-		Jan Johnston
-		Kamal Kasym Keshtmand Khusainov Kirk Kutebar_uli
-		Lauder Lochead Lovi
-		Macartney Masanchi Matheson Mazari McNab McWilliam Millar Milroy Moir Montgomery Muir Murdorj
-		Paton Pirie
-		Seller Shinwari Shoshak-ula Stirling Sukhbaatar
-		Taunsvi Tosh Traill Trotter Tserendorj Tukay Tweedie
-		Underhill Ure Usher
-		Yamasev Yanbayev Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-british_indigenous_american = { # Indigenous American-English (ENG COL BIC CNW)
-	color = hsv { 0.89 0.24 0.84 }
-	religion = protestant
-	traits = { indigenous_american_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Adela Adelaide Akat Alfonsita Alice Alliquippa Amabel Amelia Amelia Anne Annot Arabella Augusta
-		Barbara Barbara Bartira Beatrice Beatrice
-		Camilla Casimira Cayetana Christina Clementina Constance Cristina
-		Diana Dorothea
-		Edith Eleanor Emilia Esther
-		Favell Felipa Flora
-		Geronima Gertrude
-		Harriette Haya Helene_2 Henrietta
-		Ines
-		Joanna Josephine Josephine Josephte Judy Julia Julia
-		Kung_Jaadee
-		Laetitia Laura Laura Lilah Lindaura Lisa Lydia
-		Madeleine Margaret Margarida Marianne Mary Maxima May Menella Mina Mineru Mitiarjuk
-		Nampeyo Nona
-		Paula Pauline Peahchepeahso Polly
-		Rachel Rhoda Rigoberta Rosario Rosina Ruth
-		Samantha Selina Shirley Sibella Sophia Susan
-		Tishynah Tonarcy Topahhdewin Topsannah
-		Veronica Violet Violeta Virginia
-		Wakhan_Inazin_Win Wilhelmine
-		Yuisa
-	}
-	female_common_first_names = {
-		Adelaide Alacie Alethea Alice Amabel Ana Anacaona Angelica Ann Annot Antonia Augusta Aurelia
-		Barbara Barbe Bartira Bertha Blanca
-		Camilla Caroline Catherine Charlotte Charlotte Chony Cleofas
-		Dehhewanis Delfina Delilah
-		Edith Eliza Emilia Emmeline Ermelina Eufrosina Evelina
-		Felicia Felipa Flora Florence
-		Geraldine Geraldine Gregoria Grisell
-		Haayiitaapama Hannah Harriet Harriette Henrietta
-		Ines Isabella
-		Janet Jenny Joanna Josephine Julia Julia
-		K-woiyang Khapkhaponimi Kung_Jaadee
-		Laura Lido Lillian Lucy Luzmila
-		Madeleine Margaret Margarita Maria Mariana Marianne Martha Matilde May Menella Modesta
-		Nampeyo Nora
-		Pablita Phoebe Polikissut
-		Rachel Rhoda Rosaline
-		Samantha Sarah Sibella
-		Theodora Tinima Topahhdewin
-		Verna Victoria Violet Virginia
-		Wakanmaniwin Wakantakawin Wilhelmine
-	}
-	common_last_names = {
-		Acland Adair Aguilar Ahuactzin Aliwen Almonte Amcotts Amuylifko Annesley Antowie Antunez Arawa Arkwright Armistead Armstrong Arriaga Arthur Ashoona Ashtola Ashton Assheton Atlanteco Aureoles Awiakta Aytoun
-		Badiano Bagge Baillie Baldridge Barbauld Barrie Bass Bateson Bathurst Beach Beauclerk Beaumont Beaver Beevor Bennett Bentall Benyon Berryhill Biddulph Birley Boggs Bolckow Borthwick Bosanquet Bourke Bousfield Bowring Box Brand Brant Brassey Bravo Brewer Bright Brightwen Brinckman Brocklehurst Broughton Buck Buffalo Buller
-		Cabrera Caetes Cahoost Cajigas Callahan Callan Cameron Canek Cano Cardenas Carrera Cartwright Cave Chalahgawtha Chapella Cheek Chickleece Chinas Chino Choquehuanca Clay Coa Coleridge Condori Conolly Conroy Coppinger Corrance Courtney Coward Cowell Croft Cross Cumin Cunhagatu
-		Daaxan Dagardo Dalglish Dalrymple Dalway Darter Davison Dawson Dease Diaz_2 Dick Dickson Dilke Dillwyn Dilson Dow Downing Dyott
-		Eastwick Eaton Eddowes Edge Eirakajaule Elliot Enuaraq Esquivel Estep Estrada Euker Evehema
-		Finnie Fixico Fleming Fletcher Flowerdew Follows Folsom Fordyce Forster Fortescue Fowler Frisancho Fry Fullteron
-		Galeana Gallardo Gamarra Gilpin Gimbert Gonzalez Gooch Grenfell Gresley Grieve Grimmett Grimstead Guaiquil Guaracay Guarani Guayana Guayasamin
-		Haig Hak Hall Hanmer Hardcastle Harjo Harris Harris Harriss Haymond Headlam Hernandez Hewlett Heygate Hibbert Hicks Hightower Hoare Hogshooter Holms Holt Hope Huallpa Hubbard Hughes Hughes Huichaman Hurst Huste
-		Illingworth Ilwen Ipeelee Irby Ishii Itehtah_o Iturri Ivatt
-		Jackson Jardine Jayaliyuu Jicarilla Johnson Johnston Jones Jones Jusayuu Justice
-		Kanakantui Kayapo Kekewich Kempthorne Keown Kinnaird Kispokotha Knox Kunuk
-		Lafayet Lamar Lambert Lasley Lauchee Lennox Leslie Lesperance Letby Llanero Lomahaftewa Lopes Love Lovelace Lowe Lowther Lyingfish
-		Macfarlane Macfie Machaca Mackintosh Maguire Mankiller Mansfield Marling Martinez Mas Masten Matheson Matlacuahuac Matus Maxakali Mayahuel McArthur McCorrie McCurtain McDermond McMurdo McQueen McWheeney Melgarejo Melifilu Mes Mexias Millakoyam Miller Moore Morales Motsai Moynihan Muntz Muskrat
-		Naat_aa Nahuel Nanku Napier Naranjo Nateges Neal Newport Nockman North Northcote Norwood Nutarak
-		Onslow Opessa Orozco Owane Owens
-		Pahnaixte Palacio Pallan Palmer Pardon Pease Pelham Pennefather Pennington Perez Perryman Piatote Piche Pim Pohee Powell Primrose Pritchett Psday
-		Rael Ramage Ramos Ramsden Rawlinson Rebow Reed Remultray Richards Ridding Ripley Robertson Rodas Rojas Ross Rowlands Rumbold Russell
-		Salterfield Sandbach Sanders Sapa Sellon Seymour Shal Sheridan Shields ShipakA_kamithagI_ Sho Sidebottom Smith Snodgrass Squire Stacpoole Stapleton Staveley Steele Stephenson Strutt Suarez Swimmer Synan
-		Tanima Tehee Tekapwai Temple Templeton Tenawa Teul Thankja Thayah Thompson Tiktaalaaq Timbira Tite Titmus Tlaxca Toledo Tolman Torga Torrens Toter Tottenhame Trevelyan Tucker Tyldesley
-		Uliana Uliyuu
-		Valeriano Vandal Vandeleur Vann Vargas Vichido Vickory Vivian
-		Wallparrimachi Walsh Warren Waterhouse Waterlow Weaver Wethered Wheatley Wheelhouse Whitbread Whitmore Whitworth Willan Wingate Winterbotham Wisden Witko Wyllie
-		Xiloj Xokieng
-		Yaguarete Yahgulanaas Yoholo Young
-		Zapotitla
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-british_southeast_asian = { # Southeast Asian-English (ENG COL BIC CNW)
-	color = hsv { 0.13 0.99 0.25 }
-	religion = protestant
-	traits = { southeast_asian_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Agnes Aishah Alethea Amabel Amelia
-		Bahira Barbara Barbarina Bellaetrix Bismai Brijida
-		Camilla Carmen Caroline Catalina Cecilia Chandra Charm Christina Chudharatana Clara
-		Di Dorothea
-		Eleanor Eliza Elizabeth Ella Esther
-		Fatin Felicia
-		Georgia Geraldine Gertrude Ghalia
-		Hannah Henrietta
-		Ivy
-		Janet Javalit Joanna Julia
-		Ketut Khampeng Khampinh
-		Laetitia Laisa Laura Leona Lien Loan Lydia
-		Made Mai_Loan Marian Marianne May Megawati Menella
-		Nadia Nang_Khin Nokiang Nona Nora Noura
-		Olivia
-		Prabha Pun
-		Regina Rhoda Ros Rosaline Rosina
-		Sarah Selina Sharena Sirabhorn Siti Soimah Sunarti Susan
-		Tatiek Thaung Thiha Thongsy
-		Valaya Vanthy Victoria Violet Virginia
-		Wayan Wilhelmine
-		Yaovabha Yayuk Yen
-		Zaharah Zaleha
-	}
-	female_common_first_names = {
-		Abbhantripaja Ada Adela Adibah Agnes Alice Amabel Amanah Amelia Aminah Amirah Annot Augusta
-		Barbara Bawk_Ja Bellaetrix Bertha Bich Brijida
-		Caroline Catherine Cecilia Chandra Charlotte Charm Christina Chudharatana
-		Debsirindra Diana
-		Eliza Ella Emmeline Euphemia
-		Fatimah Fatmawati Favell Florence Frances
-		Ghalia
-		Hannah Harriette Henrietta
-		Jane Janet Javalit Joanna Julia
-		Kham-Oun Khampinh Khamune
-		Laetitia Laisa Laura Leona Lillian Lucy
-		Made Madeleine Mai_Loan Maimunah Mathilde Megawati Menella
-		Nang_Khin Nengah Noura
-		Olivia
-		Pauline Phoebe Prabai Prabha Pun Putu
-		Rachel Regina Rhoda Rosina
-		Samira Sari Selina Sirikit Siti Soimah Sulafa
-		Thao Theodora Thin Thongsy Tuu
-		Valaya Virginia
-		Wayan_Balik Wilhelmine
-		Yayuk Yen
-		Zeina
-	}
-	common_last_names = {
-		Akbar Alaeddin Ali Amin Archdale Arellano Armistead Asarul
-		Bada Bagyidaw Balfour Bandula Bangun Baring Barrington Barttelot Basa Bendahara Bentall Berasa Bewick Bintang Birley Bolckow Bouma Bourke Bousfield Bowring Brewer Broughton Buu_Lan
-		Cadogan Capah Chan Che Clive Collins Conroy Coward Cowell Cuong
-		Dalglish Daukom Davison Denison Devahastin Diaz_2 Dilke Dimaporo Dimsdale Diwa Djalaluddin Dow Dowse Duff
-		Edwards Elcho Em Emiruddin Eng
-		Fellowes Finnie Fordyce
-		Gajah Gardener Gimbert Glass Gooch Goschen Grimstead
-		Hafiedz Haig Han Hashim Hkawt Hoare Hodgkinson Holt Hope Hutasingha Hutt
-		Illingworth
-		Jessel Jikiri Johnston
-		Kavanagh Kaw Kesogihen Khairuddin Knightley Knox Kompyang
-		Lahtaw Langkau Lawi Leiwakabessy Leng Lennox Leslie Letby Letya Lilipaly Long Lovelace Lowe Lusk
-		Mabini Macfarlane Maguire Mainaky Mangudadatu Maran Marip Matthews Maung Merry Mey Mufakhir Muntz Murphy
-		Nakpil Nan Nge Nien Ningkan Nocon Non North Notcott Nurus Nyaring
-		Ogilvy Ongkili
-		Padang Pardon Phonphayuhasena Pim Primrose Pun Pyatin
-		Rabibadhana Raja_Inu Riayat_Shah Ridding Ridley Riwut Rizal Robertson Ross
-		Sahidulla Sali Sandbach Si Sibthorp Sieng Silpikul Sinhaseni Sli Smith Soe Som Staveley Strutt Suka Sulayman Sullivan Sumontame
-		Taylor Teesdale Tendang Thura Tinendung Titmus Tong Tottenhame Trevelyan Trong_Hiep Tuan
-		U
-		Vance Vandeleur Vong
-		Waterlow Wedderburn Whatman Wheelhouse Whitbread Whitelaw Whitworth Williamson Woollcombe
-		al-Khairat
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-british_indigenous_oceanic = { # Indigenous Oceanic-English (ENG COL BIC CNW)
-	color = hsv { 0.94 0.61 0.62 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Abigail Adela Ado Ahia Alanieta Alice Amelia Analea Arabella
-		Barbara
-		Catherine Charlotte Christabel Christina Clara Constance
-		Diana
-		Eibiaun Elizabeth Emma Eomien Esther
-		Favell Felicia
-		Georgiana Gewas Grace Grisell
-		Hannah Harriette Haupa
-		Inaina Isabella Ivy
-		Jacinta Jane Jeanette Jiahui Julia
-		Kaha Kahiliopua Kalitiang Kamamalu Kauwahine Kekelaokalani Kipa
-		Laetitia Lanihau Laura Laura Lillian Lydia
-		Manjula Maria Marian Marianne Mary Mavivo May Mayaw Mele Menella Mona
-		Na_awa Namahana Naomi Nona
-		Pane Parengaope Peishan Phoebe
-		Rahela Rosaline Rosina Ruth
-		Sarah Sarojini Sibella Susan
-		Tain Tarore Tauta Te_Kona Theodora Tiahuia Tuhikura
-		Whakaawi Wilhelmine
-		Xinyi
-		Yamup
-	}
-	female_common_first_names = {
-		Abigail Ado Agnes Alanieta Alice Ana Anne Annot Arabella
-		Beatrice Biho
-		Caroline Catherine Charlotte Christabel Clara
-		Diana Dorothea
-		Eidukiri Eleanor Eliza Elizabeth Emmeline Eomien Euphemia
-		Flora Florence Frances
-		Georgiana Gewas Giwas Grisell
-		Hana Hariata Harriette Haupa Henrietta Hulijun
-		Igay Isabella
-		Jacinta Janet Jeanette Jiahui Joanna Josephine Julia
-		Kaha Kahupeka Kala Kaliko Kamaikui Kekahili Kekelaokalani Kina_u Kipa Kusui
-		Laura Laura Louisa Lucy
-		Maile Manjula Margaret Maria Marian Marianne Mary Mathilde Mavivo Miriama
-		Na_awa Noelene
-		Papapaunauapu Pauline
-		Rahela Regina Rhoda Rosaline
-		Selina Sibella
-		Tarore Tauta Te_Marama Te_Tahuna Tiahuia
-		Virginia
-		Whakaawi Wilhelmine
-		Yamup
-	}
-	common_last_names = {
-		Akaka Alapai Archdale Arkwright Ashton
-		Backhouse Bagge Bailey Banuve Barttelot Bauro Beerbohm Bellairs Borthwick Bourke Brassey Bright Bromhead Buxton
-		Carnegie Cartwright Cave Chambers Colebrooke Cotton
-		Fagan Feilden Fellowes
-		Gilbert Gilpin
-		Haili Hanaike Headlam Ho_opi_i Hohopa Hughes Hutton
-		Iaukea Irby
-		Jackson
-		Kaapana Kahanamoku Kalama Kamakahi Kamakau Kamauoha Kanahele Kapena Karotu Kaybaybaw Kenena Knox Kociang
-		Lahilahi Laird Lakeba Lanne Lawson Lilikalani Lopes
-		Ma_ufanga Macfarlane Mahealani Maikai Malo Marindin Maxse McMahon Merry Miller Moengangongo Momoa Mullagh
-		Nahaolelua Nahinu Namoriki Napier Napuaelua Nawahi Ngapora North
-		Owens
-		Pacidal Pakington Palalin Pardon Piianaia Plimsoll Ponsonby Pukui Punahoa
-		Qaljupayare Qaraniqio
-		Raouparah Ripley Rudao Ryuzo
-		Sartoris Sellon Shute SiAman SiApenKotan SiNan
-		Talbot Tawaia Te_Fuli Tetabo Tokatake Totonu Trehawke Tuabayi
-		Ukeke
-		Vicars
-		Waipa Waterlow Wedderburn Weguelin Wheelhouse Wherowhero Whitbread Whitelaw Wingate Wonga
-		Yatauyungana
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-british_south_asian = { # South Asian-English (ENG COL BIC CNW)
-	color = hsv { 0.34 0.02 0.84 }
-	religion = protestant
-	traits = { south_asian_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Ada Adela Ahilyabai Amabel Anandibai Anjali Anne Anuradha Asma Augusta
-		Bertha Bhawana
-		Chandrakanti Chaobiton Christabel Christina
-		Degiri Dipali Divyeshwari Durga
-		Emmeline Euphemia
-		Fahmida Fateh Favell Felicia Flora Frances
-		Ganga Gangabai Grace
-		Hannah Harriet Henrietta
-		Iffat Ivy
-		Jane Janet Jeanette Jind Joanna Josephine
-		Konusana
-		Laetitia Laila Lata Laura Lucy Lydia
-		Margaret Mariana Marianne Marudhar Mary May Meena Menella Moran
-		Nidhi Nora
-		Pauline Phoebe Pushpalata
-		Rachel Radhabai Rahima Rangammal Rani Ranjana Rhoda Riffat Rohini Rosina
-		Sampat Sangita Saraswati Savita Selina Sibella Sitara Soyarabai
-		Tarana Tehmina
-		Upendramma Usha
-		Victoria
-		Wilhelmine
-		Yumsangbi
-	}
-	female_common_first_names = {
-		Ada Agnes Ahilyabai Alice Amabel Amelia Anandibai Anjali Anne Anuradha Arabella Asha
-		Bibhusita
-		Camilla Catherine Cecilia Constance
-		Datar Diana Dipali Dorothea
-		Edith Eliza Ella Emmeline Esther
-		Fahmida Fathima
-		Ganga Gayatri Georgiana Geraldine Grace
-		Harriet
-		Iffat Indira
-		Janet Jeanette Joanna
-		Kalsoom Kamlesh Kishore
-		Laetitia Laila Lakshmi Lata Laxmi Lillian Lucy Lydia
-		Malati Manjula Margaret Maryam Mathilde Menella
-		Nageswari Nidhi Nona Nora
-		Parbati Pauline Phoebe Pushpalata
-		Rachel Radhabai Rajini Ranjana Regina Rhoda Rohini Rosaline Ruth
-		Sanjukta Saraswati Savita Selina Sheitamala Sheorajvati Syeda
-		Tarana Thangamma
-		Umabai
-		Victoria Virginia
-		Yogmaya Yumsangbi
-		Zohra
-	}
-	common_last_names = {
-		Akaba Ali Alokzai Anstruther
-		Bachittar_Singh Bailey Ballal Ballala Ban Baro Beerbohm Bentall Bhil Blagden Bloomfield Bowa_Sahib Brightwell Burdon Buxton
-		Cave Chambers Chandio Chaudhury Cochrane Cory Craufurd
-		Dalawa Das Daudpota Debi Deshmukh Dharmasurya Dhillon Dickson Dixon Dogoi Doraisami Dow
-		Eaton
-		Fanshawe Fletcher Follows Forster Fothergill
-		Gabol Gardener Graham Grenfell Grimstead
-		Haig Heygate Hick Hoare Hurst
-		Jawansher
-		Kalpar Kapoor Khomba
-		Legh Lopes Lowther
-		Majendie Mal Mallaah Markham Mehta Mishra Modhvadia Mohite Muhammad
-		Najabut Narayan Narendrasimha Nayaka Nayudu Neupane Nightall
-		Pansara Parmar Pelham Pennefather Pennington Phukan Plimsoll Price Purnananda
-		Rajadhirajasimha Rajapopalachari Rajasimha Ramage Rani Rao Rawat Raya Rayanna
-		Sarki Sharma Singh Sirki Smith Stapleton Starkie Stronge
-		Tajuddin Tiwana Tolman Trehawke
-		Upton
-		Vance Veeresalingam
-		Walsh Waugh Wethered Whitelaw Willan Williamson
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-british_east_asian = { # East Asian-English (ENG COL BIC CNW)
-	color = hsv { 0.28 0.54 0.32 }
-	religion = protestant
-	traits = { east_asian_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Ada Akew Alice Arabella Asako
-		Barbarina Beatrice Bingheogak
-		Catherine Chikako Christina Clementina
-		Eliza Ella Emmeline
-		Flora
-		Georgiana Geraldine
-		Henrietta Hwahyeop
-		Jamyang Jinhong Josephine Junying
-		Kin
-		Lydia
-		Madeleine Margaret
-		Natsu Ngawang
-		Olivia
-		Phuntsog
-		Qingtang
-		Sayoko Sinjeong Sophia Sunghee
-		Virginia
-		Xiefen Xiugu Xuanjiao
-		Yu Yunjidang Yunmei
-	}
-	female_common_first_names = {
-		Akew Augusta
-		Bingheogak
-		Camilla Catherine Charlotte Chikako Clementina
-		Diana
-		Elizabeth
-		Favell
-		Gertrude Ginko Grisell Gyokuran
-		Hwahyeop
-		Jamyang Janet Jeongildang Jinhong Josephine Junying
-		Kaho Kei Kin
-		Lhakpa Lucy
-		Mariana Mathilde Menella
-		Ngawang Nora
-		Oi
-		Phuntsog
-		Regina Ruth
-		Sarah Sunghee Susan
-		Taiqing Theodora Toyoko Tsuneko
-		Xuanjiao
-	}
-	common_last_names = {
-		Akiyama Amherst
-		Bagge Barbauld Barrie Bathurst Beaumont Benyon Bo Brewer Brightwell Buller Buxton
-		Ch_ok Cha Chambers Chan Clay Colebrooke Coleridge Colthurst
-		Den Dewa Dowse Dyott
-		Eaton Enomoto
-		Fagan Fengjia Fleming Fu
-		Grieve
-		Haig Hardcastle Headlam Heygate Hick Hodgkinson Holmesdale Hope Hu Hughes Huiyin Hutt Hutton Hwan Hyong
-		Inoue Ivatt
-		Jiang Jip
-		Kabayama Kamimura Kamio Kanin Kataoka Katsu Katsura Kawakami Khanh Kinnaird Kuroda Kuroki
-		Larwood Lawson Lo Lu Lungshar
-		Ma Majendie Merry Minami Mok Moncreiff Muto
-		Nee Newdegate Nicol Nightall Norwood Nozu
-		Ogilvy Okubo Omura Osumi Oyama
-		Pao Pelham Pennington Peppercorn Phung Playfair Plunket Primrose
-		Qiu
-		Raines Rengan Rinpoche Robertson Rumbold
-		Saunderson Scratchley Seely Selkirk Seo Seon Shakabpa Shatra Shen Shimamura Shu Shute Si Sibthorp Sidebottom Stacpoole Sullivan Suzuki
-		Tachibana Taek Takasugi Tamon Tashi Teesdale Terauchi Tian Ting Tite Tolman Tottenhame Traill Tsuboi
-		Ugaki
-		Vue
-		Walsh Wedgwood Wheatley Whitelaw Wisden Woollcombe Wu
-		Yamashita Yashiro Yongfu Yucheng Yui Yunshan
-		Zhiming
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-british_african = { # African-English (ENG COL BIC CNW)
-	color = hsv { 0.92 0.81 0.38 }
-	religion = protestant
-	traits = { african_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Ada Adela Adelaide Adla Agnes Ana Anna Anne Assiga Augusta
-		Basuuta Beatrice Bertha Bulanda
-		Camilla Carolyn Catherine Celia Channa Charlotte Christabel
-		Danai Diana Dossou
-		Edith Eleanor Elizabeth Emilia Emma Esther Euphemia
-		Faduma Fatoumata Favell Flora Florence Frances Fuambai
-		Georgia Gertrude Grisell
-		Habiba Hannah Harriette Henrietta
-		Ilhan Inaviposa Isabella
-		Jane Jilfidan Josefina Josephine Julia Juno
-		Kabon Kajala Kanuni Kavidi Khalila
-		Lucy
-		Mabamba Mahawa Margaret Mariana Marianne Marie Mary Mary Masika May Menella Moussa Muganzirwazzaza
-		Nina Nolusapho Nondwe Nora
-		Pauline Penehupifo
-		Raketaka Regina Rhoda Rosina
-		Safiya Sibella Sophia Susan
-		Tahina Tejumade Touty Tsakana Tsakane
-		Violanta Violet
-		Wangu Wawira
-	}
-	female_common_first_names = {
-		Abibatu Adela Adelia Adeline Agnes Aisha Ajok Akousua Alethea Alice Amabel Amethyste Angelamaria Anne Annot Anyango Awkusaku
-		Beatrice Belaynesh
-		Carlota Caroline Cecile Cecilia Christabel Christina Cubah
-		Danai Diana
-		Edith Eliza Emma Esther Euphemie
-		Fatuma Favell Felipa Flora
-		Georgia Georgiana Gertrude Grace Gwolyoowa
-		Harriet Harriette Helen Hersilie
-		Isabella Ivy
-		Josephine Julia
-		Kajala Kovambo
-		Laetitia Laura Lucy Lucy
-		Mabela Margaret Margaretta Mariana Mariana Marianne Maritcha Mawuena May Menella Moussa Mudima
-		Nakangu Nakijoba Ndate_Yalla Ngenzahayo Njinga Nogaweni Nolitha Ntlo-Kholo
-		Olive Olivia Opo_Olu
-		Pauline Pauline Phoebe
-		Rachel Rosaline Rosina Ruth
-		Salama Samia Sianto Sibella Sibusile Sughiya Susan
-		Tsakana
-		Victoria Violet
-	}
-	common_last_names = {
-		Abagba Abd_al-Aziz Acland Adair Agidi Agogoja Ahmad Akenzua Akook Akperan Akroyd Alexis Ali_Ibrahimu Allen Allenby Amherst Anderson Annesley Anstruther Arkwright Armistead Arol Asani Ashton Assheton Atabong Atangana Atasa Ayiec Aytoun Ayuel
-		Babu Bailey Baillie Baines Bakgatla Balfour Bamangwato Banks Banna Barbauld Barbosa Barolong Barrington Basagla Bass Batawana Bathurst Bazley Beaumont Behle Bentall Benyon Birley Blackstone Blagden Bloomfield Bol Bolckow Bombali Bourne Bowman Bowring Brand Brewer Brightwell Brinckman Broh Broughton Bruce Budden Buller Butama Butiyi Buxton
-		Cadogan Callan Calthorpe Cameron Catto Chambers Chaplin Chard Cheeseman Cholmeley Cimininyambo Collins Congo Conroy Cook Coulibaly Cowell Cowen Craft Cromwell
-		Dadi Dalglish Dalrymple Dalton Darter Darweshi Davison Dawson Delorme Demba Dickson Dimsdale Diogo Dior Dudu Dyan Dyott
-		Eastwick Edge Edmonson Edwards Ehengbuda Ekonda Ekpe Elcho Elliot Ene Ensley Eyamba
-		Fairbanks Farhenga Fellowes Fetherstonhaugh Fields Findley Firmin Fleming Flowerdew Fordyce Forster Fortescue Fothergill Fowler Fullteron Fupi
-		Gaach Gahindiro Garay Gardener Gilbert Gilpin Gisabo Glass Goldney Gomol Gonzalez Gooch Goodridge Graham Greenwell Grieve Grosvenor Gurey Gxarha
-		Haig Hanamab Hano Hardcastle Harris Hawkins Henderson Heri Hibbert Hill Hirsi Hlatshwayo Hoare Holford Holt Hood Hornby Howard Hughes Hughes Hurst
-		Ibn_Badi Ibn_Tabl Ingelow
-		Jabari Jardine Jasper Johnston Jones Jones Julian
-		KaMdlela Kabale Kalimakudzulu Kallon Kalong Kanene Kanneh Kanta Karanja Kasang Kat Kazadi Kekewich Kempthorne Kennard Keown Keyna Khamisi Khaumab Khumalo Kilgour Kingscote Kinnaird Kivuli Knightley Kuai
-		Lafontant Laird Lambert Lawton Leabua Leconte Lefroy Legh Lennox Leslie Letby Leyva Likaylik Little Lopes Lovelace Lowe Lukeni Lumbwi Lusk
-		Ma_N_Sangou Machupa Mackintosh Makonnen Malual Mamili Manjiri Marling Maryam Matthews Mbikije McBean McCorrie McEvoy McLagan McMahon McMurdo McWheeney Merry Miller Minkins Mitford More Mouat Mpemvu Msemwa Mtemi Mukaz Mukusedi Muntz Musa_Quanto Muzinga Mvemba
-		N_Gombi Ndi Newdegate Ngatansou Ngombe Ngonge Nimi Njenga Njeuma Njuguna North Norwood Notcott Nsungu Nta Nujumi Nunes Nyambe Nyembo Nzimiro
-		O-Naimab Oasmab Oculi Ogilvy Ole_Koyati Onslow Orshi Otelo Overton Owens Oyo
-		Pakington Pennefather Pennington Perry Pierrot Pim Pinchback Pineiro Pitblado Playfair Plessy Plunket Pongo Postlewaite Potter Pozo Preston Price-Mars Purvis
-		Raikes Ramage Rebow Repilado Rhadebe Richards Riche Ridding Ripley Ross Roy Russell Rwogera
-		Saghanughu Salomon Samuelson Scargill Schomburg Selkirk Shaftoe Sheridan Shirley Shute Sidebottom Simon Smith Snodgrass Spearing Squire Stacpoole Stanhope Staveley Stronge Strutt Sullivan Summerville Suso Synan
-		Talbot Taylor Tayrab Templeton Thornycroft Tjavikwa Tomline Tonyon Tremayne Trevelyan Tsiranana Tubman Tyldesley
-		Umkubu_Muntu Upton
-		Vandeleur Verner Vivian
-		Walsh Waring Waterlow Wedderburn Wedgwood Weeks Weguelin Wethered Whatman Wheelhouse White Whitelaw Whitmore Wiggins Willan Williamson Willyams Wingate Winterbotham Woollcombe
-		Xesibe
-		Yaava Yale Yessous Yohannes Yuh
-		al-Hajj as-Saghir as-Sarhir
-		bi_Isa
-		de_Cruz_e_Sousa
-		vaKuvale
-		wad_Nyidok
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-british_north_asian = { # North Asian-English (ENG COL BIC CNW)
-	color = hsv { 0.47 0.88 0.18 }
-	religion = protestant
-	traits = { north_asian_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Anay-kis Anne
-		Barbarina Bayartsetseg
-		Caroline Choduraa Chudur Constance
-		Dondogdulam
-		Eleanor Emmeline
-		Frances
-		Geraldine
-		Hannah Harriet Haru Henrietta Huixing
-		Imekanu
-		Jane Julia
-		Kara-Kat
-		Mathilde
-		Natalia Nora
-		Oyuungerel
-		Quejing
-		Ruth
-		Sardana Sibella
-		Umeko
-		Wanrong Wengjing
-		Yaeko
-	}
-	female_common_first_names = {
-		Amelia Anay-kis Anne
-		Bayartsetseg Belek-maa
-		Camilla Caroline Christabel Christina Chudur Constance
-		Dondogdulam
-		Eleanor Elizabeth
-		Georgiana
-		Huixing
-		Janet Julia
-		Khajidsuren
-		Laura Linggui
-		Natalia Nona
-		Oyuungerel
-		Phoebe
-		Quejing
-		Rachel
-		Sainkho Shizue
-		Tahkonanna
-		Umeko
-		Victoria
-		Xingzhen
-		Zoya
-	}
-	common_last_names = {
-		Allen Allenby Aterui
-		Bentall Bodoo Bolckow Broderip Buxton
-		Calthorpe Chagdarjav
-		Damdinbazar
-		Fagan Fullteron
-		Genden Goschen
-		Hardcastle Hoare Hope
-		Jamyan Jardine
-		Kang_an Keutoranke Koshamine Krakovetsky Kuular
-		Lefroy Linge
-		Maxse Mitford Munzuk Murdorj
-		Namtchylak
-		Okhlopkov Otway
-		Peppercorn Potanin
-		Robertson Russell
-		Samuelson Sellon Sevek Shakushine Shashkov Shchapov Shoygu Sivtsev Sukhbaatar
-		Taylor Toka Tomorbaatar
-		Vandeleur Veitch
-		Waterlow
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-british_middle_eastern = { # Middle Eastern-English (ENG COL BIC CNW)
-	color = hsv { 0.67 0.64 0.89 }
-	religion = protestant
-	traits = { middle_eastern_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Adela Adelaide Agnes Aicha Aisha Alice Amaliya Amina Amira Arram Asieh
-		Barbara Barbarina Batoul Bayan Bertha Bethani Bibi_Khatoom
-		Catherine Cecilia Christabel Clementina Constance
-		Dorothea Dwura
-		Edith Eleanor Ella Emina Emma Emmeline Euphemia
-		Fatima Fatma Fayza Flora Florence Frances
-		Georgiana Gertrude Ghalia Ghaliyya Grisell
-		Hagigat Harriet Hawah Henrietta Huda
-		Iman Isabella Izzet
-		Jamila Jane Janet Jeanette Joanna Josephine
-		Kap-Ipha Khadija
-		Leyla Lillian Lydia
-		Madeleine Maha Malika Marbita Mariam Marian Marianne Marsha Marta Maryam May Menella
-		Nada Nadia Nazli Nona Nour
-		Olivia
-		Raya Rhoda Rosina
-		Safinaz Sakina Samira Shirin Sibella Suhaylah Sussan
-		Tafika Tassadit
-		Violet Virginia
-		Wilhelmine
-		Zina
-	}
-	female_common_first_names = {
-		Adela Adelaide Alaviyya Amabel Amina Amira Anne Annot Arabella Augusta Ayse Aziza
-		Bahiya Batoul Bayan
-		Caroline Catherine Clara Clementina Constance
-		Diana Diyana
-		Edith Elizabeth Emina Emmeline Esther Euphemia
-		Flora Florence
-		Georgia Gertrude Ghalia Ghazaleh Grisell
-		Harriet Hawah Henrietta Huda
-		Iman Isabella Istir
-		Jane Jilfidan Josephine
-		Khannah
-		Laetitia Latifa Laura Leyla Lucy
-		Maha Malika Marbita Margaret Maria Mariam Marianne Marsha Marta Maryam Mathilde May Melek Menella Munavvar
-		Nahrin Nawal Nona Nuriyya
-		Olivia
-		Phoebe
-		Rachel Rhoda
-		Sakina Sarah Sayyida Shafira Shafri Shirin Sibella Sophia Suhaylah Susan Sussan
-		Tabitha Talitha Tamara Tassadit Theodora
-		Victoria
-		Walita Wilhelmine
-		Zeina Zohra Zuhur
-	}
-	common_last_names = {
-		Abu_Shadi Acland Ahmadbek Ahmadzade Airom Akbarzade Allen Allenby Anderson Ansari Armistead
-		Badirkhan Bahgoury Bajjah Baring Barttelot Bass Bateson Bathurst Beauclerk Bek Belkadi Bellairs Bey Bin_Mesbah Borradaile Bosanquet Bourke Bourne Brassey Bromhead Budden Buller Burhan Butrus Buzarjomehri
-		Calthorpe Cartwright Cole Cory Cowell Cowper Craufurd
-		Dalway Davallu Day Deneche Despard Dowse Duff
-		Eddowes Elliot Engineri Ercman Esfahani
-		Farhani Fetherstonhaugh Firnas Flowerdew Follows Forster Fullteron
-		Grosvenor
-		Hardcastle Harris Hasagasi Headlam Holt Howard Hughes Hughes
-		Iftaten Ildyrym Illingworth Ivatt
-		Kamil Khaldon Khan Khuzai Kingscote Kosalay
-		Lane Larwood Lefroy Letby Lovelace Lowe Lowther
-		Manners Matheson Matthews McBean McLagan McMahon Mehmandar Mukrani Mulos Muntz
-		Nakhchevani Natkho Northcote
-		Otway
-		Pardon Pasha Pelham Pennington Peppercorn Pesyan
-		Ramsden Rawlinson Rebow Richards Rokni Ross Round Rowil Rushd
-		Sabanci Sabiri Seely Sellon Shaaban Shaftoe Sharvit Shilak Soltani Sparks Stanger Stanhope Stronge Strutt Sullivan
-		Tanut Taymur Tisbaa Trehawke Tremayne Tufail
-		Underdown Urabi
-		Wanly Waugh Wedderburn Wheatley Whitmore Willan Winterbotham Woollcombe Wyllie
-		Yalaz Young
-		Zardabi Zuhr
-		al-Arusi al-Asfawi al-Attar al-Baghdadi al-Baitar al-Bajuri al-Basri al-Biblawi al-Fasi al-Gharyani al-Habashiya al-Halabi al-Hamawi al-Hasi al-Hijazi al-Himsi al-Jazuli al-Majriti al-Maraghi al-Miknasi al-Misurati al-Nablusi al-Nadeem al-Qalasadi al-Quwaysini al-Safaqisi al-Sahrawi al-Shami al-Shiluhi al-Sirti al-Susawi al-Tahtawi al-Taymuriyya al-Trablusi al-Zanatawi al_Nahhas
-		ibm_Kamil ibn_Fuad ibn_Khalid ibn_Mustafa ibn_Yusuf
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-british_central_asian = { # Central Asian-English (ENG COL BIC CNW)
-	color = hsv { 0.66 0.83 0.71 }
-	religion = protestant
-	traits = { central_asian_heritage anglophone }
-	obsessions = {
-		tea
-	}
-	male_common_first_names = {
-		Adela Adelaide Aisha Annot Arabella Asylgul Augusta
-		Bayan Bertha
-		Catherine Cecilia Constance
-		Demesh Diana Dondogdulam
-		Emma Euphemia
-		Fatema Felicia Flora
-		Georgia Grisell Guljahon Gulshat
-		Halima Hannah Hazrat
-		Ider Ivy
-		Jane Janet Josephine
-		Latofat Lucy
-		Madina Mary Masrura Mavjuda Medeniyet Menella Mohlaroyim
-		Nazia Nazokat Nilufar
-		Rhoda Roza
-		Samal Sediqa Selina Shaima Shakardokht Sophia Susan
-		Tattybubu Theodora Toktayum Tuyaa
-		Victoria Violet
-		Zeyneb Zilola Zulfiya
-	}
-	female_common_first_names = {
-		Adela Adelaide Agnes Aisha Alethea Alice Amabel Anne Annot Asylgul
-		Bakhargul Balzhan
-		Camilla Cecilia Clara Clementina Constance
-		Diana Dondogdulam
-		Felicia Florence Frances
-		Georgiana Ghazala Gozel Grisell Gulnazar Gulrukh Gulsat Gulshat
-		Hazrat
-		Ider
-		Jane
-		Kiran
-		Laetitia Latofat Louisa
-		Mariana Marianne Mary Masrura Mathilde Mohlaroyim Muza
-		Nargiz Nazokat Nilofar Nilufar Nona Nora
-		Oyuungerel
-		Rosina Ruth
-		Sabira Sediqa Semsat Shahlyla Shaima
-		Theodora Toktayum
-		Yulduz
-		Zilola
-	}
-	common_last_names = {
-		Abdulbaqi Agumov Ahmedani Amar Anderson
-		Babajan Bahadur Bailey Baitursynov Balkhi Bathurst Bolckow Boryak Bugti Burdon
-		Choibalsan Cochrane Craufurd
-		Damolla Dashtyari Davison Dulatuli Dyott
-		Genden Gizzat Gulkhani Gurmani
-		Hamdan Hardcastle Henderson Hoare Holford Hornby Hutt
-		Ingelow
-		Jan Javed
-		Kasym Keshtmand Konanbai_uli Kutebar Kutebar_uli
-		Lovelace
-		Macfie McDermond McMahon Moncreiff Muntz
-		Naqshbandi Niyaz
-		Qambari
-		Ramsden Rawlinson Reed Richards
-		Salomons Sartoris Shinwari
-		Taunsvi Templeton Tinchurin Tite Tore Torrens Tukay
-		Vanchinbalyn Verner
-		Whitworth Willan Wingate
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-uls_indigenous_american = { # Indigenous American-Ulster (ULS)
-	color = hsv { 0.26 0.52 0.53 }
-	religion = protestant
-	traits = { indigenous_american_heritage anglophone }
-	male_common_first_names = {
-		Agnes Alexandra Alexandrina Alice Alice Ann Annot
-		Barbara Bartolina
-		Carola Cecilia Charlotte
-		Dahteste Dinah
-		Eilidh Elizabeth Emilia Ethel
-		Flora Frances Freda
-		Georgina Georgina Gladys Glecia Grace Grace Grizel
-		Harriet Helen Hercilia
-		Ida
-		Jacobina Jemima Josephine
-		Katherine Khapkhaponimi
-		Laura Laurencita Lilah
-		Margaret Margarida Maria Marion Martha Mary Matilda Millicent
-		Norma
-		Polikissut
-		Rosaline Rowena
-		Sadie Sara Sarah Silvia
-		Teresa Thelma Theresa Tishynah
-		Virginia
-		Yuisa
-	}
-	female_common_first_names = {
-		Agnes Aiofe Alice Amaranta Amelia Aurelia
-		Beatrice
-		Catarina Charlotte Chony Concepcion
-		Delfina Dinah Dorothea
-		Ella Elsie Emily Ethel Evelyn
-		Flora Florence Frances
-		Georgina Grace Grace
-		Hazel Helen Helene_2 Heyoon_Yoyikt
-		Isabella
-		Jacobina Jane Janequeo Joana Jovita Juanita Judy Julie
-		Katherine
-		Laureana Louisa
-		Mabel Margaret Margaret Marion Marjorie Millicent Mitiarjuk
-		Niamh Nonhelema
-		Qawkuna
-		Ramita Rosaline Rosalyn
-		Sara Sophie Susan
-		Vera Veronica Victoria
-		WelepiiwehS_i
-		Ximena
-	}
-	common_last_names = {
-		Aitchison Aitken Almonte Anderson Antowie Arawak Arguedas Arivaipa Arnott Arreak Arredondo Arriaga Atlanteco Ayme
-		Baikie Baildon Ballantyne Ballard Ballingall Banyacya Barbour Barclay Barley Bell Bennett Bernal Bernardino Beugo Blair Bororo Box Brogan Broom Bryce Buck Buffalo Burner
-		Calisaya Callahan Campbell Cantlie Carne-Ross Carson Ch_ilhanjini Chapman Chee Chesser Cheyne Choquehuanca Christie Christison Cibecue Clarence Clark Clark Cleghorn Clouston Coc Cockburn Coghill Colledge Colo_n Condori Connor Cowie Coyotl Crichton Cuevas Cumin Cunhagatu Cunningham Curumilla
-		Daaxan Davis Decoteau Dewar Dickie Dickson Dickson Dimas Douglas Downing Drummond Dumbreck Dunbar Dunsmure Dyce Dyer
-		Edmondston Elmslie Ennis Enuaraq Esarosavit Eskippakithiki Esquivel Ewing
-		Fairbairn Falling Fields Finlay Foggo Forbes Fraiser Frisancho Fulton
-		Galeano Gibson Gilbreath Gilchrist Gildard Glenie Gleska Graham Graham Grande Grass Grasshopper Gray Gregan Greig Guaiquil Guaman Guarani Guerrero
-		Haldane Halliday Harjo Harley Hastie Hay Hepburn Higgins Hokolesqua Holmes Honyestewa Huanitzin Hubbard Humala Hume Hunter
-		Ilwen Inglis Irgittuq Isaac Ishii Iyotake
-		Jackson Jamieson Jicarilla Jimenez Johnson Johnston
-		Kalinago Kalley Kamakan Karaja Kary Keiller Kennedy Keppie Kinnear Kirk Kiskiyew Kispokotha Kvlapi
-		Lafayet Lambie Lasley Le_Shaw Liddell Lincoman Lindsay Lochead Lovi Lumoulein Lyons
-		MacGregor MacLaren MacPhail Machlan Maciel Mackay Mackinnon Maclean Macnish Manning Manson Marshall Maule Mayahuel Mays McGill McIntosh McLachlan McRae McVail McWilliam Melifilu Mes Mexias Millar Mitchell Moorhead Morales Motso Mouat Moxo Murchison
-		Neale Ni-isyuus Nisbet Noguera Nutarak
-		Orozco Orr Oswald Oudney
-		Pagan Palacios Panecatl Parave Paredes Parker Paterson Paton Pausayuu Peddie Pek Pekowi Pillancar Pineda Pitcairn Piugattuk Plummer Pohee Poole Prentice Pritchett Psday Puk
-		Quilca Quissa
-		Rae Redcloud Reid Riquelme Roberton Robson Rodas Rodriguez Ross Ruiz_2 Russell
-		Sapa Saunders Selkirk Seller Shaw Shepherd Shine Sibbald Skae Smart Smellie Smith Snail Somerville Sosa Souttar Speirs Stewart Stirling Sumac
-		Tait Talbert Temimino Tenawa Teton Thom Tiktaalaaq Tinoco Tletla Tod Toryo Tosh Towers Towie Traill Tupiniquim Tuyuc Tweedie Tzehe
-		Uliyuu Uraliyyu Ure Usher
-		Vandal Velasquez
-		WahaToya Walapuana Walepushana Walker Walkingstick Wallparrimachi Wardrop Watson Wright
-		Xerente
-		Yoholo Yrahi Yucra
-		Zah
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-uls_southeast_asian = { # Southeast Asian-Ulster (ULS)
-	color = hsv { 0.83 0.18 0.27 }
-	religion = protestant
-	traits = { southeast_asian_heritage anglophone }
-	male_common_first_names = {
-		Adibah Aiofe Alexandra Alice Amirah Ann Annot Aut
-		Bawk_Ja Bismai Brijida
-		Carmen Carolina Cecilia Charlotte Clare
-		Debsirindra Dinah
-		Eilidh Ella Elsie Evelyn
-		Fatima Fatimah Flora Florence
-		Grace Grizel
-		Helen
-		Ida
-		Javalit Jemima
-		Katherine Kham-Oun Khamune
-		Laisa Librada Lydia
-		Mai Mai_Loan Marjorie Mary Matilda Mey Millicent
-		Naw_Ohn Naw_Paw Niamh Noura
-		Pun
-		Rosaline
-		Sirikit Sophie Sulafa Susan
-		Tatiek Thao Thaung Thongsy
-		Vichitra
-		Wayan_Balik
-		Zeina
-	}
-	female_common_first_names = {
-		Adibah Agnes Aishah Alexandra Alice Alison Amelia Aut
-		Bandhavanna Barbara Bawk_Ja Bellaetrix Bich Bismai
-		Carmen Carolina Cecilia Chandra Constance
-		Di Dinah Dorothea
-		Edith Eilidh Elsie Emily Ethel
-		Faridah Flora Frances
-		Georgina
-		Hsinbyumashin
-		Ida
-		Ketut Khamune
-		Louisa
-		Mai Marion Marjorie Martha Mary Mey Millicent Monica
-		Nang_Khin Naw_Paw Nengah Niamh Nokiang Nyoman
-		Rachel
-		Samathi Sirikit Sophie Susan
-		Thanh Thongsy
-		Vichitra
-		Wayan_Balik
-		Yen
-		Zaleha Zeina
-	}
-	common_last_names = {
-		Adamson Angkat Annandale Arellano
-		Bada Bago Bagyidaw Baikie Basa Baw Beatson Begbie Bendahara Berutu Bintang Blair Bramwell Brightwen Bun
-		Campbell Cantlie Carne-Ross Carruthers Chesser Cheyne Christison Cibro Cockburn Colledge Craig Crichton Cunningham
-		Dabayin Dickie Dickson Dimaporo Diwa Dizon Djalaluddin Drummond Dudeon Dumbreck Dunbar Dyer
-		Emiruddin Eng
-		Farquharson Faulds Fenton Fleming Flett Foggo Forbes
-		Gairdner Gajah Graham Gray Grieve
-		Hafiedz Han Handyside Hare Hastie Henderson Hutasingha
-		Jacinto Jackson Jameson Jamieson Jikiri
-		Keppie Khai Kitingan Koroh Kridakorn Kuman Kyi
-		Langkau Lasa Law_Paw Lawi Leiwakabessy Leng Lilipaly Longga Lorimer
-		Mabini MacAlister MacGillivray MacLaren MacLaurin Macfie Macintyre Mackenzie Mackinnon Maclean Macleod Main Mainaky Mangudadatu Marip Marshall Matheson Maung McGrigor McNab McVail Mien_Lam Min Mong Montgomery Murshidul Myo
-		Nakpil Nan Natadiningrat Nawng Ne_Myo Ngakan Nhkum Nocon Non Nyaring
-		Oliphant Oswald
-		Padang Pagan Pattinama Pirie Polphantin Praband Prentice Pringle Pyatin
-		Rabibadhana Raja_Ahmad Riddell Riwut Rizal Roberton Rochead Ross Rutherford
-		Sahidulla Salihin Saraan Seller Sepuh Shepherd Sieng Silpikul Sinamo Sinhaseni Skirving Smart Smith Snguon Soe Som Somerville Stevenson Stirling Struthers Sumontame Supho Suriyawongse
-		Tait Tajul Talbert Taylor Tendang Than Thephatsadin Thi Thomson Tie Tosh Trong_Hiep Tuan
-		U Underhill Ure Urie Usher Usman
-		Vinh_San
-		Wise Wood Wright
-		Ya Yuktanandana
-		al-Khairat
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-uls_indigenous_oceanic = { # Indigenous Oceanic-Ulster (ULS)
-	color = hsv { 0.96 0.67 0.36 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage anglophone }
-	male_common_first_names = {
-		Agnes Alexandra Alexandrina Alison Alma Ana
-		Carolina Cecilia Christina Constance
-		Edith Elizabeth Emily Evelyn
-		Florence Frances
-		Grace Grizel
-		Hana Hariata Harriet Haupa
-		Isabella
-		Jacinta Jacobina Jane
-		Kacaw Kahupeka Kala Kaliko Kalitiang Kalukuna Katherine Kauwa
-		Louisa Lucy
-		Margaret Maria Matilda Mayaw Mevevo Miriama Monica
-		Na_awa Namokuelua Niamh Noelene
-		Pacidal Papapaunauapu
-		Rachel Rose
-		Sarah Sophie Sorong Susan
-		Tain Te_Kona Te_Tahuna Tiahuia
-		Whakaawi
-		Xinyi
-		Yamup
-	}
-	female_common_first_names = {
-		Ahia Aiofe Alanieta Alexandra Alexandrina Alice Alison Alma Arabella Auli_i
-		Barbara Biho
-		Carolina Christina
-		Edith Eibiaun Eidukiri Eigamoiya Eilidh Elizabeth Elsie Ethel Eva Evelyn
-		Florence
-		Grace Grizel
-		Haleloke Hariata Hulijun
-		Ida Igay Isabella
-		Jane Jemima
-		Kacaw Kamamalu Kauwa Kekahili Kusui
-		Maile Manjula Mareta Margaret Marjorie Martha Mary Matilda Mayaw Mele Miriama
-		Naata Namokuelua Noelene
-		Papapaunauapu
-		Rose
-		Sumay
-		Ta_Puea Tauta Te_Marama
-		Victoria
-		Yamup
-	}
-	common_last_names = {
-		Aitken Akina Almon
-		Baildon Baird Barclay Begbie Bell Blair Bramwell
-		Cakobau Cantlie Carmichael Christie Ciro Clark Cockburn Coldstream Combe Cormack Cowie Craig Crawfurd
-		Douglas Doyle Dyce Dyer
-		Fenton Fraiser
-		Graham
-		Haili Hakuole Hastie Hepburn Hiwauli Ho_opi_i Hohopa Hortense
-		Iaukea Ielemia Imlach Isqaqavut
-		Kaai Kahanamoku Kahauolopua Kalama Kamakahi Kamakau Kauhi Kaybaybaw Keiller Kekuku Kekumano Kenena Kinnear Koahou Kosang
-		Liddell
-		Ma_ufanga MacGregor MacLaurin MacNair Macfie Macnish Maeakafa Mahealani Makalua Matheson Maule McRae Momoa Morham Mullagh
-		Nahakuelua Nainoa Namoriki Nannup Newlands Noongar
-		Panena Parker Pringle Pua Pukui
-		Qaljupayare Qaraniqio
-		Raeburn Riddell Ritchie Rudao Russell
-		Sapwasap Shiqatafu SiAman SiNan Sibbald Smart Stevenson Stewart Struthers Swanwick
-		Tait Talbert Tao Tawaia Taylor Te_Fuli Tetabo Thao Thom Thomson Tokatake Totonu Towers Tuabayi Tupou Tyuienon
-		Ukeke Usher
-		Vendegou
-		Waiamau Wangkatha
-		Yatauyungana
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-uls_south_asian = { # South Asian-Ulster (ULS)
-	color = hsv { 0.95 0.65 0.95 }
-	religion = protestant
-	traits = { south_asian_heritage anglophone }
-	male_common_first_names = {
-		Alison Alma Anandibai Anjali Ann Annot Arabella Asma
-		Carolina Chandrakanti Charlotte Chindodi
-		Degiri Dimple Dinah Dipali Dorothea Durga
-		Edith Eilidh Ella Ethel Eva Evelyn
-		Fahmida Firoza Flora Florence Frances
-		Gopikabai Grizel
-		Haripriya Harriet Helen
-		Isabella
-		Jemima Jind
-		Konusana
-		Lata Louisa
-		Manjula Margaret Martha Matilda Mehtab Monica
-		Rachel Radhabai Rama Rasamanohari Riffat Rosaline Rupamanjari
-		Sada Sampat Savita Sheorajvati Sitara Syeda
-		Upendramma
-		Victoria
-		Yogmaya
-	}
-	female_common_first_names = {
-		Agnes Alice Alice Amelia Annot
-		Bhawana
-		Carolina Charlotte Clare Constance
-		Divyeshwari
-		Edith Elizabeth Ella Elsie Eva
-		Fateh Fathima Frances
-		Gayatri Georgina Gopikabai Grace Grizel
-		Indira Isabella
-		Jacobina Jane Jemima
-		Katherine Kuranganayani
-		Lydia
-		Maji Malati Manjula Meena Mehtab
-		Nageswari Niamh Nidhi
-		Parbati
-		Rachel Rahima Rama Rani Ranjana Razia Rosaline Rose
-		Sanjukta Sarah Selima Sheorajvati Sitara Soyarabai Susan
-		Upendramma Usha
-		Victoria
-		Yogmaya Yumsangbi
-		Zohra
-	}
-	common_last_names = {
-		Acharya Aitchison Ali Almon Alokzai Ambani Annandale Appa_Sahib
-		Baikie Baildon Baird Bamzai Baro Bhandari Bhil Bhurgari Bjaeen Bora Bowa_Sahib Bramwell
-		Campbell Chandio Cheyne Chisholm Clark Colledge Cream Cumin
-		Dalawa Damjee Das Deas Debi Deshmukh Devi Dharmasurya Dickson Dogoi Doraisami Dudeon Dumbreck Dyce Dyer
-		Ennis Ewing
-		Fairlie Finlayson
-		Gabol Gillespie Goodsir Gowda Gregan Grieve Gupta Guy
-		Hay Hume Hutchison
-		Jafar Jarasandh Jawansher
-		Kalley Kapoor Kinnear Kolhi Krishnamachari Kunwar
-		Lindsay
-		MacPhail Machlan Mackenzie Maclae Macleod Macnish Magsi Main Mal Mehta Monro Moorhead Mudaliar
-		Narendrasimha Nayaka Nayudu Neupane
-		Oliphant
-		Parker Parmar Peddie Phadnis Pringle
-		Qasim_Ali
-		Rajasimha Ram Raya Rayanna Rhind Rochead
-		Sarfaraz Sastri Shortt Simpson Sirki Sitaramaraju Smart Sob Somerville Sriramulu
-		Taseer Taylor Towers Tweedie
-		Valmiki Veeresalingam
-		Whigham Wodeyar
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-uls_east_asian = { # East Asian-Ulster (ULS)
-	color = hsv { 0.8 0.94 0.61 }
-	religion = protestant
-	traits = { east_asian_heritage anglophone }
-	male_common_first_names = {
-		Aiofe Alice Alma Amelia Ann
-		Bingheogak
-		Carolina Chikako
-		Ella Elsie Ethel Eva
-		Flora Frances
-		Ginko
-		Hwahyeop
-		Ida
-		Jacobina Jamyang Jinhong Junying
-		Kaho Kei
-		Lhakpa Louisa Lydia
-		Margaret Marion Martha Masako Miki Millicent
-		Ngawang Niamh Nobu
-		Phuntsog
-		Sophie
-		Taiqing Toyoko Tsuneko
-		Xuanjiao
-		Yeongsuhap Yunjidang Yunmei
-	}
-	female_common_first_names = {
-		Akew Alexandra Alice Amelia Asako
-		Charlotte Clare Constance
-		Dorothea
-		Edith Eilidh Ella Elsie Emily Ethel Evelyn
-		Florence
-		Ginko Gyokuran
-		Helen
-		Jane Jeongildang Junying
-		Kei
-		Louisa
-		Mary Masako Miki Millicent Monica
-		Natsu Ngawang Niamh Nobu
-		Oi
-		Rengetsu
-		Seonhui Sinjeong Sunghee
-		Teru Toyoko
-		Yeongsuhap Yu Yunjidang
-	}
-	common_last_names = {
-		Abercrombie Aitchison Akiyama Arichi
-		Baochen Begbie Brogan Burt
-		Cao Carmichael Ch_ok Cha Chisholm Chophel Christie Christison Chung Clark Cleghorn Clerk Clouston Coghill Congwen Connor Cousin Crawfurd
-		Debang Dixon Dong Dumbreck Dunbar Dzasa
-		Edmondston Ennis
-		Fairbairn Fairlie Fang Fellowes Fengjia Finlayson Fu Fulton Fyfe
-		Gillespie Greig Grieve Guk Gyu
-		Haldane Handyside Hare Hasegawa Hastie Hau Haung Holmes Honjo Hu Hyong
-		Im Inglis Inoue
-		Jameson Jiang
-		Kalley Kamio Katsu Kawakami Kawamura Kerr Khanh Kido Kuroda
-		Liangyu Littlejohn Lo Lovi Lugar Lungshar Lyfoung
-		MacKintosh Macdonald Macewen Mackie Maclae Maclagan Makino Manh Manson Marshall McKellar McKendrick Millar Minami Mitchell Moir Moua Murchison
-		Nai-siong Nakamuta Nee Nicholson Nire Niven Nogi
-		Oku Okubo Oudney
-		Pao
-		Reid Rinpoche Rochead Ross Rutherford
-		Sao Saunders Shimamura Shinjong Sibbald Somerville Struthers Sun Suzuki Swanwick
-		Tashi Terauchi Thao Thom Traill
-		Uehara Ugaki Urie Uryu Usher
-		Vue
-		Walker Wangyal Wei Wu
-		Xiuquan
-		Yamagata Yamashita Yatsen Yong Yui Yunshan
-		Zexu Zhiming
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-uls_african = { # African-Ulster (ULS)
-	color = hsv { 0.42 0.33 0.71 }
-	religion = protestant
-	traits = { african_heritage anglophone }
-	male_common_first_names = {
-		Adelia Adella Alexandrina Amelia Ana Antoinette Asmau
-		Barbara
-		Carolina Charlotte Chima Clare Constance
-		Damali Dinah Dorothea
-		Edith Elizabeth Ella Emily Emose Eva Evelyn
-		Fatim Florence Funke
-		Grace
-		Harriet Helen Henrietta
-		Idowu Ilhan Inaviposa Isabella
-		Jacobina Jane Jane Janie Joanna Juno
-		Katherine Kavidi
-		Mabel Marie Marion Martha Miriam Moussa
-		Nalubowa Neema Nizpah Nwanyieze Nyandeng Nyirakabuga
-		Opo_Olu
-		Rachel
-		Samia Sarah Sophie Susan
-		Victoria
-		Youma
-	}
-	female_common_first_names = {
-		Abibatu Abisagi Akofa Alexandrina Alison Amelia Anisa Ann Annot Assiga
-		Barbara Basuuta Bettiola
-		Carmen Carolina Cecilia Charwe Christina Clare Constance
-		Damali Dorothea
-		Ebla Edith Ella Elsie Emtithal Evelyn
-		Flora Florence Frances
-		Georgina Gertrudes
-		Habiba Helen
-		Ida Ida
-		Jane Jemima
-		Katherine Khalila
-		Louisa
-		Mabel Magogo Marie-Rose Martha Melnea Mercedes Millicent Mulikat
-		Naomi Niamh Nwaoluchi
-		Opondo
-		Rose
-		Samia Sarah
-		Tamara Temwa Thobeka
-		Victoria
-		Wema
-	}
-	common_last_names = {
-		Abbott Afrah Aitken Akenzua Ali_Ibrahimu Allan Almon Aluor Amari Asher Asiba Assuncao
-		Baikie Baird Bakgalakgadi Baki Ballingall Bangwaketse Barbour Beatson Begbie Bell Beugo Bihamba Bonsu Bovell Bowlegs Brightwen Brogan Broh Bryce Burn Burns
-		Cadell Campbell Carmichael Carson Chapman Chester Cheyne Cilemo Clark Cleghorn Clouston Coghill Colledge Collie Combe Connor Cormack Coulibaly Craft Crawfurd Cream Cromwell Crummell
-		Dale Dalton Dartiguenave Davidson Delaney Demissie Dewar Diaz_2 Dickson Digna Dinar Dixon Djimasta Dlamini Domingue Dosini Driver Dudeon Dudu Dumbreck Dyce Dyer
-		Edington Edmondston Efa Egues Elmslie Entabeni Europe Ewing
-		Fairbairn Farma Farquharson Fellowes Fenton Filho Findley Finlay Flett Fomumbod Fortu Fraiser Fupi Fyfe
-		Geffrad Gemeda Gessesse Gibson Gilchrist Ginocho Glenie Gooding Goodridge Goodsir Gowans Gqunu Graham Gray Grieve Gwaza_Jere Gxarha
-		Haingura Hakawona Hamab Harley Harrison Hastie Hawkins Henderson Holmes Hume
-		Ibn_Badi Ibn_Tabl Ibrahim Imlach Inglis Isot
-		Jameson Jamieson Jasper Jeffrey Johnston Jorrin
-		KaMdlela Kacingangu Kamari Kaneketela Keiller Keith Keppie Kerr Kifimbo Kilgour Kinuthia Kwayi Kwenda
-		Lafontant Lambie Lassalle Lauder Leon Lessels Leyva Lindsay Lobengula Lochead Luth
-		Ma-Dyigen Mabuku MacAlister MacGillivray MacGregor MacKintosh MacLaurin MacNair MacPhail Macdonald Macfie Mackie Maclagan Macnish Maduna Matheson McCarroll McKellar McKendrick McLachlan McNab McNeill McWilliam Mgayi Millar Montgomery Moorhead More Morham Morison Moru Moshoeshoe Mouat Moxley Muir Mujahid Mutamo Mwaita Mwangi
-		Naweej Ndahindurwa Ndemi Neale Nechocho Newlands Nggam Ngo Ngwale Nicholson Nimi Nisbet Niven Njoroge Nujumi Nunes Nyuot
-		Oliphant Orombi
-		Pagan Paim Parker Paterson Penick Peralte Pereira Philip Pilkington Pinchback Pineiro Poole Pringle Purnell
-		Rabihi Raja Rhind Rice Riddell Rigaud Roberts Ross Ross Roxborough Roy Russell Russell Rutherford
-		Saget Salehe Saunders Sellars Seller Sengele Shadd Shepherd Shortt Sibbald Sims Skae Smart Smellie Smith Solee Somerville Songomeno Souttar Spearing Spittal Stevenson Stewart Stirling Struthers Suso
-		Tait Talbert Taylor Teasman Tembo Thom Thompson Tjavikwa Todd Tonyon Towers Traill Traquair
-		Urie Usher
-		Vanderpool Villa
-		Wairia Walker Watson Weeks Wek Wescott Wesley Wilson Witbooi Wright
-		Xasan
-		Young Younga
-		Zedoko
-		ag_Amellal al-Sharif
-		bi_Faruku
-		ibn_Ali ibn_Yusuf
-		wad_Rajab
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-uls_north_asian = { # North Asian-Ulster (ULS)
-	color = hsv { 0.43 0.02 0.18 }
-	religion = protestant
-	traits = { north_asian_heritage anglophone }
-	male_common_first_names = {
-		Abahai Aiofe Anay-kis Ann Anna
-		Belek
-		Cecilia Choduraa Christina Clare
-		Eilidh Elizabeth Evelyn
-		Galina Grizel
-		Haru
-		Ider Imekanu
-		Jacobina Jane
-		Kara-Kat Khertek
-		Linggui Lydia
-		Margaret Marion
-		Quejing
-		Rachel
-		Sarah Susan
-		Umeko
-		Wengjing
-		Xingzhen
-		Yaeko
-	}
-	female_common_first_names = {
-		Alexandra Anay-kis Ann
-		Borbak-kis
-		Christina Constance
-		Dinah Dorothea
-		Edith
-		Galina Georgina Grace
-		Haru Huixing
-		Ida Imekanu
-		Kara-Kat Katherine Khertek
-		Lydia
-		Marjorie Millicent Monica
-		Oyuungerel
-		Quejing
-		Sarah Sonomyn Susan
-		Tahkonanna Tuyaa
-		Wanrong Wengjing
-		Xingzhen
-		Yaeko
-	}
-	common_last_names = {
-		Abercrombie Aitchison Anchimaa Aterui
-		Bell Bicheldey Blair Bodoo Boyd
-		Cadell Cleghorn Crichton Cunningham
-		Drummond
-		Ewing
-		Ferusson
-		Holmes
-		Jamyan
-		Keutoranke Khovalyg Kirk Koshamine Kuvezin
-		Lochead
-		MacKintosh MacLaurin McGill Murdoch
-		Namtchylak Nemtushkin Nulgynet
-		Ondar
-		Pettigrew Philip Pinigin Potanin
-		Reid Russell
-		Sat Sevek Shangzhi Shishigin Shtyrov
-		Thomson Tiemei Toka Tomorbaatar Towers Tserendorj Tumat
-		Underhill
-		Vanchinbalyn
-		Walker
-		Xiangying
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-uls_middle_eastern = { # Middle Eastern-Ulster (ULS)
-	color = hsv { 0.3 0.21 0.54 }
-	religion = protestant
-	traits = { middle_eastern_heritage anglophone }
-	male_common_first_names = {
-		Agnes Alexandrina Alma Amaliya Amina Amira Annot Anoush Asieh
-		Batoul
-		Cecilia Charlotte
-		Dinah Dunya
-		Edith Eilidh Eva
-		Fatima Flora Florence Frances
-		Ghazaleh Grace
-		Hagigat Harriet Helen
-		Ida Iman
-		Jacobina Jamila Jemima Jilfidan
-		Kap-Ipha Katherine Khadija Khalida
-		Latifa Layla Louisa
-		Mabel Malika Margaret Maria Marion Marjane Matilda Monica
-		Nada Nahrin Nazli
-		Rachel Rosaline Rose
-		Sadika Saffet Samiye Sedigheh Shargiyya Sophie
-		Touria
-		Victoria
-		Zarah
-	}
-	female_common_first_names = {
-		Agnes Aicha Albina Alexandra Alice Alma Amaliya Amelia Ann Anoush Ayse
-		Barbara Bethani
-		Cecilia Christina Clare Constance
-		Diyana Dorothea
-		Ella Emily Emmita Eva Evelyn
-		Flora Frances
-		Grace Grizel
-		Harriet Hatice Helen Heyran
-		Izzet
-		Jacobina Jane Jilfidan
-		Latifa Lolwah
-		Malika Margaret Marjane Marjorie Maryam Mastoureh Matilda Monica
-		Nasiba Nawal Nesrin Niamh
-		Rosaline
-		Safinaz Sarah Sayyida Souhila Sultana Sussan
-		Tabitha Touria
-		Zainab Zeina Zeliha
-	}
-	common_last_names = {
-		Abd_al-Rahman Abercrombie Abu_Shadi Ahmadbek Airom Akbas Allan
-		Bahgoury Baikie Baildon Ballantyne Barclay Barzani Bek Belkadi Bin_Mesbah Black Brogan Brown Brunton Buldan Burt
-		Campbell Carne-Ross Carson Chalmers Chemiakin Cheyne Cleghorn Clerk Clouston Collie Connor Craig Cream
-		Deneche Dickie Digna Dudeon Dumbreck Dunbar Dyer
-		Eczacibashi Edigar Edington Edmondston Elmslie Esfahani
-		Fairbairn Fairlie Farhani Farquharson Fehmy Finlayson Firnas
-		Gilchrist Glenie Gorgi Gowans Graham Gunn
-		Habachy Hamilton Hasagasi Hay Henderson Hepburn Hutchison
-		Imalayen Inglis Ishaq
-		Jahanbani Jamshidian Johnston
-		Kamangar Kamil Karayilan Kashani Keith Kennedy Kerr Khan Kosalay
-		Lauder Liddell
-		MacAlister MacGillivray MacGregor Macaulay Macewen Macfie Mackenzie Maclean Manas Marshall Matheson Maule McGill McIntosh McKendrick McLachlan McRae McVail Meshhedi Milroy Mollah Monro Montgomery Morham Morison Mukrani Mulos Murchison Murdoch
-		Nafash Nasmuth Newlands
-		Ocalan Oezal
-		Peddie Pesyan Pirie Poole
-		Raeburn Rhind Rokni Ross Rushd
-		Sabanci Sadegh Shaaban Shafaei Sharvit Shaw Shepherd Shirazi Sibbald Skae Skirving Smart Soltani Somerville
-		Tahmasebi Tanut Traill Tweedie
-		Urabi Ure Urie
-		Wanly Wright
-		Yohannan Young
-		Zardabi Ziyad
-		al-Annabi al-Asfawi al-Bajuri al-Basri al-Binzarti al-Gharyani al-Halabi al-Hasi al-Himsi al-Idrisi al-Jazuli al-Majriti al-Nablusi al-Nadeem al-Nawawi al-Quwaysini al-Rahman al-Rifi al-Safaqisi al-Shami al-Shiluhi al-Sirti al-Susawi al-Tahtawi al-Tatwani al-Taymuriyya al-Tunusi al-Wahrani al-Wujdi al-Zanatawi al_Nahhas
-		ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Salim ibn_Uthman
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-uls_central_asian = { # Central Asian-Ulster (ULS)
-	color = hsv { 0.68 0.19 0.18 }
-	religion = protestant
-	traits = { central_asian_heritage anglophone }
-	male_common_first_names = {
-		Aiofe Alice Ann Arabella
-		Barbara
-		Cecilia Charlotte Constance
-		Demesh Dilraba
-		Ella Emily Eva
-		Fatema Florence
-		Georgina Ghazala Gozel Grace Grizel Gulrukh Gulsat
-		Halima Harriet Hazrat Helen
-		Isabella
-		Katherine Khursheda Kiran
-		Louisa Lydia
-		Mabel Margaret Marion Martha Masrura Matilda Millicent Mohlaroyim
-		Nargiz Nazia Nazokat Nilofar Nizoramo
-		Oyuungerel
-		Rachel Riza Robina Rosaline Rose
-		Sarah Sediqa Shahlyla Shaima Sima
-		Toktayum Tursunoy Tuyaa
-		Zamira Zeyneb Zulfiya
-	}
-	female_common_first_names = {
-		Agnes Aisha Alexandrina Alison Arabella
-		Bakhargul Barbara Bayartsetseg
-		Carolina Cecilia Charlotte Constance
-		Demesh Dinah
-		Eilidh Elizabeth Ella Ethel Evelyn
-		Flora
-		Gozel Grizel Guljahon Gulnazar Gulsat
-		Harriet Helen
-		Ider Irina
-		Khursheda Kiran Kuluypa
-		Lydia
-		Marion Martha Mary Masrura Matilda Mavjuda Medeniyet Millicent Mohlaroyim Monica
-		Nargiz Nazia Nazokat Niamh Nilofar Nilufar
-		Rachel Robina Rose
-		Sediqa Shakardokht Sima Sonomyn Susan
-		Tattybubu
-		Victoria
-		Yulduz
-		Zeyneb Zilola
-	}
-	common_last_names = {
-		Aytakov
-		Babajan Bahadur Baitursynov Barclay Bayramov Bodoo Borhan Boyd Brightwen Bugti Bukhari
-		Carson Chisholm Choibalsan Connor Crawfurd Cream
-		Damolla Deas Dudeon Dulatuli
-		Edington
-		Faysi Fellowes Finlay Finlayson Foggo
-		Gairdner Genden Gillespie Gizzat
-		Hamdan Hamilton Hydyr
-		Ibragimov Ibrahim
-		Jamyan
-		Kamal Kasym
-		MacLaurin Mackay Maclagan Macnish Masanchi Mazari McAldowie Milroy Murdorj
-		Oudney
-		Pirie
-		Qasim Qasim_uli
-		Roberton Ross Rutherford
-		Smart Sukhbaatar Sutherland
-		Talbert Taylor Thom Tinchurin Tomorbaatar Tore Tukay
-		Ure
-		Vanchinbalyn
-		Waxitov
-		Yamasev
 	}
 	ethnicities = {
 		1 = central_asian
