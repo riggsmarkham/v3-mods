@@ -26833,49 +26833,46 @@ yug_central_asian = { # Central Asian-Yugoslavian (YUG)
 	graphics = european
 }
 
-bedouin_indigenous_american = { # Indigenous American-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.11 0.69 0.57 }
+arab_indigenous_american = { # Indigenous American-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.32 0.41 0.11 }
 	religion = sunni
 	traits = { indigenous_american_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Amelia Ansnaq
+		Amelia
 		Fahda
-		Hassa
-		Iffat
-		Judy
-		Latifa
+		Haifa Hamida Hassa Haya
+		Louisa
 		Noura
-		Rowena
+		Polly
 		Sultana
 		Violeta
-		Weakeah
+		Yahima
 	}
 	female_common_first_names = {
 		Bahiya
-		Claudeen
-		Ghaliyya
-		Haayiitaapama Hamida Hassa
+		Fahda
+		Gahonnoneh
+		Hamida
 		Iffat
-		Josephte
-		Louisa
+		Lolwah Luzmila
+		Marie-Anne Michele
 		Noura
-		Tonarcy Tuhbenahneequay
+		Weakeah
+		Ximena
 	}
 	common_last_names = {
-		Alonso Arawak
-		Downing
-		Guarani
-		Harnage
-		Montour
-		Piatote
-		Rivera
-		Salloee
-		Yrahi
-		al-Najdi
-		ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Salim ibn_Umar ibn_Yusuf
+		Antunez Arawak Armstrong
+		Gallardo Gilbreath
+		Harriss
+		Kary
+		Mongelos
+		Pierce
+		Thom
+		al-Hijazi
+		ibn_Abd_Allah ibn_Ali ibn_Hasan ibn_Hisham ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
 	}
 	ethnicities = {
 		1 = native_american
@@ -26883,45 +26880,41 @@ bedouin_indigenous_american = { # Indigenous American-Bedouin (ABU HDJ NEJ OMA J
 	graphics = arabic
 }
 
-bedouin_southeast_asian = { # Southeast Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.27 0.45 0.28 }
+arab_southeast_asian = { # Southeast Asian-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.73 0.15 0.34 }
 	religion = sunni
 	traits = { southeast_asian_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Brijida
+		Bich
 		Fahda
 		Ghaliyya
-		Hassa
-		Javalit
-		Laisa Lolwah
-		Noura
-		Prabai
-		Siti Sultana
-		Yayuk
+		Hamida
+		Laisa Latifa
+		Nokiang Noura
+		Soimah Sultana
+		Thao Trinidad
 	}
 	female_common_first_names = {
-		Bahiya Bawk_Ja
-		Ghaliyya
-		Haifa Hassa
-		Lolwah
-		Maha Mey
-		Pun Putu
-		Samira Soepiah
+		Bahiya
+		Haifa Hamida Hassa
+		Javalit
+		Latifa
+		Nan_Moe_Moe Naw_Ohn Noura
+		Prabai
+		Samira
+		Thanh
 	}
 	common_last_names = {
-		Ali
-		Dizon
-		Eng
-		Hkawt
-		Kompyang
-		Lahpai
-		Maran
-		Natadiningrat
-		Sabran Supho
-		ibn_Ali ibn_Fuad ibn_Halil ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Salim ibn_Uthman ibn_Yusuf
+		Amin Arellano
+		Bendahara
+		Kesogihen
+		Mainaky Min Mufakhir
+		Ningkan
+		Saw Sinhaseni
+		ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Fuad ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -26929,48 +26922,49 @@ bedouin_southeast_asian = { # Southeast Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
 	graphics = arabic
 }
 
-bedouin_indigenous_oceanic = { # Indigenous Oceanic-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.67 0.75 0.55 }
+arab_indigenous_oceanic = { # Indigenous Oceanic-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.73 0.93 0.7 }
 	religion = sunni
 	traits = { indigenous_oceanic_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Analea
-		Bahiya
-		Eidingab
+		Fahda
 		Ghaliyya
-		Haifa
+		Hamida
 		Iffat
-		Kamaikui
+		Kala
 		Lolwah
-		Pauahi
-		Sorong Sultana
-		Yamup
+		Mayaw
+		Panai
+		Rahela Ruawehea
+		Sultana
+		Tarore
 	}
 	female_common_first_names = {
-		Haifa Hamida
-		Iami
-		Lolwah
+		Fahda
+		Ghaliyya
+		Haleloke Hassa
+		Jacinta
+		Kaha Kina_u
 		Maha
 		Noura
-		Pane Pauahi Peishan
-		Rahela
+		Pacidal
 		Sultana
-		Yamup
+		Te_Tahuna
 	}
 	common_last_names = {
-		Aki
-		Ciro
-		Karotu Kaybaybaw Kociang
-		Lahilahi
-		Nawahi
-		Sapwasap
-		Tawaia
-		Waiamau
+		Akaka
+		Bipikane
+		Cokanauto
+		Hakuole
+		Kenena
+		Momoa
+		Sapwasap SiNan
+		Tawaia Totonu
 		al-Hijazi al-Najdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ali ibn_Halil ibn_Hisham ibn_Ja_far ibn_Mustafa ibn_Salim
+		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Hasan ibn_Mustafa ibn_Salim
 	}
 	ethnicities = {
 		1 = polynesian
@@ -26978,48 +26972,43 @@ bedouin_indigenous_oceanic = { # Indigenous Oceanic-Bedouin (ABU HDJ NEJ OMA JAB
 	graphics = arabic
 }
 
-bedouin_european = { # European-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.95 0.57 0.23 }
+arab_european = { # European-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.48 0.02 0.92 }
 	religion = sunni
 	traits = { european_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Anjeze
-		Fahda Florencia
-		Ghaliyya
-		Hamida
-		Iffat Ingrid
-		Latifa
-		Marie-Anne
-		Noura
-		Sofija
-		Tulia
-	}
-	female_common_first_names = {
-		AdelaI_da Amalia_2
-		Bahiya
-		Fahda
-		Ghaliyya
-		Hamida
-		Latifa Louise
-		Marcia Melchora
-		Rita
+		Carulina
+		Elisabeta Ernestine
+		Florena
+		Haifa Hamida
+		Iffat
+		Lolwah
+		Maha Marion Meilute
 		Sultana
 	}
+	female_common_first_names = {
+		Anna
+		Bahiya
+		Fahda Felipa
+		Haifa Hassa
+		Karin
+		Latifa
+		Maha
+		Norma
+		Terez
+		Violet
+	}
 	common_last_names = {
-		Cano
-		Daendels Dubois
-		Guisan
-		Hrdlicka
-		Lugar
-		OrtU_zar
-		Thorlaksson
-		Vagnorius
+		Beckman Bezanson Borden Boue_de_Lapeyrere Bouillet
+		Codesido Colledge
+		Jolissaint
+		Ponsonby
 		al-Najdi
-		ibn_Abd_Allah ibn_Fuad ibn_Hisham ibn_Ishaq ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-		van_Rensburg
+		de_Urquiza
+		ibm_Kamil ibn_Abu_Bakr ibn_Halil ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Umar
 	}
 	ethnicities = {
 		1 = caucasian
@@ -27027,42 +27016,45 @@ bedouin_european = { # European-Bedouin (ABU HDJ NEJ OMA JAB BHN)
 	graphics = arabic
 }
 
-bedouin_south_asian = { # South Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.55 0.04 0.37 }
+arab_south_asian = { # South Asian-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.96 0.49 0.95 }
 	religion = sunni
 	traits = { south_asian_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Aparna
+		Asha
 		Bahiya
-		Fahda Fathima
-		Haifa Hamida Hassa
-		Kuranganayani
-		Lakshmi Lolwah
-		Ranjana Razia
+		Ganga Ghaliyya
+		Haifa Hassa
+		Iffat Iffat
+		Maji
+		Pushpalata
+		Savita Sultana
 	}
 	female_common_first_names = {
-		Fahda Fateh
-		Ganga Gayatri Ghaliyya
-		Haifa Hassa
-		Iffat
+		Aparna
+		Chandrakanti
+		Ghaliyya
+		Hamida Hassa
 		Latifa
-		Maryam
-		Pushpalata
-		Upendramma
+		Maha Maryam
+		Rani Ranjana Rupamanjari
+		Sultana
 	}
 	common_last_names = {
-		Chaudhury
-		Das Dogoi
-		Kunwar
-		Naidu Narayan Narendrasimha
-		Qaim
-		Sitaramaraju
+		Aideo
+		Bhil
+		Daudpota
+		Kolhi
+		Mallaah
+		Nayudu
+		Rajasimha Ram
+		Singh
 		Valmiki
 		al-Najdi
-		ibm_Kamil ibn_Abd_Allah ibn_Fuad ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Umar
+		ibn_Abd_al-Qadir ibn_Ahmad ibn_Fuad ibn_Halil ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim
 	}
 	ethnicities = {
 		1 = indian
@@ -27070,44 +27062,51 @@ bedouin_south_asian = { # South Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
 	graphics = arabic
 }
 
-bedouin_east_asian = { # East Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.89 0.45 0.15 }
+arab_east_asian = { # East Asian-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.59 0.49 0.06 }
 	religion = sunni
 	traits = { east_asian_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Akew
-		Gyokuran
-		Haifa
+		Bahiya
+		Hamida
+		Iffat
+		Jamyang
+		Kei
 		Latifa Lolwah
 		Maha
-		Natsu Noura
-		Phuntsog
+		Ngawang
 		Qingtang
-		Sultana
-		Taiqing
+		Sunghee
+		Yunmei
 	}
 	female_common_first_names = {
-		Fahda
-		Haifa
+		Asako
+		Bahiya
+		Ghaliyya
+		Hassa
 		Iffat
-		Latifa Lolwah
-		Ngawang
-		Rengetsu
-		Sanniang Seonhui Sinjeong Sultana
-		Tsewang
+		Jeongildang
+		Lolwah
+		Maha
+		Nobu
+		Oi
+		Sinjeong Sunghee
 	}
 	common_last_names = {
-		Hasegawa
-		Minami
-		Nai-siong
-		Qiu
-		Sen Seo Shu
-		Tachibana Thao Tsuboi
+		Arisugawa
+		Dakai
+		Haung
+		Lu
+		Makino Manh
+		Sen
+		Ugaki
+		Yamaya
+		Zhiming
 		al-Najdi
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Halil ibn_Ja_far ibn_Mustafa
+		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Salim ibn_Umar
 	}
 	ethnicities = {
 		1 = asian
@@ -27115,45 +27114,42 @@ bedouin_east_asian = { # East Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
 	graphics = arabic
 }
 
-bedouin_african = { # African-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.6 0.72 0.75 }
+arab_african = { # African-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.8 0.06 0.99 }
 	religion = sunni
 	traits = { african_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Alice
-		Felipa
-		Haifa Hangbe Hassa
-		Lolwah
-		Maha
-		Noura
-		Palmira
-		Senate Sultana Susan
+		Fatoumata
+		Ghaliyya
+		Hamida Hassa
+		Iffat
+		Latifa Lolwah
+		Mercedes Moza
+		Taonere Tshiambuaya
+		Winney
 	}
 	female_common_first_names = {
-		Fahda
-		Ghaliyya Gwolyoowa
-		Iffat Inaviposa
-		Latifa
-		Martha Mawuena
-		Noura
-		Octavia
+		Fahda Felipa Fulu
+		Hamida
+		Iffat
+		Jane
+		Latifa Lolwah Loyiroosa
+		Marie-Louise
 		Sultana
-		Zahra
+		Vanessa
 	}
 	common_last_names = {
-		Brutus
-		Derret_ibn_Jawda
-		Gooch
-		Mayrumfa
-		Oliveira
-		Pozo
-		Samba Serushambo Stephenson
-		Yayyo
-		al-Najdi
-		ibn_Ahmad ibn_Fuad ibn_Halil ibn_Hasan ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Umar
+		Amiri Ayiec
+		Bakgatla
+		Delaney Dyan
+		Green Gurey
+		Yancy
+		bi_Isa
+		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Hasan ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman
+		kaMpande
 	}
 	ethnicities = {
 		1 = african
@@ -27161,47 +27157,45 @@ bedouin_african = { # African-Bedouin (ABU HDJ NEJ OMA JAB BHN)
 	graphics = arabic
 }
 
-bedouin_north_asian = { # North Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.36 0.56 0.07 }
+arab_north_asian = { # North Asian-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.34 0.59 0.96 }
 	religion = sunni
 	traits = { north_asian_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Abahai
-		Belek
+		Bahiya Belek Belek-maa
 		Fahda
-		Galina Ghaliyya
-		Haifa Huixing
+		Galina
+		Haifa Hamida
 		Iffat
-		Lolwah
-		Noura
-		Umeko
-		Xingzhen
+		Khajidsuren
+		Oyuungerel
+		Sultana
+		Tahkonanna
 	}
 	female_common_first_names = {
-		Anay-kis
 		Bahiya
-		Ghaliyya
+		Choduraa Chudur
+		Fahda
+		Galina Ghaliyya
 		Hamida
-		Iffat
-		Kara-Kat
-		Latifa Lolwah
-		Osku-saar
-		Tahkonanna Tuyaa
-		Wengjing
+		Khertek
+		Maha
+		Natalia
+		Sultana
+		Tuyaa
 	}
 	common_last_names = {
-		Amar
-		Jamyan
-		Kang_an Keutoranke Khovalyg Koshamine
-		Nemtushkin
-		Shangzhi
-		Tserendorj
-		Zhanshan
-		al-Najdi
-		ibn_Abd_al-Qadir ibn_Halil ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Salim ibn_Uthman
+		Genden
+		Murdorj
+		Okhlopkov
+		Pinigin Potanin
+		Shaimiev Shakushine Shchapov
+		Tiemei
+		Yadrintsev
+		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Halil ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Salim ibn_Uthman
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -27209,43 +27203,46 @@ bedouin_north_asian = { # North Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
 	graphics = arabic
 }
 
-bedouin_central_asian = { # Central Asian-Bedouin (ABU HDJ NEJ OMA JAB BHN)
-	color = hsv { 0.12 0.68 0.39 }
+arab_central_asian = { # Central Asian-Arab (ABU HDJ IRQ NEJ OMA JAB YEM MAH KAT ZAI LAH BHN ARA SYR EOT LEB PAL EGY)
+	color = hsv { 0.86 0.59 0.18 }
 	religion = sunni
 	traits = { central_asian_heritage arab_speaking }
 	obsessions = {
 		coffee
 	}
 	male_common_first_names = {
-		Asylgul
 		Bahiya
-		Fahda Fatema
-		Ghaliyya Gulnazar
+		Fahda
+		Guljahon Gulnazar Gulshat
 		Hamida
-		Lolwah
-		Maha Mavjuda
-		Sediqa
-		Zeyneb
+		Madina Maha
+		Noura
+		Riza
+		Samal Sultana
 	}
 	female_common_first_names = {
-		Bahiya Balzhan
-		Haifa Hamida Hazrat
+		Aksoltan
+		Bahiya
+		Ghaliyya Gulshat
+		Haifa Hamida Hassa
 		Lolwah
-		Maha
-		Nilufar Nizoramo Noura
-		Oyuungerel
-		Tuyaa
+		Masrura
+		Nargiz Nilofar
+		Riza
 	}
 	common_last_names = {
-		Borhan Boryak
-		Chagdarjav
-		Damolla
-		Hamdan
-		Kamal
-		Maksum Mazari
-		Niyaz
+		Abdulbaqi
+		Bugti
+		Gizzat
+		Jan
+		Kasym
+		Naqshbandi
+		Qambari
 		Tukay
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Fuad ibn_Ishaq ibn_Khalid ibn_Mustafa ibn_Salim ibn_Yusuf
+		Vanchinbalyn
+		Yanbayev
+		al-Najdi
+		ibn_Abd_Allah ibn_Abu_Bakr ibn_Fuad ibn_Hasan ibn_Hisham ibn_Khalid ibn_Muhammad ibn_Salim ibn_Yusuf
 	}
 	ethnicities = {
 		1 = central_asian
@@ -29528,406 +29525,6 @@ georgian_central_asian = { # Central Asian-Georgian (GEO)
 	graphics = european
 }
 
-mashriqi_indigenous_american = { # Indigenous American-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.73 0.99 0.0 }
-	religion = shiite
-	traits = { indigenous_american_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahira
-		Ghalia Grace
-		Heyoon_Yoyikt
-		Sulafa
-		Yahima Yuisa
-		Zuhur
-	}
-	female_common_first_names = {
-		Ahuhwuthtakum
-		Bahira
-		Fayza
-		Ghalia
-		Laurencita
-		Samira Shawsheen
-		Ubalda
-	}
-	common_last_names = {
-		Ahuactzin
-		Chalahgawtha Crants
-		Diaz_2
-		Ixquiac
-		Kanakantui
-		Lafayet
-		Mokarzel
-		Nappaaluk
-		Piugattuk Potter Pudluk
-		Riquelme
-		Salterfield Sanders
-		Yanomamo
-		Zendejas
-		al-Halabi al-Himsi al-Mawsili al-Nablusi al-Shami
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Fuad ibn_Halil ibn_Hasan ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-mashriqi_southeast_asian = { # Southeast Asian-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.51 0.81 0.02 }
-	religion = shiite
-	traits = { southeast_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Amanah
-		Brijida
-		Ghalia
-		Nadia Nengah Noura
-		Samira
-		Thin
-	}
-	female_common_first_names = {
-		Bahira Bich
-		Fatmawati Fayza
-		Ghalia
-		Lien
-		Sulafa
-		Wayan_Balik
-	}
-	common_last_names = {
-		Arellano Asmar
-		Bandula Basa
-		Chan
-		Devahastin
-		Hpu
-		Kaloko Koroh
-		Mien_Trinh Mokarzel
-		Nan Natadiningrat Ngakan
-		Sali Sinhaseni Snguon
-		Vong
-		al-Askari al-Basri al-Ghazzawi al-Hamawi al-Qudsi
-		ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hisham ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-mashriqi_indigenous_oceanic = { # Indigenous Oceanic-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.41 0.09 0.79 }
-	religion = shiite
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Fayza
-		Hariata
-		Mele Mindup Mona
-		Nadia Noura
-		Samira
-	}
-	female_common_first_names = {
-		Jacinta
-		Noura
-		Panai
-		Ruawehea
-		Salote Sulafa
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Aki Akina Asmar Ataarangikaahu
-		Cokanauto
-		Kaapana Kamakahi Kekuku Kociang
-		Moengangongo Mokarzel
-		Nahaolelua Nainoa
-		Shiqatafu
-		Tao
-		Waipa Wangkatha Wonga
-		al-Basri al-Halabi al-Hamawi al-Mawsili al-Nablusi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-mashriqi_european = { # European-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.03 0.17 0.09 }
-	religion = shiite
-	traits = { european_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Ariel
-		Clarice
-		Harriette
-		Luisa_Carlotta
-		Nadia
-		Samira Sulafa
-		Zuhur
-	}
-	female_common_first_names = {
-		Alaiza
-		Bahira
-		Fayza
-		Ghalia
-		Isidora
-		Nadia
-		Ruslana
-		Sylvie
-	}
-	common_last_names = {
-		Avalishvili
-		Beaumont Brassey
-		Cortelyou
-		Davies Desgrange
-		Gyllenram
-		Holmgren
-		Lerias
-		Phlegar
-		Queiroz Quinby
-		Ryding
-		Schmidtler
-		Tishkov Truffier
-		al-Askari al-Baghdadi al-Halabi al-Hamawi al-Himsi al-Mawsili al-Qudsi
-		ibm_Kamil ibn_Abu_Bakr ibn_Ali ibn_Fuad ibn_Halil ibn_Ja_far ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-mashriqi_south_asian = { # South Asian-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.84 0.21 0.98 }
-	religion = shiite
-	traits = { south_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Fateh
-		Malati Manjula
-		Noura
-		Ranjana
-		Sulafa
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Dimple
-		Giribala
-		Kalsoom Kamlesh
-		Noura
-		Samira Sulafa
-		Zuhur
-	}
-	common_last_names = {
-		Alokzai
-		Bhil Bulfati
-		Dharmasurya
-		Kattabomman Kolhi
-		Mal Mehta Muhammad
-		Narayan
-		Phadnis
-		Shekha Singh Sirki Sitaramaraju
-		Veeresalingam
-		al-Basri al-Ghazzawi al-Halabi al-Himsi al-Mawsili al-Qudsi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Yusuf
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-mashriqi_east_asian = { # East Asian-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.28 0.24 0.83 }
-	religion = shiite
-	traits = { east_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Ghalia
-		Jeongildang
-		Noura
-		Phuntsog
-		Sayoko Shih Sulafa
-		Zuhur
-	}
-	female_common_first_names = {
-		Fayza
-		Nadia Noura
-		Seonhui Sunghee
-		Xiefen Xiugu
-		Zuhur
-	}
-	common_last_names = {
-		Araki
-		Hu
-		Kamio Kato
-		Lungshar Lyfoung
-		Mokarzel Moua
-		Nire
-		Phung
-		Sato Shen Shimamura
-		Tamon Thao
-		Yashiro Yongfu
-		al-Basri al-Ghazzawi al-Halabi al-Himsi al-Mawsili
-		ibm_Kamil ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Hasan ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Uthman
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-mashriqi_african = { # African-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.01 0.93 0.55 }
-	religion = shiite
-	traits = { african_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Chima
-		Ghalia
-		Nakangu Nomaka Noura
-		Ruth
-		Samira
-		Zuhur
-	}
-	female_common_first_names = {
-		Bahira
-		Delores
-		Emtithal
-		Ghalia
-		Joanna
-		Samira
-		Taonere
-		Zeina
-	}
-	common_last_names = {
-		Asmar
-		Cuma
-		Ditend Driver
-		Eabisa
-		Fortu
-		Issa
-		Madogugu Mande
-		Naluma Nsit
-		Sidibe
-		Teasman Tofa
-		White
-		Zangwa
-		al-Askari al-Ghazzawi al-Mawsili al-Qudsi
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Halil ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-		ole_Tameno
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-mashriqi_north_asian = { # North Asian-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.03 0.6 0.02 }
-	religion = shiite
-	traits = { north_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Ghalia
-		Kara-Kat
-		Linggui
-		Nadia
-		Shizue
-		Wanrong
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Fayza
-		Linggui
-		Nadia
-		Samira Shizue Sulafa
-		Wanrong
-		Yaeko
-	}
-	common_last_names = {
-		Ando
-		Bodoo
-		Choibalsan
-		Damdinbazar
-		Keutoranke Koshamine
-		Mokarzel Munzuk Murdorj
-		Nulgynet
-		Potanin
-		Shakushine Shchapov Shoygu
-		Toka Turushno
-		Vanchinbalyn
-		al-Baghdadi al-Basri al-Ghazzawi al-Hamawi al-Mawsili al-Nablusi al-Qudsi al-Shami
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Halil ibn_Hasan ibn_Khalid ibn_Salim
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-mashriqi_central_asian = { # Central Asian-Mashriqi (IRQ SYR LEB PAL)
-	color = hsv { 0.82 0.47 0.6 }
-	religion = shiite
-	traits = { central_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bayan
-		Demesh
-		Fayza
-		Ghalia
-		Hazrat
-		Nadia Nilufar
-		Zuhur
-	}
-	female_common_first_names = {
-		Fayza
-		Ghalia
-		Halima
-		Madina
-		Noura
-		Oyuungerel
-		Semsat Sulafa
-	}
-	common_last_names = {
-		Ahmedani
-		Bahadur Bukhari
-		Genden Gizzat
-		Hydyr
-		Jamyan Javed
-		Keshtmand Khoja
-		Maksum Mokarzel
-		Qasim_uli
-		Shinwari Shoshak-ula
-		Taunsvi Tserendorj
-		al-Askari al-Basri al-Ghazzawi al-Halabi al-Hamawi al-Himsi al-Mawsili al-Qudsi
-		ibn_Abd_Allah ibn_Ahmad ibn_Ali ibn_Fuad ibn_Ishaq ibn_Mustafa ibn_Salim
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
 kirgiz_indigenous_american = { # Indigenous American-Kyrgyz (KOK)
 	color = hsv { 0.71 0.65 0.47 }
 	religion = sunni
@@ -31021,2022 +30618,6 @@ per_central_asian = { # Central Asian-Persian (PER)
 		Tabrizi Tahmasebi
 		Yazdani
 		Zahedi
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-yem_indigenous_american = { # Indigenous American-Yemeni (YEM)
-	color = hsv { 0.53 0.9 0.42 }
-	religion = shiite
-	traits = { indigenous_american_heritage arab_speaking }
-	male_common_first_names = {
-		Ghalia
-		Nadia Noura
-		Polikissut
-		Skil_Kew_Wat
-		Tekakwitha
-		WelepiiwehS_i
-		Zuhur
-	}
-	female_common_first_names = {
-		Fayza
-		Heyoon_Yoyikt
-		Maxima
-		Noura
-		Sulafa
-		Topahhdewin
-		Wakhan_Inazin_Win
-		Zeina
-	}
-	common_last_names = {
-		Asmar Ayme
-		Cabrera
-		Dunbeans
-		Frog
-		Grande
-		Jopara
-		Largos
-		Montour
-		Pimienta
-		Ramos Ruddle
-		Tamayo Tanima
-		Uliyuu
-		Wickliff
-		Yoholo
-		al-Askari al-Basri al-Halabi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Halil ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Salim ibn_Umar
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-yem_southeast_asian = { # Southeast Asian-Yemeni (YEM)
-	color = hsv { 0.97 0.68 0.07 }
-	religion = shiite
-	traits = { southeast_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aishah
-		Fayza
-		Ghalia
-		Nadia Nan_Ni_Ni
-		Ros
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Bahira Bismai Brijida
-		Ghalia
-		Nengah
-		Samira
-		Trinidad
-		Zeina
-	}
-	common_last_names = {
-		Aadzam Amin Angkat Arellano
-		Bye
-		Dimaporo
-		Emiruddin
-		Lasa Lilipaly
-		Mabini Mangali Meka
-		Sahidulla Saw Sumontame
-		al-Askari al-Baghdadi al-Hamawi al-Himsi al-Mawsili al-Nablusi al-Shami
-		del_Pilar
-		ibn_Ali ibn_Halil ibn_Hisham ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-yem_indigenous_oceanic = { # Indigenous Oceanic-Yemeni (YEM)
-	color = hsv { 0.59 0.8 0.01 }
-	religion = shiite
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	male_common_first_names = {
-		Bahira
-		Eidukiri
-		Kahupeka
-		Rahela
-		Sulafa
-		Yamup
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Ghalia
-		Iami
-		Kaha Kamaikui Kipa
-		Samira
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Akina Alapai
-		Banuve
-		Cakobau
-		Ho_opi_i
-		Iaukea Ielemia
-		Kamakahi Kaybaybaw
-		Lanne
-		Mensile
-		Nahakuelua Nawahi
-		SiAman
-		Tao Tyuienon
-		al-Askari al-Basri al-Halabi al-Hamawi al-Mawsili al-Nablusi al-Qudsi
-		ibm_Kamil ibn_Abd_Allah ibn_Ali ibn_Halil ibn_Ishaq ibn_Ja_far ibn_Salim ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-yem_european = { # European-Yemeni (YEM)
-	color = hsv { 0.13 0.63 0.0 }
-	religion = shiite
-	traits = { european_heritage arab_speaking }
-	male_common_first_names = {
-		Bahira
-		Fayza
-		Helena
-		Matea
-		Noura
-		Petronella
-		Samira
-		Terezia
-	}
-	female_common_first_names = {
-		Ghalia Graciela
-		Jenovefa
-		Lizete
-		Milagros
-		Nadia
-		Sulafa
-		Zuhur
-	}
-	common_last_names = {
-		Anzorena Ashe
-		BA_ez Bonde Brusewitz
-		Castro
-		Dias_de_Castro Dimchev
-		Llwyd
-		Muguruza
-		Napier
-		Patzi Pesenecker
-		Rossato
-		Toro
-		Vivanco
-		al-Baghdadi al-Halabi al-Hamawi al-Mawsili al-Qudsi
-		ibm_Kamil ibn_Abu_Bakr ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-yem_south_asian = { # South Asian-Yemeni (YEM)
-	color = hsv { 0.92 0.29 0.42 }
-	religion = shiite
-	traits = { south_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Bahira
-		Chindodi
-		Ghalia
-		Nadia Nageswari
-		Sanjukta Sitara
-		Zuhur
-	}
-	female_common_first_names = {
-		Bahira Bibhusita
-		Fayza
-		Gangabai
-		Rangammal
-		Selima Sulafa
-		Zuhur
-	}
-	common_last_names = {
-		Alokzai Alwani Asmar
-		Bhurgari
-		Deva
-		Kalpar Kolhi
-		Mishra
-		Nalwa Narayan
-		Pansara
-		Rajasimha Rayanna
-		Sirki
-		Taseer
-		Vaghela
-		al-Halabi al-Mawsili al-Nablusi al-Shami
-		ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-yem_east_asian = { # East Asian-Yemeni (YEM)
-	color = hsv { 0.46 0.6 0.2 }
-	religion = shiite
-	traits = { east_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Akew
-		Bahira
-		Fayza
-		Qingtang
-		Sanniang Sulafa Sunghee
-		Zuhur
-	}
-	female_common_first_names = {
-		Bingheogak
-		Fayza
-		Jamyang
-		Kei
-		Nadia
-		Sulafa
-		Yu
-		Zeina
-	}
-	common_last_names = {
-		Cha Chophel
-		Debang
-		Fang
-		Inoue
-		Kawamura
-		Okada
-		Peng
-		Shakabpa Shatra Shimamura
-		Taek Ting
-		Uryu
-		Wangyal
-		Yang
-		al-Askari al-Baghdadi al-Ghazzawi al-Halabi al-Mawsili al-Nablusi al-Shami
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Halil ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-yem_african = { # African-Yemeni (YEM)
-	color = hsv { 0.04 0.42 0.24 }
-	religion = shiite
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Adla
-		Beatriz Bettiola
-		Fayza
-		Julia
-		Nadia Noura
-		Zuhur
-	}
-	female_common_first_names = {
-		Bahira
-		Domitila
-		Muganzirwazzaza Mussasa
-		Noura
-		Thandi
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Asmar Aydahis
-		Bakgatla Blaize Bowman Bulungute
-		Demas Dinar
-		Foryoh
-		Lawton
-		Mbole Mokarzel Mwale Mzilikazi
-		Nsindi
-		Putnam
-		Usufu
-		al-Askari al-Basri al-Mawsili al-Nablusi al-Shami
-		ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Halil ibn_Ja_far ibn_Muhammad ibn_Uthman ibn_Yusuf
-		kaMvundlana
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-yem_north_asian = { # North Asian-Yemeni (YEM)
-	color = hsv { 0.22 0.11 0.42 }
-	religion = shiite
-	traits = { north_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Bahira Belek-maa
-		Galina
-		Kara-Kat
-		Linggui
-		Noura
-		Sulafa
-		Zeina
-	}
-	female_common_first_names = {
-		Abahai
-		Bahira Belek
-		Ider
-		Nadia
-		Sulafa
-		Tahkonanna
-		Zuhur
-	}
-	common_last_names = {
-		Asmar
-		Bilyaletdinov
-		Chagdarjav Chaoke
-		Genden
-		Kuvezin
-		Murdorj
-		Ondar
-		Shchapov Shoygu Sukhbaatar
-		Tiemei Toka Tumat
-		Vanchinbalyn
-		Xiangying Xingde
-		al-Himsi al-Nablusi al-Shami
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Halil ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Salim ibn_Umar
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-yem_central_asian = { # Central Asian-Yemeni (YEM)
-	color = hsv { 0.93 0.69 0.25 }
-	religion = shiite
-	traits = { central_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aksoltan
-		Bakhargul
-		Fayza
-		Gulrukh
-		Samira Shaima
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Bahira
-		Dondogdulam
-		Fayza
-		Ghazala
-		Madina
-		Nadia
-		Sulafa
-		Tuyaa
-	}
-	common_last_names = {
-		Asmar Aytakov
-		Bahadur Boryak Bugti
-		Dulatuli
-		Genden Gizzat Gulkhani
-		Javed
-		Masanchi Murdorj
-		Qambari Qasim_uli
-		Shoshak-ula
-		Tserendorj
-		Waxitov
-		al-Askari al-Ghazzawi al-Hamawi al-Himsi al-Shami
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Fuad ibn_Hasan ibn_Muhammad ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-mah_indigenous_american = { # Indigenous American-Mahra (MAH)
-	color = hsv { 0.72 0.13 0.68 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Angelica Antonia
-		Fahda
-		Ghaliyya
-		Haifa Hassa
-		Latifa
-		Maha Marie-Anne
-		Nanawu
-		Vera
-		Yahima
-	}
-	female_common_first_names = {
-		Amalia Aurelia
-		Bahiya Blanca
-		Cayetana
-		Ghaliyya
-		Haifa
-		Iffat
-		Maha
-		Sultana
-		Thelma Tyonajanegen
-	}
-	common_last_names = {
-		Baldridge
-		Falling
-		Gilbreath
-		Mayahuel
-		Paredes
-		Sweecullee
-		Thawikila Trudell Tucker
-		Xiloj
-		al-Hijazi al-Najdi
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Salim
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-mah_southeast_asian = { # Southeast Asian-Mahra (MAH)
-	color = hsv { 0.58 0.01 0.81 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Adorndibyanibha
-		Fayza
-		Ghaliyya
-		Hassa
-		Iffat
-		Javalit
-		Latifa Lolwah
-		Noura
-		Samira Sultana
-		Tahira
-	}
-	female_common_first_names = {
-		Bellaetrix
-		Chandra
-		Fahda
-		Hamida Hassa
-		Latifa
-		Maha Mai
-		Nyoman
-		Sultana
-		Thao
-		Vichitra
-	}
-	common_last_names = {
-		Jikiri
-		Leiwakabessy Lilipaly
-		Mabini Mangudadatu Mien_Lam Muttakin
-		Natadiningrat Nurus
-		Tuan
-		ibm_Kamil ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hasan ibn_Ja_far ibn_Khalid ibn_Salim ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-mah_indigenous_oceanic = { # Indigenous Oceanic-Mahra (MAH)
-	color = hsv { 0.68 0.31 0.05 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Eidukiri
-		Fahda
-		Haifa Hamida
-		Iami
-		Kusui
-		Latifa
-		Mele Mindup
-		Noura
-		Sultana
-		Te_Kona
-	}
-	female_common_first_names = {
-		Auli_i
-		Eidukiri Eomien
-		Fahda
-		Ghaliyya
-		Hamida
-		Kusui
-		Maha Mavivo
-		Noura
-		Ruawehea
-		Sultana
-	}
-	common_last_names = {
-		Boyd
-		Haili
-		Mahealani
-		Pua
-		Qaljupayare
-		SiNan
-		Tao Tuwana
-		Vendegou
-		Wherowhero
-		al-Najdi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Salim
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-mah_european = { # European-Mahra (MAH)
-	color = hsv { 0.74 0.61 0.28 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Amelie
-		Birute
-		Catharina
-		Fahda
-		Harriette Hassa
-		Latifa Lolwah
-		Maha
-		Narcisca
-		Sultana
-		Tatiana
-	}
-	female_common_first_names = {
-		Dragojla
-		Fahda
-		Gabrielle Ghaliyya
-		Hamida
-		Laura Lillian Lolwah
-		Maha
-		Nasta
-		Sophie Sultana
-	}
-	common_last_names = {
-		Abbot
-		Clompe
-		DuclO_s
-		Gilpin Griffiths
-		Hawxhurst
-		Kint
-		MelE_ndez
-		Panic
-		Rochead
-		al-Hijazi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Hisham ibn_Ishaq ibn_Salim ibn_Yusuf
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-mah_south_asian = { # South Asian-Mahra (MAH)
-	color = hsv { 0.03 0.07 0.33 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya Bhawana
-		Chindodi
-		Fahda
-		Gangabai
-		Iffat
-		Latifa Lolwah
-		Nageswari Noura
-		Rama Riffat
-	}
-	female_common_first_names = {
-		Anuradha
-		Fahda
-		Haifa Hamida
-		Latifa Lolwah
-		Malati
-		Rupamanjari
-		Sada Sultana Syeda
-		Tehmina
-	}
-	common_last_names = {
-		Ahluwalia Ambani
-		Bachittar_Singh
-		Chandio
-		Dharmasurya
-		Hanumathu
-		Kalpar
-		Modhvadia
-		Naidu
-		Sitaramaraju
-		al-Najdi
-		ibm_Kamil ibn_Ahmad ibn_Ali ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Umar
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-mah_east_asian = { # East Asian-Mahra (MAH)
-	color = hsv { 0.14 0.64 0.41 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Fahda
-		Gyokuran
-		Haifa Hassa
-		Iffat
-		Latifa
-		Noura
-		Phuntsog
-		Shanziang
-		Tsuneko
-		Xiugu
-		Yu
-	}
-	female_common_first_names = {
-		Bahiya
-		Fahda
-		Ginko Gyokuran
-		Hamida
-		Iffat
-		Kin
-		Lolwah
-		Maha
-		Tsuneko
-		Yeongsuhap Yunmei
-	}
-	common_last_names = {
-		Jiang Jip
-		Kanin
-		Lu
-		Mok
-		Pao
-		Shakabpa Shirakawa
-		Wu
-		Yang
-		al-Hijazi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hasan ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Uthman
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-mah_african = { # African-Mahra (MAH)
-	color = hsv { 0.97 0.48 0.9 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya
-		Dandara
-		Fahda
-		Haifa
-		Latifa Luz
-		Maha Mudima
-		Nyiraburunga
-		Safiya Sultana
-		Winney
-	}
-	female_common_first_names = {
-		Anna Awkusaku
-		Bahiya Binao
-		Fahda
-		Ghaliyya
-		Hadja Hamida Hassa
-		Lolwah
-		Margaretta
-		Ranavalona
-	}
-	common_last_names = {
-		Downing
-		Garay
-		Maraire Mujahid Mukaz
-		Naweej
-		Ole_Koyati
-		Toure Tsiranana
-		Washington
-		al-Hijazi al-Najdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Fuad ibn_Halil ibn_Mustafa ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-mah_north_asian = { # North Asian-Mahra (MAH)
-	color = hsv { 0.66 0.4 0.3 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya
-		Choduraa
-		Ghaliyya
-		Haru
-		Ider Iffat
-		Latifa Lolwah
-		Natalia
-		Quejing
-		Sultana
-		Wengjing
-	}
-	female_common_first_names = {
-		Anay-kis
-		Bahiya
-		Fahda
-		Galina Ghaliyya
-		Hamida
-		Imekanu
-		Latifa
-		Natalia
-		Osku-saar
-		Sultana
-		Yaeko
-	}
-	common_last_names = {
-		Ando Aterui
-		Bodoo
-		Nulgynet
-		Shaimiev Shakushine
-		Tiemei Toka Tomorbaatar Tumat
-		al-Hijazi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ahmad ibn_Fuad ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-mah_central_asian = { # Central Asian-Mahra (MAH)
-	color = hsv { 0.12 0.88 0.21 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Aisha Asylgul
-		Balzhan
-		Ghaliyya Gulnazar Gulshat
-		Haifa Hamida Hassa
-		Lolwah
-		Maha
-		Nilufar
-	}
-	female_common_first_names = {
-		Bahiya
-		Gulsat
-		Hamida Hassa
-		Latifa
-		Nizoramo Noura
-		Semsat Sultana
-		Tattybubu Tuyaa
-		Zilola
-	}
-	common_last_names = {
-		Aytakov
-		Damdinbazar
-		Gizzat
-		Javed
-		Khoja Konanbai_uli Kutebar_uli
-		Mazari
-		Qambari
-		Sultan-Galiev
-		al-Hijazi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Fuad ibn_Halil ibn_Hisham ibn_Mustafa ibn_Umar
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-kat_indigenous_american = { # Indigenous American-Kathiri (KAT)
-	color = hsv { 0.32 0.7 0.26 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Cristina
-		Fahda
-		Ghaliyya
-		Haifa Hassa
-		Iffat
-		Lolwah
-		Rosalina Rowena
-		Shawsheen
-		Tekakwitha
-		Ximena
-	}
-	female_common_first_names = {
-		Carola Charlotte
-		Fahda
-		Ghaliyya
-		Haifa Hamida
-		Latifa
-		MayataakwipiiwehS_i
-		Noura
-		Pablita
-		Thelma Toepay
-	}
-	common_last_names = {
-		Banyacya Bernardino Buffington
-		Galeana Gutierrez
-		Kramarae
-		McDaniel
-		Naat_aa
-		Piche
-		Sho
-		al-Hijazi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Hasan ibn_Hisham ibn_Khalid ibn_Umar
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-kat_southeast_asian = { # Southeast Asian-Kathiri (KAT)
-	color = hsv { 0.13 0.84 0.0 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Adibah
-		Bandhavanna
-		Fahda
-		Ghaliyya
-		Haifa Hassa
-		Iffat
-		Lolwah
-		Nokiang
-		Soepiah
-		Wayan
-		Zaharah
-	}
-	female_common_first_names = {
-		Amirah
-		Bahiya Bawk_Ja
-		Debsirindra
-		Fahda
-		Ghaliyya
-		Hassa
-		Iffat
-		Nan_Ni_Ni
-		Soimah Sultana
-		Vichitra
-	}
-	common_last_names = {
-		Baw Berutu
-		Letya
-		Mien_Lam Min
-		Pasi
-		Som
-		Tajul Thephatsadin
-		Vinh_San
-		al-Hijazi
-		ibn_Abu_Bakr ibn_Fuad ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Mustafa ibn_Salim ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-kat_indigenous_oceanic = { # Indigenous Oceanic-Kathiri (KAT)
-	color = hsv { 0.46 0.96 0.38 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya
-		Ghaliyya
-		Haifa Hamida Hana Hassa
-		Kekahili Kusui
-		Lolwah
-		Mary
-		Sarojini Sumay
-	}
-	female_common_first_names = {
-		Fahda
-		Haifa Hamida Hassa
-		Kahiliopua Kahupeka Kekahili
-		Latifa
-		Miriama
-		Noura
-		Te_Kona Te_Tahuna
-	}
-	common_last_names = {
-		Banuve Bauro Binoka Bunurong
-		Lanne
-		Qaraniqio
-		Ryuzo
-		Shiqatafu
-		Tyuienon
-		_I_i
-		al-Najdi
-		ibn_Abd_Allah ibn_Abu_Bakr ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Muhammad ibn_Yusuf
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-kat_european = { # European-Kathiri (KAT)
-	color = hsv { 0.32 0.39 0.29 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya
-		Caterina
-		Edith_2 EscolA_stica
-		Hassa
-		Iffat
-		Jutta
-		Lolwah
-		Maha
-		Rosa
-		Sultana
-		Tora
-	}
-	female_common_first_names = {
-		Fahda
-		Georgie Ghaliyya Grizel Gundelinde
-		Hamida
-		Iffat
-		Latifa
-		Nancy Noura
-		Pamela
-		Thaleia
-	}
-	common_last_names = {
-		Bagratuni Bailey
-		Cleghorn
-		Eyt
-		Guasco
-		Hastie
-		Jacquier
-		Lallement
-		Zugliatu
-		al-Hijazi
-		da_Silva_Coutinho
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-kat_south_asian = { # South Asian-Kathiri (KAT)
-	color = hsv { 0.02 0.48 0.8 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Anandibai Asma
-		Fahda
-		Haifa Hamida Hassa
-		Iffat
-		Maha
-		Rama Rasamanohari
-		Sudhamani Sultana
-	}
-	female_common_first_names = {
-		Anandibai
-		Haifa Hamida
-		Iffat
-		Jind
-		Maha Manjula Marudhar
-		Noura
-		Sanjukta Sultana
-		Zohra
-	}
-	common_last_names = {
-		Acharya
-		Bhil
-		Jafar
-		Khomba
-		Muhammad
-		Rajadhirajasimha Rao Raya
-		Sarki Sob
-		al-Najdi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ahmad ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Salim ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-kat_east_asian = { # East Asian-Kathiri (KAT)
-	color = hsv { 0.62 0.88 0.22 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bingheogak
-		Fahda
-		Ghaliyya Gyokuran
-		Hassa
-		Iffat
-		Kei
-		Latifa
-		Maha
-		Sanniang
-		Teru
-		Yeongsuhap
-	}
-	female_common_first_names = {
-		Fahda
-		Hamida Hassa
-		Jinhong
-		Kei
-		Latifa Lolwah
-		Miki
-		Natsu Ngawang Noura
-		Tsewang
-	}
-	common_last_names = {
-		Congwen
-		Hasegawa Her
-		Makino Minami
-		Oyama
-		Peng
-		Sao
-		Thao
-		Yashiro
-		al-Hijazi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Hisham ibn_Mustafa ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-kat_african = { # African-Kathiri (KAT)
-	color = hsv { 0.94 0.67 0.35 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Adebumi
-		Bahiya
-		Gertrudes Ghaliyya
-		Haifa
-		Jilfidan Josephine
-		Latifa Lolwah
-		Maha
-		Nandi Noloyiso
-	}
-	female_common_first_names = {
-		Adelia Antoinette
-		Bahiya
-		Idowu
-		Janie
-		Khalida
-		Latifa Lolwah
-		Maha
-		Noura
-		Octavia
-		Sultana
-	}
-	common_last_names = {
-		Bulungute
-		Gardiner
-		Hanfadhe Hood
-		Kilgour Koro
-		Ratsimandrava
-		Sims
-		Top
-		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Hasan ibn_Ja_far ibn_Khalid ibn_Umar ibn_Yusuf
-		zaki
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-kat_north_asian = { # North Asian-Kathiri (KAT)
-	color = hsv { 0.96 0.8 0.11 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya Belek
-		Fahda
-		Haifa Huixing
-		Iffat
-		Lolwah
-		Maha
-		Oyuungerel
-		Umeko
-		Wengjing
-		Xingzhen
-	}
-	female_common_first_names = {
-		Belek
-		Fahda
-		Ghaliyya
-		Haifa Haru Hassa
-		Iffat Imekanu
-		Khajidsuren
-		Linggui Lolwah
-		Quejing
-	}
-	common_last_names = {
-		Bodoo
-		Choibalsan
-		Isonash
-		Kang_an
-		Linge
-		Potanin
-		Shakushine Shoygu
-		Tumat
-		Vanchinbalyn
-		al-Najdi
-		ibm_Kamil ibn_Abu_Bakr ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Mustafa ibn_Umar
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-kat_central_asian = { # Central Asian-Kathiri (KAT)
-	color = hsv { 0.31 0.33 0.33 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Asylgul
-		Bahiya Bayan
-		Ghaliyya
-		Halima
-		Iffat
-		Latifa Lolwah
-		Nazia Noura
-		Sediqa
-		Tattybubu
-	}
-	female_common_first_names = {
-		Bahiya Bayan
-		Dilraba
-		Fahda
-		Ghaliyya Guljahon
-		Haifa
-		Nazokat Noura
-		Oyuungerel
-		Roza
-		Sultana
-	}
-	common_last_names = {
-		Arif
-		Bayramov Borhan
-		Gizzat
-		Ibraimov
-		Keshtmand
-		Qambari
-		Shinwari Sukhbaatar
-		Tore
-		al-Hijazi al-Najdi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-zai_indigenous_american = { # Indigenous American-Azali (ZAI)
-	color = hsv { 0.9 0.18 0.67 }
-	religion = shiite
-	traits = { indigenous_american_heritage arab_speaking }
-	male_common_first_names = {
-		Ansnaq
-		Casiguaya
-		Jacqueline
-		Nadia Noura
-		Rigoberta
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Bahira Beatrice
-		Fayza
-		Julia
-		Nanawu
-		Sulafa
-		Tekarihogen
-		Zuhur
-	}
-	common_last_names = {
-		Ayme
-		Coulson
-		Dreadfulwater
-		Hernandez Hightower
-		Magana Marifil Mena Mokarzel
-		Pallan Peck Plummer
-		Rivero
-		Towie Tuyuc
-		Vandal Velasquez
-		al-Askari al-Basri al-Ghazzawi al-Mawsili al-Nablusi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Halil ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Uthman
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-zai_southeast_asian = { # Southeast Asian-Azali (ZAI)
-	color = hsv { 1.0 0.07 0.56 }
-	religion = shiite
-	traits = { southeast_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Bahira
-		Mai
-		Nadia Noura
-		Pheng
-		Sharena Sulafa
-		Zuhur
-	}
-	female_common_first_names = {
-		Ghalia
-		Khampinh
-		Nadia Noura
-		Rafidah
-		Sulafa Supayalat
-		Vanthy
-	}
-	common_last_names = {
-		Ali
-		Barieng Buu_Lan
-		Cuong
-		Daukom Dimaporo
-		Hutasingha
-		Khai Kyi
-		Mokarzel
-		Ne_Myo Nitithada Non
-		Rinong
-		Sinhaseni
-		Trong_Hiep
-		Weisapy
-		al-Askari al-Baghdadi al-Basri al-Ghazzawi al-Halabi al-Hamawi al-Mawsili
-		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Ali ibn_Hisham ibn_Khalid ibn_Salim ibn_Umar
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-zai_indigenous_oceanic = { # Indigenous Oceanic-Azali (ZAI)
-	color = hsv { 0.2 0.01 0.63 }
-	religion = shiite
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	male_common_first_names = {
-		Eibiaun
-		Fayza
-		Ghalia
-		Hana Haupa
-		Maria
-		Samira
-		Zuhur
-	}
-	female_common_first_names = {
-		Bahira
-		Fayza
-		Ghalia
-		Kahupeka
-		Lanihau
-		Noelene
-		Samira
-		Xinyi
-	}
-	common_last_names = {
-		Aki Akina Alapai Asmar
-		Danapan
-		Hortense
-		Iaukea
-		Kalama Kanahele
-		Loganimoce
-		Mahealani Mensile Mokarzel
-		Noongar
-		SiApenKotan
-		Tokatake Totonu Tuabayi
-		al-Askari al-Baghdadi al-Basri al-Ghazzawi al-Himsi al-Nablusi al-Qudsi
-		ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Halil ibn_Muhammad ibn_Mustafa ibn_Yusuf
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-zai_european = { # European-Azali (ZAI)
-	color = hsv { 0.25 0.88 0.76 }
-	religion = shiite
-	traits = { european_heritage arab_speaking }
-	male_common_first_names = {
-		Fayza Flavie
-		Ghalia
-		Nancy
-		Sophie Sulafa
-		Wiltrud
-		Zuhur
-	}
-	female_common_first_names = {
-		Berenice
-		Ghalia
-		Marit
-		Noura
-		Renata Rhoda
-		Samira Sulafa
-	}
-	common_last_names = {
-		Antonelli
-		Baldassi
-		Davignon Dickey
-		Feyerabend
-		Guilbeaux
-		Kundak
-		Macomber McIntosh Mokarzel
-		Obes
-		Peladeau
-		Sassouni
-		Trejo
-		Vorontsov
-		Wuttke
-		al-Askari al-Baghdadi al-Basri al-Halabi al-Mawsili al-Shami
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ali ibn_Fuad ibn_Ishaq ibn_Ja_far ibn_Umar ibn_Uthman ibn_Yusuf
-		van_Renesse
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-zai_south_asian = { # South Asian-Azali (ZAI)
-	color = hsv { 0.28 0.53 0.44 }
-	religion = shiite
-	traits = { south_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Bahira
-		Chandrakanti
-		Fathima Fayza
-		Nidhi Noura
-		Sulafa
-		Yakada
-	}
-	female_common_first_names = {
-		Asha
-		Ghalia
-		Moran
-		Nadia Noura
-		Rama Rupamanjari
-		Sulafa
-	}
-	common_last_names = {
-		Alokzai
-		Ballal Bjaeen Bora
-		Dalawa Damjee
-		Jarasandh
-		Kalash
-		Mishra Mohite
-		Naidu Narayan
-		Phukan
-		Qasim_Ali
-		Sharma Sitaramaraju
-		al-Askari al-Basri al-Halabi al-Mawsili al-Nablusi al-Shami
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Hasan ibn_Ishaq ibn_Ja_far ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-zai_east_asian = { # East Asian-Azali (ZAI)
-	color = hsv { 0.7 0.43 0.17 }
-	religion = shiite
-	traits = { east_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Bahira
-		Chikako
-		Miki
-		Nadia
-		Phuntsog
-		Tsewang
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Asako
-		Bahira
-		Jin
-		Nadia
-		Shanziang Sulafa
-		Yu
-		Zuhur
-	}
-	common_last_names = {
-		Araki
-		Chan
-		Her
-		Im
-		Katsura
-		Nai-siong
-		Omura
-		Pao
-		Seon Shakabpa
-		Tashi Tian
-		Uehara
-		Xin Xiuqing
-		Yamamoto
-		al-Askari al-Basri al-Ghazzawi al-Halabi al-Himsi al-Qudsi
-		ibm_Kamil ibn_Abd_Allah ibn_Ahmad ibn_Ali ibn_Fuad ibn_Halil ibn_Ja_far ibn_Mustafa ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-zai_african = { # African-Azali (ZAI)
-	color = hsv { 0.38 0.17 0.69 }
-	religion = shiite
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Bahira Basuuta
-		Fayza
-		Habiba
-		Mariana
-		Nadia Noura
-		Sibusile
-	}
-	female_common_first_names = {
-		Balgada
-		Fayza
-		Ghalia
-		Maritcha
-		Sulafa
-		Trinidad
-		Youma
-		Zuhur
-	}
-	common_last_names = {
-		Agu Asmar
-		Clark
-		Dinar Downing
-		Eabisa Ekonda
-		Gooch
-		Kandeya Kasang
-		Madyan Mzilikazi
-		Newby Nyondo
-		Riche
-		Tufoyn
-		Yale
-		al-Baghdadi al-Ghazzawi al-Halabi al-Hamawi al-Mawsili al-Nablusi al-Shami
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ahmad ibn_Ishaq ibn_Ja_far ibn_Mustafa ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-zai_north_asian = { # North Asian-Azali (ZAI)
-	color = hsv { 0.47 0.78 0.15 }
-	religion = shiite
-	traits = { north_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Belek-maa Borbak-kis
-		Nadia
-		Sainkho Sulafa
-		Tahkonanna
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Borbak-kis
-		Ghalia
-		Khertek
-		Nadia Noura
-		Quejing
-		Sardana Sulafa
-	}
-	common_last_names = {
-		Amar Anchimaa Ando
-		Chaoke
-		Harukor
-		Jamyan
-		Khovalyg Koshamine Krakovetsky
-		Linge
-		Murdorj
-		Nemtushkin
-		Shakushine Sivtsev
-		Tumat Turushno
-		al-Askari al-Baghdadi al-Ghazzawi al-Hamawi al-Himsi al-Mawsili al-Nablusi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Halil ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Uthman
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-zai_central_asian = { # Central Asian-Azali (ZAI)
-	color = hsv { 0.7 0.04 0.58 }
-	religion = shiite
-	traits = { central_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Fayza
-		Ghalia
-		Mohlaroyim
-		Noura
-		Robina
-		Sonomyn
-		Zeina Zilola
-	}
-	female_common_first_names = {
-		Aisha
-		Bahira
-		Dilraba
-		Gulrukh
-		Oyuungerel
-		Samira Sulafa
-		Zeina
-	}
-	common_last_names = {
-		Arif Aytakov
-		Baitursynov Bodoo
-		Damolla
-		Genden Gurmani
-		Ibragimov Ibraimov
-		Masanchi
-		Naqshbandi
-		Taunsvi Tore Tserendorj Tukay
-		Yanbayev
-		al-Askari al-Ghazzawi al-Halabi al-Himsi al-Nablusi al-Qudsi
-		ibn_Abu_Bakr ibn_Ahmad ibn_Halil ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-lah_indigenous_american = { # Indigenous American-Lahej (LAH)
-	color = hsv { 0.35 0.11 0.04 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya
-		Fahda
-		Iffat
-		Latifa Lolwah
-		Mary Methoataske
-		Noura
-		Polikissut
-		Rowena
-		Shawsheen
-		Ximena
-	}
-	female_common_first_names = {
-		Akat Ana
-		Fahda
-		Haifa Haya
-		Latifa Lina Lolwah Louisa
-		Maha
-		Noura
-		Topsannah
-	}
-	common_last_names = {
-		Ceh Choquehuanca
-		Dreadfulwater
-		Heron Hightower
-		Itehtah_o
-		Perryman
-		Quissa
-		Rivero
-		Yahgulanaas
-		al-Hijazi al-Najdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ishaq ibn_Khalid ibn_Salim ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-lah_southeast_asian = { # Southeast Asian-Lahej (LAH)
-	color = hsv { 0.53 0.6 0.51 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya Bawk_Ja
-		Catalina
-		Fahda
-		Hassa
-		Iffat
-		Khampinh
-		Latifa
-		Mai_Loan
-		Noura Nur_Maznah
-		Tahira
-	}
-	female_common_first_names = {
-		Aminah
-		Bahiya
-		Fahda
-		Hamida Hassa
-		Iffat
-		Kham-Oun
-		Samathi Sari Sultana
-		Teodora
-		Yaovabha
-	}
-	common_last_names = {
-		Berutu
-		Devahastin
-		Intharavong
-		Koroh
-		Mien_Lam Mien_Trinh
-		Nocon
-		Rabibadhana Riwut
-		Usman
-		ibm_Kamil ibn_Ahmad ibn_Ali ibn_Hasan ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-lah_indigenous_oceanic = { # Indigenous Oceanic-Lahej (LAH)
-	color = hsv { 0.37 0.85 0.17 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahiya Biho
-		Haifa Hamida
-		Iami Iffat
-		Kusui
-		Maha
-		Naata Noura
-		Papapaunauapu
-		Te_Tahuna
-	}
-	female_common_first_names = {
-		Ado
-		Bahiya
-		Ghaliyya
-		Haifa Hamida Hassa
-		Kacaw Kauwa
-		Latifa
-		Mele
-		Namahana
-		Rahela
-	}
-	common_last_names = {
-		Danapan
-		Haili Hanaike
-		Kawelo
-		Lanne
-		Mullagh
-		Pua
-		Rudao
-		Totonu
-		Yatauyungana
-		al-Najdi
-		ibm_Kamil ibn_Abd_Allah ibn_Ali ibn_Halil ibn_Hasan ibn_Ishaq ibn_Khalid ibn_Mustafa ibn_Salim
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-lah_european = { # European-Lahej (LAH)
-	color = hsv { 0.37 1.0 0.81 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Akrivi
-		Eurydice
-		Hamida Hassa
-		Karin
-		Latifa
-		Maha Maria_2 Marigo
-		Noura
-		Sirma Sultana
-	}
-	female_common_first_names = {
-		Dina
-		Eleura Elisabeta
-		Fahda
-		Ghaliyya
-		Hassa
-		Latifa
-		Marcelle
-		Noura
-		Selina Sultana
-		Tomasa
-	}
-	common_last_names = {
-		Authement
-		Cochius
-		Jousselin
-		KO_nitzer
-		Pezzani
-		Samsonovici Schleiden Scodrea
-		Wicaz Wilches
-		ibm_Kamil ibn_Abd_Allah ibn_Ali ibn_Halil ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Salim ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-lah_south_asian = { # South Asian-Lahej (LAH)
-	color = hsv { 0.25 0.16 0.37 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Chaobiton
-		Haifa Haripriya Hassa
-		Iffat
-		Latifa
-		Maha Meena
-		Saraswati Sheorajvati Sultana
-		Umabai
-	}
-	female_common_first_names = {
-		Anuradha
-		Bahiya
-		Fahda
-		Ghaliyya
-		Kishore
-		Latifa Lolwah
-		Nageswari
-		Rani
-		Sangita Selima Sultana
-	}
-	common_last_names = {
-		Bhil
-		Deva
-		Kapoor Kattabomman Kunwar
-		Nalwa
-		Ram
-		Sarfaraz Sarki Solangi
-		al-Najdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Ja_far ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-lah_east_asian = { # East Asian-Lahej (LAH)
-	color = hsv { 0.45 0.61 0.5 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bingheogak
-		Haifa Hamida Hassa
-		Iffat
-		Kin
-		Lolwah
-		Miki
-		Nobu
-		Sayoko Sultana
-		Tsewang
-	}
-	female_common_first_names = {
-		Ghaliyya Gyokuran
-		Haifa
-		Iffat
-		Jinhong
-		Latifa
-		Miki
-		Noura
-		Rengetsu
-		Sultana
-		Tsewang
-		Xiugu
-	}
-	common_last_names = {
-		Enomoto
-		Kamio
-		Lo
-		Moua
-		Nogi
-		Sen Shirakawa
-		Yang Yashiro Yunshan
-		al-Hijazi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Salim ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-lah_african = { # African-Lahej (LAH)
-	color = hsv { 0.54 0.84 0.63 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Afua Antoinette
-		Bahiya
-		Fahda
-		Ghaliyya
-		Haifa
-		Iffat
-		Latifa
-		Margaretta
-		Nfambe
-		Oluremi
-		Temwa
-	}
-	female_common_first_names = {
-		Bertha
-		Haifa Hamida Hassa
-		Latifa
-		Maha Mary Medina Menen_Asfaw Mudima
-		Raketaka
-		Sultana
-	}
-	common_last_names = {
-		Dorsey
-		Ene
-		Gomes
-		Harlan
-		Iregi
-		Kingibe
-		Lovelace
-		Purnell
-		Tam
-		al-Hijazi al-Kanemi
-		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Hisham ibn_Khalid ibn_Muhammad ibn_Mustafa
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-lah_north_asian = { # North Asian-Lahej (LAH)
-	color = hsv { 0.35 0.85 0.06 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Anna
-		Choduraa
-		Fahda
-		Haifa Hamida Hassa
-		Kara-Kat
-		Linggui Lolwah
-		Maha
-		Quejing
-		Tuyaa
-	}
-	female_common_first_names = {
-		Bahiya Borbak-kis
-		Choduraa
-		Dondogdulam
-		Fahda
-		Ghaliyya
-		Huixing
-		Iffat
-		Lolwah
-		Natalia
-		Sultana
-		Zoya
-	}
-	common_last_names = {
-		Amar Ando
-		Bilyaletdinov
-		Chaoke
-		Namtchylak
-		Sat Sevek Shaimiev Shtyrov
-		Tiemei
-		al-Hijazi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ahmad ibn_Fuad ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Uthman
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-lah_central_asian = { # Central Asian-Lahej (LAH)
-	color = hsv { 0.54 0.83 0.95 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Aisha
-		Bahiya
-		Fahda
-		Haifa Hassa
-		Iffat
-		Maha
-		Nargiz
-		Riza
-		Shahlyla Sonomyn
-		Zulfiya
-	}
-	female_common_first_names = {
-		Bayan
-		Haifa Hamida
-		Kiran
-		Latifa Lolwah
-		Maha
-		Noura
-		Roza
-		Shakardokht
-		Zamira Zulfiya
-	}
-	common_last_names = {
-		Chagdarjav
-		Hydyr
-		Ibrahim Ibraimov
-		Qasim
-		Shinwari Sukhbaatar
-		Tomorbaatar Tserendorj
-		Vanchinbalyn
-		al-Hijazi al-Najdi
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Khalid ibn_Uthman ibn_Yusuf
 	}
 	ethnicities = {
 		1 = central_asian
@@ -50298,408 +47879,6 @@ isr_central_asian = { # Central Asian-Israeli (ISR)
 		1 = central_asian
 	}
 	graphics = european
-}
-
-ara_indigenous_american = { # Indigenous American-Arab (ARA)
-	color = hsv { 0.56 0.03 0.72 }
-	religion = shiite
-	traits = { indigenous_american_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Claudeen
-		Fayza
-		Julia
-		Pi_tamaka
-		Rosa
-		Sulafa
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Alliquippa
-		Fayza
-		Ghalia Glecia
-		Inez
-		Sulafa
-		Ximena
-		Zeina
-	}
-	common_last_names = {
-		Amuylifko Arawak Arthur Asmar
-		Burner
-		Follis
-		Isaac
-		Kamakan Kiskiyew
-		Maksagak Medrano
-		Orozco Owane
-		Peckuwe Pierce
-		Sisa
-		Tamoios
-		al-Askari al-Baghdadi al-Basri al-Halabi al-Himsi al-Mawsili al-Shami
-		ibm_Kamil ibn_Ahmad ibn_Ali ibn_Halil ibn_Hisham ibn_Mustafa ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-ara_southeast_asian = { # Southeast Asian-Arab (ARA)
-	color = hsv { 0.57 0.29 0.59 }
-	religion = shiite
-	traits = { southeast_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Fayza
-		Kadek
-		Nadia Naw_Ohn Noura
-		Samathi Samira Samira
-	}
-	female_common_first_names = {
-		Bahira
-		Carmen
-		Di
-		Sirikit Sulafa
-		Thaung
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Amin Asmar
-		Barieng
-		Hung
-		Kompyang
-		Langkau
-		Myo
-		Nyaring
-		Ongkili
-		Pak Pasi Praband Pyatin
-		Saw Silpikul
-		Thephatsadin
-		al-Askari al-Baghdadi al-Mawsili al-Qudsi al-Shami
-		del_Pilar
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ali ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-ara_indigenous_oceanic = { # Indigenous Oceanic-Arab (ARA)
-	color = hsv { 0.35 0.49 0.57 }
-	religion = shiite
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahira
-		Fayza
-		Ghalia
-		Hulijun
-		Kaliko
-		Miriama
-		Ruawehea
-		Samira
-	}
-	female_common_first_names = {
-		Auli_i
-		Bahira Biho
-		Ghalia
-		Hariata
-		Naomi Noura
-		Zeina
-	}
-	common_last_names = {
-		Binoka Bipikane
-		Feletoa
-		Hanaike
-		Kapaa Kawelo Kaybaybaw Kociang
-		Makalua Mokarzel
-		Nawahi Ngapora Nungurray
-		Rudao
-		Tuwana
-		Wherowhero
-		Yatauyungana
-		al-Basri al-Halabi al-Himsi al-Shami
-		ibm_Kamil ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-ara_european = { # European-Arab (ARA)
-	color = hsv { 0.63 0.55 0.5 }
-	religion = shiite
-	traits = { european_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Adile
-		Bahira
-		Florina
-		Ivy
-		Nadia Noura
-		Samira Sara
-	}
-	female_common_first_names = {
-		Anka
-		Beatriz
-		Ghalia
-		LE_onora
-		Nadia
-		Penelope
-		Samira
-		Zuhur
-	}
-	common_last_names = {
-		Baquedano Borrero Budden
-		Chaplin
-		Diaz
-		Egressy Escobar
-		Hodgson
-		Mokarzel Monk
-		Olds
-		Popper
-		Rawlinson
-		Sandzhak Soares Stucka
-		Vella
-		al-Baghdadi al-Basri al-Ghazzawi al-Halabi al-Himsi al-Mawsili
-		ibn_Abd_Allah ibn_Ali ibn_Fuad ibn_Ishaq ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-ara_south_asian = { # South Asian-Arab (ARA)
-	color = hsv { 0.52 0.03 0.01 }
-	religion = shiite
-	traits = { south_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Anjali
-		Degiri
-		Gopikabai
-		Nadia
-		Samira Sheitamala Sulafa
-		Zuhur
-	}
-	female_common_first_names = {
-		Noura
-		Razia
-		Samira Sudhamani
-		Upendramma
-		Yumsangbi
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Ali Appa_Sahib
-		Ballal Bhatti Bora
-		Debi Dhillon Doraisami
-		Gupta
-		Kunwar
-		Mokarzel Mudaliar Mulraj
-		Narendrasimha Nayaka
-		Ram
-		Sharma
-		al-Askari al-Basri al-Ghazzawi al-Hamawi al-Mawsili al-Nablusi al-Qudsi al-Shami
-		ibn_Abd_Allah ibn_Ahmad ibn_Muhammad ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-ara_east_asian = { # East Asian-Arab (ARA)
-	color = hsv { 0.81 0.24 0.85 }
-	religion = shiite
-	traits = { east_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahira
-		Jamyang
-		Lhakpa
-		Noura
-		Seonhui Sulafa
-		Xuanjiao
-		Zeina
-	}
-	female_common_first_names = {
-		Fayza
-		Jeongildang
-		Kei
-		Nadia Ngawang Noura
-		Sayoko Sulafa
-	}
-	common_last_names = {
-		Akiyama
-		Ch_ok
-		Dong
-		Hwan
-		Itagaki
-		Kamimura Kuroki
-		Lu
-		Manh Masaki Mokarzel
-		Nakamuta
-		Qiu
-		Rinpoche
-		Wu
-		Xiuquan
-		Ye
-		al-Askari al-Baghdadi al-Basri al-Ghazzawi al-Hamawi al-Himsi al-Mawsili al-Nablusi
-		ibn_Abu_Bakr ibn_Ahmad ibn_Halil ibn_Hasan ibn_Ishaq ibn_Muhammad ibn_Mustafa
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-ara_african = { # African-Arab (ARA)
-	color = hsv { 0.31 0.53 0.01 }
-	religion = shiite
-	traits = { african_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Celestina
-		Fayza
-		Ghalia
-		Noura
-		Salma Sulafa
-		Tamara
-		Zuhur
-	}
-	female_common_first_names = {
-		Bukelwa
-		Coralie
-		Fayza Felipa
-		Mafory
-		Noura
-		Samira Sulafa
-	}
-	common_last_names = {
-		Dartiguenave
-		Entabeni Ewuare
-		Juak
-		Kabe
-		Mabuku Mbikije Mirambo More Muhigirwa
-		Ole_Koyati Orhogbua
-		Penda
-		Sungilanga
-		Tubman
-		al-Baghdadi al-Basri al-Hamawi al-Qudsi al-Shami
-		ibn_Ahmad ibn_Ali ibn_Fuad ibn_Halil ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman
-		wad_Nyidok
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-ara_north_asian = { # North Asian-Arab (ARA)
-	color = hsv { 0.6 0.99 0.86 }
-	religion = shiite
-	traits = { north_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahira Bayartsetseg Belek-maa
-		Choduraa
-		Nadia
-		Shizue Sulafa
-		Zeina
-	}
-	female_common_first_names = {
-		Bahira Belek-maa
-		Ghalia
-		Haru
-		Sulafa
-		Tuyaa
-		Zoya Zuhur
-	}
-	common_last_names = {
-		Amar Anchimaa
-		Harukor
-		Isonash
-		Jamyan
-		Kang_an Keutoranke Krakovetsky
-		Mokarzel Murdorj
-		Namtchylak Nemtushkin
-		Pinigin Potanin
-		Shakushine Shangzhi
-		Zhanshan
-		al-Askari al-Baghdadi al-Ghazzawi al-Halabi al-Hamawi al-Himsi al-Mawsili al-Shami
-		ibn_Ali ibn_Halil ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Mustafa ibn_Umar
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-ara_central_asian = { # Central Asian-Arab (ARA)
-	color = hsv { 0.08 0.1 0.82 }
-	religion = shiite
-	traits = { central_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Demesh
-		Fayza
-		Nadia Nilufar Noura
-		Shahlyla
-		Zeyneb Zuhur
-	}
-	female_common_first_names = {
-		Bahira
-		Demesh
-		Ghalia
-		Khajidsuren
-		Madina
-		Noura
-		Samira
-		Tuyaa
-	}
-	common_last_names = {
-		Asmar
-		Bodoo Borhan
-		Chagdarjav
-		Dashtyari
-		Faysi
-		Genden Gizzat Gulkhani
-		Hamdan
-		Ibraimov
-		Mokarzel
-		Qasim_uli Qurbani
-		Sukhbaatar
-		Taunsvi
-		Waxitov
-		Yanbayev
-		al-Ghazzawi al-Halabi al-Hamawi al-Mawsili al-Qudsi
-		ibn_Abd_al-Qadir ibn_Ahmad ibn_Fuad ibn_Halil ibn_Hisham ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
 }
 
 ubd_indigenous_american = { # Indigenous American-Baltic (UBD)
@@ -72299,412 +69478,6 @@ don_central_asian = { # Central Asian-Don Cossacks (DON)
 	graphics = european
 }
 
-eot_indigenous_american = { # Indigenous American-Transjordanians (EOT)
-	color = hsv { 0.36 0.74 0.18 }
-	religion = shiite
-	traits = { indigenous_american_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Delilah
-		Fayza
-		Glecia
-		Inez
-		Nadia
-		Peahchepeahso
-		Sulafa
-		Zeina
-	}
-	female_common_first_names = {
-		Bahira Barbara
-		Ghalia
-		Irene
-		Jovita
-		Louise
-		Nadia
-		Samira
-	}
-	common_last_names = {
-		Armstrong
-		Cardenas Curumilla
-		Gamboa Gleska Guayana
-		Ipeelee
-		Kalinago
-		Levinanco Love
-		Mexias Motsai
-		Pae_z
-		Torga
-		Uliyuu
-		WahaToya
-		al-Baghdadi al-Ghazzawi al-Himsi al-Qudsi al-Shami
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ahmad ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-eot_southeast_asian = { # Southeast Asian-Transjordanians (EOT)
-	color = hsv { 0.9 0.27 0.3 }
-	religion = shiite
-	traits = { southeast_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Carmen
-		Nadia Nan_Ni_Ni Noura
-		Sulafa
-		Vara
-		Zuhur Zuhur
-	}
-	female_common_first_names = {
-		Bahira
-		Catalina
-		Ghalia
-		Ketut
-		Nadia Nadia
-		Prabha
-		Zuhur
-	}
-	common_last_names = {
-		Akbaruddin Ali Angkat
-		Dimaporo Diwa
-		Kaloko Kesogihen
-		Lahpai
-		Maung Mokarzel
-		Pun Pyatin
-		Raja_Inu
-		Si Sumontame
-		Vinh_San
-		al-Askari al-Ghazzawi al-Himsi al-Khairat al-Mawsili
-		ibm_Kamil ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Mustafa ibn_Salim ibn_Uthman
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-eot_indigenous_oceanic = { # Indigenous Oceanic-Transjordanians (EOT)
-	color = hsv { 0.89 0.61 0.15 }
-	religion = shiite
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Ado
-		Miriama
-		Nadia
-		Samira Sulafa Sumay
-		Tiahuia
-		Zeina
-	}
-	female_common_first_names = {
-		Auli_i
-		Bahira
-		Ghalia
-		Jiahui
-		Mayaw
-		Noura
-		Xinyi
-		Zeina
-	}
-	common_last_names = {
-		Asmar
-		Bunurong
-		Cakobau Ciro
-		Hohopa
-		Kalama Karotu Kenena
-		Lilikalani
-		Maikai Momoa
-		Nahakuelua Ngapora
-		SiNan
-		Thao Tuwana
-		Vendegou
-		al-Baghdadi al-Ghazzawi al-Halabi al-Hamawi al-Himsi
-		ibn_Abu_Bakr ibn_Fuad ibn_Hasan ibn_Hisham ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-eot_european = { # European-Transjordanians (EOT)
-	color = hsv { 0.48 0.9 0.32 }
-	religion = shiite
-	traits = { european_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Antonija
-		Babilina
-		Elisabeta
-		Favell
-		Ghalia
-		Noura
-		Zeina Zuhur
-	}
-	female_common_first_names = {
-		Edita Eleftheria
-		Nadia Noura
-		Ruslana
-		Samira Stanislava
-		Zeina
-	}
-	common_last_names = {
-		Asmar
-		BenI_tez Boggs
-		Cugia
-		Glandwr
-		Hyman
-		Lahovary Lindgren
-		Mokarzel
-		Oriach Orkivu Ostrovsky
-		Plakalo
-		Teodorescu
-		Varrentrapp Vasconcelos Venkov
-		al-Askari al-Baghdadi al-Basri al-Halabi al-Hamawi al-Himsi al-Mawsili al-Nablusi al-Qudsi
-		del_Valle
-		ibm_Kamil ibn_Ahmad ibn_Ali ibn_Ishaq ibn_Umar
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-eot_south_asian = { # South Asian-Transjordanians (EOT)
-	color = hsv { 0.67 0.27 0.13 }
-	religion = shiite
-	traits = { south_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahira Bhawana
-		Fayza
-		Ghalia
-		Iffat
-		Kalsoom
-		Lata
-		Noura
-	}
-	female_common_first_names = {
-		Durga
-		Fayza
-		Ghalia
-		Mehtab
-		Nadia
-		Sada Saraswati
-		Zuhur
-	}
-	common_last_names = {
-		Alokzai Alwani Asmar
-		Bamzai
-		Chandio Chaudhury
-		Damjee Devi
-		Janak
-		Narendrasimha Nayaka
-		Parvin
-		Qaim
-		Ramgarhia
-		Sarki Sastri
-		Vaghela
-		al-Baghdadi al-Ghazzawi al-Mawsili al-Qudsi
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Ishaq ibn_Khalid ibn_Mustafa ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-eot_east_asian = { # East Asian-Transjordanians (EOT)
-	color = hsv { 0.04 0.64 0.57 }
-	religion = shiite
-	traits = { east_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Ghalia Gyokuran
-		Jinhong
-		Nadia
-		Samira Seonhui Sinjeong Sulafa
-	}
-	female_common_first_names = {
-		Bahira
-		Chikako
-		Masako
-		Nadia
-		Samira Sayoko
-		Xiefen
-		Zuhur
-	}
-	common_last_names = {
-		Asmar
-		Cha
-		Debang Dewa
-		Enomoto
-		Fengjia
-		Honjo
-		Inoue
-		Kataoka Kuroki
-		Makino
-		Pao
-		Qiu
-		Seon Si
-		Xiuqing
-		Zexu
-		al-Askari al-Halabi al-Hamawi al-Himsi al-Qudsi
-		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-eot_african = { # African-Transjordanians (EOT)
-	color = hsv { 0.68 0.23 0.13 }
-	religion = shiite
-	traits = { african_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Amina
-		Bahira
-		Euphemie
-		Ghalia
-		Kimpa_Vita
-		Noura
-		Oceanna
-		Zeina
-	}
-	female_common_first_names = {
-		Danai
-		Ghalia
-		Nailantei
-		Samali Samira Sulafa
-		Vuyiswa
-		Zeina
-	}
-	common_last_names = {
-		Azrak
-		Butiyi
-		Cimininyambo Cuma
-		Dadi
-		Ekonda
-		Gawrang
-		Lherisson
-		Mukaz Muyila
-		Njambayamina Ntayitunda
-		Pendleton
-		Sayfawa
-		al-Baghdadi al-Ghazzawi al-Halabi al-Kanemi
-		bi_Isa
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Halil ibn_Hasan ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-eot_north_asian = { # North Asian-Transjordanians (EOT)
-	color = hsv { 0.39 0.35 0.23 }
-	religion = shiite
-	traits = { north_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Fayza
-		Ghalia
-		Haru
-		Nadia
-		Shizue
-		Tuyaa
-		Umeko
-		Zuhur
-	}
-	female_common_first_names = {
-		Bahira Borbak-kis
-		Ghalia
-		Ider
-		Noura
-		Sainkho Samira
-		Zoya
-	}
-	common_last_names = {
-		Bilyaletdinov Bodoo
-		Chagdarjav Chaoke Choibalsan
-		Kang_an Kuular
-		Linge
-		Munzuk
-		Nemtushkin
-		Sat Shashkov Shchapov
-		Tiemei Toka Turushno
-		al-Baghdadi al-Ghazzawi al-Mawsili al-Nablusi
-		ibn_Abd_al-Qadir ibn_Ahmad ibn_Fuad ibn_Halil ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-eot_central_asian = { # Central Asian-Transjordanians (EOT)
-	color = hsv { 0.59 0.68 0.17 }
-	religion = shiite
-	traits = { central_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Bahira Balzhan
-		Ghalia Ghazala
-		Muza
-		Noura
-		Sonomyn
-		Zeina
-	}
-	female_common_first_names = {
-		Bahira
-		Fayza
-		Mavjuda
-		Nadia Nazokat
-		Shaima Sulafa
-		Tattybubu
-	}
-	common_last_names = {
-		Amirkhanov Asmar Aytakov
-		Baitursynov Bayramov Bugti Bukhari
-		Choibalsan
-		Gulkhani
-		Ibraimov
-		Jamyan
-		Kutebar
-		Masanchi Mokarzel Murdorj
-		Niyaz
-		Tserendorj
-		Waxitov
-		al-Askari al-Basri al-Halabi al-Nablusi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Salim ibn_Umar
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
 kurdish_indigenous_american = { # Indigenous American-Kurdish (KUR)
 	color = hsv { 0.47 0.43 0.94 }
 	religion = sunni
@@ -78468,438 +75241,45 @@ tis_central_asian = { # Central Asian-Turtle Islander (TIS)
 	graphics = decentralised_americas
 }
 
-ald_indigenous_american = { # Indigenous American-Algerian (ALD)
-	color = hsv { 0.24 0.44 0.43 }
+maghrebi_indigenous_american = { # Indigenous American-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.88 0.03 0.14 }
 	religion = sunni
 	traits = { indigenous_american_heritage arab_speaking }
 	male_common_first_names = {
 		Aicha
 		Batoul
-		Emilia
-		Haayiitaapama
-		Juana
-		Laurencita
-		Nadia
-		Touria
-	}
-	female_common_first_names = {
-		Aicha Ansnaq
-		Batoul
-		Gahonnoneh
-		Isabel
-		Josephte
-		Touria
-		Zina
-	}
-	common_last_names = {
-		Arawak
-		Benge Brant
-		Choc
-		Diaz_2
-		Grande
-		Hokolesqua
-		Machaca Mohawk
-		Nanku
-		Pierce Pimienta
-		Redcloud
-		Shine Still
-		Telles Torga
-		Watt Wood
-		Xerente
-		Yrahi
-		Zapata
-		al-Annabi al-Binzarti al-Gharyani al-Miknasi al-Murrakushi al-Qabisi al-Qayrawani al-Ribati al-Safaqisi al-Silawi al-Susawi al-Tilimsani al-Trablusi al-Tunusi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Fuad ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Mustafa ibn_Salim
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-ald_southeast_asian = { # Southeast Asian-Algerian (ALD)
-	color = hsv { 0.11 0.41 0.95 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul
-		Nadia
-		Sirikit Supayalat
-		Thaung Touria
-		Zaharah Zina
-	}
-	female_common_first_names = {
-		Aicha Amina
-		Charm
-		Fadhma
-		Khampinh
-		Nengah
-		Touria
-		Yayuk
-	}
-	common_last_names = {
-		Asarul
-		Cheng
-		Deneche Diaz_2 Djalaluddin
-		Emiruddin
-		Hpu
-		Jikiri
-		Kye
-		Letya Long
-		Mien_Lam
-		Nawng Nitithada
-		Reachea Riwut
-		Snguon Supho
-		Than Thura Tie
-		Usman
-		al-Annabi al-Asfawi al-Fasi al-Jaza_iri al-Khairat al-Murrakushi al-Sirti al-Tilimsani al-Trablusi al-Tunusi al-Warqali
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Ahmad ibn_Hasan ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-ald_indigenous_oceanic = { # Indigenous Oceanic-Algerian (ALD)
-	color = hsv { 0.47 0.05 0.7 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul
-		Fadhma
-		Hana
-		Kaliko Kauwa
-		Mayaw
-		Touria
-		Zina
-	}
-	female_common_first_names = {
-		Aicha
-		Fadhma
-		Kina_u Kusui
-		Nadia Namokuelua
-		Te_Marama
-		Zina
-	}
-	common_last_names = {
-		Banuve Bauro Binoka
-		Feletoa
-		Ho_opi_i
-		Isqaqavut
-		Kahanamoku Kaluna Kapahu Kauhi Kaunamano Kawelo
-		Lahilahi
-		Malo
-		Nahaolelua Nainoa Noongar
-		Pacidal
-		Qaljupayare
-		Raouparah
-		Tokatake
-		_I_i
-		al-Jaza_iri al-Misurati al-Qayrawani al-Ribati al-Silawi al-Sirti al-Tatwani al-Trablusi al-Warqali
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Uthman
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-ald_european = { # European-Algerian (ALD)
-	color = hsv { 0.68 0.33 0.18 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul Bengta
-		Edita Eufrosina
-		Fadhma
-		Sonia
-		Touria
-		Zina
-	}
-	female_common_first_names = {
-		Aicha Alethea
-		Batoul
-		Lizete
-		Slava
-		Teodulia Touria
-		Zina
-	}
-	common_last_names = {
-		Bauer Bousfield Brockenbrough Bzish
-		Caballero CarovE_ Croce
-		Deneche
-		Escobedo
-		Glassel
-		Kittredge
-		Lusk
-		Mirakian
-		Naglee
-		Ory
-		Ruggles
-		Schexnayder Schurer Srebrnic
-		Wagner Wyllie
-		Xenopoulos
-		Zeerleder
-		al-Annabi al-Asfawi al-Binzarti al-Jaza_iri al-Murrakushi al-Qabisi al-Qayrawani al-Ribati al-Safaqisi al-Tatwani al-Tilimsani al-Trablusi al-Wahrani al-Warqali
-		ibm_Kamil ibn_Abu_Bakr ibn_Ahmad ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Salim
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-ald_south_asian = { # South Asian-Algerian (ALD)
-	color = hsv { 0.46 0.06 0.6 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Amina Aparna
-		Batoul
-		Dimple
-		Fadhma
-		Pushpalata
-		Touria
-		Umabai
-	}
-	female_common_first_names = {
-		Aicha Amina
-		Firoza
-		Iffat
-		Lata
-		Ranjana
-		Souhila
-		Touria
-	}
-	common_last_names = {
-		Ballal Bamzai Bora Bowa_Sahib
-		Chaudhury
-		Dalawa Deneche Deshmukh Dhillon
-		Jafar
-		Magsi
-		Najabut
-		Parvin
-		Qaim Qasim_Ali
-		Rajapopalachari Raya
-		Shekha Sirki Solanki
-		Tajuddin
-		Vaghela Valmiki
-		al-Annabi al-Gharyani al-Jaza_iri al-Misurati al-Qabisi al-Qayrawani al-Safaqisi al-Tanjawi al-Trablusi al-Wujdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-ald_east_asian = { # East Asian-Algerian (ALD)
-	color = hsv { 0.77 0.91 0.67 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Amina
-		Kei
-		Rengetsu
-		Shanziang Souhila
-		Touria Tsewang
-	}
-	female_common_first_names = {
-		Amina
-		Bingheogak
-		Fadhma
-		Masako
-		Nadia Ngawang
-		Souhila
-		Xiugu
-	}
-	common_last_names = {
-		Akiyama
-		Congwen
-		Deneche Dewa
-		Huiyin
-		Ichinohe
-		Kanin Kawamura Kido
-		Masaki
-		Omura
-		Rinpoche
-		Seo Seon Shakabpa Shen Shibayama
-		Tashi Thao
-		Ugaki
-		Yamamoto Yamashita Ye
-		al-Araishi al-Gharyani al-Jaza_iri al-Qabisi al-Qayrawani al-Safaqisi al-Silawi al-Tanjawi al-Tatwani al-Trablusi al-Tunusi al-Wujdi
-		ibm_Kamil ibn_Abd_Allah ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Salim ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-ald_african = { # African-Algerian (ALD)
-	color = hsv { 0.04 0.62 0.03 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Amethyste Amina Araminta
-		Fadhma
-		Hadja
-		Louisa
-		Souhila
-	}
-	female_common_first_names = {
-		Aicha Amina
-		Batoul Bukelwa
-		Loyiroosa
-		Mabel Martha
-		Nadia
-	}
-	common_last_names = {
-		Arol Asani
-		Deneche
-		Efa
-		Garay Gxarha
-		Hanfadhe
-		Kalimakudzulu Kpengla
-		Leyva
-		Maduot Molidi
-		Naweej
-		Ole_Parasayip
-		Parsons Pongo
-		Salomon Sekyere Spriggs
-		Tona Tonmansa
-		ag_Sidi al-Annabi al-Araishi al-Asfawi al-Jaza_iri al-Mahdi al-Murrakushi al-Qayrawani al-Silawi al-Susawi al-Tilimsani al-Tunusi al-Wahrani al-Warqali al-Wujdi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-ald_north_asian = { # North Asian-Algerian (ALD)
-	color = hsv { 0.38 0.79 0.35 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Batoul Bayartsetseg Belek
-		Imekanu
-		Nadia
-		Zina Zoya
-	}
-	female_common_first_names = {
-		Fadhma
-		Kara-Kat Khajidsuren
-		Nadia
-		Touria
-		Wengjing
-		Xingzhen
-		Zina
-	}
-	common_last_names = {
-		Amar
-		Bicheldey
-		Chagdarjav Chaoke Choibalsan
-		Genden
-		Harukor
-		Kang_an Khovalyg
-		Munzuk Murdorj
-		Namtchylak
-		Okhlopkov Ondar
-		Sevek Shakushine Shangzhi Shchapov Shoygu
-		Tiemei Turushno
-		Yadrintsev
-		al-Araishi al-Asfawi al-Binzarti al-Miknasi al-Qayrawani al-Ribati al-Safaqisi al-Susawi al-Tatwani al-Trablusi al-Warqali al-Wujdi
-		ibm_Kamil ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Mustafa ibn_Salim ibn_Umar
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-ald_central_asian = { # Central Asian-Algerian (ALD)
-	color = hsv { 0.94 0.21 0.4 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aisha Amina
-		Balzhan
-		Fadhma
-		Kiran
-		Nadia
-		Tattybubu
-		Zina
-	}
-	female_common_first_names = {
-		Amina
-		Batoul
-		Gozel Gulrukh
-		Nadia Nazia
-		Oyuungerel
-		Touria
-	}
-	common_last_names = {
-		Abdulbaqi Agumov Aytakov
-		Borhan Bukhari
-		Damdinbazar Dashtyari Deneche
-		Gizzat Gurmani
-		Hamdan
-		Khoja Kutebar
-		Maksum Muhammad_uli Murdorj
-		Nurali
-		Qasim Qurbani
-		Tomorbaatar Tukay
-		Vanchinbalyn
-		Yamasev
-		al-Gharyani al-Misurati al-Safaqisi al-Silawi al-Tanjawi al-Tatwani al-Tunusi al-Warqali
-		ibn_Abd_al-Qadir ibn_Ali ibn_Fuad ibn_Halil ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-con_indigenous_american = { # Indigenous American-Constantinian (CON)
-	color = hsv { 0.2 0.13 0.76 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul
-		Evelina
-		Fadhma
-		Nadia
-		Savina Skil_Kew_Wat
-		Tonarcy
-		Zina
-	}
-	female_common_first_names = {
-		Aicha
-		Fadhma
-		Nadia
+		Cristina
+		Janequeo
 		Ruth
-		Sadie Souhila
-		Woryi
-		Ximena
+		Souhila
+		Touria
+		Wakhan_Inazin_Win
+	}
+	female_common_first_names = {
+		Barbara Batoul
+		Cristina
+		Fadhma
+		Jovita
+		Pamahas
+		Souhila
+		Zina
 	}
 	common_last_names = {
-		Bechunter Bernal
-		Choc
-		Fixico
-		Grubworm Guani
-		Hightower Huallpa Hubbard
-		Lasley
-		Machaca McCrea Mexias Millakoyam
-		Ni-isyuus
-		Penaranda Pickens Puk
-		Redcloud
-		Salloee Snail
-		Walkingstick
-		al-Annabi al-Araishi al-Gharyani al-Jaza_iri al-Misurati al-Murrakushi al-Qabisi al-Ribati al-Silawi al-Sirti al-Susawi al-Tanjawi al-Tatwani al-Trablusi al-Wahrani
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Fuad ibn_Hasan ibn_Hisham ibn_Khalid ibn_Salim
+		Alvarez Anderson Awiakta
+		Canul
+		Daaxan
+		Geeska Gomez Guaman
+		Haymond Huste
+		Irgittuq
+		Jeiko Jones
+		Machaca Melgarejo
+		Nahuel
+		Pek
+		Tecu Torres Toter
+		Uliyuu
+		Xavante
+		al-Araishi al-Binzarti al-Fasi al-Jaza_iri al-Miknasi al-Misurati al-Qabisi al-Sirti al-Tanjawi al-Tatwani al-Tilimsani al-Trablusi al-Warqali
+		ibm_Kamil ibn_Abd_Allah ibn_Ahmad ibn_Ali ibn_Halil ibn_Hisham ibn_Khalid ibn_Muhammad ibn_Mustafa
 	}
 	ethnicities = {
 		1 = native_american
@@ -78907,41 +75287,43 @@ con_indigenous_american = { # Indigenous American-Constantinian (CON)
 	graphics = arabic
 }
 
-con_southeast_asian = { # Southeast Asian-Constantinian (CON)
-	color = hsv { 0.43 0.22 0.06 }
+maghrebi_southeast_asian = { # Southeast Asian-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.89 0.33 0.49 }
 	religion = sunni
 	traits = { southeast_asian_heritage arab_speaking }
 	male_common_first_names = {
-		Aicha Aishah Amina Aut
-		Bich
-		Ketut
+		Aicha Aishah Amina
+		Batoul
+		Chandra
+		Faridah
 		Souhila
-		Touria
+		Teodora
 	}
 	female_common_first_names = {
-		Abbhantripaja Amina
+		Amina
 		Batoul
-		Fadhma
-		Leona
-		Prabha
-		Souhila
-		Thiha
+		Hsinbyumashin
+		Laisa Librada
+		Nadia
+		Zina Zuhur
 	}
 	common_last_names = {
-		Akbar Amin
-		Bada
-		Diaz_2 Diwa
-		Hutasingha
-		Kitingan Kridakorn
-		Lahtaw
-		Ongkili
-		Pelmelay
+		Amin
+		Bun Bunnag
+		Chan Cheng
+		Diwa
+		Gajah
+		Janjalani
+		Khai Kitingan
+		Leng Longga
+		Marip
+		Nitithada
+		Pak Phahonyothin
 		Raja_Inu
-		Sali Saovabha Saraan Sieng Sinamo Sumontame
-		Thura Tuan
-		U
-		al-Annabi al-Araishi al-Asfawi al-Fasi al-Marhum al-Miknasi al-Murrakushi al-Qabisi al-Safaqisi al-Silawi al-Trablusi al-Wahrani al-Wujdi
-		ibm_Kamil ibn_Abd_Allah ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Salim ibn_Yusuf
+		Salihin Sang Saw
+		Weisapy
+		al-Annabi al-Araishi al-Asfawi al-Binzarti al-Jaza_iri al-Marhum al-Qabisi al-Safaqisi al-Silawi al-Sirti al-Tanjawi al-Tunusi al-Wujdi
+		ibm_Kamil ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Yusuf
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -78949,43 +75331,41 @@ con_southeast_asian = { # Southeast Asian-Constantinian (CON)
 	graphics = arabic
 }
 
-con_indigenous_oceanic = { # Indigenous Oceanic-Constantinian (CON)
-	color = hsv { 0.44 0.57 0.76 }
+maghrebi_indigenous_oceanic = { # Indigenous Oceanic-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.35 0.57 0.18 }
 	religion = sunni
 	traits = { indigenous_oceanic_heritage arab_speaking }
 	male_common_first_names = {
-		Batoul
-		Gewas
-		Mayaw Mindup
-		Nadia
+		Ado Aicha Alanieta
+		Fadhma
+		Inaina
+		Mona
 		Souhila
-		Yamup
-		Zina
+		Touria
 	}
 	female_common_first_names = {
-		Fadhma
-		Haleloke
-		Igay
-		Kamamalu Kauwahine
+		Amina
+		Batoul Biho
+		Eomien
+		Inaina
+		Maile
 		Nadia
-		Souhila
 		Zina
 	}
 	common_last_names = {
-		Aki
-		Danapan Deneche
-		Hayung
-		Ielemia
-		Kahanawai Kamakahi Kapaa Kauhi Kawelo
-		Ma_ufanga Makalua Mullagh
-		Nahakuelua Nahaolelua Nainoa
-		Palalin Pavao Piianaia
-		Sapwasap
-		Tuwana
+		Akina Alapai
+		Bunurong
+		Hayung Hiwauli Ho_opi_i
+		Kaluna Kanahele Kawelo
+		Ma_ufanga Maikai Malo Mullagh
+		Nawahi Nowlein
+		Palalin
+		Qaraniqio
+		Raouparah Ryuzo
+		Te_Fuli Thao
 		Ukeke
-		Vendegou
-		al-Asfawi al-Fasi al-Qabisi al-Qayrawani al-Safaqisi al-Tatwani al-Tilimsani al-Tunusi al-Wujdi
-		ibn_Abd_Allah ibn_Ali ibn_Fuad ibn_Halil ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Umar ibn_Yusuf
+		al-Annabi al-Gharyani al-Jaza_iri al-Ribati al-Safaqisi al-Susawi al-Tanjawi al-Tatwani al-Trablusi al-Tunusi al-Wahrani al-Wujdi
+		ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Halil ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Umar ibn_Uthman
 	}
 	ethnicities = {
 		1 = polynesian
@@ -78993,49 +75373,40 @@ con_indigenous_oceanic = { # Indigenous Oceanic-Constantinian (CON)
 	graphics = arabic
 }
 
-con_european = { # European-Constantinian (CON)
-	color = hsv { 0.98 0.64 0.6 }
+maghrebi_european = { # European-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.94 0.73 0.09 }
 	religion = sunni
 	traits = { european_heritage arab_speaking }
 	male_common_first_names = {
-		Aicha
-		Batoul Birgitte
-		Evgenia
-		Margherita
-		Penelope
+		Fadhma
+		Josepha
+		Maria_Joaquina Mattea
 		Souhila
 		Touria
+		Viviana
+		Zina
 	}
 	female_common_first_names = {
-		Amina
-		Clara
-		Gertrud
-		Kristine
-		Pamelia
+		Amelia Amida Amina Anastasia
+		Batoul
 		Souhila
-		Touria
+		TerE_sa
 		Zina
 	}
 	common_last_names = {
-		Acula Aytoun
-		Bezzi Blacut
-		Catasciu
-		Delfico
-		Ferreira
-		Gironda
-		Hoxha
-		Jarem
-		Michelini Milano Mosca
-		Nebenius Newhall
-		Ogletree
-		Pierangeli
-		Reichensperger
-		Siegler
-		Wiesner
-		Zamarraga
-		al-Annabi al-Jaza_iri al-Miknasi al-Misurati al-Murrakushi al-Qabisi al-Qayrawani al-Safaqisi al-Sirti al-Tanjawi al-Tatwani al-Tunusi al-Warqali al-Wujdi
-		de_Saint-Andre
-		ibn_Abd_Allah ibn_Ali ibn_Halil ibn_Hasan ibn_Ishaq ibn_Ja_far ibn_Salim ibn_Uthman
+		Albeniz Asdvadzadrian Authement
+		Ballesteros Barrientos BiO_rd Brialmont Burdet Burton
+		Casares Cosenz
+		Dragomirov
+		Gago
+		Kerr
+		Logoreci
+		Palatinu Petrunov Pierangeli
+		Srebrnic
+		Tessier
+		Vela Voinard
+		al-Jaza_iri al-Ribati al-Safaqisi al-Tanjawi al-Tatwani al-Tilimsani al-Wahrani al-Warqali al-Wujdi
+		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Salim ibn_Umar ibn_Yusuf
 	}
 	ethnicities = {
 		1 = caucasian
@@ -79043,42 +75414,39 @@ con_european = { # European-Constantinian (CON)
 	graphics = arabic
 }
 
-con_south_asian = { # South Asian-Constantinian (CON)
-	color = hsv { 0.59 0.52 0.61 }
+maghrebi_south_asian = { # South Asian-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.74 0.13 0.93 }
 	religion = sunni
 	traits = { south_asian_heritage arab_speaking }
 	male_common_first_names = {
-		Aicha
-		Batoul
-		Fadhma
-		Iffat
-		Marudhar
-		Rangammal
-		Usha
-		Zina
-	}
-	female_common_first_names = {
-		Batoul
-		Degiri
-		Fadhma
+		Amina
+		Kishore
 		Nadia
-		Rajini
-		Saraswati Souhila
+		Rahima
+		Souhila
+		Tarana Touria
 		Umabai
 	}
+	female_common_first_names = {
+		Aicha Amina Anuradha
+		Batoul Bibhusita
+		Souhila Syeda
+		Thangamma
+	}
 	common_last_names = {
-		Appa_Sahib
-		Bachittar_Singh Ballal Ban Bhandari
-		Deva Dhillon Doraisami
-		Gujar Gupta
-		Kapoor Khomba
-		Mal Mehta Mohaptra
+		Bachittar_Singh Ballal
+		Chaudhury
+		Damjee Deneche Devi Doraisami
+		Gabol Gujar
+		Hanumathu
+		Jawansher
+		Kalpar Kapoor Kaur Kesavadas Kunwar
+		Mishra Mohite
 		Nayudu
-		Purnananda
-		Rajasimha Rao
-		Sirki Sob Solanki
-		al-Asfawi al-Binzarti al-Fasi al-Gharyani al-Jaza_iri al-Miknasi al-Ribati al-Safaqisi al-Silawi al-Sirti al-Susawi al-Tanjawi al-Tatwani
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Fuad ibn_Halil ibn_Ishaq ibn_Muhammad ibn_Mustafa ibn_Yusuf
+		Rajasimha Rayanna
+		Sirki Sob
+		al-Araishi al-Asfawi al-Binzarti al-Gharyani al-Jaza_iri al-Qabisi al-Tanjawi al-Tilimsani al-Tunusi al-Wahrani al-Warqali al-Wujdi
+		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Halil ibn_Hasan ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman
 	}
 	ethnicities = {
 		1 = indian
@@ -79086,88 +75454,83 @@ con_south_asian = { # South Asian-Constantinian (CON)
 	graphics = arabic
 }
 
-con_east_asian = { # East Asian-Constantinian (CON)
-	color = hsv { 0.31 0.3 0.09 }
+maghrebi_east_asian = { # East Asian-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.26 0.79 0.24 }
 	religion = sunni
 	traits = { east_asian_heritage arab_speaking }
+	male_common_first_names = {
+		Amina
+		Batoul
+		Kin
+		Sanniang Souhila
+		Touria Toyoko
+		Yunjidang
+	}
+	female_common_first_names = {
+		Aicha Asako
+		Hwahyeop
+		Nadia
+		Rengetsu
+		Souhila
+		Taiqing Touria
+	}
+	common_last_names = {
+		Ch_ok Cha Congwen
+		Hau Honjo
+		Im
+		Jiang Jip
+		Kanin Kuroda
+		Ma
+		Nee Nire Nozu
+		Sao Seon Shu
+		Tamon Tashi Thao
+		Xin
+		Yamaya
+		al-Araishi al-Fasi al-Gharyani al-Jaza_iri al-Murrakushi al-Qabisi al-Ribati al-Sirti al-Tilimsani al-Tunusi al-Wahrani al-Warqali al-Wujdi
+		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Yusuf
+	}
+	ethnicities = {
+		1 = asian
+	}
+	graphics = arabic
+}
+
+maghrebi_african = { # African-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.42 0.96 0.86 }
+	religion = sunni
+	traits = { african_heritage arab_speaking }
 	male_common_first_names = {
 		Aicha Amina
-		Batoul Bingheogak
-		Ngawang
+		Fatoumata
+		Nadia Nalubowa Nandi
 		Souhila
-		Xuanjiao
-		Yu
+		Touty
 	}
 	female_common_first_names = {
-		Akew
-		Kei Kin Kumehachi
-		Nadia
+		Ajok Amina
+		Cubah
+		Laakeeri
 		Souhila
-		Touria
-		Zina
-	}
-	common_last_names = {
-		Arisugawa
-		Chung
-		Deneche
-		Hau
-		Jiang
-		Kamio Kataoka Kato Kawakami
-		Masaki
-		Nai-siong
-		Saigo Sen Seon Shibayama Shinjong
-		Taek Takasugi
-		Ueda
-		Wei Wu
-		Zexu Zicai
-		al-Annabi al-Araishi al-Asfawi al-Binzarti al-Fasi al-Gharyani al-Miknasi al-Misurati al-Qabisi al-Qayrawani al-Safaqisi al-Sirti al-Tanjawi al-Wujdi
-		ibn_Abu_Bakr ibn_Halil ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-con_african = { # African-Constantinian (CON)
-	color = hsv { 0.61 0.29 0.08 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Baghis Batoul
-		Celestina
-		Lena
-		Souhila
-		Thobeka
-		Zina
-	}
-	female_common_first_names = {
-		Afua Aicha Assiga
-		Batoul
-		Fadhma
-		Ilhan
 		Touria Tsakana
+		Zina
 	}
 	common_last_names = {
-		Alexis
-		Bakri
-		Chotper
-		Desdunes
-		Factor Fortu
-		Gahindiro Gana
-		Isot
-		James
-		Kat Kivuli
-		Munsensa
-		Njuguna
-		Simpson
-		Tayrab
-		Ward Wilkinson
-		Zamnagawa
-		al-Araishi al-Asfawi al-Murrakushi al-Qabisi al-Ribati al-Safaqisi al-Susawi al-Tanjawi al-Tilimsani al-Trablusi al-Warqali as-Saghir
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ali ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Umar ibn_Uthman ibn_Yusuf
-		nyasoro
+		Akook Aluor Aranha Aydahis Ayuel
+		Balete Bolia
+		Deneche Dyara
+		Edmonson Ermanala
+		Forten
+		Guillen
+		Khoza
+		Lerotholi
+		Ngonge
+		Overall
+		Pecanha
+		Ramanantsoa Rhadebe
+		Sengele
+		Talbert Tonmansa
+		al-Annabi al-Araishi al-Asfawi al-Binzarti al-Fasi al-Miknasi al-Murrakushi al-Warqali
+		ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman
 	}
 	ethnicities = {
 		1 = african
@@ -79175,511 +75538,83 @@ con_african = { # African-Constantinian (CON)
 	graphics = arabic
 }
 
-con_north_asian = { # North Asian-Constantinian (CON)
-	color = hsv { 0.41 0.65 0.48 }
+maghrebi_north_asian = { # North Asian-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.26 0.66 0.47 }
 	religion = sunni
 	traits = { north_asian_heritage arab_speaking }
 	male_common_first_names = {
-		Amina
-		Chudur
+		Anay-kis
+		Batoul Borbak-kis
 		Fadhma
-		Kara-Kat
 		Nadia
-		Tuyaa
-		Wanrong
-		Zina
-	}
-	female_common_first_names = {
-		Amina
-		Bayartsetseg
-		Galina
-		Kara-Kat
 		Souhila
-		Touria
-		Wanrong
-		Zina
-	}
-	common_last_names = {
-		Ando
-		Bicheldey
-		Chagdarjav Chaoke
-		Deneche
-		Genden
-		Harukor
-		Kang_an Keutoranke Krakovetsky
-		Namtchylak Nemtushkin
-		Okhlopkov
-		Pinigin Potanin
-		Shchapov Sivtsev
-		Toka Tserendorj Turushno
-		Xingde
-		Yadrintsev
-		Zhanshan
-		al-Annabi al-Binzarti al-Fasi al-Jaza_iri al-Misurati al-Murrakushi al-Qabisi al-Tanjawi al-Trablusi al-Tunusi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Fuad ibn_Halil ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-con_central_asian = { # Central Asian-Constantinian (CON)
-	color = hsv { 0.59 0.39 0.17 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Batoul
-		Fadhma Fatema
-		Latofat
-		Riza
-		Touria
-		Zeyneb
-	}
-	female_common_first_names = {
-		Aicha Asylgul
-		Dilraba
-		Ghazala Gulnazar
-		Nadia
-		Touria
-		Zina
-	}
-	common_last_names = {
-		Abdulbaqi
-		Babajan Bahadur Baitursynov Balkhi Borhan Boryak
-		Chagdarjav
-		Damdinbazar Dulatuli
-		Gizzat Gurmani
-		Ibrahim
-		Kasym Keshtmand Khoja Khusainov
-		Qambari
-		Taunsvi Tomorbaatar Tukay
-		Waxitov
-		al-Asfawi al-Fasi al-Gharyani al-Miknasi al-Misurati al-Murrakushi al-Qabisi al-Safaqisi al-Susawi al-Tatwani al-Wahrani al-Wujdi
-		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Hasan ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-misri_indigenous_american = { # Indigenous American-Misri (EGY)
-	color = hsv { 0.6 0.52 0.79 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Blance
-		Carola
-		Dahteste
-		Glecia
-		Nawal Nazli
-		Raya
-		Sakina Sofia
-		Tafika
-	}
-	female_common_first_names = {
-		Laurencita Lindaura
-		Maryam
-		Nazli
-		Ruth
-		Safinaz Sakina Salwa Shirley Skil_Kew_Wat
-	}
-	common_last_names = {
-		Abu_Shadi Ahuactzin
-		Bahgoury
-		Chalahgawtha Cunningham
-		Digna Downing
-		El_Saadawi Elbaroudy
-		Gamarra Gorgi
-		Habachy Hill
-		Iturri
-		Kamil Kohkophapi
-		Largos
-		Mas
-		Pierce Pitts
-		Tamayo Tupinamba
-		Urabi
-		Wanly
-		Zicotencatl
-		al-Arusi al-Bajuri al-Habashiya al-Nawawi al-Quwaysini
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-misri_southeast_asian = { # Southeast Asian-Misri (EGY)
-	color = hsv { 0.35 0.12 0.78 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Aisha Aishah Amina Aut
-		Maryam Megawati
-		Safinaz Sulafa
-		Tafika Thongsy
-	}
-	female_common_first_names = {
-		Amina
-		Brijida
-		Hinh
-		Laisa
-		Safinaz Sakina Salwa Supayalat
-		Tafika
-		Zaharah
-	}
-	common_last_names = {
-		Abu_Shadi
-		Bahgoury Bandula
-		Capah
-		El_Saadawi Elbaroudy
-		Fehmy
-		Kamil Kitingan
-		Lahpai
-		Mien_Trinh Mong
-		Nyaring
-		Pun
-		Sali Saovabha Sinamo Snguon Som
-		Thura
-		Wanly Weisapy
-		Zaghloul
-		al-Arusi al-Faransawi al-Habashiya al-Maraghi al-Nawawi al-Quwaysini al-Taymuriyya
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-misri_indigenous_oceanic = { # Indigenous Oceanic-Misri (EGY)
-	color = hsv { 0.98 0.92 0.62 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Amina
-		Lanihau
-		Maryam Mevevo
-		Namokuelua Nazli
-		Salote
-		Tafika Tauta
-		Zainab
-	}
-	female_common_first_names = {
-		Namahana Naomi Nawal
-		Pane
-		Raya
-		Safinaz Salwa
-		Tafika Te_Marama
-		Yamup
-	}
-	common_last_names = {
-		Ataarangikaahu
-		Bahgoury Bin_Mesbah
-		Digna
-		Elbaroudy
-		Hayung Hiwauli
-		Kahauolopua Kekumano
-		Malo Moengangongo
-		Namoriki Nawahi Ngapora
-		Pua
-		Siqeya
-		Tao
-		Urabi
-		Waiamau Wangkatha Wanly
-		Zaghloul
-		al-Arusi al-Bajuri al-Biblawi al-Faransawi al-Maraghi al-Nadeem al-Quwaysini al_Nahhas
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-misri_european = { # European-Misri (EGY)
-	color = hsv { 0.27 0.66 0.96 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Aino Amina
-		Darya
-		Eleonore_2
-		Kajsa
-		Maryam
-		Phoebe
-		Safinaz Sakina Salwa
-	}
-	female_common_first_names = {
-		Aisha
-		Henriqueta
-		Jelica
-		Margaret Maryam Meilute
-		Nazli
-		Rosalie
-		Salwa
-		Zainab
-	}
-	common_last_names = {
-		Bahgoury Bardorf Behncke Bell Bin_Mesbah
-		Crnkovic
-		Elbaroudy
-		Gorgi
-		Hellpach Heppendorf Hutchison
-		Ishaq
-		Jumonville
-		Kamil Keiffenheim
-		Nagi
-		Pelham
-		Riccardi
-		Scheffold Schnake
-		Tisdale
-		Welch
-		al-Attar al-Faransawi al-Habashiya al-Maraghi al-Nadeem al-Nawawi al-Tahtawi al_Nahhas
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-misri_south_asian = { # South Asian-Misri (EGY)
-	color = hsv { 0.66 0.44 0.42 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Amina Aparna
-		Fahmida
-		Iffat
-		Nawal
-		Raya
-		Salwa Saraswati
-		Tarana
-		Zainab
-	}
-	female_common_first_names = {
-		Aisha
-		Marudhar Mehtab Moran
-		Nawal
-		Sakina Salwa Sanjukta Soyarabai
-		Tafika
-	}
-	common_last_names = {
-		Abu_Shadi
-		Ban Bhil Bin_Mesbah Bulfati
-		Dalawa Damjee Debi Doraisami
-		Gorgi Gowda
-		Habachy
-		Janak
-		Kamil Krishnamachari
-		Mohaptra
-		Nagi Neupane
-		Sharma Solanki
-		Vaghela
-		Zaghloul
-		al-Bajuri al-Bishri al-Faransawi al-Maraghi al-Nadeem al-Nawawi al-Tahtawi al-Taymuriyya
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-misri_east_asian = { # East Asian-Misri (EGY)
-	color = hsv { 0.92 0.9 0.83 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Aisha Amina
-		Junying
-		Maryam
-		Nawal
-		Oi
-		Qingtang
-		Safinaz Sanniang
-		Xiefen
-	}
-	female_common_first_names = {
-		Amina
-		Lhakpa
-		Nawal Nazli
-		Qingtang
-		Safinaz Sayoko Sinjeong
-		Tafika
-		Yu
-	}
-	common_last_names = {
-		Abd_al-Rahman Arichi
-		Bahgoury
-		Enomoto
-		Gorgi
-		Habachy
-		Katsura
-		Lungshar
-		Nagi Nai-siong
-		Okada
-		Pao
-		Seon
-		Tachibana Taek
-		Urabi
-		Wanly Wei
-		Xiuqing
-		Ye
-		Zaghloul Zexu Zhao
-		al-Arusi al-Habashiya al-Hasi al-Quwaysini al-Tahtawi al-Taymuriyya al_Nahhas
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-misri_african = { # African-Misri (EGY)
-	color = hsv { 0.54 0.13 0.55 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Djaili
-		Fatim
-		Najjuka Nakangu Nawal
-		Safinaz Sakina Salwa
-		Tafika
-		Youma
-	}
-	female_common_first_names = {
-		Amina
-		Kamboi Khadija
-		Medina Miriam
-		Nawal Nazli Nthatisi
-		Raya
-		Tafika
-	}
-	common_last_names = {
-		Bahgoury Balete Bin_Mesbah Bowman Butiyi
-		Digna Dinar Doreh
-		Gbanka Gorgi
-		Hilton
-		Khaumab Khawatu
-		Moru Mutara
-		Vasovava Vincent
-		Zaghloul
-		al-Arusi al-Attar al-Bajuri al-Biblawi al-Bishri al-Faransawi al-Hasi al-Tahtawi al-Taymuriyya al_Nahhas
-		dos_Santos
-		ibn_Yusuf
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-misri_north_asian = { # North Asian-Misri (EGY)
-	color = hsv { 0.68 0.99 0.06 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Aisha
-		Maryam
-		Nawal
-		Osku-saar Oyuungerel
-		Safinaz Sainkho Shizue
-		Wengjing
-		Zainab
-	}
-	female_common_first_names = {
-		Chudur
-		Huixing
-		Linggui
-		Nawal
-		Safinaz Sakina Salwa Shizue Sonomyn
-		Zainab
-	}
-	common_last_names = {
-		Abu_Shadi Amar Anchimaa Ando
-		Bahgoury Bicheldey Bin_Mesbah
-		Chagdarjav
-		Elbaroudy
-		Fehmy
-		Jamyan
-		Keutoranke Krakovetsky
-		Munzuk
-		Okhlopkov
-		Shtyrov
-		Toka Tomorbaatar Tserendorj Tumat
-		Urabi
-		Wanly
-		al-Arusi al-Attar al-Bajuri al-Biblawi al-Maraghi al-Nawawi al-Taymuriyya al_Nahhas
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-misri_central_asian = { # Central Asian-Misri (EGY)
-	color = hsv { 0.98 0.33 0.49 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Ghazala
-		Khajidsuren
-		Latofat
-		Nawal
-		Oyuungerel
-		Raya
-		Safinaz
-		Tafika
-		Zainab Zeyneb
-	}
-	female_common_first_names = {
-		Ider
-		Kuluypa
-		Maryam
-		Nargiz Nawal Nizoramo
-		Raya
-		Safinaz Sakina
 		Tuyaa
+		Umeko
+	}
+	female_common_first_names = {
+		Amina
+		Belek-maa
+		Fadhma
+		Linggui
+		Nadia
+		Sonomyn
+		Touria
+		Wengjing
 	}
 	common_last_names = {
-		Abdulbaqi Abu_Shadi
-		Babajan Bahgoury Boryak
-		Damolla Dashtyari Digna
-		El_Saadawi Elbaroudy
-		Gorgi Gurmani
-		Kutebar_uli
-		Mazari Muhammad_uli
-		Qambari Qurbani
-		Tomorbaatar Tserendorj
-		Yanbayev Yazdani
-		Zaghloul
-		al-Arusi al-Biblawi al-Faransawi al-Habashiya al-Hasi al-Maraghi al-Nadeem al-Taymuriyya
+		Ando Aterui
+		Bilyaletdinov Bodoo
+		Chagdarjav Chaoke
+		Damdinbazar
+		Jamyan
+		Keutoranke Khovalyg Kuular Kuvezin
+		Munzuk Murdorj
+		Namtchylak Nulgynet
+		Potanin
+		Tiemei Toka Tomorbaatar Tumat
+		Yadrintsev
+		al-Araishi al-Asfawi al-Jaza_iri al-Miknasi al-Safaqisi al-Silawi al-Susawi al-Tatwani al-Trablusi al-Wahrani
+		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman ibn_Yusuf
+	}
+	ethnicities = {
+		1 = circumpolar
+	}
+	graphics = arabic
+}
+
+maghrebi_central_asian = { # Central Asian-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
+	color = hsv { 0.87 0.84 0.7 }
+	religion = sunni
+	traits = { central_asian_heritage arab_speaking }
+	male_common_first_names = {
+		Aksoltan Amina
+		Batoul
+		Fadhma
+		Gozel Gulnazar Gulrukh
+		Touria
+	}
+	female_common_first_names = {
+		Batoul
+		Nadia Nilofar
+		Shaima Sonomyn Souhila
+		Touria
+		Zilola
+	}
+	common_last_names = {
+		Arif
+		Babajan Bugti
+		Dulatuli
+		Gizzat Gulkhani
+		Ibragimov Ibrahim Ibraimov
+		Jan
+		Kasym Konanbai_uli Kutebar
+		Masanchi Murdorj
+		Qasim
+		Shoshak-ula
+		Tinchurin Tukay
+		Yamasev Yanbayev Yazdani
+		al-Annabi al-Asfawi al-Fasi al-Gharyani al-Jaza_iri al-Misurati al-Qayrawani al-Ribati al-Safaqisi al-Sirti al-Tatwani al-Tunusi al-Warqali al-Wujdi
+		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Umar
 	}
 	ethnicities = {
 		1 = central_asian
@@ -80208,800 +76143,6 @@ malagasy_central_asian = { # Central Asian-Malagasy (MAD)
 		1 = central_asian
 	}
 	graphics = decentralised_americas
-}
-
-mas_indigenous_american = { # Indigenous American-Mascaran (MAS)
-	color = hsv { 0.46 0.61 0.9 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	male_common_first_names = {
-		Amina
-		Batoul
-		Fadhma
-		Isani
-		Margarita
-		Susan
-		Ubalda
-		Zina
-	}
-	female_common_first_names = {
-		Amina
-		Hercilia
-		Ines
-		Sara Souhila
-		Touria
-		Yulaka
-		Zina
-	}
-	common_last_names = {
-		Arawa Ayllapan
-		Banyacya
-		Crane
-		Guaman
-		Harjo Harris Hoffmann
-		Ishii
-		Jopara
-		Kunuk Kusugak
-		Levinanco
-		Morla
-		Nateges Nutarak
-		Potter
-		Ridge Roncaglia
-		Tillohash
-		Uliyuu
-		Walapuana
-		al-Annabi al-Fasi al-Miknasi al-Misurati al-Qabisi al-Qayrawani al-Sirti al-Tanjawi al-Tatwani al-Tilimsani al-Wahrani
-		ibm_Kamil ibn_Abd_Allah ibn_Ahmad ibn_Fuad ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-mas_southeast_asian = { # Southeast Asian-Mascaran (MAS)
-	color = hsv { 0.93 0.27 0.34 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Batoul
-		Catalina
-		Ketut Khampeng
-		Touria
-		Zaharah Zina
-	}
-	female_common_first_names = {
-		Batoul
-		Nadia Nan_Moe_Moe Nyoman
-		Sirikit
-		Touria
-		Yayuk
-		Zina
-	}
-	common_last_names = {
-		Bangun Barieng
-		Cibro
-		Deneche
-		Hmu
-		Kesogihen
-		Leiwakabessy
-		Mangali Meka Mien_Lam Mong Mufakhir Muttakin
-		Nan Ne_Myo Nurus
-		Pyatin
-		Sabran Sali Saovabha
-		Vinh_San Vong
-		Yuktanandana
-		al-Annabi al-Araishi al-Asfawi al-Gharyani al-Qabisi al-Ribati al-Safaqisi al-Susawi al-Tilimsani al-Trablusi al-Wahrani al-Wujdi
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Salim ibn_Umar
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-mas_indigenous_oceanic = { # Indigenous Oceanic-Mascaran (MAS)
-	color = hsv { 0.7 0.75 0.63 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul
-		Fadhma
-		Kekelaokalani
-		Naata Nadia
-		Pacidal
-		Souhila
-		Tiahuia
-	}
-	female_common_first_names = {
-		Aicha
-		Lanihau
-		Mindup
-		Nadia
-		Tarore Touria Tuhikura
-		Zina
-	}
-	common_last_names = {
-		Aki
-		Deneche
-		Haili Hakuole Hortense
-		Iaukea
-		Kamakahi Kamauoha Kapaa Kawelo Kaybaybaw
-		Ma_ufanga Maeakafa Maikai Malo Moengangongo
-		Nawahi Nungurray
-		Pua Pukui
-		Totonu
-		Waipa
-		_I_i
-		al-Asfawi al-Jaza_iri al-Misurati al-Murrakushi al-Silawi al-Sirti al-Susawi al-Tanjawi al-Tilimsani al-Trablusi al-Wahrani al-Wujdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Umar
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-mas_european = { # European-Mascaran (MAS)
-	color = hsv { 0.62 0.96 0.22 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Alexandra
-		Fadhma
-		Henriqueta
-		Marie
-		Nadia
-		Slava Souhila
-	}
-	female_common_first_names = {
-		Alette Amina
-		Batoul
-		Lepha
-		Marcia
-		Nadia
-		Penka
-		Touria
-	}
-	common_last_names = {
-		Andreassen
-		Binzegger
-		Cano
-		Dillwyn
-		Eenpalu Ermarth
-		Farnsworth Firea Freudentheil Freycinet
-		Gabashvili Grimsley
-		Hastie Hungerford
-		Lamprakis
-		Nazarbekian
-		Pickett Pitittinellu
-		Rosand
-		Vera Villa Vourvoulis
-		al-Araishi al-Asfawi al-Binzarti al-Jaza_iri al-Misurati al-Murrakushi al-Qabisi al-Silawi al-Sirti al-Trablusi al-Wahrani al-Wujdi
-		ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Halil ibn_Khalid ibn_Muhammad ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-mas_south_asian = { # South Asian-Mascaran (MAS)
-	color = hsv { 0.92 0.71 0.17 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Amina
-		Fadhma
-		Kuranganayani
-		Moran
-		Rahima
-		Touria
-		Yumsangbi
-	}
-	female_common_first_names = {
-		Aicha Amina
-		Durga
-		Fadhma
-		Maji
-		Nadia
-		Parbati
-		Rahima
-	}
-	common_last_names = {
-		Ballal Bjaeen
-		Deneche Doraisami
-		Gabol
-		Kesavadas Khomba Kolhi
-		Mal Mallaah Mehta
-		Nayudu
-		Parvin Phadnis
-		Rajpar Rani Rawat
-		Singh Sirki Sitaramaraju Sob
-		Tajuddin
-		Veeresalingam
-		al-Jaza_iri al-Misurati al-Murrakushi al-Qabisi al-Ribati al-Safaqisi al-Tanjawi al-Tatwani al-Trablusi al-Wahrani al-Warqali
-		ibn_Abd_Allah ibn_Ahmad ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Salim ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-mas_east_asian = { # East Asian-Mascaran (MAS)
-	color = hsv { 0.94 0.78 0.31 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul
-		Fadhma
-		Natsu
-		Oi
-		Rengetsu
-		Shanziang Souhila
-		Touria
-	}
-	female_common_first_names = {
-		Amina
-		Bingheogak
-		Phuntsog
-		Seonhui Souhila
-		Teru Touria
-		Zina
-	}
-	common_last_names = {
-		Cha Chan Chophel
-		Deneche Dzasa
-		Fang
-		Kamio Kawakami Kawamura Kido
-		Lungshar
-		Makino Muto
-		Nee Nire
-		Okada Oku
-		Sakura
-		Ting
-		Ueda
-		Wu
-		Yamakawa Yamamoto
-		al-Annabi al-Araishi al-Asfawi al-Binzarti al-Miknasi al-Qayrawani al-Ribati al-Safaqisi al-Tanjawi al-Tatwani al-Tilimsani al-Tunusi al-Wahrani al-Wujdi
-		ibm_Kamil ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Halil ibn_Hisham ibn_Ja_far
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-mas_african = { # African-Mascaran (MAS)
-	color = hsv { 0.1 0.71 0.47 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Amina
-		Fadhma
-		Krotoa
-		Mabamba
-		Nadia
-		Thandi Touria
-		Veridiana
-	}
-	female_common_first_names = {
-		Matodzi
-		Nadia Ntlo-Kholo
-		Souhila Sy
-		Touria
-		Zenebework Zina
-	}
-	common_last_names = {
-		Afrah Anya-Nya
-		Beri
-		Carmichael
-		Dembele
-		Guillen
-		Hakawona
-		Jacobs Juuk
-		Koro
-		McCarroll Mgayi Mosby Muyila Mwale
-		Nyambe
-		Senyamwisa Songomeno Stephenson
-		Tetela-Kusu
-		Young
-		Zamnagawa
-		al-Araishi al-Asfawi al-Fasi al-Gharyani al-Miknasi al-Misurati al-Qabisi al-Ribati al-Safaqisi al-Silawi al-Tatwani al-Tilimsani al-Warqali al-Wujdi
-		ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Yusuf
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-mas_north_asian = { # North Asian-Mascaran (MAS)
-	color = hsv { 0.35 0.27 0.32 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Amina
-		Batoul Borbak-kis
-		Fadhma
-		Galina
-		Imekanu
-		Oyuungerel
-		Touria
-	}
-	female_common_first_names = {
-		Abahai Amina Anay-kis
-		Batoul
-		Galina
-		Nadia
-		Touria
-		Zoya
-	}
-	common_last_names = {
-		Aterui
-		Bicheldey Bodoo
-		Choibalsan
-		Deneche
-		Genden
-		Jamyan
-		Khovalyg Koshamine
-		Murdorj
-		Namtchylak Nemtushkin Nulgynet
-		Ondar
-		Potanin
-		Sevek Shtyrov Sukhbaatar
-		Tiemei Turushno
-		Xiangying Xingde
-		Yadrintsev
-		al-Annabi al-Araishi al-Asfawi al-Misurati al-Qabisi al-Qayrawani al-Ribati al-Safaqisi al-Silawi al-Susawi al-Tanjawi al-Trablusi
-		ibn_Ahmad ibn_Fuad ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-mas_central_asian = { # Central Asian-Mascaran (MAS)
-	color = hsv { 0.54 0.1 0.52 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Aksoltan Amina
-		Ider
-		Mohlaroyim
-		Samal Souhila
-		Touria
-	}
-	female_common_first_names = {
-		Aicha
-		Guljahon
-		Hazrat
-		Nadia Nazokat
-		Souhila
-		Toktayum
-		Zina
-	}
-	common_last_names = {
-		Agumov Amirkhanov Aytakov
-		Babajan Bahadur Baitursynov Bayramov
-		Faysi
-		Gizzat Gulkhani
-		Ibraimov
-		Jamyan
-		Kamal Khusainov Kutebar_uli
-		Maksum Mazari Murdorj
-		Sukhbaatar Sultan-Galiev
-		Tinchurin
-		Waxitov
-		al-Annabi al-Binzarti al-Gharyani al-Jaza_iri al-Miknasi al-Misurati al-Ribati al-Tanjawi al-Tilimsani al-Trablusi al-Warqali al-Wujdi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ahmad ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Uthman
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-mor_indigenous_american = { # Indigenous American-Moroccan (MOR)
-	color = hsv { 0.85 0.35 0.33 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul
-		Fadhma
-		Lilah
-		Ramona
-		Tonarcy Touria
-		Wakanmaniwin
-		Zina
-	}
-	female_common_first_names = {
-		Aicha Amaranta Amina Anna
-		Batoul
-		Jacqueline
-		Lina
-		Zina
-	}
-	common_last_names = {
-		Almonte Alvarez
-		Broom
-		Canchata
-		Daaxan
-		Frisancho
-		Gleska
-		Kaingang Kiskiyew
-		Lopez
-		Maciel Mankiller Mescalero Mexias
-		Nockman
-		Ocelotl
-		Piche
-		To_tso_nii Toledo
-		Velasquez
-		Wohoi Wolf
-		al-Araishi al-Asfawi al-Gharyani al-Jaza_iri al-Miknasi al-Murrakushi al-Safaqisi al-Sirti al-Tanjawi al-Tilimsani al-Trablusi al-Warqali
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Hasan ibn_Ja_far ibn_Muhammad ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-mor_southeast_asian = { # Southeast Asian-Moroccan (MOR)
-	color = hsv { 0.26 0.9 0.57 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Batoul
-		Fadhma
-		Librada
-		Tahira Teodora
-		Zina Zuhur
-	}
-	female_common_first_names = {
-		Aicha Amina
-		Batoul
-		Nadia
-		Prabha
-		Ros
-		Touria
-		Vichitra
-	}
-	common_last_names = {
-		Barieng Baw
-		Hpu
-		Inswang
-		Khai Kridakorn
-		Mainaky Mangali Mey
-		Nan Nhkum Nitithada Non
-		Ongkili
-		Pak Pun
-		Sali Salihin Sepuh Sli
-		Tinendung
-		Usman
-		al-Annabi al-Araishi al-Asfawi al-Murrakushi al-Qabisi al-Ribati al-Safaqisi al-Silawi al-Sirti al-Wahrani al-Warqali
-		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Fuad ibn_Hasan ibn_Ja_far ibn_Khalid ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-mor_indigenous_oceanic = { # Indigenous Oceanic-Moroccan (MOR)
-	color = hsv { 0.88 0.23 0.08 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Batoul
-		Fadhma
-		Inaina
-		Kala
-		Pauahi
-		Yamup
-		Zina
-	}
-	female_common_first_names = {
-		Aicha Analea
-		Kala
-		Nadia
-		Tauta Touria
-		Whakaawi
-		Zina
-	}
-	common_last_names = {
-		Akina
-		Deneche
-		Hayung Hohopa
-		Kahanamoku Kalama Kanahele Kauhi Kaunamano Kekumano Kenena
-		Maikai
-		Noongar
-		Panena Pukui
-		Raouparah
-		Sasala
-		Tao Tawaia Te_Fuli Tuabayi
-		Ukeke
-		Wangkatha
-		al-Annabi al-Araishi al-Qayrawani al-Safaqisi al-Silawi al-Sirti al-Tatwani al-Tilimsani al-Trablusi al-Wujdi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Halil ibn_Hasan ibn_Khalid ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-mor_european = { # European-Moroccan (MOR)
-	color = hsv { 0.43 0.18 0.21 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Bengta
-		Esther
-		Guila
-		Nadia
-		Pastoriza
-		Souhila
-		Zina
-	}
-	female_common_first_names = {
-		Alexandra Amina
-		Ernestine
-		Fadhma
-		Sylvie
-		Touria
-		Yelena
-		Zina
-	}
-	common_last_names = {
-		Aamisepp
-		Bramwell
-		Calvez Clevenger Coen Colina CrA_ciun
-		Demaria Deneche Dolar
-		Gotteland
-		Konstandyan Kronvalds
-		Loreto
-		Meade
-		Nagy-Sandor
-		Persson
-		Sergio_2 Stadius Stutzer
-		Yepes
-		Zabarce
-		al-Asfawi al-Binzarti al-Fasi al-Miknasi al-Murrakushi al-Silawi al-Sirti al-Susawi al-Tunusi al-Wujdi
-		ibn_Abu_Bakr ibn_Halil ibn_Hasan ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-		van_Marnix
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-mor_south_asian = { # South Asian-Moroccan (MOR)
-	color = hsv { 0.64 0.09 0.65 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Aparna
-		Batoul
-		Fateh
-		Kishore Kuranganayani
-		Touria
-		Zina
-	}
-	female_common_first_names = {
-		Batoul
-		Fadhma
-		Gopikabai
-		Laxmi
-		Sada Sitara Souhila
-		Zina
-	}
-	common_last_names = {
-		Acharya Alokzai Appa_Sahib
-		Bjaeen
-		Devi Dogoi
-		Jarasandh
-		Kapoor Kattabomman
-		Magsi Mallaah Mohaptra
-		Naidu
-		Pansara
-		Rajadhirajasimha Rajpar Ramgarhia Rao Rawat
-		Sitaramaraju Solanki
-		Tiwana
-		al-Annabi al-Araishi al-Fasi al-Gharyani al-Murrakushi al-Qabisi al-Ribati al-Silawi al-Sirti al-Susawi al-Tatwani al-Trablusi al-Wujdi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Mustafa
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-mor_east_asian = { # East Asian-Moroccan (MOR)
-	color = hsv { 0.15 0.85 0.12 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul
-		Chikako
-		Fadhma
-		Nadia
-		Qingtang
-		Sayoko Sunghee
-		Zina
-	}
-	female_common_first_names = {
-		Aicha Amina
-		Jeongildang
-		Kin
-		Lhakpa
-		Nadia
-		Touria
-		Xuanjiao
-	}
-	common_last_names = {
-		Arisugawa
-		Baochen Bo
-		Ch_ok Chung
-		Deneche
-		Guk
-		Inoue
-		Kido Kuroda
-		Lungshar
-		Nakamuta
-		Oyama
-		Phach Phung
-		Shatra Sun Suzuki
-		Tachibana Trieu
-		Vue
-		Xiuqing
-		Zhao
-		al-Fasi al-Misurati al-Murrakushi al-Qayrawani al-Safaqisi al-Silawi al-Susawi al-Tanjawi al-Tilimsani al-Wujdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Ishaq ibn_Khalid ibn_Salim ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-mor_african = { # African-Moroccan (MOR)
-	color = hsv { 0.02 0.61 0.07 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Adeline Amina
-		Janie
-		Khalida
-		Nadia
-		Samia
-		Touria
-		Zina
-	}
-	female_common_first_names = {
-		Amarya
-		Batoul
-		Caroline
-		Fadhma
-		Marie-Claire
-		Nadia Nawaguma
-		Zina
-	}
-	common_last_names = {
-		Akperan
-		Badl Broh Bulungute
-		Chambers
-		Gooch Goodridge
-		Hano Hilton Horton
-		Jahidi Jeune
-		Lherisson
-		Pozo
-		Robinson
-		Seged Stollmeyer
-		Toure
-		Usufu
-		Witbooi
-		al-Annabi al-Araishi al-Asfawi al-Binzarti al-Fasi al-Misurati al-Murrakushi al-Qabisi al-Qayrawani al-Ribati al-Tanjawi al-Tatwani al-Tunusi al-Wujdi
-		dan_Tyeba dos_Reis
-		ibm_Kamil ibn_Abu_Bakr ibn_Ahmad ibn_Halil ibn_Hisham ibn_Muhammad ibn_Mustafa ibn_Salim
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-mor_north_asian = { # North Asian-Moroccan (MOR)
-	color = hsv { 0.62 0.57 0.7 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Amina
-		Fadhma
-		Kara-Kat Khertek
-		Touria Tuyaa
-		Xingzhen
-		Zina
-	}
-	female_common_first_names = {
-		Amina
-		Bayartsetseg Belek-maa
-		Fadhma
-		Haru
-		Linggui
-		Souhila
-		Zina
-	}
-	common_last_names = {
-		Amar Ando Aterui
-		Bicheldey
-		Khovalyg
-		Linge
-		Murdorj
-		Namtchylak Nemtushkin
-		Potanin
-		Sat Sevek Shchapov Shishigin Shtyrov
-		Tiemei Toka Tumat Turushno
-		Vanchinbalyn
-		Xingde
-		Yadrintsev
-		al-Asfawi al-Jaza_iri al-Miknasi al-Misurati al-Silawi al-Sirti al-Susawi al-Tanjawi al-Trablusi al-Tunusi al-Wahrani
-		ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Mustafa ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-mor_central_asian = { # Central Asian-Moroccan (MOR)
-	color = hsv { 0.51 0.65 0.01 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aisha Amina
-		Batoul
-		Kiran
-		Semsat Shaima Souhila
-		Touria
-	}
-	female_common_first_names = {
-		Aicha
-		Mohlaroyim
-		Nadia
-		Souhila
-		Toktayum Touria
-		Yulduz
-		Zamira
-	}
-	common_last_names = {
-		Abdulbaqi Agumov
-		Bugti
-		Chagdarjav
-		Damolla Dulatuli
-		Genden Gurmani
-		Ibrahim
-		Keshtmand
-		Maksum Masanchi Muhammad_uli Murdorj
-		Naqshbandi
-		Qasim
-		Shinwari
-		Taunsvi Tinchurin Tomorbaatar Tore
-		Yamasev
-		al-Annabi al-Asfawi al-Binzarti al-Fasi al-Gharyani al-Miknasi al-Misurati al-Qabisi al-Ribati al-Silawi al-Sirti al-Trablusi al-Wahrani al-Wujdi
-		ibm_Kamil ibn_Abu_Bakr ibn_Ahmad ibn_Hasan ibn_Ja_far ibn_Muhammad ibn_Salim ibn_Umar
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
 }
 
 boer_indigenous_american = { # Indigenous American-Boer (NAL ORA TRN)
@@ -81836,387 +76977,6 @@ sok_central_asian = { # Central Asian-Sokoto (SOK)
 		1 = central_asian
 	}
 	graphics = african
-}
-
-maghrebi_indigenous_american = { # Indigenous American-Maghrebi (TRI TUN)
-	color = hsv { 0.88 0.03 0.14 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Batoul
-		Cristina
-		Janequeo
-		Ruth
-		Souhila
-		Touria
-		Wakhan_Inazin_Win
-	}
-	female_common_first_names = {
-		Barbara Batoul
-		Cristina
-		Fadhma
-		Jovita
-		Pamahas
-		Souhila
-		Zina
-	}
-	common_last_names = {
-		Alvarez Anderson Awiakta
-		Canul
-		Daaxan
-		Geeska Gomez Guaman
-		Haymond Huste
-		Irgittuq
-		Jeiko Jones
-		Machaca Melgarejo
-		Nahuel
-		Pek
-		Tecu Torres Toter
-		Uliyuu
-		Xavante
-		al-Araishi al-Binzarti al-Fasi al-Jaza_iri al-Miknasi al-Misurati al-Qabisi al-Sirti al-Tanjawi al-Tatwani al-Tilimsani al-Trablusi al-Warqali
-		ibm_Kamil ibn_Abd_Allah ibn_Ahmad ibn_Ali ibn_Halil ibn_Hisham ibn_Khalid ibn_Muhammad ibn_Mustafa
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-maghrebi_southeast_asian = { # Southeast Asian-Maghrebi (TRI TUN)
-	color = hsv { 0.89 0.33 0.49 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Aishah Amina
-		Batoul
-		Chandra
-		Faridah
-		Souhila
-		Teodora
-	}
-	female_common_first_names = {
-		Amina
-		Batoul
-		Hsinbyumashin
-		Laisa Librada
-		Nadia
-		Zina Zuhur
-	}
-	common_last_names = {
-		Amin
-		Bun Bunnag
-		Chan Cheng
-		Diwa
-		Gajah
-		Janjalani
-		Khai Kitingan
-		Leng Longga
-		Marip
-		Nitithada
-		Pak Phahonyothin
-		Raja_Inu
-		Salihin Sang Saw
-		Weisapy
-		al-Annabi al-Araishi al-Asfawi al-Binzarti al-Jaza_iri al-Marhum al-Qabisi al-Safaqisi al-Silawi al-Sirti al-Tanjawi al-Tunusi al-Wujdi
-		ibm_Kamil ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-maghrebi_indigenous_oceanic = { # Indigenous Oceanic-Maghrebi (TRI TUN)
-	color = hsv { 0.35 0.57 0.18 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	male_common_first_names = {
-		Ado Aicha Alanieta
-		Fadhma
-		Inaina
-		Mona
-		Souhila
-		Touria
-	}
-	female_common_first_names = {
-		Amina
-		Batoul Biho
-		Eomien
-		Inaina
-		Maile
-		Nadia
-		Zina
-	}
-	common_last_names = {
-		Akina Alapai
-		Bunurong
-		Hayung Hiwauli Ho_opi_i
-		Kaluna Kanahele Kawelo
-		Ma_ufanga Maikai Malo Mullagh
-		Nawahi Nowlein
-		Palalin
-		Qaraniqio
-		Raouparah Ryuzo
-		Te_Fuli Thao
-		Ukeke
-		al-Annabi al-Gharyani al-Jaza_iri al-Ribati al-Safaqisi al-Susawi al-Tanjawi al-Tatwani al-Trablusi al-Tunusi al-Wahrani al-Wujdi
-		ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Halil ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-maghrebi_european = { # European-Maghrebi (TRI TUN)
-	color = hsv { 0.94 0.73 0.09 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	male_common_first_names = {
-		Fadhma
-		Josepha
-		Maria_Joaquina Mattea
-		Souhila
-		Touria
-		Viviana
-		Zina
-	}
-	female_common_first_names = {
-		Amelia Amida Amina Anastasia
-		Batoul
-		Souhila
-		TerE_sa
-		Zina
-	}
-	common_last_names = {
-		Albeniz Asdvadzadrian Authement
-		Ballesteros Barrientos BiO_rd Brialmont Burdet Burton
-		Casares Cosenz
-		Dragomirov
-		Gago
-		Kerr
-		Logoreci
-		Palatinu Petrunov Pierangeli
-		Srebrnic
-		Tessier
-		Vela Voinard
-		al-Jaza_iri al-Ribati al-Safaqisi al-Tanjawi al-Tatwani al-Tilimsani al-Wahrani al-Warqali al-Wujdi
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Salim ibn_Umar ibn_Yusuf
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-maghrebi_south_asian = { # South Asian-Maghrebi (TRI TUN)
-	color = hsv { 0.74 0.13 0.93 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Amina
-		Kishore
-		Nadia
-		Rahima
-		Souhila
-		Tarana Touria
-		Umabai
-	}
-	female_common_first_names = {
-		Aicha Amina Anuradha
-		Batoul Bibhusita
-		Souhila Syeda
-		Thangamma
-	}
-	common_last_names = {
-		Bachittar_Singh Ballal
-		Chaudhury
-		Damjee Deneche Devi Doraisami
-		Gabol Gujar
-		Hanumathu
-		Jawansher
-		Kalpar Kapoor Kaur Kesavadas Kunwar
-		Mishra Mohite
-		Nayudu
-		Rajasimha Rayanna
-		Sirki Sob
-		al-Araishi al-Asfawi al-Binzarti al-Gharyani al-Jaza_iri al-Qabisi al-Tanjawi al-Tilimsani al-Tunusi al-Wahrani al-Warqali al-Wujdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Halil ibn_Hasan ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-maghrebi_east_asian = { # East Asian-Maghrebi (TRI TUN)
-	color = hsv { 0.26 0.79 0.24 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Amina
-		Batoul
-		Kin
-		Sanniang Souhila
-		Touria Toyoko
-		Yunjidang
-	}
-	female_common_first_names = {
-		Aicha Asako
-		Hwahyeop
-		Nadia
-		Rengetsu
-		Souhila
-		Taiqing Touria
-	}
-	common_last_names = {
-		Ch_ok Cha Congwen
-		Hau Honjo
-		Im
-		Jiang Jip
-		Kanin Kuroda
-		Ma
-		Nee Nire Nozu
-		Sao Seon Shu
-		Tamon Tashi Thao
-		Xin
-		Yamaya
-		al-Araishi al-Fasi al-Gharyani al-Jaza_iri al-Murrakushi al-Qabisi al-Ribati al-Sirti al-Tilimsani al-Tunusi al-Wahrani al-Warqali al-Wujdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-maghrebi_african = { # African-Maghrebi (TRI TUN)
-	color = hsv { 0.42 0.96 0.86 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Amina
-		Fatoumata
-		Nadia Nalubowa Nandi
-		Souhila
-		Touty
-	}
-	female_common_first_names = {
-		Ajok Amina
-		Cubah
-		Laakeeri
-		Souhila
-		Touria Tsakana
-		Zina
-	}
-	common_last_names = {
-		Akook Aluor Aranha Aydahis Ayuel
-		Balete Bolia
-		Deneche Dyara
-		Edmonson Ermanala
-		Forten
-		Guillen
-		Khoza
-		Lerotholi
-		Ngonge
-		Overall
-		Pecanha
-		Ramanantsoa Rhadebe
-		Sengele
-		Talbert Tonmansa
-		al-Annabi al-Araishi al-Asfawi al-Binzarti al-Fasi al-Miknasi al-Murrakushi al-Warqali
-		ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-maghrebi_north_asian = { # North Asian-Maghrebi (TRI TUN)
-	color = hsv { 0.26 0.66 0.47 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Anay-kis
-		Batoul Borbak-kis
-		Fadhma
-		Nadia
-		Souhila
-		Tuyaa
-		Umeko
-	}
-	female_common_first_names = {
-		Amina
-		Belek-maa
-		Fadhma
-		Linggui
-		Nadia
-		Sonomyn
-		Touria
-		Wengjing
-	}
-	common_last_names = {
-		Ando Aterui
-		Bilyaletdinov Bodoo
-		Chagdarjav Chaoke
-		Damdinbazar
-		Jamyan
-		Keutoranke Khovalyg Kuular Kuvezin
-		Munzuk Murdorj
-		Namtchylak Nulgynet
-		Potanin
-		Tiemei Toka Tomorbaatar Tumat
-		Yadrintsev
-		al-Araishi al-Asfawi al-Jaza_iri al-Miknasi al-Safaqisi al-Silawi al-Susawi al-Tatwani al-Trablusi al-Wahrani
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-maghrebi_central_asian = { # Central Asian-Maghrebi (TRI TUN)
-	color = hsv { 0.87 0.84 0.7 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aksoltan Amina
-		Batoul
-		Fadhma
-		Gozel Gulnazar Gulrukh
-		Touria
-	}
-	female_common_first_names = {
-		Batoul
-		Nadia Nilofar
-		Shaima Sonomyn Souhila
-		Touria
-		Zilola
-	}
-	common_last_names = {
-		Arif
-		Babajan Bugti
-		Dulatuli
-		Gizzat Gulkhani
-		Ibragimov Ibrahim Ibraimov
-		Jan
-		Kasym Konanbai_uli Kutebar
-		Masanchi Murdorj
-		Qasim
-		Shoshak-ula
-		Tinchurin Tukay
-		Yamasev Yanbayev Yazdani
-		al-Annabi al-Asfawi al-Fasi al-Gharyani al-Jaza_iri al-Misurati al-Qayrawani al-Ribati al-Safaqisi al-Sirti al-Tatwani al-Tunusi al-Warqali al-Wujdi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Umar
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
 }
 
 swahili_indigenous_american = { # Indigenous American-Swahili (ZAN)
@@ -98264,256 +93024,6 @@ bambara_central_asian = { # Central Asian-Bambara (KRT SGU)
 	graphics = african
 }
 
-bidan_indigenous_american = { # Indigenous American-Bidan (TRZ OUA)
-	color = hsv { 0.01 0.44 0.72 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Ines
-		Sayyida
-	}
-	female_common_first_names = {
-		Fatima
-		Mary
-	}
-	common_last_names = {
-		Crawfeeder Cusurichi
-		Jones
-		Melifilu Morales
-		Pop
-		Rushd
-		Tufail
-		Ziyad Zuhr
-		al-Baitar al-Zarqali
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-bidan_southeast_asian = { # Southeast Asian-Bidan (TRZ OUA)
-	color = hsv { 0.01 0.45 0.23 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Fatima
-		Sunarti
-	}
-	female_common_first_names = {
-		Charm
-		Sayyida
-	}
-	common_last_names = {
-		Alaeddin
-		Bendahara
-		Firnas
-		Hung
-		Rushd
-		Saw Sin
-		Tie Tufail
-		al-Baitar al-Idrisi al-Majriti
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-bidan_indigenous_oceanic = { # Indigenous Oceanic-Bidan (TRZ OUA)
-	color = hsv { 0.04 0.62 0.52 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Fatima
-		Kekelaokalani
-	}
-	female_common_first_names = {
-		Mavivo
-		Sayyida
-	}
-	common_last_names = {
-		Baiteke Bajjah
-		Firnas
-		Kahanamoku Kahauolopua Kekumano
-		Nainoa
-		Pacidal
-		Ziyad Zuhr
-		al-Majriti al-Qalasadi
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-bidan_european = { # European-Bidan (TRZ OUA)
-	color = hsv { 0.99 0.15 0.68 }
-	religion = sunni
-	traits = { european_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Charlotte
-		Fatima
-	}
-	female_common_first_names = {
-		Christina
-		Sayyida
-	}
-	common_last_names = {
-		Andries
-		Bajjah Baker
-		Firnas
-		Globocnik
-		Malish Mandzhukov Moser
-		Rushd
-		al-Majriti al-Qalasadi al-Rahman
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-bidan_south_asian = { # South Asian-Bidan (TRZ OUA)
-	color = hsv { 0.16 0.89 0.33 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Divyeshwari
-		Fatima
-	}
-	female_common_first_names = {
-		Dipali
-		Fatima
-	}
-	common_last_names = {
-		Ambani
-		Bamzai Bowa_Sahib
-		Firnas
-		Khaldon
-		Narendrasimha
-		Ram
-		Sarki
-		Ziyad
-		al-Baitar al-Majriti al-Zarqali
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-bidan_east_asian = { # East Asian-Bidan (TRZ OUA)
-	color = hsv { 0.93 0.29 0.46 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Fatima
-		Junying
-	}
-	female_common_first_names = {
-		Fatima
-		Rengetsu
-	}
-	common_last_names = {
-		Dong Dzasa
-		Fengjia
-		Rushd
-		Tamon Terauchi
-		Uryu
-		Zuhr
-		al-Baitar al-Idrisi al-Majriti al-Zarqali
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-bidan_african = { # African-Bidan (TRZ OUA)
-	color = hsv { 0.61 0.33 0.39 }
-	religion = sunni
-	traits = { african_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Channa
-		Sayyida
-	}
-	female_common_first_names = {
-		Fatima
-		Josephine
-	}
-	common_last_names = {
-		Firnas
-		Khaldon
-		Mayrumfa
-		Nkutu
-		Tufail
-		Ubium
-		Witbooi
-		Zuhr
-		al-Hajj al-Idrisi al-Zarqali
-		kaMpande
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = african
-}
-
-bidan_north_asian = { # North Asian-Bidan (TRZ OUA)
-	color = hsv { 0.92 0.08 0.6 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Bayartsetseg
-		Sayyida
-	}
-	female_common_first_names = {
-		Anay-kis
-		Sayyida
-	}
-	common_last_names = {
-		Bajjah
-		Khovalyg
-		Pinigin
-		Shchapov Shishigin
-		Toka
-		Zhanshan Zuhr
-		al-Idrisi al-Majriti al-Rahman al-Zarqali
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-bidan_central_asian = { # Central Asian-Bidan (TRZ OUA)
-	color = hsv { 0.53 0.43 0.06 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking west_african_culture_group }
-	male_common_first_names = {
-		Dilraba
-		Fatima
-	}
-	female_common_first_names = {
-		Asylgul
-		Sayyida
-	}
-	common_last_names = {
-		Arif
-		Bayramov Borhan Bugti
-		Chagdarjav
-		Khaldon
-		Qambari
-		Ziyad Zuhr
-		al-Majriti al-Rahman al-Zarqali
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
 mande_indigenous_american = { # Indigenous American-Mande (KBU SRR SSU MDK KBD)
 	color = hsv { 0.46 0.58 0.74 }
 	religion = sunni
@@ -106599,402 +101109,6 @@ brg_central_asian = { # Central Asian-Borgu (BRG)
 		1 = central_asian
 	}
 	graphics = african
-}
-
-mgb_indigenous_american = { # Indigenous American-Maghrebi (MGB)
-	color = hsv { 0.17 0.43 0.45 }
-	religion = sunni
-	traits = { indigenous_american_heritage arab_speaking }
-	male_common_first_names = {
-		Amina
-		Batoul
-		Casiguaya
-		Jadal_q-eganga
-		Nanawu
-		Sadie
-		Touria
-		Zina
-	}
-	female_common_first_names = {
-		Aicha
-		Clara
-		Fadhma
-		Helen
-		Paula Pi_tamaka
-		Souhila
-		Zina
-	}
-	common_last_names = {
-		Ahuactzin Alvarez Awiakta
-		Broom
-		Cabrera Cahoost Cajigas Crants
-		Da_ghaaii Dick
-		Follis Frisancho
-		Johnson
-		Mayes Merida Muskrat
-		Neal
-		Pillancar
-		Torga
-		Velasquez
-		Wickliff Wolf
-		al-Annabi al-Araishi al-Asfawi al-Qayrawani al-Safaqisi al-Sirti al-Susawi al-Trablusi al-Wahrani al-Warqali
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-mgb_southeast_asian = { # Southeast Asian-Maghrebi (MGB)
-	color = hsv { 0.03 0.76 0.6 }
-	religion = sunni
-	traits = { southeast_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Amina
-		Bawk_Ja
-		Samira Sirikit Souhila
-		Touria
-		Vara
-		Zina
-	}
-	female_common_first_names = {
-		Amina
-		Batoul
-		Pun
-		Sari Souhila
-		Thanh Thao Touria
-	}
-	common_last_names = {
-		Arellano
-		Bangun Bendahara Berasa
-		Daukom Deneche Diaz_2
-		Kyi
-		Lahpai Lilipaly
-		Mabini
-		Ne_Myo
-		Pak Pasi Phonphayuhasena
-		Riayat_Shah
-		Sang Sepuh Som
-		Tajul Than Tuan
-		Usman
-		al-Asfawi al-Fasi al-Gharyani al-Miknasi al-Misurati al-Murrakushi al-Qabisi al-Ribati al-Safaqisi al-Sirti al-Susawi al-Tatwani al-Tilimsani al-Wujdi
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Hasan ibn_Hisham ibn_Khalid
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
-}
-
-mgb_indigenous_oceanic = { # Indigenous Oceanic-Maghrebi (MGB)
-	color = hsv { 0.84 0.7 0.95 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Amina
-		Batoul
-		Kamamalu
-		Mayaw
-		Souhila Sumay
-		Tarore
-	}
-	female_common_first_names = {
-		Aicha Amina
-		Fadhma
-		Kahupeka
-		Laura
-		Maria Mevevo
-		Souhila
-	}
-	common_last_names = {
-		Aki Alapai
-		Bipikane
-		Hakuole Hortense
-		Isqaqavut
-		Kamauoha Karotu Kauhi Kekuku
-		Maikai Mensile
-		Nahaolelua Noongar
-		Pacidal
-		Qaraniqio
-		Sapwasap
-		Tao
-		Ukeke
-		Waiamau Wangkatha
-		_I_i
-		al-Annabi al-Araishi al-Asfawi al-Fasi al-Jaza_iri al-Miknasi al-Murrakushi al-Qayrawani al-Sirti al-Susawi al-Tatwani al-Tilimsani
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Fuad ibn_Ishaq ibn_Ja_far ibn_Muhammad ibn_Mustafa ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-mgb_european = { # European-Maghrebi (MGB)
-	color = hsv { 0.02 0.92 0.82 }
-	religion = sunni
-	traits = { european_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Amina
-		Debora
-		Fadhma
-		Laskarina
-		Nadia
-		Ottaliana
-		Zsuzsanna
-	}
-	female_common_first_names = {
-		Aicha
-		Fadhma
-		Gertrud Giuseppina
-		Isobel
-		Minka
-		Souhila
-		Touria
-	}
-	common_last_names = {
-		Aranzadi Avizienis
-		Cornero
-		Dominguez
-		Gio Griskevicius
-		Jervan
-		King
-		McIlwraith Mermes
-		NystrO_m
-		Prieur
-		Sachs Santangelo Siilasvuo
-		Tajonar Tasso
-		Upton
-		Vedoya Vogt
-		Warnes
-		al-Gharyani al-Jaza_iri al-Misurati al-Qabisi al-Silawi al-Tanjawi al-Tatwani al-Trablusi al-Wahrani al-Wujdi
-		de_Lea_Plaza
-		ibm_Kamil ibn_Abu_Bakr ibn_Fuad ibn_Halil ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-mgb_south_asian = { # South Asian-Maghrebi (MGB)
-	color = hsv { 0.87 0.26 0.17 }
-	religion = sunni
-	traits = { south_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Nadia
-		Parbati
-		Rama
-		Savita Soyarabai
-		Touria
-		Zina
-	}
-	female_common_first_names = {
-		Amina
-		Lata
-		Nadia
-		Sudhamani
-		Tarana Touria
-		Yumsangbi
-		Zina
-	}
-	common_last_names = {
-		Appa_Sahib
-		Ballala Bhatti Bora
-		Chandio
-		Damjee Das Debi Deneche Deshmukh
-		Hanumathu
-		Janak
-		Kesavadas
-		Magsi Mishra Mohaptra Muhammad
-		Nalwa
-		Phadnis
-		Sarfaraz Shekha Sob Solangi
-		al-Annabi al-Binzarti al-Gharyani al-Jaza_iri al-Miknasi al-Murrakushi al-Qabisi al-Sirti al-Tatwani al-Tilimsani
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Halil ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Salim ibn_Umar
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-mgb_east_asian = { # East Asian-Maghrebi (MGB)
-	color = hsv { 0.46 0.26 0.13 }
-	religion = sunni
-	traits = { east_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Asako
-		Ginko
-		Nadia
-		Souhila
-		Tsewang Tsuneko
-		Zina
-	}
-	female_common_first_names = {
-		Aicha
-		Batoul
-		Nadia
-		Shih Sunghee
-		Xiefen Xiugu
-		Zina
-	}
-	common_last_names = {
-		Deneche
-		Guk
-		Hasegawa Hwan
-		Jiang
-		Kataoka
-		Lyfoung
-		Makino Masaki Mok Muto
-		Oku
-		Pao Phung
-		Sao Sato Seo Shibayama Shimamura
-		Takasugi
-		Xiuquan
-		Yamakawa Yamaya
-		al-Annabi al-Araishi al-Asfawi al-Fasi al-Gharyani al-Jaza_iri al-Misurati al-Qabisi al-Qayrawani al-Tanjawi al-Tatwani al-Tunusi al-Wahrani
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Fuad ibn_Hasan ibn_Khalid ibn_Salim ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-mgb_african = { # African-Maghrebi (MGB)
-	color = hsv { 0.98 0.86 0.5 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Batoul
-		Emtithal
-		Fadhma
-		Marie-Madeleine
-		Niyakire
-		Sehin_Mikael Souhila
-		Zina
-	}
-	female_common_first_names = {
-		Amina
-		Bettiola
-		Josephine
-		Nadia Ntlo-Kholo
-		Octavia
-		Souhila
-		Zina
-	}
-	common_last_names = {
-		Balozi Boakai
-		Cheeseman
-		Deneche Derret_ibn_Jawda
-		Iregi
-		Jabari
-		Kandie Keenadiid Kiarie Kony
-		Malokotela Melekot Mirambo
-		Nseenene Nyandane Nyondo
-		Planchet
-		Rodrigues
-		Serushambo Snowden
-		al-Annabi al-Araishi al-Gharyani al-Miknasi al-Qabisi al-Qayrawani al-Ribati al-Safaqisi al-Silawi al-Sirti al-Susawi al-Tanjawi al-Tunusi al-Warqali
-		bi_Salifu
-		ibn_Abd_Allah ibn_Abu_Bakr ibn_Ali ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Salim
-		wad_Akwot
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-mgb_north_asian = { # North Asian-Maghrebi (MGB)
-	color = hsv { 0.49 0.85 0.82 }
-	religion = sunni
-	traits = { north_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha
-		Fadhma
-		Galina
-		Imekanu
-		Khertek
-		Sardana
-		Touria
-		Zina
-	}
-	female_common_first_names = {
-		Aicha Anna
-		Fadhma
-		Haru
-		Shizue Souhila
-		Tahkonanna
-		Zina
-	}
-	common_last_names = {
-		Ando Aterui
-		Bicheldey Bodoo
-		Deneche
-		Jamyan
-		Keutoranke Krakovetsky
-		Nemtushkin
-		Ondar
-		Shaimiev Shangzhi Shashkov Shchapov Shoygu Shtyrov Sukhbaatar
-		Tiemei Tserendorj Tumat
-		Vanchinbalyn
-		Yadrintsev
-		Zhanshan
-		al-Binzarti al-Misurati al-Qayrawani al-Ribati al-Silawi al-Sirti al-Susawi al-Trablusi al-Tunusi al-Wahrani al-Warqali
-		ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Hisham ibn_Ja_far ibn_Mustafa ibn_Salim ibn_Uthman
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-mgb_central_asian = { # Central Asian-Maghrebi (MGB)
-	color = hsv { 0.04 0.59 0.17 }
-	religion = sunni
-	traits = { central_asian_heritage arab_speaking }
-	male_common_first_names = {
-		Aisha Amina
-		Bakhargul
-		Gulimina
-		Khursheda
-		Nadia
-		Touria
-		Zina
-	}
-	female_common_first_names = {
-		Aisha
-		Nadia
-		Roza
-		Sima Souhila
-		Touria
-		Zamira Zina
-	}
-	common_last_names = {
-		Agumov Ahmedani Amirkhanov
-		Balkhi Bodoo Bukhari
-		Choibalsan
-		Damolla Deneche
-		Genden
-		Hamdan
-		Jamyan
-		Khusainov
-		Mazari
-		Nurali
-		Qambari Qasim_uli Qurbani
-		Tinchurin Tomorbaatar Tore Tserendorj
-		Waxitov
-		al-Annabi al-Gharyani al-Misurati al-Murrakushi al-Qayrawani al-Silawi al-Tanjawi al-Trablusi al-Tunusi al-Wahrani
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Mustafa
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
 }
 
 hawaiian_indigenous_american = { # Indigenous American-Hawaiian (HAW)

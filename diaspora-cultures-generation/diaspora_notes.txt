@@ -7,6 +7,8 @@ afro_caribbean - Caribbean area-Anglophone, African
 afro_caribeno - Caribbean area-Hispanophone, African
 caribeno - Caribbean area-Hispanophone, European
 afro_antillean - Caribbean area-Francophone (+ Louisiana), African
+haratin - Maghreb, African
+bidan - Mauritania, Middle Eastern
 
 Files on Windows: D:\SteamLibrary\steamapps\common\Victoria 3\game
 
@@ -15,21 +17,23 @@ Some cultures/tags are united with others:
     icelandic, swedish, danish, norwegian -> scandinavian
     north_italian, south_italian -> italian
     british, scottish -> british
-    north_german, south_german -> german
+    north_german, south_german -> german (protestant)
     yankee, dixie -> american
     anglo_canadian -> canadian
     franco_canadian -> quebecois
     brazilian, amazonic, nordestino, paulista, sulista -> brazilian
     han, hakka, min, yue -> chinese
     amhara, oromo, tigray -> ethiopian
+    maghrebi, bidan, berber (some) -> maghrebi
+    mashriqi, misri, yemenite, bedouin -> arab (sunni)
 
 Most others just use the country name to name the diaspora
-    Exceptions: maghrebi, bedouin, yemenite, dutch, platinean, miskito, nahua
+    Exceptions: dutch, platinean, miskito, nahua
 
 The South American cultures need to be accounted for (along with all other culture switches)
 Every instance of added homelands also needs to be accounted for
-Do we even need the cultural groups?
 Maybe add Latin Americans as a group? Maybe remove North Asians?
+Need to correct the heritage for haratin
 
 Native Americans need to not immediately get assimilated in the US or Canada
 Also Africans in South Africa or Oceanians in Australia

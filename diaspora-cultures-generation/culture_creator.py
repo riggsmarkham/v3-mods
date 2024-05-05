@@ -291,7 +291,7 @@ special_culture_list = [
     UnitedCultures("Indonesian", "javan", ['IDN']),
     UnitedCultures("Chinese", "han",
                    ['CHI', 'HNA', 'AHU', 'ZHI', 'SHN', 'GUI', 'GNG', 'SIH', 'SHA', 'XIB', 'TPG', 'LAN',
-                    'FRS', 'YUE']),
+                    'FRS', 'YUE']), # All han_chinese cultures
     UnitedCultures("Scandinavian", "swedish",
                    ['SCA', 'SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL']),
     UnitedCultures("Italian", "north_italian",
@@ -302,7 +302,7 @@ special_culture_list = [
                    ['GER', 'PRU', 'WES', 'POM', 'ANH', 'BRA', 'BRE', 'DZG', 'FRM', 'HAM', 'HAN', 'HES',
                     'HOL', 'LUB', 'MEC', 'NAS', 'OLD', 'SAX', 'NGF', 'COB', 'MEI', 'WEI', 'SCW', 'HEK',
                     'LIP', 'SCM', 'MST', 'WLD', 'RHE', 'AUS', 'BAD', 'BAV', 'WUR', 'SGF', 'HOH', 'SCH',
-                    'HRE', 'RHN']),
+                    'HRE', 'RHN']), # Maybe remove HRE
     UnitedCultures("American", "yankee",
                    ['USA', 'CSA', 'FSA', 'CAL', 'DES', 'TEX', 'NEN', 'ORG', 'UOM', 'NCR', 'SCR', 'CLI',
                     'GRG', 'FLR']),
@@ -312,7 +312,12 @@ special_culture_list = [
     UnitedCultures("Brazilian", "brazilian",
                    ['BRZ', 'MNG', 'PRA', 'BHI', 'EQT', 'PAU', 'PNI', 'CTR']),
     UnitedCultures("Ethiopian", "amhara",
-                   ['ETH', 'SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG'])
+                   ['ETH', 'SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG']),
+    UnitedCultures("Maghrebi", "maghrebi",
+                   ['ALD', 'CON', 'MAS', 'MOR', 'MGB', 'TRI', 'TUN', 'TRZ', 'OUA']), # SAH, TUG, AIT are only berber
+    UnitedCultures("Arab", "bedouin",
+                   ['ARA', 'EOT', 'EGY', 'IRQ', 'SYR', 'LEB', 'PAL', 'ABU', 'HDJ', 'NEJ', 'OMA', 'JAB',
+                    'BHN', 'MAH', 'KAT', 'LAH', 'YEM', 'ZAI'])
 ]
 
 def special_cultures_to_dict(special_culture_list):
