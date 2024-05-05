@@ -281,27 +281,46 @@ heritage_list = [
 ]
 
 class UnitedCultures:
-    def __init__(self, name, tags, original_culture):
+    def __init__(self, name, original_culture, tags):
         self.name = name
-        self.tags = tags
         self.original_culture = original_culture
+        self.tags = tags
 
-special_cultures_list = [
-    UnitedCultures("Indian", ['BHT'], 'marathi'),
-    UnitedCultures("Indonesian", ['IDN'], 'javan'),
-    UnitedCultures("Chinese", ['CHI'], 'han'),
-    UnitedCultures("Scandinavian", ['SCA', 'SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'], "swedish")
+special_culture_list = [
+    UnitedCultures("Indian", "marathi", ['BHT']),
+    UnitedCultures("Indonesian", "javan", ['IDN']),
+    UnitedCultures("Chinese", "han", ['CHI']),
+    UnitedCultures("Scandinavian", "swedish",
+                   ['SCA', 'SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'])
 ]
 
-def create_diaspora_cultures(countries, cultures, heritages) -> list:
+def special_cultures_to_dict(special_culture_list):
+    special_culture_dict = dict()
+    for united_culture in special_culture_list:
+        for tag in united_culture.tags:
+            special_culture_dict[tag] = united_culture
+    return special_culture_dict
+
+special_culture_dict = special_cultures_to_dict(special_culture_list)
+
+def create_diaspora_cultures(countries, cultures, heritages, special_cultures) -> list:
     new_cultures = []
     new_culture_dict = {}
     for code, country in countries.items():
-        source_culture = cultures[country['cultures'][0]]
-        if code in special_dict:
-            source_culture = cultures[special_dict[code]]
-        key = code.lower() if len(country['cultures']) > 1 else source_culture.code
-        name_suffix = country_adj_dict[code] if len(country['cultures']) > 1 else culture_name_dict[key]
+        source_culture, key, name_suffix = None, "", ""
+        if code in special_cultures:
+            source_culture = cultures[special_cultures[code].original_culture]
+            key = special_cultures[code].name.lower()
+            name_suffix = special_cultures[code].name
+        elif len(country['cultures']) > 1:
+            source_culture = cultures[country['cultures'][0]]
+            key = code.lower()
+            name_suffix = country_adj_dict[code]
+        else:
+            source_culture = cultures[country['cultures'][0]]
+            key = source_culture.code
+            name_suffix = culture_name_dict[key]
+
         if key not in new_culture_dict:
             new_culture_list = []
             for heritage in filter(lambda x: x.code != source_culture.heritage, heritages):
@@ -345,7 +364,7 @@ def write_cultures_to_files(cultures, culture_filename, culture_name_filename):
 
 culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
 culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures_l_english.yml"
-new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list)
+new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list, special_culture_dict)
 write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
 
 def write_assignment_effect(cultures, filename):
