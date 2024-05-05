@@ -291,7 +291,9 @@ special_culture_list = [
     UnitedCultures("Indonesian", "javan", ['IDN']),
     UnitedCultures("Chinese", "han", ['CHI']),
     UnitedCultures("Scandinavian", "swedish",
-                   ['SCA', 'SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'])
+                   ['SCA', 'SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL']),
+    UnitedCultures("Italian", "north_italian",
+                   ['ITA', 'LOM', 'LUC', 'MOD', 'PAP', 'PAR', 'SAR', 'TRE', 'TUS', 'VEN', 'RSM', 'SIC'])
 ]
 
 def special_cultures_to_dict(special_culture_list):

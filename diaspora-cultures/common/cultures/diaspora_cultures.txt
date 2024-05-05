@@ -9971,64 +9971,62 @@ japanese_central_asian = { # Central Asian-Japanese (JAP)
 	graphics = east_asian
 }
 
-ita_indigenous_american = { # Indigenous American-Italian (ITA)
-	color = hsv { 0.03 0.77 0.36 }
+italian_indigenous_american = { # Indigenous American-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.64 0.71 0.18 }
 	religion = catholic
 	traits = { indigenous_american_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Anna
-		Blance
-		Cassandra Claudia Cristina
-		Eliza
-		Giovannella
-		Livia Lucrezia
-		Maria Methoataske
-		Rosalina
-		Sofia
-		Topahhdewin
+		Amaranta
+		Beatrice
+		Cassandra Cristina
+		Elena
+		Lucrezia
+		Maria Metilde
+		Pearl
+		Rosalie Rowena
+		Teresa
+		Ubalda
+		WelepiiwehS_i
 	}
 	female_common_first_names = {
-		Beatrice
-		Cassandra Chipeta Cristina
-		Eva
+		Amaranta
+		Barbe
+		Cristina
+		Frances
 		Giovannella
-		Josephine
-		Luzmila
-		Melania
-		Rosalina
-		Sadie Sara Sofia
-		Teresa
+		Julia
+		Laurencita Lilah Livia
+		Maddalena Maria Metilde
+		Ruth
+		Sofia
 	}
 	common_last_names = {
-		Agnes Airenti Albricci Amaretti Amuylifko Antowie Ara Arredondo Arriaga Asproni Astengo Avigdor
-		Badiano Badoglio Baldassi Barley Bellono Bernardino Bersezio Berti Bertoldi Bezzi Bianchetti Boggs Bolmida Borella Bororo Botta Brofferio Brunet
-		Cabella Caboni Cadorna Caetes Cagni Cantara Canul Capriolo Carrillo Carta Cassinis Caviglia Ceccherini Chalahgawtha Chambi Chee Cheek Chenal ChiO_ Chiaves Chihuan Chinas Chino Choc Colli Condori Coppinger Correnti Corsi Cowart Coyotero Crosa Cuautlaxahue Cugia Cunhagatu Cusani
-		Da_ghaaii Decandia Delfino Dezza Dick
+		Agnes Airenti Aliwen Amaretti Amuylifko Anderson Antunez Arguedas Arminjon Arnulfo Arrifo Asproni Aukan Avigdor Avondo
+		Badoglio Baino Baldissera Barbier Bava-Beccaris Beaver Biancheri Bianchetti Bianchi Bolmida Bona Borella Botta Bottero Brant Brignone Bruce Brunati Brunet Brunier Bruschetti Buck Buraggi Burner
+		Cadorna Calisaya Callahan Canek Canevaro Cano Capello Capriolo Carquet Carrillo Castelli Caviglia Chacon Chenal ChiO_ Chihuan Clarence Cobianchi Colo_n Correnti Corsi Coyotero Crawfeeder Crosa Curruchic Cusani Cusurichi
+		Dezza Dimas Douglas
 		Euker
-		Fara Fara Farina Farini Fescot Flores Frog
-		Gallo Galvagno Garcia Genina Ghiglini Gianolio Giardino Gibson Gilardini Ginet Giovanola Gonzalez Graffigna Grass Grimmett Guani Guaracay Gutierrez
-		Hass Honyestewa Huanitzin Huste
-		Ilwen Irgittuq Isola Iturri Ixquiac
-		Johnson Jones
-		Kayupi Kiskiyew Kohkophapi Kumlafken
-		Lachenal Lanza Lesperance Levinanco Louaraz Love
-		Maciel Maksagak Malan Mamani Mambretti Mamiani Manning Manzanero Martelli Matus Mayahuel Mazza McCrea McDaniel McQueen Mecoce Melegari Melifilu Menabrea Mexias Mezzena Millapani Minoglio Monticelli Mossi Mozzoni
-		Naat_aa Nahui Nanku Naytana Niccolini Nino Notta
-		Orozco
-		Pallieri Paredes Pareto Pateri Pecan_Wakpa Pelloux Penaranda Pescatore Piane Piatote Piche Pickens Pierce Pimienta Plummer Porqueddu Presbitero Pugioni Pym
-		Quaglia Quissa
-		Rael Ramorino Rezasco Ricci Richetta Ridge Rivero Roberti Rodini Rodriguez Rossi Rubin
-		Saletta Sanna Scano Sella Seneca Serra Shal ShipakA_kamithagI_ Sixkiller Smith Snail Solari Solari Sosa Spano Spinola Still Sulis
-		Tecchio Tecu Tegas Temimino Teton Thom Thompson Tinoco Tlaxca Tola Tonto Torelli Tuveri
-		Uraliyyu
-		Velasquez Vicari
-		Walkingstick Wickliff
-		Xavante Xiloj
-		Yaguarete Yucra
-		Zapotitla Zirio Zupelli
+		Farina Fernandez Foyelkay Fry
+		Gallisai Galvagno Gamarra Gamboa Garcia Garibaldi Genina Gerbore Germanetti Geymet Ghiglini Giardino Gibson Gilardini Gilbreath Ginet Grande Grasshopper Grixoni Guaiquil Guaman Guani Guillet Gutierrez
+		Harriss Haymond Heron Hokolesqua
+		Isola Itehtah_o Ixtlilxochitl
+		Kayapo Ketahtoh Kramarae Kusugak
+		Lafayet Lamar Llanero Longboat Louaraz Lumoulein Luta
+		Malan Mambretti Mameli Mamiani Mantelli Martelli Martinez Masten Mathieu Mautino Maxakali Mazza McCamin McCray McIntosh Melegari Mena Mezzena Michelini Minoglio Mohawk Moia Mongellaz Monticelli Morales More
+		Naat_aa Nahuel Naytana Newport Nibonri Niccolini Nino Notta
+		Pae_z Palacios Paleocapa Pallan Pallavicino Pareto Pateri Pausayuu Pelloux Perez Pescatore Peyrone Piacenzi Pianelli Piatote Piche Picinelli Pierce Pistone Piugattuk Porqueddu Presbitero Proctor Psday Pugioni Puma
+		Rael Ramorino Ravina Rezasco Ricci Ricotti-Magnani Riquelme Roberti Rocci Rodini Rojas Rossi Rubin
+		Sanguineti Sanna_Sanna Sappa Sauli Scano Scrimsher Shal Sho Sineo Solari Sosa Steele
+		Tabajara Tegas Thankja Thawikila Thayah Tinoco Trahant Tucker Tzehe
+		Ungallaq
+		Vaccari Valvassori Vandal Velasquez Velazquez Vicari
+		Wahkoh Walapuana Wickliff Witko Wohoi
+		Xokieng
+		Yahgulanaas Yanomamo Yllanes
+		Zachai Zapata
 	}
 	ethnicities = {
 		1 = native_american
@@ -10036,58 +10034,62 @@ ita_indigenous_american = { # Indigenous American-Italian (ITA)
 	graphics = european
 }
 
-ita_southeast_asian = { # Southeast Asian-Italian (ITA)
-	color = hsv { 0.32 0.7 0.71 }
+italian_southeast_asian = { # Southeast Asian-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.68 0.5 0.59 }
 	religion = catholic
 	traits = { southeast_asian_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Beatrice
-		Cassandra
-		Ketut
-		Livia Lucrezia Luisa
-		Made Maria Melania
-		Nengah Noura
-		Samathi Samira Sirabhorn
+		Camilla Chandra Cristina
+		Giovannella
+		Hinh
+		Javalit
+		Maddalena Melania
+		Nan_Ni_Ni
+		Sofia
+		Teresa Thin
+		Vanthy
+		Zaleha
 	}
 	female_common_first_names = {
-		Cassandra Charm
+		Beatrice Bich
+		Cristina
 		Di
 		Giovannella
-		Hsinbyumashin
+		Javalit
+		Khampeng
 		Livia Lucrezia
 		Maria Melania
-		Nan_Moe_Moe
-		Soimah Sulafa
-		Tahira Teresa
+		Putu
+		Thongsy
+		Yen
 	}
 	common_last_names = {
-		Aadzam Akbaruddin Alaeddin Amin Angkat Anuvong Arminjon Arrifo Asarul Asproni Avondo
-		Bada Bago Bagyidaw Baino Baldassi Barbier Basa Bava-Beccaris Baw Bellono Benci Berti Bertini Bertoldi Bianchi Bintang Blanc Bo Bona Botta Brunier Buffa Bun Buraggi Buttini
-		Cadorna Cambieri Campana Canevaro Cantara Capello Capriolo Carta Cassinis Castelli Caviglia Che ChiO_ Cialdini Cibro Cornero Correnti Costa Crosa Cusani
-		Daukom Decandia Delfino Demaria Dezza Dimaporo Diwa Dizon Djalaluddin
-		Fanti Fara Farina Farini Ferraciu
-		Gajah Gallenga Gallo Galvagno Garibaldi Gastinelli Genina Giovanola Graffigna Guglianetti
-		Hmu Hung Hutasingha
-		Imperiali Intharavong
-		Jacinto Janjalani Jikiri
-		Kaloko Kaw Kesogihen Kitingan Kuman Kye Kyi
-		La_Marmora Lachenal Lahpai Langkau Lanza Law_Paw Lawi Leiwakabessy Leng Long Longga
-		Mameli Mangali Mangudadatu Maran Marassi Mari Marip Mautino Mazza Mey Mossi Mufakhir
-		Nakpil Natadiningrat Ngakan Nge Niccolini Nien Nurus
-		Oeray Oytana
-		Pak Paleocapa Pallavicino Palyama Pasi Pateri Pelmelay Perruchetti Pescatore Pezzani Phonphayuhasena Piacenzi Plata Porro Praband Pugioni Pyatin
-		Quaglia
-		Rabibadhana Ramorino Ratang Rezasco Riayat_Shah Rizal Robecchi Roberti
-		Sabran Saletta Sali Sang Sanguineti Sanna Saovabha Saraan Saracco Sauli Saw Scapini Sepuh Serra Sieng Sinamo Sinhaseni Sinn Sli Snguon Soe Som Spinola Suka Sulis Sumontame
-		Tajul Thephatsadin Thi Thura Tola
+		Acton Airenti Akbar Akbaruddin Alaeddin Amaretti Angkat Arellano Arminjon Arnulfo Asarul Astengo Avigdor
+		Bagyidaw Bako Baldissera Basa Baw Berasa Berutu Bianchi Billiet Bolmida Borella Bouma Brignone Bruschetti Buffa Bun Bunnag
+		Cabella Caboni Cagni Canevaro Capah Carta Cassinis Castelli Cavalli Chan Chichalerm Colli Corsi Crosa Cugia Cuong Cusani
+		Dabayin Decandia Demaria Depretis Dimaporo Diwa Dizon Djalaluddin Durando
+		Em Emiruddin Emo
+		Fanti Fara Ferraciu
+		Gajah Gallo Garibaldi Germanetti Ghiglini Gianolio Giardino Gilardini Giovanola Graffigna Guglianetti Guillet
+		Hafiedz Han Hkawt Hmu Hung Hutasingha
+		Inswang Intharavong
+		Jacinto Jikiri
+		Kaloko Khai Kitingan Kompyang Koroh Kye
+		Lachenal Lahpai Lanza Lasa Lawi Leiwakabessy Lek Leng Louaraz
+		Mabini Malan Mambretti Mameli Mamiani Maran Marassi Martin Meka Melegari Mezzena Michelini Mien_Trinh Miglietti Minoglio Moia Mong Mongellaz Mufakhir Muttakin
+		Ne_Myo Nge Nhkum Non Notta Nurus
+		Ongkili Oytana
+		Pak Paleocapa Pareto Pelloux Pelmelay Pescatore Pezzani Phahonyothin Pistone Plata Polto Porqueddu Presbitero Pugioni Pyatin
+		Rabibadhana Raja_Ahmad Rattazzi Ravina Rezasco Riayat_Shah Riccardi Rodini Rossi Rubin
+		Sabran Saletta Sali Sanna Saovabha Saraan Scano Sella Sepuh Serra Sieng Silpikul Sin Sinhaseni Sinn Siotto_Pintor Sli Snguon Soe Solari Spano Sulis Sumontame Suriyawongse
+		Tajul Tecchio Thi Thura Tola Tong Trong_Hiep Tuan Tuveri
 		Usman
-		Valerio Vinh_San Vong
-		Zirio
-		al-Khairat
-		del_Pilar
+		Vaccari Valvassori
+		Ya
+		al-Khairat al-Marhum
 		vinh_Thuy
 	}
 	ethnicities = {
@@ -10096,57 +10098,56 @@ ita_southeast_asian = { # Southeast Asian-Italian (ITA)
 	graphics = european
 }
 
-ita_indigenous_oceanic = { # Indigenous Oceanic-Italian (ITA)
-	color = hsv { 0.49 0.94 0.53 }
+italian_indigenous_oceanic = { # Indigenous Oceanic-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.42 0.6 0.85 }
 	religion = catholic
 	traits = { indigenous_oceanic_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Camilla Cassandra Cristina
-		Eidukiri
+		Ahia Ana Auli_i
 		Giovannella
-		Hariata
-		Kauwahine Kina_u
-		Luisa
-		Maile Melania Mona
-		Panai
+		Kauwa
+		Livia Lucrezia Luisa
+		Maddalena Mindup
+		Na_awa
+		Papapaunauapu
 		Sofia
+		Teresa
 	}
 	female_common_first_names = {
-		Beatrice
-		Camilla
-		Kacaw Kamaikui
-		Livia Lucrezia Lucy
-		Mareta Maria Melania Metilde Mindup
-		Namahana
-		Tarore
+		Ana
+		Beatrice Biho
+		Kamaikui
+		Livia
+		Maria Melania Metilde Mindup
+		Pacidal
+		Sofia
+		Ta_Puea Teresa
+		Whakaawi
 	}
 	common_last_names = {
-		Akaka Amaretti Arnulfo Avigdor
-		Badoglio Baratieri Barbier Bauro Bava-Beccaris Benci Bersezio Bertini Billiet Binoka Bolmida Borella Botta Bottero
-		Caboni Cagni Cambieri Carquet Carta Castelli Ceccherini Chiaves Cornero Costa Crosa Cusani
-		Delitala
+		Aki Akina Alapai Apaka Arrifo Ataarangikaahu
+		Baino Baldissera Barbier Bauro Bersezio Bertini Binoka Bo Bona Bottero Boyd Brunier Buttini
+		Capriolo Carta ChiO_ Cokanauto Cornero Crosa
+		Delfino Demaria Depretis
 		Emo
 		Fara Farina Feletoa
-		Gallo Gastinelli Gianolio Gilardini Ginet Guglianetti Guillet
-		Haili Hanaike Hayung Hiwauli Ho_opi_i Hohopa
-		Iaukea Imperiali Isqaqavut
-		Kaai Kahanawai Kalama Kamakahi Kamauoha Kanahele Kapahu Kauhi Kaunamano Kawelo Kaybaybaw Kenena Koahou Kociang Kosang
-		Lanne Lilikalani Loganimoce
-		Ma_ufanga Maeakafa Maikai Makalua Marassi Mari Martelli Mazza Mellana Menabrea Mensile Miglioretti Momoa Mongellaz
-		Nahinu Nainoa Namoriki Nannup Napuaelua Niccolini Nungurray
-		Oytana
-		Palalin Paleocapa Panena Pavao Pelloux Pescatore Piane Piianaia Porro Presbitero Pukui Punahoa
-		Qaraniqio Quaglia
-		Rattazzi Ricotti-Magnani
-		Scano Serra Shiqatafu SiNan Spinola
-		Tawaia Te_Fuli Thao Tokatake Tuabayi Tyuienon
-		Ukeke
-		Vendegou Vicari
-		Waipuilani Wonga
-		_I_i
+		Galvagno Garibaldi Gastinelli Graffigna Grixoni Guglianetti
+		Haili Hohopa Hortense
+		Iaukea Ielemia
+		Kaapana Kahanawai Kalama Kaluna Kamakahi Kamakau Kamauoha Kanahele Kapahu Karotu Kekuku Kenena
+		La_Marmora Lanza Lilikalani Loganimoce
+		Maeakafa Malo Mambretti Mameli Mamiani Marassi Marongiu Mathieu Menabrea Miglioretti Moengangongo Momoa Mozzoni Mullagh
+		Nahaolelua Nahinu Namoriki Napuaelua Nawahi Ngapora Nino Noongar Nowlein
+		Pacidal Pareto Perruchetti Piane Pianelli Piianaia Porqueddu Porro Presbitero Pua Punahoa
+		Qaraniqio
+		Raouparah Rezasco Riccardi Ricotti-Magnani Robecchi Roberti Rossi Ryuzo
+		Saletta Sanna Sanna_Denti Sappa Sasala Serra SiApenKotan SiNan Sineo Siqeya Sulis
+		Te_Fuli Tokatake Tola Tuabayi Tupou
+		Valvassori
+		Waiamau Waipa Wherowhero Windich Wonga
 	}
 	ethnicities = {
 		1 = polynesian
@@ -10154,55 +10155,48 @@ ita_indigenous_oceanic = { # Indigenous Oceanic-Italian (ITA)
 	graphics = european
 }
 
-ita_south_asian = { # South Asian-Italian (ITA)
-	color = hsv { 0.13 0.65 0.7 }
+italian_south_asian = { # South Asian-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.5 0.13 0.22 }
 	religion = catholic
 	traits = { south_asian_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Camilla Cristina
-		Durga
-		Giovannella
-		Lata Livia Luisa
-		Melania
-		Rani Ranjana Razia
-		Sunita
-		Teresa
-		Zohra
+		Camilla Cassandra Chandrakanti Cristina
+		Laxmi Lucrezia Luisa
+		Maddalena Meena Melania
+		Sada Sangita Sunita
+		Usha
 	}
 	female_common_first_names = {
-		Bibhusita
-		Cassandra Chaobiton
-		Fahmida
-		Ganga
-		Kalsoom
-		Lucrezia
-		Maddalena Maria Melania Metilde
-		Rangammal
-		Saraswati Sofia
+		Anuradha
+		Beatrice Bhawana
+		Cristina
+		Giovannella Giribala
+		Livia
+		Maddalena Melania
+		Ranjana
+		Sofia Sunita Syeda
+		Yakada
 	}
 	common_last_names = {
-		Acharya Aideo Akaba Ali Amaretti Arrifo Astengo
-		Bachittar_Singh Ballal Bamzai Benintendi Bhatti Bjaeen Blanc Bo Bowa_Sahib Brunet Bruschetti Buttini
-		Cadorna Canalis Capriolo Carta Cassinis Cavalli Caviglia Chaudhury Corsi Cusani
-		Damjee Das Daudpota Depretis Devi Dharmasurya Dogoi
-		Farina Fescot
-		Garibaldi Gerbore Gianolio Ginet Giovanola Gowda Gujar
-		Jafar Jarasandh
-		Kapoor Kattabomman Kaur Kolhi Kunwar
-		Mal Mamiani Martin Mautino Mehta Melegari Menabrea Miglietti Minoglio Mishra Mohaptra Mohite Mozzoni Mudaliar Muhammad
-		Najabut Nalwa Notta
-		Oytana
-		Paleocapa Pansara Pateri Peyrone Piacenzi Pianelli Pugioni Purnananda
-		Qaim
-		Rajapopalachari Rajasimha Rajpar Ramgarhia Ramorino Rani Rao Raya Rayanna Richetta Roberti
-		Sacchi Sai Sanguineti Sanna_Denti Sappa Sarfaraz Sarki Sauli Shekha Singh Sitaramaraju Solanki Spano Spinola Sriramulu
-		Tajuddin Tecchio Tegas Tola Torelli
-		Vaccari Valmiki Veeresalingam
-		Zirio
-		ur_Rahman
+		Agnes Ahluwalia Aideo Akaba Alwani Ambani Appa_Sahib Arnulfo Arrifo Asproni Avondo
+		Bachittar_Singh Ballala Baratieri Barbier BeldI_ Bellono Berruti Bhurgari Bjaeen Bo Brignone Brunet Bruschetti Bulfati Buttini
+		Campana Canevaro Capriolo Casaretto Ceccherini Chandio Chenal Corsi
+		Dalawa Damjee Daudpota Daziani Debi Deva Dharmasurya Dhillon Dogoi Doraisami
+		Fanti Farini Filomarino
+		Gabol Gallo Gastinelli Genina Gerbore Geymet Ghiglini Gowda Gujar
+		Jafar Janak Jarasandh Jawansher
+		Kalash Kalpar Kaur Kolhi Kunwar
+		Mallaah Mameli Mari Menabrea Miglioretti Minoglio Modhvadia Mohaptra Mohite Mongellaz Monticelli Mossi Mozzoni Mulraj
+		Nalwa Narayan Nayudu Neupane Niccolini Nino Notta
+		Pallavicino Pansara Perruchetti Phadnis Picinelli Presbitero Purnananda
+		Qaim Qasim_Ali
+		Rajapopalachari Rajasimha Rajpar Ramgarhia Rani Rattazzi Rawat Raya Richetta Roberti Rodini
+		Sacchi Sappa Saracco Sarki Sharma Siotto_Pintor Solangi
+		Tegas Tiwana
+		Valvassori
 	}
 	ethnicities = {
 		1 = indian
@@ -10210,60 +10204,59 @@ ita_south_asian = { # South Asian-Italian (ITA)
 	graphics = european
 }
 
-ita_east_asian = { # East Asian-Italian (ITA)
-	color = hsv { 0.96 0.55 0.28 }
+italian_east_asian = { # East Asian-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.31 0.1 0.9 }
 	religion = catholic
 	traits = { east_asian_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Beatrice
-		Cassandra Cristina
-		Jin
-		Kaho
-		Maria Masako Melania Metilde
-		Shanziang Sofia
-		Tsewang
-		Yeongsuhap Yunjidang
-	}
-	female_common_first_names = {
+		Akew
 		Bingheogak
-		Camilla
-		Jamyang
-		Luisa
-		Maria Melania Metilde Miki
-		Ngawang Nobu
+		Cassandra Cristina
+		Jeongildang Jinhong
+		Maddalena Maria Masako Metilde
 		Oi
 		Sofia
 		Teresa
 		Yu
 	}
+	female_common_first_names = {
+		Asako
+		Beatrice Bingheogak
+		Camilla Cassandra Cristina
+		Jinhong
+		Livia Lucrezia
+		Sunghee
+		Taiqing Teresa Teru
+		Yeongsuhap
+	}
 	common_last_names = {
-		Albricci Arichi
-		Baino Baldissera Baochen Baratieri Berruti Berti Blanc Borella Brignone Brunet Bruschetti Buttini
-		Cabella Caboni Cagni Cambieri Cantara Cao Casaretto Caviglia Ch_ok Chophel Chung Cobianchi Colli Congwen Corsi
-		Dakai Demaria Depretis Dong Durando Dzasa
-		Fanti Farina Farini Fu
-		Gallisai Gallo Galvagno Genina Gerbore Giardino Graffigna Grixoni Guglianetti Guk Gyu
-		Hasegawa Hau Haung Her Huiyin Hwan Hyong
-		Im Inoue
-		Jiang Jin Jip
-		Kabayama Kamio Kataoka Katsura Kido Kuroda
-		Lu Lungshar
-		Makino Mameli Martelli Martin Mathieu Melegari Miglioretti Minami Minoglio
-		Nai-siong Nee Nire Nogi Nozu
-		Okada Oyama Oytana
-		Pao Pareto Pescatore Phung Piacenzi Piane Picinelli Polleri Polto Porro Presbitero
-		Quaglia
-		Ravina Rezasco Riccardi Ricci Ricotti-Magnani Roberti Rocci
-		Saigo Sanguineti Sanna Sao Sappa Saracco Sella Sen Shatra Shibayama Shimamura Solari Spano Sulis Suzuki
-		Takashima Tamon Tashi Tecchio Terauchi Tian Ting Torelli Trieu Tsuboi Tuveri
-		Uryu
-		Vaccari
+		Arichi Arisugawa Arrifo Astengo
+		Badoglio Baino Baratieri Bava-Beccaris Bertini Bertoldi Bezzi Biancheri Bianchetti Bianchi Blanc Bo Borella
+		Cabella Cadorna Cambieri Canevaro Capello Cavalli Cha Chan Chophel Chung Congwen Cusani
+		Debang Decandia Demaria Den Depretis Dewa Dezza Dong Dzasa
+		Enomoto
+		Fanti Fara Farina Fengjia Fu
+		Gallisai Gastinelli Ghiglini Guglianetti Guillet Guk Gyu
+		Hasegawa Huiyin
+		Ichinohe
+		Jin Jip
+		Kamio Katsura Kawakami Khanh Kido Kodama
+		Lungshar Lyfoung
+		Makino Mameli Mamiani Mari Martelli Masaki Mathieu Mazza Menabrea Miglietti Miglioretti Moia Monticelli Muto
+		Nee Niccolini Nire Nogi Notta Nozu
+		Okada Oku Oyama
+		Pallieri Pareto Peng Phung Piane Pianelli Pistone Porqueddu Presbitero Pugioni
+		Qiu Quaglia
+		Rengan Rezasco Riccardi Richetta Rinpoche Roberti Rubin
+		Saigo Sanguineti Sanna_Sanna Sappa Saracco Serra Shatra Shen Shibayama Shimamura Shinjong Shirakawa Shu Solari Spano Spinola Sun Suzuki
+		Tachibana Taek Tashi Tecchio Tegas Terauchi Thu Tola Tsuboi Tuveri
+		Ueda Ugaki
+		Vicari
 		Wangyal Wei Wu
-		Xiuqing
-		Yamagata Yamamoto Yang Yatsen Yong Yui
+		Yamagata Yongfu Yucheng Yunshan
 		Zexu Zhao Zhiming Zicai
 	}
 	ethnicities = {
@@ -10272,66 +10265,62 @@ ita_east_asian = { # East Asian-Italian (ITA)
 	graphics = european
 }
 
-ita_african = { # African-Italian (ITA)
-	color = hsv { 0.26 0.81 0.56 }
+italian_african = { # African-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.43 0.54 0.56 }
 	religion = catholic
 	traits = { african_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Cassandra Cristina
-		Funke
-		Giovannella
-		Jawahir
-		Khalida
-		Lucrezia
-		Maria Mkabayi
-		Sofia
-		Teresa Tsakana
-		Wawira Wema
+		Beatrice
+		Cassandra
+		Kameria
+		Livia
+		Maria Melania Metilde
+		Nakijoba
+		Sidibe Simone Sofia Suzanne
+		Temwa Tsakane
 	}
 	female_common_first_names = {
-		Anyango
-		Camilla Cassandra Cristina
-		Kalsoume Kanuni
-		Luisa
-		Metilde
-		Niara
-		Rasendranoro
-		Sofia
-		Teresa
-		Verina
-		Wawira
+		Camilla
+		Delores Domitila
+		Livia Lucrezia
+		Maddalena Maria Melania Melnea
+		Soraya Sylvia
+		Teresa Timemenne
+		Vanessa
 	}
 	common_last_names = {
-		Abasama Acton Agnes Agodo Agu Alexis Alowolodu Amaretti Anderson Anya-Nya Arnulfo Arrifo Asproni Avigdor Avondo Ayuel
-		Badoglio Bakgatla Baldissera Bamangwato Bangwaketse Bari_Bwana Batsapong Baumfree Bava-Beccaris BeldI_ Bellegarde Benci Benson Bersezio Bertini Bertoldi Biancheri Bo Bolmida Borella Botta Bottero Boum Brofferio Brunier Brutus Bucknor Buffa Buttini
-		Cabella Caboni Cagni Cambieri Campana Cantara Carquet Cassinis Castelli Chadakogundo Chambers Chiaves Cimtunga Cobianchi Cornero Correnti Corsi Crosa
-		Delfino Demaria Demissie Dezza Dhoobow Diaz_2 Dorsey Dudu Durando
-		Ekonda Elkins
-		Fara Farhenga Ferraciu Fescot Filomarino Forten Fossett
-		Gallo Galvagno Garibaldi Gayles Gbanka Geffrad Germanetti Ginet Govone Granville Green Grixoni Guillet Gxarha
-		Hill Hirsi
-		Imperiali Iregi
-		Jimenez
-		KaMdlela Kabale Kacingangu Kayuni Kazadi Keita Khamisi Kinuthia Kpengla
-		La_Marmora Lanza Leconte Lefiami Loguen Lumbwi
-		Madogugu Mahammitt Makonnen Mameli Mamiani Mantelli Marassi Martin Mathathi Mathieu Mazza Mbole Mellana Mezzena Michelini Miglioretti Mikael Miller MoC_ambique Moerane Moia Monticelli More Morel Mossi Mozzoni Mugosirima Muhammad_Raja Musa_Quanto Musso Mutamo Muwayi Mvemba
-		Naytana Ncuthu Ndunduma Niccolini Njambayamina Notta Nujumi Nyambe Nyembo
-		Oliveira Oneko Onyeso Orengo Otelo
-		Paleocapa Pallieri Pandeiro Pateri Payne Pescatore Peyrone Piacenzi Piane Pianelli Pistone Polleri Porqueddu Porro Prempeh Pugioni
+		Adeniran Agnes Amiri Anyieth Ara Aragao Arnulfo Atabong Atasa Audu Avondo
+		Bava-Beccaris BeldI_ Benintendi Bertini Bertoldi Bezzi Bianchetti Bianchi Billiet Bira Blanc Bo Bolmida Bombali Bona Bonsu Borella Borges Botta Bottero Bowman Brunati Brunet Brunier Bucknor Buffa Bulungute Buraggi
+		Cabella Caboni Cambieri Campana Canevaro Capello Capriolo Carquet Catto Cavalli Cavallini Caviglia Ceccherini Chandler Cheeseman Chenal Chiaves Chinje Clark Cook Corsi Craft Crosa Cugia Cusani
+		Dalton Dengese Depretis Dezza Diaz_2 Ditend Dorsey Dua Durando
+		Emo
+		Fanti Fara Farini Farma Forten Fupi
+		Gaach Gahindiro Gallo Garibaldi Gastinelli Gathuru Genina Germanetti Ghiglini Gianolio Giardino Giovanola Gisabo Gooch Govone Graffigna Guglianetti Gurey
+		Henson Horse Hundungulu
+		Ibada
+		Jasper Jones Jorrin
+		Kafeel Kama Kamong Kaneketela Karanja Karikari Katsuva Keita Kiplagat Koddu Kodu Kondo Kony Kukaya
+		Laleau Lanza Lobengula
+		Ma_Nombo Maceo Mambretti Mameli Mamili Mantelli Marassi Mari Marongiu Martin Maryam Mayrumfa Mbewe Meachum Mellana Menabrea Mezzena Michelini Miglietti Mikael Minoglio Mmbelwa Moia Mongellaz Monticelli More Mossi Mozzoni Mpanzu Msume Muhuru Mukaz Musso
+		N_Dyaye Ngatansou Ngombe Niccolini Nimi Notta
+		Odingar Orshi Oytana
+		Pallieri Penick Perry Pescatore Piacenzi Piane Picinelli Pistone Pongo Porqueddu Prempeh Presbitero
 		Quaglia
-		Rezasco Riccardi Ricci Rice Richetta Robecchi Rodriguez Rossi
-		Sacchi Sam Sanders Sanna_Denti Sauli Scano Serra Serushambo Sidibe Sims Siotto_Pintor Smith Solari Spano Stollmeyer Sulis Suso
-		Tegas Tembo Tetela-Kusu Theodore Tola Tona Top Toure Tubman
-		Valvassori Vincent
-		Wattara Wesley
-		Yancy
-		Zamnagawa Zirio Zupelli
-		al-Kanemi
-		kaMahole kaMaphitha kaMpande
-		wad_Ajang wad_Nyakwac wad_Yor
+		Ratsiraka Ravina Rezasco Riccardi Ricci Robecchi Rodini Rossi Roye Rubin Rutarindwa
+		Sacchi Saletta Sanna_Denti Sanna_Sanna Scapini Sekyere Serra Sherocho Shixiri Smith Solari Soshangane Spinola Stollmeyer Sulis
+		Teasman Tiffany Tonmansa Torelli Tsiranana Tuveri
+		Valerio Vanderpool Vicari
+		Washington Wesley White Wiggins
+		Yaago Yabarow Younga
+		ag_Sidi al-Sharif
+		dan_Tyeba de_Lima_Barreto dos_Palmares
+		ibn_Yusuf
+		kaSihayo
+		nyasoro
+		wad_Nyidok
 	}
 	ethnicities = {
 		1 = african
@@ -10339,56 +10328,54 @@ ita_african = { # African-Italian (ITA)
 	graphics = european
 }
 
-ita_north_asian = { # North Asian-Italian (ITA)
-	color = hsv { 0.2 0.58 0.76 }
+italian_north_asian = { # North Asian-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.57 0.25 0.51 }
 	religion = catholic
 	traits = { north_asian_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Beatrice
-		Camilla Choduraa
+		Anay-kis
+		Cassandra Choduraa
 		Dondogdulam
-		Imekanu
-		Lucrezia Luisa
-		Maddalena Metilde
-		Sainkho Sardana Sofia
-		Tahkonanna
-		Umeko
-	}
-	female_common_first_names = {
-		Beatrice
-		Chudur Cristina
 		Giovannella
-		Haru Huixing
-		Kara-Kat
-		Lucrezia
-		Maddalena
-		Osku-saar
-		Quejing
+		Maddalena Maria Melania
+		Oyuungerel
 		Sofia
 		Teresa
 		Wengjing
+		Xingzhen
+		Zoya
+	}
+	female_common_first_names = {
+		Belek-maa
+		Cassandra Cristina
+		Linggui Livia
+		Melania Metilde
+		Osku-saar
+		Sainkho Shizue Sofia
+		Teresa
+		Wanrong
+		Xingzhen
 	}
 	common_last_names = {
-		Amar Anchimaa Ando Arminjon Asproni Aterui
-		Benintendi Billiet Bodoo Borella
-		Caboni Capello Chagdarjav Chaoke Choibalsan
-		Geymet Gianolio
-		Isola
-		Jamyan
-		Keutoranke
-		Lanza Linge Louaraz
-		Malan Mathieu Mautino Mellana Miglietti Monticelli Murdorj
-		Niccolini Notta Nulgynet
-		Pareto Potanin
-		Riccardi Rossi
-		Shakushine Shangzhi Shchapov Shishigin Shoygu Shtyrov Sivtsev Solari Solari
-		Tomorbaatar Torelli Tserendorj Tumat
-		Vanchinbalyn Vicari
-		Xingde
-		Zhanshan
+		Amar Amaretti Arminjon Aterui
+		BeldI_ Benci Bilyaletdinov Blanc Borella Brofferio Brunet
+		Caboni Cadorna Cagni Ceccherini Costa Cugia Cusani
+		Gallenga
+		Imperiali Isonash
+		Keutoranke Krakovetsky Kuvezin
+		Mameli Mezzena Moia Munzuk Murdorj
+		Namtchylak Nemtushkin Nulgynet
+		Okhlopkov
+		Pinigin Potanin Presbitero
+		Ramorino Rubin
+		Sanguineti Sanna_Sanna Sevek Shaimiev Shangzhi Shoygu Sivtsev Spinola
+		Tiemei Tomorbaatar Tserendorj Tumat Turushno
+		Vanchinbalyn
+		Xiangying
+		Zupelli
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -10396,64 +10383,58 @@ ita_north_asian = { # North Asian-Italian (ITA)
 	graphics = european
 }
 
-ita_middle_eastern = { # Middle Eastern-Italian (ITA)
-	color = hsv { 0.72 0.94 0.58 }
+italian_middle_eastern = { # Middle Eastern-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.63 0.52 0.71 }
 	religion = catholic
 	traits = { middle_eastern_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Bahira
-		Camilla
-		Hediya
-		Khannah
-		Lucrezia Luisa
-		Maria Maria Melania
-		Raya
-		Sadika Samira Sofia
-		Teresa
+		Aisha
+		Camilla Cristina
+		Dwura
+		Lucrezia
+		Maddalena Maria Melek Metilde
+		Nurefsun
+		Shafri Sofia Sultana
+		Zina
 	}
 	female_common_first_names = {
-		Beatrice
-		Cassandra
-		Fahda
-		Giovannella
+		Bahira Beatrice
+		Cristina
+		Hawah
 		Izzet
 		Lucrezia Luisa
-		Marbita Maria Melania
-		Nadia Nesrin
-		Shafira
-		Walita
+		Maddalena Maha Maria Metilde
+		Rebqah
+		Sofia Souhila
 	}
 	common_last_names = {
-		Abraham Abu_Shadi Airenti Airom Akbarzade Akbas Arrifo Asmar Asproni Avigdor Avondo
-		Bahgoury Bajjah Baldassi Barbier Bava-Beccaris Belkadi Benci Benintendi Berruti Berti Bet_Abram Bey Biancheri Billiet Bin_Mesbah Borella Botta Buffa Burhan Butrus Buttini
-		Caboni Cadorna Cagni Canalis Carta Casaretto Cassinis Chemiakin Chenal ChiO_ Chiaves Cialdini Cornero Crosa Cugia Cusani
-		Davallu Daziani Decandia
-		Eczacibashi El_Saadawi Elbaroudy Emo Ercman
-		Fanti Fara Farhani Farini Fehmy Ferraciu Fescot
-		Gallenga Ganjavi Garibaldi Gastinelli Genina Gerbore Geymet Gianolio Gilardini Ginet Giovanola Govone Guglianetti
-		Hasagasi
-		Iftaten Ildyrym Imperiali Ishaq
-		Jahanbani Jamshidian
-		Kamangar Karayilan Kashani Khaldon Khan Koc Kosalay
-		La_Marmora Louaraz
-		Malan Manas Marassi Mari Martin Mautino Melegari Mellana Messaoudi Miglietti Miglioretti Minoglio Moia Mokarzel Monticelli Mossi Mozzoni Mulos
-		Notta
-		Orengo
-		Paleocapa Pasha Pesyan Piane Pianelli Pistone Porqueddu Pugioni
-		Qasimzade
-		Rasulzade Ravina Riccardi Ricci Robecchi Roberti Rocci Rodini Rowil
-		Sabiri Sacchi Sadegh Sanna Sanna_Denti Sauli Scapini Sella Serra Shaaban Shahbakhti Sharvit Shilak Shirazi Siotto_Pintor Solari Spano Sulis
-		Tahirzade Tahmasebi Tanut Taymur
+		Abd_al-Rahman Abraham Acton Ahmadzade Akbarzade Arminjon Asmar Asproni Astengo Avigdor Avondo Ayrum
+		Badirkhan Badoglio Baino Baldissera Baratieri Bek Belkadi Bellono Benintendi Bersezio Bertini Bet_Abram Bey Biancheri Bianchetti Bianchi Bin_Mesbah Bolmida Bona Bottero Brignone Brofferio Butrus
+		Caboni Cadorna Cagni Cakin Cambieri Cantara Capello Carquet Cassinis Chemiakin Chenal ChiO_ Colli Correnti Cusani
+		Decandia Delitala Demaria Deneche Depretis Digna
+		Eczacibashi Edigar Elbaroudy Ercman Esfahani
+		Fanti Fara Fara Farhani Farina Fescot Firnas
+		Gallenga Galvagno Ganjavi Geymet Giardino Ginet Guglianetti Guillet
+		Iftaten Isola
+		Karayilan Khan Kosalay
+		Lanza
+		Manas Marassi Mehmandar Melegari Messaoudi Mezzena Miglietti Miglioretti Minoglio Mokarzel Mollah Mongellaz Monticelli Mossi Mukrani Mulos
+		Nafash Nagi Naytana Notta
+		Oytana
+		Pallieri Pareto Pasha Pelloux Pescatore Pesyan Pezzani Piane Picinelli Pistone Polleri Porro
+		Ramorino Ravina Ricci Ricotti-Magnani Rodini Rokni Rossi Rowil Rubin Rushd
+		Saletta Sanguineti Sanna Sauli Scapini Serra Shahbakhti Sharvit Shilak Shirazi Solari Spano Spinola Sulis
+		Tabrizi Tahirzade Tahmasebi Talishkhan Tanut Tola Torelli Tuveri
 		Urabi
-		Vicari
+		Valvassori
 		Wanly
-		Yohannan
-		Zaghloul Zahedi Zardabi Ziyad
-		al-Annabi al-Asfawi al-Askari al-Baitar al-Bajuri al-Basri al-Bishri al-Faransawi al-Halabi al-Hamawi al-Hasi al-Hijazi al-Maraghi al-Mawsili al-Misurati al-Murrakushi al-Qayrawani al-Qudsi al-Quwaysini al-Ribati al-Rifi al-Sahrawi al-Shami al-Silawi al-Tahtawi al-Tatwani al-Trablusi al-Warqali
-		ibm_Kamil ibn_Abd_Allah ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hasan
+		Yalaz
+		Zaghloul Zahedi Zardabi Ziyad Zupelli
+		al-Annabi al-Araishi al-Asfawi al-Baghdadi al-Faransawi al-Fasi al-Ghazzawi al-Habashiya al-Hamawi al-Hasi al-Himsi al-Idrisi al-Jaza_iri al-Jazuli al-Maraghi al-Miknasi al-Najdi al-Nawawi al-Qabisi al-Qayrawani al-Quwaysini al-Sahrawi al-Shami al-Shawiyyati al-Sirti al-Tanjawi al-Taymuriyya al_Nahhas
+		ibn_Abd_Allah ibn_Ali ibn_Fuad ibn_Halil ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Umar ibn_Yusuf
 	}
 	ethnicities = {
 		1 = arab
@@ -10461,58 +10442,56 @@ ita_middle_eastern = { # Middle Eastern-Italian (ITA)
 	graphics = european
 }
 
-ita_central_asian = { # Central Asian-Italian (ITA)
-	color = hsv { 0.17 0.55 0.89 }
+italian_central_asian = { # Central Asian-Italian (ITA LOM LUC MOD PAP PAR SAR SIC TRE TUS VEN RSM)
+	color = hsv { 0.97 0.52 0.83 }
 	religion = catholic
 	traits = { central_asian_heritage italophone }
 	obsessions = {
 		wine
 	}
 	male_common_first_names = {
-		Beatrice
-		Camilla Cassandra
-		Dilraba
-		Gulimina Gulnazar Gulsat
-		Lucrezia
-		Maria Metilde
-		Nazokat
-		Sofia Sonomyn
-		Tursunoy
+		Bayan
+		Camilla Cassandra Cristina
+		Gulimina Gulsat
+		Luisa
+		Maddalena Metilde
+		Nilufar
+		Sabira
+		Teresa
+		Yulduz
+		Zilola
 	}
 	female_common_first_names = {
 		Aisha
-		Beatrice
-		Cassandra Cristina
-		Gulimina
-		Latofat Luisa
-		Maddalena
+		Camilla Cristina
+		Giovannella Gulnazar
+		Kiran
+		Livia
+		Maria Medeniyet
 		Nargiz
-		Roza
-		Sofia Sonomyn
+		Sabira Shakardokht Sofia
 		Teresa
-		Zeyneb
 	}
 	common_last_names = {
-		Acton Airenti Amaretti Arif Avondo Aytakov
-		Bahadur Baino Baitursynov Baldissera Bayramov Berti Bertini Bertoldi Bo Bodoo Bolmida Borhan Botta Brunati Bukhari Buttini
-		Cavalli Ceccherini ChiO_ Choibalsan Cornero Crosa
-		Dulatuli
-		Faysi
-		Gallenga Genden Gulkhani Gurmani
-		Hamdan
-		Ibraimov
-		Kasym Khusainov Konanbai_uli Kutebar
-		Maksum Mamiani Mantelli Mari Masanchi Mautino Mazari Menabrea Miglioretti Muhammad_uli Musso
-		Niyaz Nurali
-		Oytana
-		Pallavicino Piacenzi Pistone
-		Qambari Qasim_uli
-		Ricci
-		Sanna_Sanna Serra Shinwari Shoshak-ula
-		Tecchio Tomorbaatar Tukay
-		Vanchinbalyn
-		Waxitov
-		Yanbayev
+		Abdulbaqi Agumov Amar Amirkhanov Arnulfo Aytakov
+		Babajan Badoglio Baitursynov Baratieri Bayramov Bertoldi Bezzi Borhan Boryak Bottero Brofferio Bruschetti
+		Caboni Cambieri Campana Cavalli Choibalsan Corsi Cugia
+		Dashtyari Delitala Dezza Dulatuli Durando
+		Ferraciu Filomarino
+		Genden Ginet
+		Ibragimov Ibrahim Ibraimov
+		Jamyan Jan
+		Keshtmand Khusainov Konanbai_uli
+		Maksum Mantelli Martelli Mongellaz Muhammad_uli Murdorj
+		Nurali
+		Pelloux Polleri Pugioni
+		Qambari
+		Rubin
+		Saletta Sanna_Sanna Sella Shinwari Sineo Spano Sukhbaatar Sultan-Galiev
+		Taunsvi Tecchio Tinchurin Tukay
+		Vaccari
+		Yamasev Yanbayev
+		Zupelli
 	}
 	ethnicities = {
 		1 = central_asian
@@ -19817,1242 +19796,6 @@ lux_central_asian = { # Central Asian-Luxembourgian (LUX)
 	graphics = european
 }
 
-north_italian_indigenous_american = { # Indigenous American-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.62 0.53 0.12 }
-	religion = catholic
-	traits = { indigenous_american_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Beatrice Beatrice
-		Camilla
-		Inez Isabel
-		Kaniehtiio
-		Livia Lucrezia
-		Maddalena Maria Metilde
-		Pablita
-		Topsannah
-		Vera
-	}
-	female_common_first_names = {
-		Cassandra Cristina
-		Grace
-		Joana
-		Livia Lucrezia
-		Maddalena Melania Metilde
-		Naduah
-		Rosalyn Rosario Rowena
-		WelepiiwehS_i
-	}
-	common_last_names = {
-		Abinanti Airenti Albricci Ara Arawa Arnulfo Arriaga Astengo Avondo
-		Baino Baldassi Banyacya BeldI_ Bellono Benintendi Bernardino Berruti Berryhill Bertini Bianchetti Bianchi Billiet Bo Boggs Bona Borella Brant Bravo Brofferio Buffa Buffalo Buraggi Bushead Buttini
-		Cadorna Callahan Camba Cambieri Cano Capriolo Carrera Casaretto Cassinis Ceh Chalahgawtha Chee Chenal ChiO_ Chiaves Chihuan Choc Cialdini Cobianchi Cornero Correnti Coyotl Crosa Cullake Cunningham
-		Decandia Depretis Dick Dilson Douglas Downing
-		Emo Evaloarjuk Evehema
-		Fanti Fara Fara Farina Ferraciu Fescot Filomarino Follis Folsom
-		Gallisai Gallo Gamarra Ge Genina Gerbore Germanetti Geymet Giardino Ginet Giovanola Govone Graffigna Grubworm Guaman Guani Guaracay Guglianetti Guillet
-		Harjo Haymond Hewlett Hill Hokolesqua Huachua Humala Humetewa Huste
-		Imperiali Isaac Ishii Ixquiac
-		Jimenez Jopara
-		Kayupi Keenainak Kispokotha
-		La_Marmora Lachenal Lafayet Largos Lauchee Lazarte Lesperance Levinanco Llanero Lopez Louaraz
-		Machaca Malan Mamani Mambretti Mameli Mamiani Manzanero Marassi Martelli Martin Martin Mas Mathieu Mays Mazza McCray McQueen Medrano Mellana Menabrea Miglietti Miglioretti Minoglio Mongellaz Monticelli Morla Mozzoni
-		Naranjo Niccolini Nino Nutarak
-		Ortiz
-		Pae_z Palacios Paleocapa Pallieri Paniloo Parave Pareto Patino Pelloux Perruchetti Peyrone Piacenzi Piatote Pico Pillancar Porqueddu Potter Pudluk Pugioni Pym
-		Quaglia Quelin Quissa
-		Rael Ramorino Rezasco Riccardi Ricci Richetta Ricotti-Magnani Rodini
-		Sacchi Saddleback Sappa Saracco Sella Seneca Serra Shine Siotto_Pintor Sivuarapik Smith Solari Sosa Spinola Sulis Swimmer
-		Tamoios Tekapwai Tenawa Thawikila Tinoco Tola Torga Toryo Tuveri
-		Ungallaq Unquen
-		Valvassori Vandal Vicari Vichido
-		WahaToya Wahkoh Walapuana Weaver Wia_ne
-		Yankvleufu Yrahi
-		Zirio Zupelli
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-north_italian_southeast_asian = { # Southeast Asian-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.28 0.44 0.35 }
-	religion = catholic
-	traits = { southeast_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Beatrice Bellaetrix
-		Cassandra Chudharatana Cristina
-		Ghalia Giovannella
-		Leona Livia Luisa
-		Made
-		Nang_Khin
-		Teodora Teresa
-	}
-	female_common_first_names = {
-		Bellaetrix Bunlei
-		Camilla Catalina Cristina
-		Giovannella
-		Lucrezia
-		Melania Metilde
-		Naw_Ohn
-		Teresa
-		Vanthy Vichitra
-		Zeina
-	}
-	common_last_names = {
-		Agnes Alaeddin Albricci Amaretti Anuvong Arellano Arnulfo Avondo
-		Bago Bako Bandula Bangun Baratieri Barbier BeldI_ Bellono Benci Bersezio Bertini Berutu Bezzi Bianchi Blanc Botta Bouma Brofferio Brunati Brunier Bruschetti Buraggi Buttini Bye
-		Cagni Cantara Carquet Carta Castelli Ceccherini Chan Che Cheng ChiO_ Cialdini Cibro Cobianchi Corsi Costa Crosa Cugia Cusani
-		Dabayin Daziani Dezza Diaz_2 Dimaporo Dizon Djalaluddin
-		Em Emiruddin Emo
-		Fara Fescot Filomarino
-		Gallenga Genina Geymet Gianolio Gilardini Giovanola Graffigna Guglianetti
-		Hafiedz Han Hkawt
-		Imperiali Inswang Intharavong
-		Janjalani Jikiri
-		Kaloko Kaw Khai Khairuddin Kitingan Kompyang Koroh Kridakorn Kuman
-		La_Marmora Lachenal Langkau Lasa Law_Paw Lek Lilipaly
-		Malan Mameli Mamiani Mangudadatu Mantelli Maran Marip Marongiu Maung Mautino Mazza Mellana Mien_Lam Mien_Trinh Miglietti Miglioretti Min Minoglio Mong Murshidul Musso Myo
-		Nan Naytana Ne_Myo Ngakan Nge Nhkum Niccolini Nino Nitithada
-		Ongkili Orengo Oytana
-		Pallavicino Palyama Pasi Pelmelay Perruchetti Pezzani Phahonyothin Phonphayuhasena Picinelli Polphantin Polto Porqueddu Presbitero Pugioni Pun Pyatin
-		Quaglia Quang
-		Rabibadhana Raja_Inu Ravina Rezasco Ricci Rizal Robecchi Roberti Rossi
-		Sacchi Saletta Sali Salihin Sanna Sanna_Denti Saovabha Sappa Saraan Saw Scano Sella Serra Si Sieng Silpikul Sin Siotto_Pintor Sli Soe Suka Sulau Sumontame Supho Suriyawongse
-		Tajul Tegas Tendang Thephatsadin Tinendung Torelli Trong_Hiep Turutan
-		U
-		al-Khairat
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-north_italian_indigenous_oceanic = { # Indigenous Oceanic-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.97 0.47 0.51 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Auli_i
-		Beatrice
-		Cassandra
-		Eidingab
-		Hariata
-		Igay
-		Kekahili
-		Lanihau Livia Lucrezia Luisa
-		Metilde
-		Sorong
-		Teresa
-	}
-	female_common_first_names = {
-		Camilla Cassandra
-		Eibiaun
-		Haupa
-		Kahupeka Kamaikui
-		Livia Lucrezia
-		Maria Mele
-		Pacidal
-		Sofia
-		Teresa
-		Whakaawi
-	}
-	common_last_names = {
-		Akina Apaka Apoliona Arminjon Astengo
-		Baldassi Banuve Bava-Beccaris BeldI_ Berti Bertoldi Binoka Bipikane Blanc Bo Borella Brunati
-		Cadorna Cagni Campana Canalis Capello Carquet Carta Cavalli Cavallini Cornero Correnti
-		Decandia Delfino Delitala Durando
-		Fara Farini Feletoa Ferraciu
-		Gallo Giovanola
-		Hakuole Hortense
-		Isola Isqaqavut
-		Kaai Kahanamoku Kahanawai Kahauolopua Kalama Kaluna Kamakahi Kamauoha Kapahu Kapena Kauhi Kaunamano Kekuku Kekumano Kociang Kosang
-		Lahilahi Louaraz
-		Mahealani Makalua Malan Malo Mamiani Marassi Martelli Mathieu Mellana Menabrea Mensile Michelini Miglietti Moengangongo Momoa Mongellaz Mossi Mullagh Musso
-		Nainoa Ngapora Noongar
-		Oytana
-		Pacidal Palalin Paleocapa Pallieri Panena Pavao Perruchetti Pezzani Polleri Porro Pua Punahoa
-		Qaljupayare
-		Ricci Rodini Rudao Ryuzo
-		Sanna_Denti Sapwasap Sasala Scano Scapini Sella Shiqatafu SiAman SiApenKotan SiNan Siqeya
-		Thao Tokatake Tola Tuveri Tuwana
-		Ukeke
-		Valvassori
-		Waipa Waipuilani Wherowhero Windich Wonga
-		Zirio
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-north_italian_south_asian = { # South Asian-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.8 0.13 0.95 }
-	religion = catholic
-	traits = { south_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Aparna
-		Cassandra Cristina
-		Giribala
-		Livia Lucrezia
-		Maddalena Melania
-		Pushpalata
-		Riffat
-		Sanjukta
-		Tarana Teresa
-		Umabai
-	}
-	female_common_first_names = {
-		Camilla
-		Gopikabai
-		Indira
-		Livia Luisa
-		Maddalena Meena Metilde Moran
-		Sampat Saraswati Sofia
-		Teresa
-		Yogmaya
-	}
-	common_last_names = {
-		Aideo Akaba Albricci Amaretti Ambani Appa_Sahib Asproni Avigdor Avondo
-		Baldassi Ballal Bamzai Baro Benci Bianchetti Bolmida Bora Brofferio Brunati Brunet Bulfati Buraggi
-		Cabella Campana Canalis Capello Castelli Cavalli Ceccherini Chandio Chaudhury Cialdini Cobianchi Colli Correnti Crosa Cugia
-		Das Deshmukh Deva Devi Dharmasurya Dhillon
-		Emo
-		Fara
-		Gabol Gerbore Geymet Gianolio Gowda Grixoni Guglianetti Gupta
-		Imperiali
-		Jawansher
-		Kalpar Kapoor Kattabomman Kaur Kesavadas Khomba
-		La_Marmora
-		Mal Mambretti Mathieu Mezzena Miglioretti Mishra Mohaptra Mohite Monticelli Mudaliar Muhammad
-		Naidu Najabut Nayaka Naytana Nayudu Neupane
-		Pansara Parmar Parvin Pezzani Phadnis Pianelli Pistone Polleri Presbitero Pugioni
-		Rajadhirajasimha Ram Ramorino Rao Raya Rayanna Ricotti-Magnani Rubin
-		Sai Sanna Sappa Sarki Sastri Sauli Shekha Sineo Siotto_Pintor Sirki Solanki
-		Taseer Torelli
-		Vaccari Valmiki Veeresalingam
-		Wodeyar
-		Zirio
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-north_italian_east_asian = { # East Asian-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.96 0.79 0.93 }
-	religion = catholic
-	traits = { east_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Beatrice
-		Camilla Cristina
-		Hwahyeop
-		Jinhong
-		Luisa
-		Maddalena Maria Masako
-		Rengetsu
-		Sofia
-		Xiefen
-		Yunjidang Yunmei
-	}
-	female_common_first_names = {
-		Beatrice
-		Camilla Cristina
-		Ginko
-		Jin
-		Kin
-		Livia
-		Maria Metilde
-		Phuntsog
-		Sanniang
-		Teresa Tsewang
-		Yeongsuhap
-	}
-	common_last_names = {
-		Acton Akiyama Amaretti Ara Araki Arnulfo
-		Baldassi Baldissera Baratieri Bellono Benintendi Berruti Biancheri Blanc Bo Bona Borella Botta Brofferio Buttini
-		Caboni Canalis Carquet Casaretto Cavalli Caviglia Cha Chan ChiO_ Chophel Chung Corsi Crosa
-		Debang Decandia Delfino Delitala Demaria Den Dewa Dong Durando Dzasa
-		Fang Fengjia
-		Gallenga Gallisai Gerbore Geymet Graffigna Guglianetti
-		Hasegawa Haung Hu Hyong
-		Ichinohe Inoue Isola
-		Jip
-		Kabayama Kanin Kawakami Kido
-		Lachenal Lo
-		Makino Mari Marongiu Masaki Mautino Mazza Menabrea Mezzena Minami Mongellaz Mozzoni Musso Muto
-		Nai-siong Nee Nire Nogi Nozu
-		Okada Omura Oyama
-		Pelloux Peng Pescatore Phung Piacenzi Picinelli Polto Porqueddu
-		Qiu
-		Ramorino Ravina Ricci Richetta Ricotti-Magnani Rubin
-		Sakura Saletta Sanguineti Sanna_Sanna Scapini Sen Seon Serra Shakabpa Solari Spano Spinola Sulis Sun
-		Tachibana Taek Takasugi Tamon Tecchio Terauchi Thao Thu Tian Ting Trieu Tsuboi
-		Ueda Ugaki Uryu
-		Vaccari Valerio Valvassori Vue
-		Wangyal Wei
-		Xin Xiuqing Xiuquan
-		Yamakawa Yang Yashiro Yatsen Ye Yong Yucheng Yunshan
-		Zhiming
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-north_italian_african = { # African-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.61 0.99 0.29 }
-	religion = catholic
-	traits = { african_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Aicha Amina
-		Beatrice
-		Camilla Charlotte
-		Emtithal
-		Giovannella
-		Lucrezia
-		Maddalena Melania
-		Sofia
-		Tapiwa Thandi
-		Ulpiana
-	}
-	female_common_first_names = {
-		Ahebi
-		Beatrice
-		Cristina
-		Giovannella
-		Livia Lucrezia
-		Maddalena Melania
-		Ririkumutima
-		Safiya Sarah
-		Tahina Timemenne
-		Ugboaku
-	}
-	common_last_names = {
-		Abasama Abda_al-Karim Agu Albricci Aragao Arminjon Arnulfo Arrifo Avondo Aydahis Azrak
-		Babu Bakgatla Bamangwato Bangwaketse Banks Baratieri Bari Bari_Bwana Barolong Batawana Behle BeldI_ Bellono Benci Benintendi Berruti Berti Bezzi Blanc Bo Bonsu Botta Bottero Brunet Brutus Buffa Bulungute Buraggi
-		Cabella Caboni Cagni Canalis Canevaro Cantara Capello Capriolo Carquet Casaretto Cavallini Caviglia Chiaves Cimbungu Cobianchi Corsi Cugia
-		Dalton Daziani Delitala Delorme Dembele Demissie Diaz_2 Digna Ditend Dlamini Domingue Dosini Drame Dua Durando Dwomo
-		Efa Ekonda
-		Fara Fara Feindouno Fescot Findley
-		Gallenga Gallo Garibaldi Gerbore Germanetti Geymet Ghiglini Giardino Gibson Giovanola Gloucester Gomol Graffigna Guglianetti Guillet
-		Hammuda Harlan Hilton Houston
-		Ibada Issa
-		Jasper Jorrin
-		Kabale Kafeel Kama Katsuva Keryengole Khawatu Kifimbo
-		La_Marmora Lachenal Lanza Louaraz Luth
-		Ma-Dyigen Machupa Mahammitt Makonnen Malual Mambretti Mameli Manassee Mantelli Martelli Martin Masopha Mathieu Mayrumfa Mazza McCarroll Melegari Menabrea Mezzena Miglietti Miglioretti Mkasiwa Monticelli Moorman Moshoeshoe Mossi Mozzoni Mpanzu Mtemi Musso Muzinga
-		Nakhomab Ngo Ngwale Niccolini Njenga Ntabeni Ntayitunda Nyirambarato
-		Oasmab Ogbebo Orshi Oytana
-		Paleocapa Pallavicino Pallieri Panja Parsons Pateri Pelloux Penda Perez Perruchetti Pescatore Piane Pianelli Pistone Plessy Polleri Porqueddu Presbitero Price
-		Quiwonkpa
-		Ramorino Riccardi Ricci Richetta Ricotti-Magnani Rocci Rodini Rossi Roxborough Rubin Rumfa
-		Sacchi Safi Saletta Sanguineti Sanna Sanna_Sanna Santamaria Saracco Scano Scapini Schomburg Seeku Sella Sengele Sikhosana Simon Sineo Solari Spano Susso
-		Tam Thompson Tola Tonmansa Top Torelli Tsiranana Tuveri
-		Vasovava Vicari
-		Weeks
-		Xasan
-		Zedoko
-		al-Kabir
-		bi_Hama
-		de_Lima_Barreto
-		kaMvundlana
-		p_Bitek
-		wad_Rajab wad_Yor
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-north_italian_north_asian = { # North Asian-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.34 0.97 0.5 }
-	religion = catholic
-	traits = { north_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Anay-kis
-		Beatrice
-		Cassandra
-		Huixing
-		Khajidsuren Khertek
-		Livia Lucrezia
-		Melania Metilde
-		Sardana Shizue
-		Tahkonanna Teresa
-	}
-	female_common_first_names = {
-		Beatrice
-		Camilla Choduraa Cristina
-		Dondogdulam
-		Kara-Kat
-		Livia Luisa
-		Maria
-		Osku-saar
-		Sonomyn
-		Teresa Tuyaa
-		Xingzhen
-	}
-	common_last_names = {
-		Acton Agnes Anchimaa
-		Badoglio Baino Berti Bertini Bicheldey Bilyaletdinov Blanc Bodoo Bona
-		Campana Canevaro Carquet Carta Choibalsan Colli Costa Crosa
-		Emo
-		Isonash
-		Jamyan
-		Kang_an Keutoranke Khovalyg Kuvezin
-		Linge
-		Mantelli Minoglio Mongellaz Murdorj
-		Namtchylak Nino
-		Okhlopkov Orengo
-		Pareto Picinelli Pinigin Potanin
-		Rocci
-		Sat Shaimiev Shangzhi Shchapov Shtyrov
-		Torelli Tserendorj Tumat
-		Vaccari Vicari
-		Xiangying Xingde
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-north_italian_middle_eastern = { # Middle Eastern-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.22 0.97 0.78 }
-	religion = catholic
-	traits = { middle_eastern_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Amira
-		Fatma
-		Ghalia Giovannella
-		Irina
-		Livia Luisa
-		Malika Maria Melania Metilde
-		Seniye Sofia
-		Zina
-	}
-	female_common_first_names = {
-		Amira Aziza
-		Camilla
-		Ghalia Ghazaleh
-		Kap-Ipha
-		Livia Lucrezia Luisa
-		Maria Melania
-		Sofia
-		Zarah Zeina
-	}
-	common_last_names = {
-		#
-		Abd_al-Rahman Abraham Ahmadzade Airenti Amaretti Ansari Astengo Avigdor Ayrum
-		Badirkhan Bajjah Barzani Bek Bellono Benintendi Bersezio Bertini Bet_Abram Biancheri Bianchetti Bianchi Bin_Mesbah Brignone Brofferio Brunet Brunier Buffa Buzarjomehri
-		Cabella Cadorna Cagni Cakin Canalis Canevaro Cantara Carta Castelli Cavalli Cavallini Ceccherini Chemiakin ChiO_ Chiaves Colli Cornero Correnti Cusani
-		Davallu Daziani Delfino Depretis Dezza Digna
-		Eczacibashi Edigar Elbaroudy Emo Engineri Ercman
-		Fara Farini
-		Gastinelli Gerbore Ghiglini Gianolio Ginet Grixoni
-		Ildyrym Imperiali
-		Jamshidian
-		Karayilan Kashani Khaldon Khuzai Koc Kosalay
-		Lachenal
-		Malan Mameli Mamiani Marongiu Martelli Melegari Mellana Meshhedi Mezzena Michelini Miglietti Mikhail Minoglio Moia Mollah Mongellaz Monticelli Musso
-		Nagi Nakhchevani Nakhchivani Naytana
-		Ocalan Orengo Ould_Boulkheir
-		Paleocapa Pallieri Pareto Pelloux Perruchetti Pezzani Piane Pistone Polleri Porro
-		Rattazzi Rezasco Richetta Ricotti-Magnani Robecchi Roberti Rodini Rokni Rossi Rushd
-		Sabanci Sabiri Sadegh Saletta Sanguineti Sanna_Denti Sauli Shaaban Shahbakhti Shirazi Sineo Siotto_Pintor Solari Spinola Sulis
-		Tabrizi Tahmasebi Talishkhan Taymur Tola Torelli
-		Vaccari Valvassori
-		Wanly
-		Yalaz Yohannan
-		Zaghloul Ziyad Zuhr Zupelli
-		al-Araishi al-Arusi al-Asfawi al-Baghdadi al-Basri al-Biblawi al-Binzarti al-Bishri al-Fasi al-Gharyani al-Ghazzawi al-Hasi al-Jazuli al-Maraghi al-Miknasi al-Misurati al-Nablusi al-Nadeem al-Nawawi al-Qudsi al-Quwaysini al-Rahman al-Rifi al-Sahrawi al-Shawiyyati al-Susawi al-Tanjawi al-Tatwani al-Tilimsani al-Trablusi al-Wahrani al-Warqali al-Zarqali
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ahmad ibn_Halil ibn_Hisham ibn_Ja_far ibn_Muhammad ibn_Umar
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-north_italian_central_asian = { # Central Asian-North Italian (LOM LUC MOD PAR SAR TRE TUS VEN RSM)
-	color = hsv { 0.55 1.0 0.23 }
-	religion = catholic
-	traits = { central_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Beatrice
-		Cristina
-		Demesh
-		Giovannella
-		Livia
-		Maddalena Madina Melania Metilde
-		Nazia Nilofar
-		Semsat Sima
-		Yulduz
-	}
-	female_common_first_names = {
-		Aksoltan
-		Bayan Beatrice
-		Camilla Cassandra Cristina
-		Giovannella
-		Lucrezia
-		Mavjuda Medeniyet Mohlaroyim
-		Nilofar
-		Oyuungerel
-		Teresa
-	}
-	common_last_names = {
-		Abdulbaqi Agumov Amar Amirkhanov Astengo Avigdor
-		Bahadur Baitursynov Balkhi Benci Bianchetti Bodoo Borhan Brignone
-		Canalis Casaretto Chagdarjav Choibalsan Cugia
-		Dashtyari Depretis Durando
-		Faysi Filomarino
-		Galvagno Geymet Ghiglini Govone Grixoni
-		Hamdan Hydyr
-		Jamyan Jan
-		Kasym Khoja Khusainov Kutebar Kutebar_uli
-		Louaraz
-		Mameli Martelli Martin Monticelli Muhammad_uli
-		Naqshbandi Niccolini
-		Orengo
-		Paleocapa Pallavicino Piane Porqueddu
-		Quaglia
-		Roberti Rocci Rodini Rubin
-		Siotto_Pintor Sukhbaatar Sultan-Galiev
-		Taunsvi Tinchurin Tomorbaatar Tore Torelli Tukay
-		Waxitov
-		Yamasev Yanbayev Yazdani
-		Zirio
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-pap_indigenous_american = { # Indigenous American-Roman (PAP)
-	color = hsv { 0.74 0.12 0.64 }
-	religion = catholic
-	traits = { indigenous_american_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Alfonsa Alssandrina Amalia Anna
-		Barbara Benedetta
-		Carola Caterina Cecilia Chipeta Chony Cindoche Clotilde Concepcion
-		Eleonora Emanuela Enrichetta Eufrosina Eulalia
-		Felicita Frances
-		Giulia Giuseppina Giustiniana Gowongo
-		Haya
-		Ippolita Isabella
-		Josephine Judy Julia
-		Leonora Lisa Lucia Luisa
-		Madeline Maria Maria_Anna Maria_Barbara Maria_Luisa Martina MayataakwipiiwehS_i Mercedes
-		Otellie
-		Rigoberta
-		Sharon
-		Tishynah Topahhdewin
-		Ubalda
-		Wahnenauhi WelepiiwehS_i
-		Yuisa
-	}
-	female_common_first_names = {
-		Akat Alssandra Alssandrina Amelia Anacaona Angelica Anna Antonia
-		Barbe Beatrice Blanca
-		Carola Carolina Celsa Concepcion Cornelia Cristina
-		Dahteste Delilah
-		Eleonora Elisabetta Emanuela Eufrosina
-		Francesca
-		Giovanna Giuseppina Giustiniana
-		Hazel Helen
-		Ippolita Isabella
-		Janequeo Julia
-		Kawisenhawe
-		Lucrezia
-		Margarida Maria Maria_Enrichetta Maria_Luisa Mercedes Michela Mineru
-		Paolina
-		Ramita Rebecca
-		Sofia
-		Tonarcy
-		Verna Violante Violeta Vittoria
-		Yuisa
-	}
-	common_last_names = {
-		Alianelli Anfora Arawa Arivaipa Atlanteco Aukan
-		Baldacchini Ballard Barberini-Colonna Benci Bianchini Bozzelli Briganti Brito Bumeatt
-		Callahan Camba Capocci Caraga Cardenas Cheek Chigi Clarence Clary Cosenz Cowart Cuoco
-		Deerhead Delfico
-		Euker Evehema
-		Fergola Ferri Filioli Forteguerri Fortunato
-		Gagliardo Galletti Genoino Gilbreath Gironda Gravina Guarini Gussone
-		Hardage Haymond Huachua
-		Imbriani Intonti Ipeelee
-		Jayaliyuu Jemison
-		Kary
-		Landi Lazarte Longboat Longobardi Love Lunardi Lyingfish
-		Maksagak Martinez Matus Maxakali McCamin Mezzacapo Milano Motso Muskrat
-		Naselli Nunziante
-		Oklahombi
-		Palmieri Parisio Perez Persico Pignatelli Pineda Puma
-		Quandel
-		Remultray Ridge Rojas Romano Ruggiero
-		Sandoval Sannia Schipa Scovazzo Silvati Sivuarapik
-		Tafuri Tardio Temimino Tenore Teton Thankja Tiktaalaaq Tletla Tommasi Toter Troya
-		Uraliyyu
-		Vecchione Vernazza Vickory Vignale
-		Walapuana Walkingstick
-		Yankvleufu
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-pap_southeast_asian = { # Southeast Asian-Roman (PAP)
-	color = hsv { 0.72 0.76 0.21 }
-	religion = catholic
-	traits = { southeast_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Adibah Alfonsa Alssandra Alssandrina Amirah Antonia
-		Bahira Bandhavanna Barbara Beatrice Bunlei
-		Cecilia Chudharatana Cornelia Costanza Cristina
-		Debsirindra Di
-		Eleonora Elisabetta Emanuela Enrichetta Eulalia
-		Faridah
-		Ghalia Giulia Giuseppina
-		Hsinbyumashin
-		Isabella
-		Laura Leonora Loan Lucia Luisa_Carlotta
-		Maria_Anna Maria_Luisa Mercedes
-		Naw_Ohn Naw_Paw
-		Prabai Pun Putu
-		Ros
-		Sirikit Siti Sofia Supayalat
-		Tatiek Tuu
-		Valaya
-		Zaharah Zeina
-	}
-	female_common_first_names = {
-		Alfonsa Amalia Antonia
-		Barbara Beatrice
-		Carlotta Catalina Caterina Cecilia Costanza Cristina
-		Elena Eleonora Emanuela Enrichetta
-		Faridah Francesca
-		Giovanna
-		Hinh
-		Ippolita
-		Ketut Koming
-		Laisa Leonora Lucia Luisa Luisa_Carlotta
-		Mai Maria_Barbara Maria_Luisa Mercedes Mey
-		Noura Nur_Maznah
-		Pheng Prabha Putu
-		Ros
-		Sirabhorn Sirikit Sofia Sulafa Sunarti
-		Thanh Thao Thiha Trinidad
-		Vanthy Vittoria
-		Yen
-		Zaharah Zeina
-	}
-	common_last_names = {
-		Acclavio Akbaruddin Alianelli Asarul Assanti
-		Bandula Barberini-Colonna Bausan Benci Berasa Bianchini Bozzelli Briganti Bun Bye
-		Capasso Capocci Caraga Cattaneo Chan Che Chichalerm Chigi Cianciulli Cibro Cuoco Cuong
-		Dabayin Delfico Diaz Diwa Durini
-		Emiruddin
-		Fardella Ferrari Forteguerri Fortunato
-		Galletti Gio Gironda Grifeo Guarini Gussone
-		Hkawt Hmu
-		Imbriani Inswang Intonti
-		Jikiri
-		Kesogihen Khai Kitingan Kuman Kye
-		Lanza Lanza Lawi Leiwakabessy Longga Longobardi
-		Mey Mezzacapo Mien_Lam Milano Mong Mufakhir Muttakin Myo
-		Nhkum
-		Oeray Oliva Orsini
-		Padang Pasi PaternO_ Pepe Persico Phahonyothin Pianell Plata Poerio
-		Romano
-		Salihin Saovabha Saraan Scammacca Schipa Scovazzo Settimo Silpikul Sin Sinhaseni Sinn Som Sulayman Supho
-		Tafuri Tajul Tardio Thephatsadin Tommasi Torlonia Troisi
-		Valiante Vong
-		Ya
-		Zurlo
-		al-Khairat al-Marhum
-		del_Pilar
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-pap_indigenous_oceanic = { # Indigenous Oceanic-Roman (PAP)
-	color = hsv { 0.18 0.0 0.55 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Abigail Anna Antonia
-		Barbara Benedetta Biho
-		Carolina Caterina Cecilia
-		Eidingab Elena Eleonora Elisabetta
-		Giovanna Giulia Giuseppina Giustiniana Giwas
-		Hana Haupa Hulijun
-		Iami Ippolita Isabella
-		Jiahui
-		Kaliko Kamamalu Kusui
-		Lanihau Laura Leonora Lucrezia Luisa_Carlotta
-		Manjula Mareta Maria Maria_Anna Maria_Enrichetta Marianna Mary Michela
-		Na_awa Naata
-		Pacidal
-		Sarojini Sofia
-		Ta_Puea Tauta Tiahuia
-		Violante
-		Whakaawi
-		Xinyi
-	}
-	female_common_first_names = {
-		Abigail Alssandrina Antonia Augusta
-		Benedetta Bianca
-		Carolina Caterina Cristina
-		Eleonora Enrichetta Eomien
-		Filippina Francesca
-		Gewas Giovanna
-		Haleloke Hana Hariata
-		Inaina Ippolita Isabella
-		Jacinta
-		Kacaw Kala Kamamalu Kipa
-		Lanihau Laura Leonora Lucia Lucrezia Luisa
-		Mareta Maria Maria_Anna Marianna Mary Mercedes
-		Naata Namahana Namokuelua
-		Pacidal Paolina Parengaope Peishan Pomare
-		Sofia
-		Tain Te_Kona
-		Xinyi
-		Yamup
-	}
-	common_last_names = {
-		Acclavio Akina Alapai Antonelli
-		Binoka Bipikane Bonaccorsi Boyd Briganti Bunurong
-		Campagna Capasso Capocci Carrascosa Cattaneo Chigi Cianciulli Clary Colletta Cosenz
-		Danapan Delfico
-		Fardella Feletoa Fergola Ferri
-		Galletti Garzia Guarini
-		Hayung Hiwauli Ho_opi_i
-		Iaukea Imbriani Isqaqavut
-		Kahanawai Kahauolopua Kamauoha Kapaa Kapahu Karotu Kauhi
-		Lakeba Lanne Lanza Lilikalani Lombardo Lunardi
-		Mahealani Maikai Makalua Moengangongo Molinelli Momoa Morelli Mullagh
-		Nahakuelua Namoriki Nannup Napuaelua Naselli Nawahi Nungurray
-		Ottaviani
-		Pacidal Palmieri Panena Parisi Parisio PaternO_ Piianaia Pionati Punahoa
-		Qaraniqio
-		Ricciardi Ritucci Romano Rosaroll Rudao Ruggiero
-		Santangelo Sapwasap Scammacca Scovazzo SiNan Silvati
-		Tafuri Tao Tenore Thao Tommasi Torelli Torlonia Totonu Troisi Troya Tupou Turrisi Tyuienon
-		Ukeke
-		Valiante Vendegou Vignale
-		Waiamau Waipa Waipuilani Wherowhero
-		Zunica Zurlo
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-pap_south_asian = { # South Asian-Roman (PAP)
-	color = hsv { 0.62 0.64 0.36 }
-	religion = catholic
-	traits = { south_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Alssandra Amalia Anjali Anna Antonia Aparna Augusta
-		Beatrice Benedetta Bhawana Bibhusita
-		Carlotta Caterina Cecilia Costanza Cristina
-		Elena Enrichetta Eulalia
-		Firoza
-		Gayatri Giovanna Giuseppina Giustiniana
-		Indira Ippolita
-		Lata Laxmi Leonora
-		Maji Maria Maria_Luisa Marianna Meena Mehtab Michela
-		Paolina Pushpalata
-		Radhabai Rahima Ranjana Rasamanohari Razia Riffat
-		Sangita Saraswati Savita Sofia Sunita
-		Yakada Yumsangbi
-		Zohra
-	}
-	female_common_first_names = {
-		Alssandrina Anandibai Aparna Asha
-		Barbara Bibhusita
-		Carlotta Caterina Cornelia Cristina
-		Elena Eleonora Elisabetta Eulalia
-		Fathima Filippina
-		Ganga Gangabai Giovanna Giulia Giuseppina Giustiniana Gopikabai
-		Ippolita Isabella
-		Konusana
-		Laila Laura Leonora Lucia Lucrezia
-		Margherita Maria_Anna Maria_Enrichetta Marudhar Mehtab Mercedes
-		Nageswari
-		Pushpalata
-		Radhabai Rama Rangammal Ranjana Rupamanjari
-		Sada Sheorajvati
-		Tarana
-		Umabai Upendramma
-		Violante
-		Yakada
-		Zohra
-	}
-	common_last_names = {
-		Ahluwalia Aideo Akaba Ali Anfora Antonelli Appa_Sahib
-		Ballal Ballala Ban Benci Bhil Bhurgari Bibi Bjaeen Bozzelli Briganti
-		Caraga Cattaneo Chaudhury Clary Colletta Cosenz
-		Dalawa Damjee Das Daudpota Delfico Deshmukh Devi Dharmasurya Diaz Doraisami Durini
-		Fardella Filangieri Fortunato
-		Gabol Galletti Garzia Genoino Giannuzzi Gironda Grifeo Guarini Gussone
-		Hanumathu
-		Imbriani Intonti
-		Janak Jawansher
-		Kalash Kalpar Kapoor Krishnamachari Kunwar
-		Lanza Lanza Lunardi
-		Magsi Mallaah Milano Modhvadia Molinelli Morelli Mudaliar
-		Naidu Najabut Narendrasimha Naselli Nayaka
-		Ottaviani
-		Palmieri Pansara Parmar PaternO_ Pepe Persico Pignatelli
-		Quandel
-		Rajasimha Rajpar Rao Rawat Ricciardi Ritucci Romano Rosaroll
-		Sai Sannia Schipa Scialoja Sharma Shekha Silvati Singh Sob Solangi Solanki
-		Tajuddin Tardio Taseer Tenore Tommasi Troisi
-		Vaghela Valiante Valmiki Vignale
-		Zunica
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-pap_east_asian = { # East Asian-Roman (PAP)
-	color = hsv { 0.11 0.23 0.65 }
-	religion = catholic
-	traits = { east_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Alssandra Amalia Asako
-		Benedetta Bianca Bingheogak
-		Carolina Caterina Cecilia Chikako
-		Elena Emanuela Enrichetta Eulalia
-		Francesca
-		Ginko Giuseppina Giustiniana Gyokuran
-		Hwahyeop
-		Isabella
-		Jeongildang Jin
-		Kaho Kei Kumehachi
-		Leonora Lucrezia Luisa_Carlotta
-		Maria Masako Mercedes Miki
-		Natsu
-		Oi
-		Paolina
-		Sinjeong Sunghee
-		Tsuneko
-		Vittoria
-		Xiefen Xuanjiao
-		Yunjidang Yunmei
-	}
-	female_common_first_names = {
-		Alfonsa Alssandrina Asako
-		Barbara Benedetta Bianca
-		Caterina Cecilia Chikako Costanza Cristina
-		Elena Elisabetta Enrichetta
-		Filippina Francesca
-		Giustiniana
-		Jamyang Jin Jinhong Junying
-		Kei Kin
-		Laura Lhakpa Lucrezia Luisa_Carlotta
-		Maria_Barbara
-		Ngawang
-		Paolina Phuntsog
-		Qingtang
-		Rengetsu
-		Sanniang Shih
-		Taiqing Toyoko
-		Violante Vittoria
-		Xiefen Xiugu
-		Yeongsuhap Yunjidang Yunmei
-	}
-	common_last_names = {
-		Acclavio Alianelli Anfora Antonelli Avitabile
-		Baldacchini Baochen Baozhen Barberini-Colonna Bianchini Bozzelli
-		Campagna Caraga Carrascosa Chigi Chophel Chung Cianciulli Clary Congwen Costa
-		Dewa Diaz Durini
-		Fang Fardella Fengjia Fergola Ferri Filioli
-		Gagliardo Galletti Garzia Genoino Giannuzzi Guk Gyu
-		Hasegawa Honjo Hyong
-		Im Intonti Itagaki
-		Jin
-		Katsu Katsura Kawakami Kawamura Kuroki
-		Lanza Lunardi Lungshar
-		Ma Masaki Mezzacapo Milano Moua Muto
-		Nakamuta Nee
-		Okubo Omura Osumi Ottaviani Oyama
-		Parisi PaternO_ Pepe Phach Phung Pianell
-		Ritucci Romano Rosaroll
-		Scammacca Schipa Sen Settimo Shen Shirakawa Si Silvati Statella Sun Suzuki
-		Tafuri Takasugi Tashi Thu Tian Ting Tommasi Torlonia Troisi Troya Turrisi
-		Uryu
-		Valiante Vecchione Vernazza
-		Wei Wu
-		Xiuqing
-		Yamamoto Yang Yui Yunshan
-		Zhao Zhiming Zurlo
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-pap_african = { # African-Roman (PAP)
-	color = hsv { 0.55 0.38 0.15 }
-	religion = catholic
-	traits = { african_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Adelina Adla Alfonsa Amethyste Anna
-		Baghis Balgada Barbara Benedetta Bianca
-		Carmen Christine Clotilde Coralie Cornelia Costanza Cristina
-		Eleonora Elisabetta Emanuela Emose Eulalia
-		Faduma Fatimah Funke
-		Giulia Giuseppina Giustiniana Guilly
-		Hester Hwanjile
-		Ida Ippolita Isabella
-		Khalida Kouta
-		Lucrezia Luisa_Carlotta
-		Margherita Maria_Anna Maria_Barbara Maria_Enrichetta Maria_Luisa Marianna Mthethwa
-		Nailantei Nondwe Nwaozichi
-		Obeah
-		Silass Soraya
-		Wangu
-	}
-	female_common_first_names = {
-		Abibatu Akousua Alssandrina Amethyste Anna Antonia Anyango Augusta
-		Basuuta Beatrice Benedetta Bulanda
-		Callie Carolina Cecilia Celia Clotilde Cristina
-		Domitila
-		Eleonora Elisabetta Emanuela Emtithal Enrichetta
-		Fatimah Francesca Francoise
-		Gertrudes Giovanna Giuseppina
-		Hester
-		Lucrezia Luisa
-		Margherita Maria Maria_Anna Maria_Enrichetta Marie Mercedes Miriam Mkabayi Mthaniya
-		Najjuka Nandi Ngina Nwanyieze
-		Opondo
-		Razafinandriamanitra
-		Simone Sofia
-		Violante Vuyiswa
-	}
-	common_last_names = {
-		Acclavio Alianelli Anfora Atasa
-		Barberini-Colonna Bausan Benci Black Bozzelli Briganti Bucknor
-		Capasso Carrascosa Cebolt Chizimu Cipfumba Clark Colletta Cosenz Costa Croce Cuoco
-		Delfico Dudu Durini
-		Ekonda
-		Fairbanks Fergola Filioli Forteguerri Fortu
-		Galletti Gawrang Genoino Gio Gironda Gravina Grifeo Guarini Gussone
-		Harrison Heri
-		Imbriani
-		Kaneketela Karikari Katsuva Kindo Konneh Kulei
-		Lanza Leabua Legitime Lherisson Lombardo Longobardi Luwum
-		Machado_de_Assis Maduna Melekot Morel Morelli Msume Mutiwapangome Mwaita
-		Ncuthu Nechocho Nganga Ngwale Nunziante
-		Onyeso Ottaviani
-		Palmieri Panyin Parisi Peralte Pignatelli Pitanga Pongo Postlewaite
-		Ritucci Romano Rosaroll Roxborough Ruggiero
-		Sa_id_Tall Sachi Sansone Scammacca Scovazzo Settimo Silva Statella Summerville
-		Talbert Tardio Tenore Tommasi Torelli Turrisi
-		Udene
-		Vanderpool Vecchione Vignale
-		Zumaw Zunica
-		ag_Sidi
-		bi_Isa
-		de_Sousa dos_Reis
-		vaZemba
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-pap_north_asian = { # North Asian-Roman (PAP)
-	color = hsv { 0.07 0.22 0.43 }
-	religion = catholic
-	traits = { north_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Abahai Amalia Anay-kis Anna
-		Beatrice Belek Bianca
-		Carlotta Carolina Caterina Cornelia
-		Emanuela
-		Galina Giuseppina
-		Huixing
-		Ider Imekanu Ippolita
-		Khertek
-		Linggui Lucrezia Luisa_Carlotta
-		Maria_Barbara Maria_Luisa Marianna Mercedes Michela
-		Natalia
-		Osku-saar
-		Shizue
-		Umeko
-		Wanrong Wengjing
-		Xingzhen
-	}
-	female_common_first_names = {
-		Amalia
-		Barbara Belek-maa Bianca
-		Caterina Chudur
-		Elisabetta Emanuela Eulalia
-		Francesca
-		Huixing
-		Imekanu
-		Khajidsuren Khertek
-		Laura Linggui Luisa_Carlotta
-		Margherita Maria_Anna Maria_Enrichetta Maria_Luisa Marianna Mercedes
-		Osku-saar Oyuungerel
-		Quejing
-		Sainkho Sardana Shizue
-		Tahkonanna
-		Umeko
-		Vittoria
-		Wanrong
-		Zoya
-	}
-	common_last_names = {
-		Acclavio Amar Anchimaa Ando Aterui Avitabile
-		Barberini-Colonna Bianchini Bicheldey Bilyaletdinov Bodoo Bonaccorsi
-		Chagdarjav Chaoke Colletta Cosenz Croce Cuoco
-		Durini
-		Ferri
-		Garzia
-		Intonti Isonash
-		Keutoranke Khovalyg
-		Landi Lanza Linge Longobardi
-		Milano Murdorj
-		Nemtushkin Nulgynet Nunziante
-		Ondar
-		Palmieri Pianell Pionati Potanin
-		Sansone Sat Shashkov Shchapov Shoygu Silvati
-		Tiemei Toka Torlonia Turrisi Turushno
-		Valiante Vanchinbalyn Vecchione
-		Xingde
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-pap_middle_eastern = { # Middle Eastern-Roman (PAP)
-	color = hsv { 0.25 0.17 0.51 }
-	religion = catholic
-	traits = { middle_eastern_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Aaliyah Aicha Alssandrina Amaliya Amira Anna Antonia Augusta Aziza
-		Benedetta Bianca
-		Caterina
-		Eleonora Elisabetta Emanuela Enrichetta
-		Fadhma Filippina Francesca
-		Ghaliyya Giovanna Giuseppina Giustiniana
-		Hatice
-		Iffat
-		Leonora Lolwah Lucrezia Luisa_Carlotta
-		Malika Maria_Anna Maria_Barbara Mariam Marta Mercedes Michela
-		Nurefsun
-		Paolina
-		Rebqah
-		Saffet Sakina Sayyida Shamura Shlama Sofia Souhila Sussan Svetlana
-		Tafika Tamara
-		Vittoria
-		Zeliha
-	}
-	female_common_first_names = {
-		Aicha Aisha Alssandrina Amalia Anna Arram
-		Barbara Beatrice Benedetta Brula
-		Carlotta Carolina Caterina Cecilia
-		Eleonora Elisabetta Emanuela Emina Enrichetta Eulalia
-		Fatma Filippina
-		Ghalia Ghaliyya Giovanna
-		Hassa Huda
-		Insoph Ippolita Isabella Izzet
-		Leonora Lolwah Lucrezia
-		Marbita Maria Michela
-		Noura
-		Paolina
-		Rebqah
-		Sadika Salwa Sedigheh Sefika Seniye
-		Talitha Tamara
-		Violante Vittoria
-		Zehra Zeliha Zohra
-	}
-	common_last_names = {
-		Abd_al-Rahman Acclavio Akbas Anfora Assanti
-		Badirkhan Bek Belkadi Bonaccorsi Bozzelli Butrus Buzarjomehri
-		Capasso Caraga Carrascosa Chemiakin Chigi Cianciulli Colletta Cosenz Croce
-		Davallu
-		Eczacibashi Ercman Esfahani
-		Farhani Fehmy Fergola Fortunato
-		Galdi Ganjavi Giannuzzi Gironda Gorgi Gravina Grifeo
-		Iftaten Ildyrym Imbriani Intonti
-		Jamshidian
-		Kamil Kashani Khaldon Khan
-		Lanza Lunardi
-		Mikhail Molinelli Morelli Mulos
-		Nagi Nakhchevani Nakhchivani Naselli
-		Oliva Ould_Boulkheir
-		Palmieri Parisio Pasha PaternO_ Pepe Pesyan Pianell Pionati Pironti Poerio
-		Rasulzade Ricciardi Ritucci Rosaroll Rosica Ruggiero
-		Scammacca Settimo Silvati
-		Tardio Tenore Torelli Torlonia Troisi Troya
-		Valiante Vernazza Vignale
-		Yohannan
-		Zahedi Ziyad Zunica Zurlo
-		al-Baitar al-Bajuri al-Binzarti al-Hasi al-Jaza_iri al-Jazuli al-Majriti al-Maraghi al-Misurati al-Nablusi al-Qayrawani al-Silawi al-Tanjawi al-Trablusi al-Wahrani al-Zanatawi
-		ibn_Hisham ibn_Ishaq ibn_Muhammad ibn_Mustafa
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-pap_central_asian = { # Central Asian-Roman (PAP)
-	color = hsv { 0.91 0.62 0.73 }
-	religion = catholic
-	traits = { central_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Aisha Alfonsa Alssandra Alssandrina Antonia Asylgul
-		Bakhargul Barbara Benedetta
-		Carolina Costanza Cristina
-		Dondogdulam
-		Eleonora Elisabetta Emanuela
-		Fatema Filippina Francesca
-		Giovanna Guljahon Gulrukh Gulshat
-		Halima
-		Ippolita Isabella
-		Khursheda Kuluypa
-		Laura Leonora Lucia Luisa Luisa_Carlotta
-		Margherita Maria_Barbara Maria_Enrichetta Mavjuda Medeniyet
-		Nilofar Nilufar
-		Paolina
-		Riza
-		Sabira Samal Sediqa Semsat Shaima Sonomyn
-		Toktayum Tursunoy
-		Zeyneb Zilola
-	}
-	female_common_first_names = {
-		Aisha Alssandra Alssandrina Anna Antonia Augusta
-		Barbara Bayartsetseg Beatrice Benedetta
-		Caterina
-		Elisabetta Enrichetta
-		Giuseppina Giustiniana Gozel Gulsat Gulshat
-		Hazrat
-		Ippolita Isabella
-		Khursheda Kuluypa
-		Lucia Luisa_Carlotta
-		Madina Maria Maria_Anna Maria_Barbara Masrura Medeniyet Mercedes Michela Mohlaroyim Muza
-		Nazokat Nilufar Nizoramo
-		Paolina
-		Robina Roza
-		Sabira Shahlyla Shakardokht Sima Sofia Sonomyn
-		Violante Vittoria
-		Yulduz
-		Zamira Zeyneb
-	}
-	common_last_names = {
-		Abdulbaqi Agumov Amirkhanov Aytakov
-		Baldacchini Barberini-Colonna Bianchini Bodoo Bonaccorsi Borhan Bugti Bukhari
-		Choibalsan Cuoco
-		Damdinbazar Damolla Dashtyari Diaz Dulatuli Durini
-		Faysi Filangieri Filioli Forteguerri Fortunato
-		Gagliardo Genoino Gizzat Gulkhani Gurmani Gussone
-		Hydyr
-		Ibragimov Ibraimov
-		Javed
-		Khusainov Kutebar
-		Lombardo Longobardi Lunardi
-		Milano Molinelli Morelli Muhammad_uli
-		Naqshbandi Nunziante
-		Oliva
-		Parisio Pepe Persico Poerio
-		Qambari Qasim Qasim_uli
-		Ricciardi
-		Scialoja Statella Sukhbaatar
-		Tafuri Tardio Tenore Tinchurin Tomorbaatar Torlonia Troya Tukay
-		Vanchinbalyn Vignale
-		Waxitov
-		Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 amazonic_indigenous_american = { # Indigenous American-Amazonic (PRA)
 	color = hsv { 0.37 0.45 0.33 }
 	religion = catholic
@@ -21468,678 +20211,6 @@ amazonic_central_asian = { # Central Asian-Amazonic (PRA)
 		Shinwari Shoshak-ula Sukhbaatar
 		Tomorbaatar
 		de_Lima de_Sousa
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-south_italian_indigenous_american = { # Indigenous American-South Italian (SIC)
-	color = hsv { 0.94 0.56 0.98 }
-	religion = catholic
-	traits = { indigenous_american_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Alfonsa Alssandrina Amalia Ana Anna
-		Barbara Barbe Beatrice Bianca
-		Carlotta Caterina Claudia Clotilde Costanza Cristina Cristina
-		Dehhewanis
-		Elena Elisabetta Emanuela Emilia Eulalia
-		Giustiniana
-		Hazel
-		Ippolita
-		Jacqueline
-		Lucia Luisa
-		Margaret Margarita Margherita Maria_Enrichetta Maria_Luisa Martina Maxima Methoataske Michela Michele Mineru
-		Naduah
-		Paolina Pearl
-		Rebecca
-		Sofia
-		Tekarihogen Teresa Thelma
-		Veronica Violante
-		Weakeah Wenega Woryi
-	}
-	female_common_first_names = {
-		Alssandrina Amanda Anna Anna Antonia
-		Carlotta Carolina Caterina Claudia Clotilde Cristina
-		Elena Elisabetta Emanuela Enrichetta Eulalia Evelina
-		Filippina
-		Giulia Giustiniana Gregoria
-		Ippolita Isabella
-		Jacqueline Josephine Jovita
-		Kaniehtiio Kateri Kung_Jaadee
-		Laureana Lucia Lucrezia Luisa Luzmila
-		Margherita Maria Maria_Enrichetta Maria_Luisa Martina Micael Michela Mineru
-		Naduah
-		Paolina
-		Sara Savina Sharon Susan
-		Teresa Thelma Topahhdewin
-		Yulaka
-	}
-	common_last_names = {
-		Abjaisu Alianelli Anfora Antonelli
-		Ballard Banyacya Barberini-Colonna Bausan Bianchini Bozzelli Brant Briganti Bushead
-		Campagna Caraga Carrascosa Cattaneo Chapella Chigi Cianciulli Colletta Condori Coppinger Costa Crants Crawfeeder
-		Dagardo Diaz Dreadfulwater Dumont Durini
-		Falling Ferrari Ferri Filangieri Forteguerri Fortunato Foyelkay
-		Galdi Garifuna Ge Gibson Gravina Grifeo Guarini Gussone Gutierrez
-		Hak Hall Harriss Heredia Hoffmann Huste
-		Jemison Jupe
-		Kaingang Kamakan
-		Lesperance Lombardo Longobardi
-		Matlacuahuac McDaniel Mezzacapo Morla
-		Nappaaluk Nateges
-		Oliva Orr Orsini Ottaviani Owane
-		Pahnaixte Paniloo Parave Parisi PaternO_ Pepe Picagua Pignatelli Pionati Pironti Puri
-		Ricciardi Rivera Rodriguez Rojas Rosaroll Ruggiero
-		Sankier Sannia Sansone Schipa Scialoja Silvati Statella Still
-		Tardio Tenore Thawikila Towie Troya Tupiniquim Turrisi
-		Valiante Velasquez Vickory Vignale
-		Wickliff
-		Yanomamo
-		Zah
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-south_italian_southeast_asian = { # Southeast Asian-South Italian (SIC)
-	color = hsv { 0.37 0.24 0.51 }
-	religion = catholic
-	traits = { southeast_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Abbhantripaja Adibah Alfonsa Alssandrina Augusta
-		Bahira Benedetta Bianca Brijida Bunlei
-		Carolina Clotilde Costanza Cristina
-		Debsirindra
-		Emanuela Enrichetta Eulalia
-		Fayza Filippina Francesca
-		Ghalia Giulia Giuseppina
-		Ippolita
-		Javalit
-		Ketut Khamune Koming
-		Leona Loan Lucia Lucrezia Luisa Luisa_Carlotta
-		Maria Maria_Barbara Maria_Enrichetta Mercedes Michela
-		Nur_Maznah
-		Rafidah
-		Sirikit
-		Teodora Thiha Trinidad Tuu
-		Vichitra
-		Wayan_Balik
-		Yaovabha Yen
-		Zaharah
-	}
-	female_common_first_names = {
-		Alssandra Amalia Antonia
-		Beatrice Bianca Brijida
-		Caterina Chandra Chudharatana Clotilde Cornelia Cristina
-		Emanuela Enrichetta
-		Fatmawati Filippina Francesca
-		Hinh
-		Ippolita Isabella
-		Kham-Oun Khamune Koming
-		Leonora Lucia Lucrezia Luisa
-		Made Mai_Loan Maimunah Margherita Maria Maria_Anna Maria_Barbara Mercedes Mey Michela
-		Nan_Moe_Moe Nan_Ni_Ni Nang_Khin Naw_Paw
-		Samira Sari Sharena Sirabhorn Sunarti
-		Thanh
-		Vanthy Vara Violante
-		Yayuk
-		Zuhur
-	}
-	common_last_names = {
-		Akbar Alaeddin Anfora Antonelli Anuvong Assanti
-		Bago Bagyidaw Bandula Bangun Basa Baw Benci Bianchini Buu_Lan
-		Campagna Capasso Che Chigi Cianciulli Clary Colletta Costa Croce
-		Diaz Dimaporo Diwa Djalaluddin
-		Ferri Filioli
-		Galdi Gironda Gravina Gussone
-		Hafiedz Hkawt Hung Hutasingha
-		Imbriani Inswang
-		Jacinto
-		Kaw Kridakorn Kuman
-		Landi Lanza Lanza Lasa Law_Paw Long Lunardi
-		Meka Mey Mezzacapo Molinelli Morelli Muttakin
-		Nawng Ngakan Nhkum Ningkan Non
-		Oliva Orsini
-		Padang Palmieri Parisio Pasi PaternO_ Pepe Pignatelli Pionati Pironti Plata Poerio Polphantin
-		Quandel
-		Ratang Ricciardi Ritucci Rizal Rosica Ruggiero
-		Sahidulla Salihin Santangelo Saraan Schipa Scialoja Scovazzo Si Sieng Snguon Som Statella Sulau Sulayman
-		Tajul Tardio Tendang Thephatsadin Thura Tong Torelli Turrisi
-		Valiante Vecchione Vernazza Vignale Vinh_San
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-south_italian_indigenous_oceanic = { # Indigenous Oceanic-South Italian (SIC)
-	color = hsv { 0.75 0.86 0.98 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Alssandra Alssandrina Analea Antonia Augusta
-		Barbara Benedetta
-		Carolina Caterina Clotilde Cornelia Costanza Cristina
-		Eidingab Eigamoiya Elisabetta Enrichetta Eulalia
-		Filippina
-		Gewas Giuseppina Giwas
-		Igay Ippolita
-		Kaha Kahiliopua Kahupeka Kalukuna Kauwa Kina_u Kipa
-		Laura Leonora Lucrezia Lucy
-		Manjula Maria Maria_Luisa Marianna Mavivo Mercedes Mevevo
-		Naata
-		Panai Paolina Papapaunauapu
-		Ruawehea
-		Sarojini Sofia Sumay
-		Tiahuia Tuhikura
-	}
-	female_common_first_names = {
-		Abigail Ado Alfonsa Alssandra Alssandrina Ana Analea Anna Antonia
-		Barbara Benedetta Bianca
-		Caterina Cornelia Cristina
-		Elena Elisabetta Eulalia
-		Gewas
-		Isabella
-		Jiahui
-		Kacaw Kala Kalitiang Kauwa Kekahili Kina_u Kipa
-		Lanihau Laura Lucia Luisa_Carlotta
-		Maile Manjula Mareta Maria Maria_Anna Maria_Barbara Maria_Enrichetta Marianna Mary Mercedes
-		Namahana
-		Paolina Papapaunauapu Parengaope
-		Rahela
-		Tain Tauta Te_Marama Tuhikura
-		Vittoria
-	}
-	common_last_names = {
-		Akina Alianelli Anfora Apoliona Ataarangikaahu
-		Baiteke Barberini-Colonna Bausan Benci Bonaccorsi Bozzelli
-		Cakobau Campagna Carrascosa Chigi Cianciulli Clary Croce Cuoco
-		Diaz
-		Fergola Ferrari Ferri Filangieri Filioli Fortunato
-		Gagliardo Galletti Genoino Grifeo Guarini
-		Haili Hakuole Hiwauli Ho_opi_i
-		Isqaqavut
-		Kahanamoku Kahanawai Kamakahi Kapaa Kapahu Kapena Karotu Kauhi Kawelo Kekumano Kenena Kociang Kosang
-		Lanne Lanza Lombardo
-		Maeakafa Mahealani Maikai Milano Momoa Morelli
-		Nahaolelua Namoriki Napuaelua Ngapora Noongar Nowlein Nungurray Nunziante
-		Oliva Orsini
-		Parisi Pepe Pianell Pignatelli Pironti Pua Pukui Punahoa
-		Quandel
-		Ricciardi Romano Rudao
-		Sannia Santangelo Sapwasap Sasala Scammacca Schipa Settimo Shiqatafu SiAman SiApenKotan Silvati Statella
-		Tafuri Tardio Tawaia Te_Fuli Troisi Troya Tuabayi Tyuienon
-		Valiante Vernazza
-		Waiamau Waipa Wangkatha Wherowhero Windich
-		Yatauyungana
-		Zunica
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-south_italian_south_asian = { # South Asian-South Italian (SIC)
-	color = hsv { 0.51 0.35 0.34 }
-	religion = catholic
-	traits = { south_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Ahilyabai Alfonsa Alssandra Alssandrina Asma
-		Beatrice Benedetta
-		Carlotta Caterina Cecilia Chandrakanti Clotilde Cornelia Cristina
-		Datar
-		Elena Enrichetta
-		Fahmida Filippina
-		Ganga Gangabai Giuseppina Gopikabai
-		Indira
-		Jind
-		Lakshmi Laura Laxmi Leonora Luisa_Carlotta
-		Maji Malati Margherita Maria Maria_Anna Meena Mehtab Mercedes Michela
-		Nageswari Nidhi
-		Paolina Parbati
-		Ranjana Rupamanjari
-		Sada Selima Sofia
-		Tehmina
-		Umabai Upendramma
-		Vittoria
-	}
-	female_common_first_names = {
-		Alssandra Amalia Anjali Anna Antonia Anuradha Asma Augusta
-		Barbara Bhawana
-		Carlotta Carolina Cornelia Cristina
-		Dimple Dipali Divyeshwari
-		Elena Emanuela Eulalia
-		Filippina
-		Giribala Giulia Giustiniana
-		Iffat Indira Ippolita
-		Jind
-		Kamlesh Konusana
-		Laila Laxmi Leonora Lucia
-		Malati Margherita Maria Maria_Anna Maria_Barbara Maria_Luisa Meena Mehtab Michela
-		Pushpalata
-		Rajini
-		Sampat Saraswati
-		Tehmina Thangamma
-		Umabai
-		Vittoria
-		Zohra
-	}
-	common_last_names = {
-		Acharya Ahluwalia Alokzai Alwani Appa_Sahib
-		Baldacchini Ballala Benci Bhandari Bhatti Bhil Bhurgari Bianchini Bjaeen Bonaccorsi Bozzelli Briganti Bulfati
-		Campagna Capocci Caraga Cattaneo Chandio Chaudhury Cianciulli Colletta Cosenz
-		Dalawa Damjee Das Deshmukh Deva Devi Durini
-		Fergola Filangieri Forteguerri
-		Gagliardo Genoino Gowda Gravina Grifeo Gujar Gupta
-		Imbriani Intonti
-		Jafar Jarasandh
-		Kapoor Kaur Kesavadas Krishnamachari
-		Lanza Lunardi
-		Magsi Mal Mezzacapo Mohaptra Molinelli Morelli Mudaliar
-		Naidu Najabut Narayan Nayudu
-		Oliva
-		Parisi Parisio Parmar Phadnis Phukan Pianell Pironti Poerio Purnananda
-		Qaim Quandel
-		Rajapopalachari Rajasimha Rajpar Ram Rao Raya Rayanna Ricciardi Romano Rosaroll
-		Sannia Sarfaraz Schipa Scialoja Scovazzo Settimo Shekha Silvati Sob Solangi
-		Tenore Tiwana Tommasi Torelli Torlonia Troisi Troya
-		Valiante Valmiki Vecchione Vignale
-		Zunica Zurlo
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-south_italian_east_asian = { # East Asian-South Italian (SIC)
-	color = hsv { 0.19 0.28 0.86 }
-	religion = catholic
-	traits = { east_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Akew Alssandra Alssandrina Antonia Asako
-		Carlotta Carolina Chikako Clotilde Cornelia Costanza
-		Eleonora Emanuela Eulalia
-		Giulia Gyokuran
-		Isabella
-		Jamyang Jeongildang Jin Junying
-		Kaho Kei
-		Leonora Lhakpa Lucia Lucrezia Luisa
-		Margherita Masako Michela Miki
-		Paolina
-		Sanniang Sayoko Shanziang Sofia
-		Teru Tsewang
-		Violante
-		Xuanjiao
-		Yeongsuhap Yu Yunjidang
-	}
-	female_common_first_names = {
-		Alssandra Alssandrina Augusta
-		Bianca
-		Carlotta Chikako
-		Elena Eleonora Elisabetta
-		Filippina Francesca
-		Giovanna Giulia Giuseppina Giustiniana
-		Hwahyeop
-		Jamyang Jeongildang Junying
-		Luisa_Carlotta
-		Maria Maria_Anna Maria_Enrichetta Marianna Masako Mercedes Miki
-		Phuntsog
-		Rengetsu
-		Sayoko Shih Sinjeong Sofia
-		Teru Toyoko Tsuneko
-		Vittoria
-		Xiefen Xiugu Xuanjiao
-		Yeongsuhap Yu Yunjidang Yunmei
-	}
-	common_last_names = {
-		Alianelli Anfora Arisugawa Assanti
-		Baochen Barberini-Colonna Benci Bianchini Briganti
-		Capasso Capocci Ch_ok Chophel Chung Cianciulli Clary Colletta Cosenz Cuoco
-		Dakai Den Diaz
-		Fang Fardella Fergola Ferrari Filioli Fortunato Fu
-		Gagliardo Galdi Genoino Grifeo Guarini Gussone Gyu
-		Haung Hu
-		Imbriani
-		Jiang
-		Kanin Kataoka Kato Katsu Kawamura Kido Kuroki
-		Landi Lu Lunardi
-		Ma Manh Mezzacapo Minami Mok Moua
-		Nai-siong Naselli Nee Nire Nogi Nozu
-		Omura Orsini Ottaviani Oyama
-		Palmieri Pao Parisio PaternO_ Pepe Pionati Pironti Poerio
-		Quandel
-		Ricciardi Rosica
-		Sansone Scammacca Schipa Scialoja Seo Settimo Shakabpa Shatra Shimamura Shinjong Silvati Statella Suzuki
-		Tachibana Takasugi Tardio Tashi Tenore Troya Tsuboi Turrisi
-		Ueda
-		Valiante Vue
-		Wangyal Wei
-		Xiuquan
-		Yamakawa Yamashita Yashiro Yucheng Yui
-		Zexu
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-south_italian_african = { # African-South Italian (SIC)
-	color = hsv { 0.02 0.59 0.3 }
-	religion = catholic
-	traits = { african_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Ahebi Alssandra Amalia Anisa
-		Balgada Barbara Benedetta Bintou
-		Carlotta Carmen Carolina Carolyn Caterina Channa Christine Cornelia Costanza
-		Elena Eleonora Emanuela Enrichetta
-		Filippina Francesca
-		Giustiniana Gwolyoowa
-		Halima Hazel
-		Ippolita
-		Kavidi
-		Luisa Luisa_Carlotta Luz
-		Mafory Magogo Margherita Maria_Anna Maria_Enrichetta Marianna Mary Masika Melnea Michela Moussa
-		Niyakire Nontathu
-		Opo_Olu
-		Ranavalona
-		Tapiwa
-		Ugboaku
-		Violante Vittoria
-		Yobnesh
-	}
-	female_common_first_names = {
-		Adeline Alfonsa Antoinette Antonia Augusta
-		Beatrice Belaynesh
-		Caterina Clotilde
-		Delores Dossou
-		Ebla Edzimbi Eleonora Elisabetta Emanuela Eulalia
-		Florence Francesca
-		Giovanna Giulia Giuseppina Giustiniana
-		Hasna
-		Ilhan Ippolita Isabella
-		Jalila Joanna
-		Kameria Kovambo
-		Laura Luisa Luisa_Carlotta
-		Maria Maria_Anna Maria_Barbara Maria_Enrichetta Marie-Louise Michela Mulikat Musette
-		Njembot Nolusapho
-		Paolina
-		Ririkumutima
-		Temwa Timemenne
-		Vanessa
-		Winney
-		Yaa_Akyaa Youma
-	}
-	common_last_names = {
-		Acclavio Alianelli
-		Bausan Beyala Bianchini Black Blaize Bonaccorsi Bonsu Briganti Butama
-		Capasso Capocci Carmichael Chigi Cianciulli Cinene Clary Coleman Cosenz Cuma
-		Dekiye Dhoobow
-		Fardella Ferrari Filangieri Filioli Fodio Fox
-		Galdi Galletti Gana Genoino Giannuzzi Gironda Grahamn Granville Gravina Grifeo Guarini
-		Hamaria Hanamab Hano Harlan Hawkins Houston
-		Kabe Kasang Kindo Kukaya
-		Lafontant Landi Lanza Lerotholi Little Lombardo Longobardi
-		Malokotela Mande Maryam Matou Mbewe Mezzacapo Mkunkhuntha Mlimo Moshoeshoe Musa_Quanto
-		N_Dyaye Naselli Ngatansou Njenga Njuguna Ntomba Nunziante
-		Palmieri Parisio PaternO_ Pepe Perry Pierrot Pironti Poerio Purnell
-		Ricciardi Ritucci Rosaroll Rosica Roumain
-		Sanders Sannia Sansone Santangelo Scammacca Scialoja Statella
-		Tafuri Tam Tardio Tenore Tommasi Tonkomo Torkula Troisi
-		Uthman
-		Valiante Vecchione Vernazza
-		al-Kabir al-Mahdi al-Walid
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-south_italian_north_asian = { # North Asian-South Italian (SIC)
-	color = hsv { 0.45 0.59 0.71 }
-	religion = catholic
-	traits = { north_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Abahai Alssandrina Anay-kis Anna
-		Belek Belek-maa Benedetta
-		Carolina Caterina Cecilia Costanza
-		Eleonora Emanuela
-		Giuseppina Giustiniana
-		Huixing
-		Ider
-		Kara-Kat Khertek
-		Lucrezia Luisa Luisa_Carlotta
-		Maria_Barbara Marianna Mercedes Michela
-		Natalia
-		Osku-saar Oyuungerel
-		Tahkonanna
-		Umeko
-		Wanrong Wengjing
-		Zoya
-	}
-	female_common_first_names = {
-		Anay-kis Anna
-		Barbara Bayartsetseg Beatrice Belek
-		Carlotta Carolina Chudur Cornelia Costanza
-		Elisabetta Eulalia
-		Filippina Francesca
-		Galina Giuseppina
-		Huixing
-		Imekanu Ippolita
-		Khajidsuren
-		Laura Lucrezia
-		Maria_Barbara
-		Natalia
-		Osku-saar
-		Quejing
-		Sainkho Sardana Sofia Sonomyn
-		Tahkonanna
-		Yaeko
-		Zoya
-	}
-	common_last_names = {
-		Anchimaa Antonelli Aterui
-		Baldacchini Bilyaletdinov Bonaccorsi
-		Caraga Cattaneo Chagdarjav Chaoke Costa
-		Damdinbazar Durini
-		Ferrari Ferri Filioli
-		Galletti
-		Harukor
-		Imbriani
-		Jamyan
-		Khovalyg Kuular Kuvezin
-		Landi Lanza Longobardi
-		Molinelli Murdorj
-		Nemtushkin
-		Okhlopkov Ondar Orsini
-		Parisi Persico Pinigin Pionati
-		Quandel
-		Romano
-		Santangelo Sat Sevek Shakushine Shangzhi Shashkov Shoygu Sivtsev
-		Tardio Tomorbaatar Torelli Tserendorj Turushno
-		Vanchinbalyn Vignale
-		Zunica
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-south_italian_middle_eastern = { # Middle Eastern-South Italian (SIC)
-	color = hsv { 0.5 0.99 0.7 }
-	religion = catholic
-	traits = { middle_eastern_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Albina Alssandra Alssandrina Amalia Amaliya Antonia Augusta
-		Bahiya Benedetta Bianca
-		Carlotta Caterina Cecilia Cornelia Costanza
-		Dunya Dwura
-		Emina Emmita Enrichetta
-		Fahda Fayza
-		Ghaliyya Giuseppina Giustiniana
-		Hawah Heyran
-		Ippolita Isabella
-		Leonora Lucia Luisa_Carlotta
-		Maria_Anna Maria_Enrichetta Maria_Luisa Marjane Maryam Mercedes
-		Nadia Nour Nuriyya
-		Raya
-		Saffet Samira Sayyida Shafri Shirin
-		Touria
-		Violante Vittoria
-		Zehra Zohra
-	}
-	female_common_first_names = {
-		Aicha Alfonsa Alssandrina Amalia Amira
-		Barbara Bianca Bibi_Khatoom Brula
-		Carlotta Caterina Clotilde Cornelia Costanza
-		Diyana Dwura
-		Elena Eleonora Emanuela Emina Eulalia
-		Fayza Francesca
-		Giustiniana
-		Haifa
-		Iffat Irina
-		Khadija Khannah
-		Lolwah Lucrezia Luisa_Carlotta
-		Maria Maria_Anna Maria_Barbara Mercedes Michela Mihrengiz Munavvar
-		Nada Nadia Nahrin
-		Paolina
-		Safinaz Samira Shafira Shargiyya Sulafa
-		Talitha
-		Violante Vittoria
-		Zuhur
-	}
-	common_last_names = {
-		Abu_Shadi Acclavio Ahmadbek Ahmadzade Airom Alianelli
-		Baldacchini Barberini-Colonna Barzani Bausan Bek Bin_Mesbah Bonaccorsi Buldan Burhan
-		Cakin Campagna Capasso Capocci Caraga Chemiakin Cianciulli Costa Croce Cuoco
-		Davallu Deneche Diaz Durini
-		Engineri Ercman
-		Fergola Ferrari Filangieri Filioli
-		Galdi Ganjavi Garzia Giannuzzi Gironda Guarini Gussone
-		Hasagasi
-		Ildyrym Intonti
-		Kamil Karayilan Kashani Khan Kosalay
-		Lunardi
-		Meshhedi Morelli
-		Nagi Natkho Nunziante
-		Oezal Orsini
-		Palmieri Persico Pironti Poerio
-		Quandel
-		Ricciardi Ritucci Romano Rosaroll Rowil Ruggiero
-		Santangelo Scammacca Schipa Scialoja Scovazzo Shahbakhti Shilak Statella
-		Tabrizi Tafuri Tahmasebi Tardio Tisbaa Torelli Torlonia Troisi Turrisi
-		Urabi
-		Vernazza
-		Yohannan
-		Zardabi Ziyad Zurlo
-		al-Baghdadi al-Bajuri al-Basri al-Biblawi al-Najdi al-Qudsi al-Shami al-Tatwani al-Wahrani al-Warqali al-Zarqali al_Nahhas
-		ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Mustafa ibn_Salim
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-south_italian_central_asian = { # Central Asian-South Italian (SIC)
-	color = hsv { 0.84 0.83 0.42 }
-	religion = catholic
-	traits = { central_asian_heritage italophone }
-	obsessions = {
-		wine
-	}
-	male_common_first_names = {
-		Alssandra Alssandrina Anna Asylgul
-		Barbara Bayan Benedetta Bianca
-		Carlotta Cecilia Clotilde Costanza Cristina
-		Elena Enrichetta
-		Ghazala Giulia Giuseppina Gozel Guljahon Gulnazar Gulsat Gulshat
-		Hazrat
-		Ider Isabella
-		Kuluypa
-		Leonora Lucia Luisa
-		Margherita Maria Maria_Barbara Maria_Enrichetta Masrura Mavjuda Medeniyet Mercedes Muza
-		Riza Roza
-		Samal Sediqa Shahlyla Shaima Sonomyn
-		Tursunoy Tuyaa
-		Violante Vittoria
-		Yulduz
-		Zamira
-	}
-	female_common_first_names = {
-		Aksoltan Amalia Anna Augusta
-		Bakhargul Bayan Bayartsetseg Beatrice Bianca
-		Carlotta Carolina Clotilde Cornelia
-		Demesh Dilraba
-		Eleonora Elisabetta Eulalia
-		Filippina Francesca
-		Giustiniana Gozel Guljahon Gulsat
-		Hazrat
-		Ippolita
-		Khajidsuren
-		Latofat Lucia Lucrezia Luisa
-		Margherita Maria_Barbara Maria_Enrichetta Masrura Mercedes Michela Muza
-		Nazokat Nilofar Nilufar Nizoramo
-		Riza Robina Roza
-		Tursunoy
-		Violante Vittoria
-		Yulduz
-		Zamira Zeyneb Zulfiya
-	}
-	common_last_names = {
-		Abdulbaqi Ahmedani Arif Avitabile
-		Bahadur Balkhi Bausan Benci Borhan
-		Carrascosa Chagdarjav Choibalsan Cianciulli Cosenz Costa Croce Cuoco
-		Damolla Dashtyari Delfico
-		Ferrari Ferri Filioli
-		Gagliardo Garzia Genden Genoino Giannuzzi Grifeo Guarini Gulkhani Gurmani Gussone
-		Hamdan Hydyr
-		Ibraimov
-		Kamal Kasym Khoja Khusainov Kutebar_uli
-		Lanza
-		Masanchi Mazari Morelli Muhammad_uli
-		Naqshbandi Naselli Nunziante Nurali
-		Pianell Pignatelli Pironti
-		Qasim Qurbani
-		Ritucci Romano Ruggiero
-		Scovazzo Settimo Shinwari Silvati Sukhbaatar
-		Tore Torlonia Tserendorj
-		Vernazza
-		Yamasev Yanbayev Yazdani
 	}
 	ethnicities = {
 		1 = central_asian
