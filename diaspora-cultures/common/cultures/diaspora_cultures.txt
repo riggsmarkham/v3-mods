@@ -79687,27 +79687,28 @@ misri_central_asian = { # Central Asian-Misri (EGY)
 	graphics = arabic
 }
 
-eth_indigenous_american = { # Indigenous American-Ethiopian (ETH)
-	color = hsv { 0.77 0.87 0.94 }
+ethiopian_indigenous_american = { # Indigenous American-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 1.0 0.61 0.55 }
 	religion = oriental_orthodox
 	traits = { indigenous_american_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
-		Grace
-		Paula
-		Sehin_Mikael
+		Delilah
+		Menen_Asfaw
+		Sara
 		Zenebework
 	}
 	female_common_first_names = {
-		Heyoon_Yoyikt
-		Margaret Menen_Asfaw
-		Zenebework
+		Menen_Asfaw
+		Rosella
+		Sadie
+		Tsehai
 	}
 	common_last_names = {
-		Brant
-		Frisancho
-		Mariam
-		Pecan_Wakpa Petros
-		Seged
+		Baldridge
+		Mariam Mikael
+		Scrimsher
+		Wossen
+		Yanomamo
 	}
 	ethnicities = {
 		1 = native_american
@@ -79715,26 +79716,25 @@ eth_indigenous_american = { # Indigenous American-Ethiopian (ETH)
 	graphics = african
 }
 
-eth_southeast_asian = { # Southeast Asian-Ethiopian (ETH)
-	color = hsv { 0.57 0.7 0.63 }
+ethiopian_southeast_asian = { # Southeast Asian-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 0.99 0.36 0.86 }
 	religion = oriental_orthodox
 	traits = { southeast_asian_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
 		Belaynesh
-		Lien
-		Sunarti
-		Tsehai
+		Catalina
+		Samathi Sehin_Mikael
 	}
 	female_common_first_names = {
-		Lien
-		Sehin_Mikael
+		Fatimah
+		Menen_Asfaw
 		Tsehai
-		Yen
+		Wayan
 	}
 	common_last_names = {
-		Lek Longga
-		Melekot
-		Saraan Seged
+		Mariam Mien_Trinh
+		Pak Petros
+		Tie
 		Wossen
 	}
 	ethnicities = {
@@ -79743,27 +79743,29 @@ eth_southeast_asian = { # Southeast Asian-Ethiopian (ETH)
 	graphics = african
 }
 
-eth_indigenous_oceanic = { # Indigenous Oceanic-Ethiopian (ETH)
-	color = hsv { 0.66 0.77 0.8 }
+ethiopian_indigenous_oceanic = { # Indigenous Oceanic-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 0.06 0.24 0.94 }
 	religion = oriental_orthodox
 	traits = { indigenous_oceanic_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
-		Belaynesh
-		Mayaw Miriama
-		Tsehai
+		Kipa
+		Menen_Asfaw
+		Sumay
+		Zenebework
 	}
 	female_common_first_names = {
 		Belaynesh
-		Jacinta
-		Te_Marama
-		Zenebework
+		Kala
+		Menen_Asfaw
+		Noelene
 	}
 	common_last_names = {
-		Kaai
-		Lakeba
-		Malo Mikael
+		Kekumano
+		Mariam
+		Namoriki
+		Petros
 		Seged
-		Wossen
+		Ukeke
 	}
 	ethnicities = {
 		1 = polynesian
@@ -79771,26 +79773,28 @@ eth_indigenous_oceanic = { # Indigenous Oceanic-Ethiopian (ETH)
 	graphics = african
 }
 
-eth_european = { # European-Ethiopian (ETH)
-	color = hsv { 0.48 0.48 0.83 }
+ethiopian_european = { # European-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 0.65 0.93 0.24 }
 	religion = oriental_orthodox
 	traits = { european_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
-		Alette
-		Hripsime
-		Sehin_Mikael
-		Zenebework
+		Danelle
+		Menen_Asfaw
+		Tsehai
+		Zofia
 	}
 	female_common_first_names = {
-		Ernestina
-		Sehin_Mikael
-		Theodora
+		Albertine
+		Belaynesh
+		Henrietta
 		Zenebework
 	}
 	common_last_names = {
-		Blum Brogan Buyskes
-		Melekot Mikael
+		Ciurlionis Corona
+		Melekot
+		Petros
 		Seged
+		de_Almeida
 	}
 	ethnicities = {
 		1 = caucasian
@@ -79798,26 +79802,26 @@ eth_european = { # European-Ethiopian (ETH)
 	graphics = african
 }
 
-eth_south_asian = { # South Asian-Ethiopian (ETH)
-	color = hsv { 0.23 0.62 0.59 }
+ethiopian_south_asian = { # South Asian-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 0.61 0.07 0.52 }
 	religion = oriental_orthodox
 	traits = { south_asian_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
-		Belaynesh
+		Chindodi
+		Haripriya
 		Menen_Asfaw
-		Rajini Rasamanohari
+		Sehin_Mikael
 	}
 	female_common_first_names = {
-		Bibhusita
-		Menen_Asfaw
-		Rajini
-		Tsehai
+		Asma
+		Dimple
+		Sehin_Mikael
+		Zenebework
 	}
 	common_last_names = {
-		Ballala Bhil
-		Dogoi
-		Melekot
-		Petros
+		Deshmukh
+		Mal Mariam Mikael
+		Ram
 		Wossen
 	}
 	ethnicities = {
@@ -79826,28 +79830,27 @@ eth_south_asian = { # South Asian-Ethiopian (ETH)
 	graphics = african
 }
 
-eth_east_asian = { # East Asian-Ethiopian (ETH)
-	color = hsv { 0.55 0.59 0.31 }
+ethiopian_east_asian = { # East Asian-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 0.41 0.51 0.63 }
 	religion = oriental_orthodox
 	traits = { east_asian_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
-		Asako
-		Jin
-		Menen_Asfaw
-		Sehin_Mikael
+		Belaynesh
+		Sehin_Mikael Shanziang Shih
 	}
 	female_common_first_names = {
-		Bingheogak
+		Belaynesh
 		Menen_Asfaw
-		Xuanjiao
-		Zenebework
+		Qingtang
+		Yunmei
 	}
 	common_last_names = {
-		Dewa
-		Hasegawa
-		Mariam Melekot
+		Chung
+		Katsu
+		Petros
 		Seged
-		Yamakawa
+		Wossen
+		Yang
 	}
 	ethnicities = {
 		1 = asian
@@ -79855,27 +79858,27 @@ eth_east_asian = { # East Asian-Ethiopian (ETH)
 	graphics = african
 }
 
-eth_north_asian = { # North Asian-Ethiopian (ETH)
-	color = hsv { 0.33 0.24 0.11 }
+ethiopian_north_asian = { # North Asian-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 0.3 0.52 0.38 }
 	religion = oriental_orthodox
 	traits = { north_asian_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
-		Belaynesh Belek
-		Tuyaa
+		Abahai
+		Sehin_Mikael
+		Tahkonanna
 		Zenebework
 	}
 	female_common_first_names = {
-		Abahai
-		Chudur
+		Belaynesh Belek-maa
+		Khajidsuren
 		Menen_Asfaw
-		Tsehai
 	}
 	common_last_names = {
-		Anchimaa Aterui
-		Mariam
-		Petros
+		Ando
+		Harukor
+		Mariam Mikael
 		Seged
-		Tserendorj
+		Xiangying
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -79883,26 +79886,28 @@ eth_north_asian = { # North Asian-Ethiopian (ETH)
 	graphics = african
 }
 
-eth_middle_eastern = { # Middle Eastern-Ethiopian (ETH)
-	color = hsv { 0.78 0.25 0.53 }
+ethiopian_middle_eastern = { # Middle Eastern-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 0.93 0.73 0.51 }
 	religion = oriental_orthodox
 	traits = { middle_eastern_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
 		Belaynesh
-		Dunya
-		Malika Menen_Asfaw
+		Maria Mihrengiz
+		Zenebework
 	}
 	female_common_first_names = {
-		Belaynesh
-		Tsehai
-		Zina Zuhur
+		Dwura
+		Menen_Asfaw
+		Nurefsun
+		Sehin_Mikael
 	}
 	common_last_names = {
-		Fehmy
-		Guchev
-		Melekot Mikael
+		Bet_Abram
+		Kashani
+		Melekot
+		Petros
 		Wossen
-		al-Basri
+		al-Nawawi
 	}
 	ethnicities = {
 		1 = arab
@@ -79910,27 +79915,28 @@ eth_middle_eastern = { # Middle Eastern-Ethiopian (ETH)
 	graphics = african
 }
 
-eth_central_asian = { # Central Asian-Ethiopian (ETH)
-	color = hsv { 0.56 0.92 0.18 }
+ethiopian_central_asian = { # Central Asian-Ethiopian (ETH SHW BRN WLG TGR GJM WLO BGM)
+	color = hsv { 0.39 0.15 0.43 }
 	religion = oriental_orthodox
 	traits = { central_asian_heritage ethiopian east_african_culture_group }
 	male_common_first_names = {
-		Balzhan
-		Guljahon
-		Sehin_Mikael
+		Bakhargul
+		Nargiz
 		Tsehai
+		Zenebework
 	}
 	female_common_first_names = {
-		Ghazala
-		Sediqa Sehin_Mikael
-		Tsehai
+		Hazrat
+		Menen_Asfaw
+		Nargiz
+		Zenebework
 	}
 	common_last_names = {
-		Boryak
-		Ibragimov
-		Muhammad_uli
+		Bugti
+		Nurali
 		Petros
 		Seged
+		Tukay
 		Wossen
 	}
 	ethnicities = {
@@ -94356,258 +94362,6 @@ aws_central_asian = { # Central Asian-Aussan (AWS)
 	graphics = african
 }
 
-shw_indigenous_american = { # Indigenous American-Shewan (SHW)
-	color = hsv { 0.42 0.17 0.63 }
-	religion = oriental_orthodox
-	traits = { indigenous_american_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Laura Louise
-		Menen_Asfaw
-		Tsehai
-	}
-	female_common_first_names = {
-		Belaynesh
-		Cayetana
-		Kaniehtiio
-		Sehin_Mikael
-	}
-	common_last_names = {
-		Armstrong
-		Ipeelee
-		Mariam Melekot Mikael
-		Sweecullee
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-shw_southeast_asian = { # Southeast Asian-Shewan (SHW)
-	color = hsv { 0.87 0.45 0.0 }
-	religion = oriental_orthodox
-	traits = { southeast_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh
-		Naw_Paw
-		Thaung
-		Zenebework
-	}
-	female_common_first_names = {
-		Bawk_Ja
-		Menen_Asfaw
-		Noura
-		Zenebework
-	}
-	common_last_names = {
-		Bintang
-		Lawi
-		Mariam Melekot
-		Petros
-		Sli
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-shw_indigenous_oceanic = { # Indigenous Oceanic-Shewan (SHW)
-	color = hsv { 0.46 0.27 0.02 }
-	religion = oriental_orthodox
-	traits = { indigenous_oceanic_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Menen_Asfaw
-		Ruawehea
-		Salote Sehin_Mikael
-	}
-	female_common_first_names = {
-		Eidingab
-		Menen_Asfaw Mevevo
-		Sehin_Mikael
-	}
-	common_last_names = {
-		Hakuole Hanaike
-		Melekot Mikael
-		Petros
-		Qaljupayare
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-shw_european = { # European-Shewan (SHW)
-	color = hsv { 0.26 0.09 0.53 }
-	religion = oriental_orthodox
-	traits = { european_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		AdelaI_da
-		Belaynesh
-		Camilla
-		Sehin_Mikael
-	}
-	female_common_first_names = {
-		Bengta
-		Inguna
-		Menen_Asfaw
-		Tsehai
-	}
-	common_last_names = {
-		Lamas
-		Melekot Mikael
-		Perczel Petros
-		Zamarraga
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-shw_south_asian = { # South Asian-Shewan (SHW)
-	color = hsv { 0.69 0.79 0.68 }
-	religion = oriental_orthodox
-	traits = { south_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Anandibai
-		Belaynesh
-		Manjula
-		Tsehai
-	}
-	female_common_first_names = {
-		Fahmida
-		Indira
-		Tsehai
-		Zenebework
-	}
-	common_last_names = {
-		Ballal
-		Kalash Kesavadas
-		Mikael
-		Petros
-		Seged
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-shw_east_asian = { # East Asian-Shewan (SHW)
-	color = hsv { 0.62 0.46 0.45 }
-	religion = oriental_orthodox
-	traits = { east_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh
-		Sanniang
-		Teru Tsehai
-	}
-	female_common_first_names = {
-		Jeongildang
-		Natsu
-		Tsehai
-		Zenebework
-	}
-	common_last_names = {
-		Nakamuta Nee
-		Petros
-		Seged
-		Vue
-		Wossen
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-shw_north_asian = { # North Asian-Shewan (SHW)
-	color = hsv { 0.9 0.78 0.18 }
-	religion = oriental_orthodox
-	traits = { north_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Ider
-		Tsehai
-		Umeko
-		Zenebework
-	}
-	female_common_first_names = {
-		Belaynesh
-		Dondogdulam
-		Oyuungerel
-		Tsehai
-	}
-	common_last_names = {
-		Kuular
-		Mariam Mikael
-		Namtchylak
-		Seged Sivtsev
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-shw_middle_eastern = { # Middle Eastern-Shewan (SHW)
-	color = hsv { 0.18 0.85 0.01 }
-	religion = oriental_orthodox
-	traits = { middle_eastern_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh
-		Sayyida Sehin_Mikael
-		Zehra
-	}
-	female_common_first_names = {
-		Mihrengiz
-		Sussan
-		Tsehai
-		Zenebework
-	}
-	common_last_names = {
-		Bin_Mesbah
-		Digna
-		Kamangar
-		Mikael
-		Petros
-		Wossen
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-shw_central_asian = { # Central Asian-Shewan (SHW)
-	color = hsv { 0.37 0.73 0.37 }
-	religion = oriental_orthodox
-	traits = { central_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh
-		Dondogdulam
-		Hazrat
-		Zenebework
-	}
-	female_common_first_names = {
-		Menen_Asfaw
-		Sehin_Mikael
-		Yulduz
-		Zilola
-	}
-	common_last_names = {
-		Bahadur
-		Ibrahim
-		Jan
-		Mariam Melekot Mikael
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
 har_indigenous_american = { # Indigenous American-Harari (HAR)
 	color = hsv { 0.8 0.42 0.96 }
 	religion = sunni
@@ -94939,244 +94693,6 @@ har_central_asian = { # Central Asian-Harari (HAR)
 		Mujahid
 		Waxitov
 		Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-oromo_indigenous_american = { # Indigenous American-Oromo (BRN WLG)
-	color = hsv { 0.66 0.37 0.49 }
-	religion = oriental_orthodox
-	traits = { indigenous_american_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Dahteste
-		Tirunesh
-	}
-	female_common_first_names = {
-		Concepcion
-		Tirunesh
-	}
-	common_last_names = {
-		Demissie
-		Eabisa
-		Gemeda
-		Makonnen
-		Opessa
-		Piche
-		Valeriano
-		Warren
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-oromo_southeast_asian = { # Southeast Asian-Oromo (BRN WLG)
-	color = hsv { 0.27 0.45 0.39 }
-	religion = oriental_orthodox
-	traits = { southeast_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Bunlei
-		Tirunesh
-	}
-	female_common_first_names = {
-		Maryam
-		Thaung
-	}
-	common_last_names = {
-		Bako
-		Dacche Demissie Dinsa Djalaluddin
-		Eabisa
-		Khairuddin
-		Pak
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-oromo_indigenous_oceanic = { # Indigenous Oceanic-Oromo (BRN WLG)
-	color = hsv { 0.1 0.36 0.85 }
-	religion = oriental_orthodox
-	traits = { indigenous_oceanic_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Noelene
-		Tirunesh
-	}
-	female_common_first_names = {
-		Eidingab
-		Tirunesh
-	}
-	common_last_names = {
-		Bauro
-		Demissie
-		Gessesse
-		Kaai Koahou
-		Makonnen
-		SiAman
-		Turnsaa
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-oromo_european = { # European-Oromo (BRN WLG)
-	color = hsv { 0.85 0.92 0.03 }
-	religion = oriental_orthodox
-	traits = { european_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Tirunesh
-		Yelena
-	}
-	female_common_first_names = {
-		Agda
-		Tirunesh
-	}
-	common_last_names = {
-		Dinsa
-		Gemeda Gessesse GojA_s
-		Mideksa
-		Perczel Piacenzi
-		Rizvanbegovic
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-oromo_south_asian = { # South Asian-Oromo (BRN WLG)
-	color = hsv { 0.91 0.72 0.34 }
-	religion = oriental_orthodox
-	traits = { south_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Rangammal
-		Tirunesh
-	}
-	female_common_first_names = {
-		Anjali
-		Maryam
-	}
-	common_last_names = {
-		Bachittar_Singh Bhil
-		Demissie
-		Makonnen Mideksa Mulraj
-		Parvin
-		Turnsaa
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-oromo_east_asian = { # East Asian-Oromo (BRN WLG)
-	color = hsv { 0.92 0.23 0.31 }
-	religion = oriental_orthodox
-	traits = { east_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Natsu
-		Tirunesh
-	}
-	female_common_first_names = {
-		Tirunesh
-		Xiefen
-	}
-	common_last_names = {
-		Akiyama
-		Demissie
-		Gemeda Gessesse
-		Huiyin
-		Makonnen
-		Wangyal
-		Yamaya
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-oromo_north_asian = { # North Asian-Oromo (BRN WLG)
-	color = hsv { 0.19 0.98 0.71 }
-	religion = oriental_orthodox
-	traits = { north_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Maryam
-		Oyuungerel
-	}
-	female_common_first_names = {
-		Tirunesh
-		Yaeko
-	}
-	common_last_names = {
-		Anchimaa
-		Choibalsan
-		Gemeda
-		Makonnen Mideksa
-		Okhlopkov
-		Shoygu
-		Turnsaa
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-oromo_middle_eastern = { # Middle Eastern-Oromo (BRN WLG)
-	color = hsv { 0.23 0.76 0.67 }
-	religion = oriental_orthodox
-	traits = { middle_eastern_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Khadija
-		Tirunesh
-	}
-	female_common_first_names = {
-		Fadhma
-		Tirunesh
-	}
-	common_last_names = {
-		Demissie
-		Gemeda
-		Kamangar
-		Makonnen Mokarzel
-		Turnsaa
-		al-Nadeem
-		ibn_Abd_Allah
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-oromo_central_asian = { # Central Asian-Oromo (BRN WLG)
-	color = hsv { 0.65 0.76 0.2 }
-	religion = oriental_orthodox
-	traits = { central_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Kameria
-		Shahlyla
-	}
-	female_common_first_names = {
-		Gulnazar
-		Kameria
-	}
-	common_last_names = {
-		Agumov
-		Eabisa
-		Gemeda
-		Makonnen Maksum
-		Sultan-Galiev
-		Turnsaa
-		Waxitov
 	}
 	ethnicities = {
 		1 = central_asian
@@ -95620,1003 +95136,6 @@ sdm_central_asian = { # Central Asian-Sidama (SDM)
 		Kasym
 		Masanchi
 		Sachi Shoshak-ula
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-tgr_indigenous_american = { # Indigenous American-Tigray (TGR)
-	color = hsv { 0.49 0.27 0.04 }
-	religion = oriental_orthodox
-	traits = { indigenous_american_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Silass
-		Tekarihogen
-	}
-	female_common_first_names = {
-		Antonia
-		Silass
-	}
-	common_last_names = {
-		Choc Corahua
-		Hagos
-		Landrum Llanero
-		Sehul
-		Teklehaymanot
-		Woldetinsae
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-tgr_southeast_asian = { # Southeast Asian-Tigray (TGR)
-	color = hsv { 0.48 0.13 0.56 }
-	religion = oriental_orthodox
-	traits = { southeast_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Noura
-		Silass
-	}
-	female_common_first_names = {
-		Khampeng
-		Silass
-	}
-	common_last_names = {
-		Eng
-		Hagos
-		Kye
-		Mengesha
-		Phonphayuhasena
-		Sepuh
-		Yessous Yohannes
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-tgr_indigenous_oceanic = { # Indigenous Oceanic-Tigray (TGR)
-	color = hsv { 0.27 0.02 0.28 }
-	religion = oriental_orthodox
-	traits = { indigenous_oceanic_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Silass
-		Whakaawi
-	}
-	female_common_first_names = {
-		Balgada
-		Tauta
-	}
-	common_last_names = {
-		Hagos
-		Kamakau Kapena
-		Lakeba
-		Teklehaymanot
-		Yatauyungana Yessous Yohannes
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-tgr_european = { # European-Tigray (TGR)
-	color = hsv { 0.18 0.07 0.24 }
-	religion = oriental_orthodox
-	traits = { european_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Carlotta
-		Silass
-	}
-	female_common_first_names = {
-		EstefanI_a
-		Silass
-	}
-	common_last_names = {
-		Calvez Chabukiani
-		Gheorghian
-		Ketskarov
-		Mengesha
-		Seyoum
-		Woldetinsae
-		Yohannes
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-tgr_south_asian = { # South Asian-Tigray (TGR)
-	color = hsv { 0.73 0.3 0.31 }
-	religion = oriental_orthodox
-	traits = { south_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Balgada
-		Sangita
-	}
-	female_common_first_names = {
-		Balgada
-		Chandrakanti
-	}
-	common_last_names = {
-		Ambani
-		Hagos
-		Jarasandh
-		Mengesha
-		Rajpar
-		Sehul Shekha
-		Yohannes
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-tgr_east_asian = { # East Asian-Tigray (TGR)
-	color = hsv { 0.67 0.71 0.31 }
-	religion = oriental_orthodox
-	traits = { east_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Akew
-		Balgada
-	}
-	female_common_first_names = {
-		Kumehachi
-		Silass
-	}
-	common_last_names = {
-		Hagos
-		Kawamura
-		Phung
-		Seon Seyoum
-		Teklehaymanot Thao
-		Yohannes
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-tgr_north_asian = { # North Asian-Tigray (TGR)
-	color = hsv { 0.91 0.3 0.05 }
-	religion = oriental_orthodox
-	traits = { north_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Balgada
-		Sonomyn
-	}
-	female_common_first_names = {
-		Sainkho Silass
-	}
-	common_last_names = {
-		Ando
-		Chaoke
-		Hagos
-		Munzuk
-		Sat Seyoum
-		Yessous Yohannes
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-tgr_middle_eastern = { # Middle Eastern-Tigray (TGR)
-	color = hsv { 0.2 0.48 0.17 }
-	religion = oriental_orthodox
-	traits = { middle_eastern_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Aaliyah
-		Silass
-	}
-	female_common_first_names = {
-		Balgada
-		Nesrin
-	}
-	common_last_names = {
-		Edigar
-		Mengesha
-		Sehul Shafaei
-		Teklehaymanot
-		Woldetinsae
-		al-Majriti al-Zarqali
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-tgr_central_asian = { # Central Asian-Tigray (TGR)
-	color = hsv { 0.31 0.38 0.17 }
-	religion = oriental_orthodox
-	traits = { central_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Dilraba
-		Silass
-	}
-	female_common_first_names = {
-		Mohlaroyim
-		Silass
-	}
-	common_last_names = {
-		Agumov Amirkhanov
-		Bahadur
-		Hagos
-		Sehul Shoshak-ula
-		Woldetinsae
-		Yessous
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-gjm_indigenous_american = { # Indigenous American-Gojjam (GJM)
-	color = hsv { 0.41 0.24 0.4 }
-	religion = oriental_orthodox
-	traits = { indigenous_american_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Menen_Asfaw
-		Tsehai
-		Ubalda
-		Veronica
-	}
-	female_common_first_names = {
-		Menen_Asfaw
-		Sheila
-		Wakantakawin
-		Zenebework
-	}
-	common_last_names = {
-		Gallardo
-		Lazarte
-		Mariam Mikael
-		Petros
-		Tecu
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-gjm_southeast_asian = { # Southeast Asian-Gojjam (GJM)
-	color = hsv { 0.82 0.33 0.67 }
-	religion = oriental_orthodox
-	traits = { southeast_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Menen_Asfaw
-		Nadia
-		Ros
-		Sehin_Mikael
-	}
-	female_common_first_names = {
-		Menen_Asfaw
-		Sehin_Mikael Siti
-		Teodora
-	}
-	common_last_names = {
-		Akbaruddin
-		Lek
-		Melekot
-		Ne_Myo
-		Seged
-		Wossen
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-gjm_indigenous_oceanic = { # Indigenous Oceanic-Gojjam (GJM)
-	color = hsv { 0.76 0.39 0.56 }
-	religion = oriental_orthodox
-	traits = { indigenous_oceanic_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Iami
-		Kacaw
-		Tsehai
-		Zenebework
-	}
-	female_common_first_names = {
-		Belaynesh
-		Kala
-		Pane
-		Tsehai
-	}
-	common_last_names = {
-		Melekot Mikael
-		Petros
-		SiAman
-		Te_Fuli Tetabo
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-gjm_european = { # European-Gojjam (GJM)
-	color = hsv { 0.94 0.22 0.49 }
-	religion = oriental_orthodox
-	traits = { european_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh
-		Catalina
-		Sehin_Mikael
-		Yosefa
-	}
-	female_common_first_names = {
-		Alicia
-		Christina
-		Sehin_Mikael
-		Zenebework
-	}
-	common_last_names = {
-		Foustanos
-		Guillarme
-		Lipovsek
-		Melekot Mikael
-		Wossen
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-gjm_south_asian = { # South Asian-Gojjam (GJM)
-	color = hsv { 0.5 0.48 0.89 }
-	religion = oriental_orthodox
-	traits = { south_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Menen_Asfaw
-		Selima
-		Yakada
-		Zenebework
-	}
-	female_common_first_names = {
-		Belaynesh
-		Marudhar Menen_Asfaw
-		Rupamanjari
-	}
-	common_last_names = {
-		Kesavadas Krishnamachari
-		Magsi Mariam
-		Seged
-		Wossen
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-gjm_east_asian = { # East Asian-Gojjam (GJM)
-	color = hsv { 0.53 0.91 0.51 }
-	religion = oriental_orthodox
-	traits = { east_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Gyokuran
-		Kin
-		Menen_Asfaw
-		Tsehai
-	}
-	female_common_first_names = {
-		Belaynesh
-		Menen_Asfaw Miki
-		Yunjidang
-	}
-	common_last_names = {
-		Chung
-		Fang
-		Mariam Mikael
-		Seon
-		Wossen
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-gjm_north_asian = { # North Asian-Gojjam (GJM)
-	color = hsv { 0.1 0.25 0.3 }
-	religion = oriental_orthodox
-	traits = { north_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Chudur
-		Dondogdulam
-		Menen_Asfaw
-		Tsehai
-	}
-	female_common_first_names = {
-		Belaynesh
-		Chudur
-		Menen_Asfaw
-		Tahkonanna
-	}
-	common_last_names = {
-		Bicheldey
-		Mariam Melekot
-		Shakushine
-		Tserendorj
-		Wossen
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-gjm_middle_eastern = { # Middle Eastern-Gojjam (GJM)
-	color = hsv { 0.47 0.55 0.36 }
-	religion = oriental_orthodox
-	traits = { middle_eastern_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh
-		Sussan
-		Walita
-		Zenebework
-	}
-	female_common_first_names = {
-		Alaviyya
-		Belaynesh
-		Dunya
-		Sehin_Mikael
-	}
-	common_last_names = {
-		Bajjah Buzarjomehri
-		Jamshidian
-		Mariam Melekot
-		Wossen
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-gjm_central_asian = { # Central Asian-Gojjam (GJM)
-	color = hsv { 0.13 0.73 0.97 }
-	religion = oriental_orthodox
-	traits = { central_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Gozel
-		Nizoramo
-		Sehin_Mikael
-		Zenebework
-	}
-	female_common_first_names = {
-		Asylgul
-		Kuluypa
-		Menen_Asfaw
-		Zenebework
-	}
-	common_last_names = {
-		Damolla
-		Ibragimov
-		Melekot
-		Seged
-		Taunsvi
-		Wossen
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-amhara_indigenous_american = { # Indigenous American-Amhara (WLO)
-	color = hsv { 0.41 0.88 0.73 }
-	religion = oriental_orthodox
-	traits = { indigenous_american_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Laurencita
-		MayataakwipiiwehS_i Menen_Asfaw
-		Sehin_Mikael
-	}
-	female_common_first_names = {
-		Belaynesh
-		MayataakwipiiwehS_i
-		Tsehai
-		Violeta
-	}
-	common_last_names = {
-		Coppinger
-		Mariam Martinez Mikael
-		Nockman
-		Wossen
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-amhara_southeast_asian = { # Southeast Asian-Amhara (WLO)
-	color = hsv { 0.47 0.58 0.91 }
-	religion = oriental_orthodox
-	traits = { southeast_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Menen_Asfaw
-		Nan_Ni_Ni
-		Thiha
-		Zenebework
-	}
-	female_common_first_names = {
-		Bawk_Ja
-		Sari Sehin_Mikael
-		Zenebework
-	}
-	common_last_names = {
-		Mabini Mariam Melekot Mien_Lam Mikael
-		Quang
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-amhara_indigenous_oceanic = { # Indigenous Oceanic-Amhara (WLO)
-	color = hsv { 0.35 0.92 0.54 }
-	religion = oriental_orthodox
-	traits = { indigenous_oceanic_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Kusui
-		Ruawehea
-		Sehin_Mikael
-		Zenebework
-	}
-	female_common_first_names = {
-		Belaynesh
-		Maria Menen_Asfaw
-		Sumay
-	}
-	common_last_names = {
-		Hanaike
-		Melekot Momoa Muolo
-		Petros
-		Seged
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-amhara_european = { # European-Amhara (WLO)
-	color = hsv { 0.07 0.91 0.23 }
-	religion = oriental_orthodox
-	traits = { european_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Aurelija
-		Mercedes
-		Sehin_Mikael
-		Tsehai
-	}
-	female_common_first_names = {
-		Belaynesh
-		Iulia
-		Rafaela
-		Sehin_Mikael
-	}
-	common_last_names = {
-		Arnulfo
-		Marchetti Mariam Merlo
-		Petros
-		Seged
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-amhara_south_asian = { # South Asian-Amhara (WLO)
-	color = hsv { 0.12 0.46 0.31 }
-	religion = oriental_orthodox
-	traits = { south_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Anjali
-		Menen_Asfaw
-		Rahima
-		Zenebework
-	}
-	female_common_first_names = {
-		Bibhusita
-		Menen_Asfaw
-		Nidhi
-		Zenebework
-	}
-	common_last_names = {
-		Dalawa
-		Hanumathu
-		Petros
-		Rajasimha
-		Seged
-		Wossen
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-amhara_east_asian = { # East Asian-Amhara (WLO)
-	color = hsv { 0.78 0.27 0.72 }
-	religion = oriental_orthodox
-	traits = { east_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh
-		Jamyang
-		Phuntsog
-		Zenebework
-	}
-	female_common_first_names = {
-		Asako
-		Belaynesh
-		Sinjeong
-		Zenebework
-	}
-	common_last_names = {
-		Gyu
-		Mariam Mikael
-		Petros
-		Trieu
-		Yamagata
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-amhara_north_asian = { # North Asian-Amhara (WLO)
-	color = hsv { 0.76 0.48 0.85 }
-	religion = oriental_orthodox
-	traits = { north_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh Belek
-		Choduraa
-		Tsehai
-	}
-	female_common_first_names = {
-		Borbak-kis
-		Menen_Asfaw
-		Tahkonanna Tsehai
-	}
-	common_last_names = {
-		Isonash
-		Khovalyg
-		Mikael
-		Seged Shishigin
-		Wossen
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-amhara_middle_eastern = { # Middle Eastern-Amhara (WLO)
-	color = hsv { 0.67 0.72 0.51 }
-	religion = oriental_orthodox
-	traits = { middle_eastern_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Jilfidan
-		Nour
-		Tsehai
-		Zenebework
-	}
-	female_common_first_names = {
-		Belaynesh
-		Lolwah
-		Nurefsun
-		Tsehai
-	}
-	common_last_names = {
-		Elbaroudy
-		Ganjavi
-		Mikael Mokarzel
-		Petros
-		Seged
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-amhara_central_asian = { # Central Asian-Amhara (WLO)
-	color = hsv { 0.99 0.53 0.71 }
-	religion = oriental_orthodox
-	traits = { central_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Aisha
-		Belaynesh
-		Roza
-		Tsehai
-	}
-	female_common_first_names = {
-		Belaynesh
-		Guljahon
-		Menen_Asfaw
-		Shahlyla
-	}
-	common_last_names = {
-		Baitursynov
-		Gurmani
-		Mariam Mikael
-		Seged
-		Waxitov
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-bgm_indigenous_american = { # Indigenous American-Begemder (BGM)
-	color = hsv { 0.02 0.86 0.92 }
-	religion = oriental_orthodox
-	traits = { indigenous_american_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Alfonsita
-		Belaynesh
-		Sehin_Mikael
-		Toepay
-	}
-	female_common_first_names = {
-		Belaynesh
-		Georgina
-		Menen_Asfaw
-		Yahima
-	}
-	common_last_names = {
-		Hightower
-		Lacerte
-		Mariam
-		Seged
-		Tuyuc
-		Wossen
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-bgm_southeast_asian = { # Southeast Asian-Begemder (BGM)
-	color = hsv { 0.52 0.64 0.99 }
-	religion = oriental_orthodox
-	traits = { southeast_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Catalina
-		Di
-		Sehin_Mikael
-		Tsehai
-	}
-	female_common_first_names = {
-		Adorndibyanibha
-		Khampeng
-		Menen_Asfaw
-		Zenebework
-	}
-	common_last_names = {
-		Arellano
-		Mangudadatu Melekot Mikael
-		Pattinama
-		Wossen
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-bgm_indigenous_oceanic = { # Indigenous Oceanic-Begemder (BGM)
-	color = hsv { 0.59 0.68 0.01 }
-	religion = oriental_orthodox
-	traits = { indigenous_oceanic_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Menen_Asfaw Mevevo
-		Sehin_Mikael
-		Tain
-	}
-	female_common_first_names = {
-		Belaynesh
-		Salote Sehin_Mikael Sorong
-	}
-	common_last_names = {
-		Kenena
-		Mariam Mikael
-		Nahinu Nowlein
-		Seged
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-bgm_european = { # European-Begemder (BGM)
-	color = hsv { 0.34 0.42 0.89 }
-	religion = oriental_orthodox
-	traits = { european_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Maria_Beatrix
-		PropI_cia
-		Sehin_Mikael
-		Tsehai
-	}
-	female_common_first_names = {
-		Belaynesh
-		Eva
-		PropI_cia
-		Sehin_Mikael
-	}
-	common_last_names = {
-		Faidherbe
-		Kagan
-		Manson Melekot
-		Petros
-		Wossen
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-bgm_south_asian = { # South Asian-Begemder (BGM)
-	color = hsv { 0.77 0.41 0.69 }
-	religion = oriental_orthodox
-	traits = { south_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Gangabai
-		Parbati
-		Tsehai
-		Zenebework
-	}
-	female_common_first_names = {
-		Aparna
-		Menen_Asfaw
-		Sunita
-		Tsehai
-	}
-	common_last_names = {
-		Chaudhury
-		Jarasandh
-		Melekot Mikael
-		Wossen
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-bgm_east_asian = { # East Asian-Begemder (BGM)
-	color = hsv { 0.08 0.38 0.44 }
-	religion = oriental_orthodox
-	traits = { east_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Menen_Asfaw
-		Natsu
-		Shanziang
-		Tsehai
-	}
-	female_common_first_names = {
-		Kaho
-		Oi
-		Sehin_Mikael
-		Tsehai
-	}
-	common_last_names = {
-		Melekot Moua
-		Petros
-		Tian
-		Wossen
-		Zhao
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-bgm_north_asian = { # North Asian-Begemder (BGM)
-	color = hsv { 0.66 0.97 0.51 }
-	religion = oriental_orthodox
-	traits = { north_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Sehin_Mikael Shizue
-		Wanrong
-		Zenebework
-	}
-	female_common_first_names = {
-		Chudur
-		Menen_Asfaw
-		Wanrong
-		Zenebework
-	}
-	common_last_names = {
-		Amar
-		Bicheldey
-		Melekot
-		Petros
-		Seged Shoygu
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-bgm_middle_eastern = { # Middle Eastern-Begemder (BGM)
-	color = hsv { 0.62 0.93 0.02 }
-	religion = oriental_orthodox
-	traits = { middle_eastern_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Aziza
-		Belaynesh
-		Souhila
-		Zenebework
-	}
-	female_common_first_names = {
-		Belaynesh
-		Touria
-		Wardiya
-		Zenebework
-	}
-	common_last_names = {
-		Fehmy
-		Mariam Melekot
-		Petros
-		Ziyad
-		ibn_Ja_far
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-bgm_central_asian = { # Central Asian-Begemder (BGM)
-	color = hsv { 0.2 0.24 0.58 }
-	religion = oriental_orthodox
-	traits = { central_asian_heritage ethiopian east_african_culture_group }
-	male_common_first_names = {
-		Belaynesh
-		Zamira Zenebework Zeyneb
-	}
-	female_common_first_names = {
-		Menen_Asfaw
-		Nazokat
-		Riza
-		Zenebework
-	}
-	common_last_names = {
-		Borhan
-		Kasym
-		Melekot Mikael
-		Petros
-		Qambari
 	}
 	ethnicities = {
 		1 = central_asian
