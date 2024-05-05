@@ -1401,79 +1401,77 @@ gbr_central_asian = { # Central Asian-British (GBR)
 	graphics = european
 }
 
-sca_indigenous_american = { # Indigenous American-Scandinavian (SCA)
-	color = hsv { 0.23 0.37 0.43 }
+scandinavian_indigenous_american = { # Indigenous American-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.12 0.55 0.09 }
 	religion = protestant
 	traits = { indigenous_american_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Agda Amelia Anna Augusta Azayamankawin
-		Bartira Bengta Britta
-		Carolina Charlotta
-		Elna Erika Ermelina Eva
-		Fredrika
-		Grace Greta
-		Haya Helga
-		Ines Ingrid Isani
-		Jacqueline Johanna Josephine Jovita
-		Karin Karna Kawisenhawe Kerstin Klara
-		Lindaura Louise Lovisa
-		Maria
-		Omesia
-		Patricia Paula Pearl
-		Rosalie
-		Sara Shirley Sofia Sofie
-		Tekakwitha Thelma
-		Ulrika
-		WelepiiwehS_i Wenega
-		Yahima
+		Agda Alliquippa Ann Anna
+		Bengta Birgitta Blance Brita
+		Carolina Casimira Cleofas Crucita
+		Elna Elvia Ermelina Eva
+		Fenni Fredrika
+		Gerda Greta
+		Hanna Helga
+		Ines Ingrid
+		Janequeo Jenny Josefina
+		Kajsa Karin Karna Karolina
+		Lindaura Lisa Louise
+		Maria Maria Marie-Anne Matilda Methoataske
+		Nampeyo
+		Ramita
+		Sara Sara Sheila Silvia Sofia
+		Topahhdewin Topsannah
+		Wilhelmina
+		Yulaka
 	}
 	female_common_first_names = {
-		Adela Agda Amalia Anna
-		Brita Britta
-		Candida Carolina Charlotta Christina Cindoche Claudia Crucita
-		Elna Ermelina Eva Eva
-		Fenni Frances Fredrika
-		Gerda
-		Haya Helena Heyoon_Yoyikt
-		Ines Inga Ingrid
-		Janequeo Joana Juana Julie
-		Karna Kerstin
-		Lisa Lovisa
-		Matilda Mineru
-		Nampeyo
-		Owanah
-		Pamahas Pi_tamaka
-		Rosario
-		Samantha Sanna Sara Shirley Sofia Sofie
-		Topahhdewin
-		Wilhelmina
+		Agda Amalia Antonia Augusta
+		Beatrice Bengta Birgitta Brita Britta
+		Catarina Cayetana Charlotta
+		Dehhewanis Delfina
+		Elizabeth Elna Elvia Emma Erika
+		Fenni
+		Gustafva
+		Hanna Helena Hercilia
+		Ida Ines Ingrid Isani
+		Josefina
+		Karna
+		Louise Lovisa
+		Mahchettawookey Maja Margaretha Maria Martha Matilda Matilda
+		Otellie
+		Polikissut
+		Ruth
+		Shirley
+		Topsannah
+		Ubalda
+		Wahnenauhi Wakanmaniwin Wakhan_Inazin_Win Weakeah Woryi
 	}
 	common_last_names = {
-		Adlersparre Alakannuark Almquist Andersson Arawa Arvidsson Aukan
-		Baldridge Bengtsson Bennich Berg Berggren Berglund BergstrO_m Bernardotte Berryhill BjO_rck BjO_rk BjO_rkenstam Blom Borg Box Buck
-		Callahan Carrera Casparsson Caspersson Chalahgawtha Christerson Coulson Cowart Crants Croneborg Cronstedt Curruchic
-		Dahl Davis Deerhead Dilson Downing
-		Eirakajaule Ekenman Eklund Ekman EngstrO_m Euker
-		FA_hrAE_us Folsom Forsberg FrO_man Fransson
-		Gamarra Gunnarsson Gustafsson Guzman
-		Hammar Hansson Hardage Hasselrot HeijkenskjO_ld HellstrO_m Hermansson Hogshooter Holmberg Holmgren Holmgren Huichaman Huste
-		Ingelman Israel
-		JO_nsson Jakobsson Jeiko Jicarilla Jopara Jupe Justice
-		Kalinago Kamakan Karlsson Kayupi Ketahtoh Kramarae
-		Lafayet Landgren Larsson Levinanco LilliehO_O_k Lind LindstrO_m Lundberg
-		MA_rtensson Malmsten Martinez Martinsson Mattsson Maxakali McCray McQueen Melgarejo Menchu Mes Mexias Meyer Munthe
-		Naat_aa Nilsson
-		Olofsson Oltner Opessa Owane
-		Pahnaixte Petersson Petre Pettersson Pimienta Pineda Pitts Piugattuk Pohee Potter Powell Pritchett Pudluk
-		Remultray Rettig Ridge Ros Rosengren Ruiz_2 Ryding
-		Sahlin Samuelsson Sarris Selggren Shal Sivuarapik SjO_berg Sparre
-		Taube Tersmeden Toter Towie Tulldahl
-		Uraliyyu
-		Valeriano Vann Velasquez Virgin
-		Wallin Wia_ne
+		Abelin Abrahamsson Alvarez Andersson Antunez Arawa Arvidsson Ashtola Axelsson
+		Barrientos Beaver Beckman Bengtsson Bennich Berg Berggren Berggren Bernardotte BjO_rck BjO_rkenstam Blomqvist Buffington Bumeatt
+		Caetes Cajahuanca Canek Caspersson Castilla Choquehuanca Crane Crants Cronstedt Cunningham
+		Dahl Danielsson Delagado Diaz_2 Dumont
+		Eirakajaule Ek Ekman EngstrO_m Epulewfu Eriksson
+		FA_hrAE_us Fernandez Fields Flores Forsberg FrO_man Fredriksson Frisancho
+		Garcia Garifuna Grasshopper Guayasamin Gustafsson Gyllenram
+		Hammar Hammarhjelm Hansson Hedlund HellstrO_m Henriksson Herlenius Hermansson Hewlett Holmgren Hubbard
+		Ingelman Isaksson
+		Jakobsson Jonsson Jusayuu Justice
+		Lagerberg Lagercrantz LagerstrA_le Larico Le_Shaw Lesperance Lind Lindberg Lindberson LindstrO_m Lohmander Lowen Lundell Lundin
+		Machaca Magnusson Masten Mattsson Mayes Mena Menchu Mes Meyer Morales More Muskrat
+		Nanku Nayeli Nisser Nutarak NystrO_m
+		Pahnaixte Perryman Petersson Petre Pettersson Piatote Piche Pineda Prince Puma Puri
+		Quissa
+		Rettig Roncaglia Ruddle Ryding
+		SO_derberg Sahlin Samuelsson Sandberg Sandoval Sarris Shal SjO_berg StA_lhammar Strom Sumac Sundberg
+		Tekapwai Tersmeden Teton Tiger Tillohash To_tso_nii Toledo Troilius Tulldahl Tupinamba Tzehe
+		Ulner Uraliyyu
+		Vann Virgin
+		Wallin
 		Xerente
-		Yaguarete
-		Zendejas
+		Yahgulanaas Yrahi
+		Zah
 	}
 	ethnicities = {
 		1 = native_american
@@ -1481,76 +1479,72 @@ sca_indigenous_american = { # Indigenous American-Scandinavian (SCA)
 	graphics = european
 }
 
-sca_southeast_asian = { # Southeast Asian-Scandinavian (SCA)
-	color = hsv { 0.99 0.12 0.78 }
+scandinavian_southeast_asian = { # Southeast Asian-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.81 0.7 0.6 }
 	religion = protestant
 	traits = { southeast_asian_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Abbhantripaja Adorndibyanibha Agda Amalia Augusta
-		Bawk_Ja Bismai Brita
-		Carolina
-		Erika
-		Faridah Fatimah Fenni Fredrika
-		Greta Gustafva
-		Hanna
-		Ida Ingrid
-		Johanna Josefina
-		Karin Kerstin Kham-Oun Khampeng Klara
-		Laisa Louise Lovisa
-		Made Mai Maja Maria Megawati
-		Nadia Nengah Nokiang
-		Prabai
-		Samathi Sanna Sara Sirabhorn Stina
-		Tatiek Teodora
-		Vanthy Vara Vichitra
-		Wayan
-		Zeina
+		Adibah Agda Amalia Anna Augusta Aut
+		Bengta Britta
+		Carmen Carolina Charlotta Christina
+		Elna
+		Gustafva
+		Helena Helga Hinh
+		Ingrid
+		Kajsa Karolina Ketut Khampeng Klara
+		Librada Louise Lovisa
+		Made Maja Margaretha Matilda Mey
+		Prabai Pun Putu
+		Sanna Sirabhorn Sofia Stina
+		Tahira Thongsy Trinidad Tuu
+		Valaya Vara Vichitra
+		Yaovabha Yen
+		Zaleha Zeina Zuhur
 	}
 	female_common_first_names = {
-		Agda Amirah Augusta
-		Brijida Brita Bunlei
-		Carolina Chandra Charm Chudharatana
-		Debsirindra
-		Erika Eva
-		Fatin Fenni Fredrika
-		Gerda
-		Hanna Helena Helga Hinh Hsinbyumashin
-		Ingrid
-		Kajsa Karna Kerstin Koming Kristina
-		Laisa Leona Louise Lovisa
-		Maimunah Maja Maria Matilda
-		Nengah
-		Prabha Pun
-		Ros
-		Sara Sirikit Sofia Sofie Soimah
-		Tahira
-		Vanthy Vichitra
-		Wayan
-		Yayuk
+		Abbhantripaja Agda Amalia Anna
+		Bahira Bengta Brijida Brita Britta
+		Carmen Catalina Charlotta
+		Elna Emma Erika Eva
+		Faridah Fatmawati
+		Ida
+		Josefina
+		Kadek Karna Karolina Kerstin Khampinh Klara
+		Louise Lovisa
+		Made Maria Matilda Matilda Megawati
+		Nang_Khin Naw_Ohn Nur_Maznah
+		Prabai Putu
+		Sirikit Sofia Sofie Stina Sunarti Supayalat
+		Thanh Thaung Thiha Thin
+		Yen
+		Zeina
 	}
 	common_last_names = {
-		Abelin Abrahamsson Adlersparre Akbar Amin Anuvong Asarul
-		Bada Bagyidaw Basa Bengtsson Bennich Berasa Berggren Berggren Bergman Bergstedt Berutu BillstrO_m BjO_rck BjO_rk Bjornstjerna Blom Borg
-		Carlberg Casparsson Cassel Cibro Croneborg Cronstedt Cuong
-		Dahlberg Danielsson Daukom Djalaluddin
-		Ekenman Eklund Eliasson Eng EngstrO_m Eriksson
-		Fransson Fredriksson
-		HA_kansson Haeggman Hammarhjelm Henriksson Herlenius Hmu Hung
-		Inswang
-		Jakobsson Jansson Johansson Jonasson Jonsson
-		Kaloko Kesogihen Kompyang Koroh
-		Lagerberg Lahpai Langkau Law_Paw Lawi Leiwakabessy Lek LilliehO_O_k Lind Lindgren Lindman Lindqvist Lohmander Long Longga Lundell Lundin
-		MA_rtensson Magnusson Mainaky Malmsten Mangali Mangudadatu Maran Marip Martinsson Maung Meka Mey Mien_Lam Munthe Murshidul Myo
-		Nakpil Nan Natadiningrat Nawng Ngakan Nge Ningkan Nisser Nitithada Non NordstrO_m Nyberg NystrO_m
-		Olofsson Olsson Oltner
-		Padang Pattinama Petersson Petre Phahonyothin Phonphayuhasena Plata Polphantin
-		Rabibadhana Raja_Ahmad Raja_Inu Ratang Rinong Ros Rydin Ryding
-		Sahidulla Sahlin Samuelsson Sang Saovabha Sepuh Sieng Sinhaseni SjO_berg Som Sparre StA_lhammar Strom Sulau Sulayman Sundberg Svensson
-		Tendang Tersmeden Than Thi Thorburn Tinendung Tong
-		Uggla Ulner
-		Weisapy
-		Ya
-		al-Marhum
+		Aadzam Abelin Abrahamsson Adlersparre Akbar Akbaruddin Andersson Andreasson Anuvong Arvidsson
+		Bagyidaw Bandula Barieng Beckman Bengtsson Bennich Berggren Berggren Berglund Bergman Bergstedt BergstrO_m Bernardotte BjO_rck BjO_rk Blomqvist Borg Bouma Brusewitz Bunnag
+		Carlberg Carlsson Casparsson Che Cheng Croneborg Cronstedt
+		Dahl Dahlberg Danielsson Dimaporo Djalaluddin
+		Ek Ekenman Eklund Em Emiruddin
+		FrO_man
+		Gunnarsson Gyllenram
+		Haeggman Hafiedz Hammar Hammarhjelm Han Hashim Hasselrot Hedlund HeijkenskjO_ld Hkawt Holm Holmberg Holmgren Hpu Hutasingha
+		Ingelman Inswang
+		JO_nsson Jakobsson Johansson Jonsson
+		Kaloko Kitingan Kompyang Kye Kyi
+		Lagerberg Lagercrantz LagerstrA_le Larsson Lek Leng Letya LilliehO_O_k Lindqvist LindstrO_m Lundberg Lundell
+		Magnusson Mainaky Maung Meka Mien_Lam Muadzam Murshidul Muttakin
+		Nan Natadiningrat Nge Nien Ningkan Nocon Nurus Nyberg
+		Oeray Olofsson
+		Padang Palyama Pasi Pattinama Persson Petersson Peyron Phonphayuhasena Plata Praband Pun
+		Raja_Ahmad Raja_Inu Ratang Rettig Ros Rydin
+		SO_derberg Sahidulla Sali Saraan Saw Selander Sepuh Sin Sinamo Sinhaseni Snguon Soe Suka Sulau Sulayman
+		Taube Thorburn Thornell Thura Tinendung Tuan Tulldahl
+		Uggla Usman
+		Vong
+		Wadensten Wallin Westman
+		Yuktanandana
+		del_Pilar
+		vinh_Thuy
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -1558,70 +1552,69 @@ sca_southeast_asian = { # Southeast Asian-Scandinavian (SCA)
 	graphics = european
 }
 
-sca_indigenous_oceanic = { # Indigenous Oceanic-Scandinavian (SCA)
-	color = hsv { 0.26 0.18 1.0 }
+scandinavian_indigenous_oceanic = { # Indigenous Oceanic-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.96 0.49 0.02 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Agda Amalia Augusta
-		Birgitta
-		Eibiaun Eidingab Eomien Erika Eva
-		Fredrika
-		Gerda Greta
-		Hana Helga Hulijun
-		Jacinta Jiahui
-		Kacaw Kala Kalitiang Kalukuna Kamamalu Karin Karna Karolina Klara Kristina
-		Louise Lovisa
-		Maja Maria Mathilda Matilda Mayaw Miriama Mona
-		Namahana
-		Pacidal Peishan Pomare
-		Rahela
-		Salote Sanna Sara Sarojini Sofie Stina
-		Te_Tahuna
-		Ulrika
-		Yamup
+		Agda Ahia Amalia Augusta
+		Bengta Biho Britta
+		Eidingab Eomien Erika
+		Fenni
+		Hana Hanna Hariata Helga
+		Iami Ida Igay Ingrid
+		Josefina
+		Kacaw Kahupeka Kajsa Kalukuna Karin Karna Karolina Klara Kristina
+		Louise
+		Maile Mareta Maria Mathilda Matilda Mele Mona
+		Naata Namokuelua
+		Pacidal Parengaope Pauahi Pomare
+		Sanna Sara Sofia
+		Te_Marama Te_Tahuna Tuhikura
+		Xinyi
 	}
 	female_common_first_names = {
-		Amalia Ana Augusta Auli_i
-		Birgitta Britta
-		Charlotta Christina
-		Eidukiri Elna Erika
-		Giwas Greta Gustafva
-		Helena Helga
-		Ida Igay Inga Ingrid
-		Johanna
-		Kaha Kahupeka Karin Karolina Kauwa Kauwahine Kekahili
-		Laura
-		Maja Maria Mary Mathilda Matilda Matilda Mele Mevevo
-		Panai Papapaunauapu Peishan
-		Salote Sanna Stina
-		Ta_Puea Tain Tarore Tauta Tuhikura
-		Whakaawi
-		Yamup
+		Abigail Agda Ahia Amalia Analea Anna Augusta
+		Brita
+		Elna Emma Erika Eva
+		Fenni Fredrika
+		Gewas Giwas
+		Haupa Hulijun
+		Ida Igay Inaina Ingrid
+		Jacinta Johanna Josefina
+		Kajsa Kalitiang Karin Kekelaokalani
+		Louise Lovisa Lucy
+		Maja Mareta Mary Matilda Matilda Miriama Mona
+		Namahana
+		Panai Pauahi
+		Salote Sanna Sarojini Sofie
+		Tarore Tauta
+		Ulrika
+		Xinyi
 	}
 	common_last_names = {
-		Akaka Aki Alapai Andreasson
-		Baiteke Banuve Bauro Beckman Bennich Berggren Bergman Bergstedt BillstrO_m Binoka BjO_rk Bjornstjerna Bunurong
-		Carlsson Christerson Ciro Cokanauto
+		Akaka Akina Andersson Andreasson Apaka Apoliona Arvidsson Ataarangikaahu Axelsson
+		Banuve Bauro Bengtsson Bennich Berg Berglund BergstrO_m Bernardotte BjO_rkenstam Blomqvist Boyd
+		Carlberg Carlsson Caspersson Cassel
 		Dahl Danapan Danielsson Dyrssen
-		Ekenman Ekman
-		Feletoa Forsberg Fredriksson
-		Gustafsson Gyllenram
-		Hakuole Hanaike Hiwauli Ho_opi_i Hohopa Holmberg Holmgren Holmgren Hortense
-		Ielemia Isqaqavut
-		JO_nsson Johansson Jonasson Jons Jonsson
-		Kahanawai Kahauolopua Kaluna Kamakau Kauhi Kawelo Kaybaybaw Kekuku Kekumano Kosang
-		LagerstrA_le Lakeba Landgren Lilikalani Lindberson Lindgren Lindqvist LindstrO_m Lohmander Lundberg Lundqvist
-		Ma_ufanga Magnusson Maikai Malmsten Martinsson Mattsson Meyer Moengangongo Momoa Mullagh
-		Nahaolelua Nainoa Nannup Ngapora Noongar Nordenfelt Nyberg
+		Ekman Eriksson
+		FA_hrAE_us Feletoa Forsberg
+		Hakuole Hammar Hansson Hasselrot HellstrO_m Henriksson Hiwauli Ho_opi_i Holmgren
+		Ingelman Isaksson Isqaqavut
+		Jons
+		Kaai Kalama Kaluna Kamauoha Kapahu Kapena Karotu Kauhi Kaunamano Kawelo Kenena Kociang Kosang
+		Lagerberg LagerstrA_le Landgren Lanne LilliehO_O_k Lind Lindman Loganimoce Lundell Lundgren Lundqvist
+		MA_rtensson Maeakafa Mahealani Maikai Makalua Munthe Muolo
+		Nahaolelua Nahinu Nainoa Namoriki Nannup Ngapora Nisser Noongar Nowlein Nungurray
 		Oltner
-		Pacidal Palalin Pavao Persson Petersson Petre Peyron Piianaia Pua Punahoa
+		Palalin Panena Pettersson Peyron Punahoa
 		Qaljupayare
-		Ros Rudao Rydin
-		Selggren SiAman SiNan Sparre Sundberg Svensson
-		Taube Tersmeden Thorburn Thornell Tokatake Tyuienon
-		Ukeke Ulner
-		WAE_rn Waipa Waipuilani Wallin Wangkatha Wherowhero Windich Wonga
+		Raouparah Ros
+		SO_derberg Sahlin Sapwasap Shiqatafu SiNan StA_lhammar Sundberg Svensson
+		Tawaia Tersmeden Tetabo Thorburn Tiger Totonu Tuabayi Tulldahl Tupou
+		Uggla Ukeke
+		Virgin
+		Wadensten Waipuilani Wallin Westman Wherowhero Windich Wonga
 		_I_i
 	}
 	ethnicities = {
@@ -1630,74 +1623,72 @@ sca_indigenous_oceanic = { # Indigenous Oceanic-Scandinavian (SCA)
 	graphics = european
 }
 
-sca_south_asian = { # South Asian-Scandinavian (SCA)
-	color = hsv { 0.71 0.57 0.88 }
+scandinavian_south_asian = { # South Asian-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.34 0.4 0.34 }
 	religion = protestant
 	traits = { south_asian_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Agda Anandibai Asma Augusta
-		Bibhusita Brita Britta
-		Charlotta Christina
-		Dipali Divyeshwari
-		Elna Eva
-		Fenni Fredrika
-		Giribala Gustafva
-		Inga
-		Johanna
-		Kamlesh Karin Karolina Kerstin Kishore Kristina
-		Lakshmi
-		Maji Malati Margaretha Maria Mathilda Mehtab Moran
-		Rajini Rani Rupamanjari
-		Sanjukta Sanna Saraswati Savita Sitara Sofia Sofie Stina
-		Tarana Thangamma
-		Umabai
-		Wilhelmina
-		Yogmaya Yumsangbi
-	}
-	female_common_first_names = {
-		Anandibai
-		Bhawana Bibhusita Birgitta Brita Britta
-		Chindodi
-		Dipali Divyeshwari Durga
-		Erika Eva
-		Fathima Fenni Fredrika
-		Gayatri Gerda Giribala Gopikabai
+		Agda Ahilyabai Anandibai Anna Augusta
+		Bengta Britta
+		Carolina Chandrakanti Christina
+		Dipali Durga
+		Elna
+		Fredrika
+		Gangabai Gayatri
 		Helena Helga
-		Inga
+		Ida Indira Inga Ingrid
 		Josefina
-		Kajsa Kamlesh Karolina Kerstin Kishore
-		Louise Lovisa
-		Maja Maji Manjula Marudhar Matilda
-		Nageswari
-		Sara Selima Sitara Sofia Sofie Stina
-		Tehmina Thangamma
-		Ulrika Umabai Upendramma Usha
+		Kajsa Klara Kuranganayani
+		Margaretha Maria Maryam Mathilda Matilda Meena Moran
+		Pushpalata
+		Rangammal Razia Riffat Rupamanjari
+		Sada Sanjukta Sanna Sara Sheitamala Stina Sudhamani Sunita
+		Umabai Upendramma
 		Wilhelmina
 		Yumsangbi
 	}
+	female_common_first_names = {
+		Agda Anandibai Anna Asha
+		Bengta Bhawana Birgitta Britta
+		Charlotta Chindodi
+		Elna Erika
+		Fenni
+		Gangabai Gopikabai Gustafva
+		Hanna
+		Inga
+		Kalsoom Kerstin Klara Kristina
+		Louise Lovisa
+		Maja Malati Margaretha Maria Marudhar Mathilda Meena Mehtab
+		Rangammal Rani Razia Rohini
+		Sada Sanna Sara Saraswati Savita Sofie Stina
+		Tarana Tehmina Thangamma
+		Upendramma
+		Yakada Yumsangbi
+		Zohra
+	}
 	common_last_names = {
-		Akaba Ali Alokzai Ambani
-		Ballal Ballala Ban Baro Beckman Berggren Bernardotte Bhandari Bhil BillstrO_m BjO_rk Bjaeen Blom Borg Brusewitz
-		Carlsson Casparsson Chandio Chaudhury Croneborg
-		Dahlberg Daudpota Debi Deshmukh Dhillon Doraisami Dyrssen
-		Ekenman Ekman Eliasson
-		Forsberg FrO_man Fransson Fredriksson
-		Gowda Gunnarsson Gupta Gustavsson
-		Hammar Hanumathu Hermansson Holmgren
-		Isaksson
-		JO_nsson Jafar Jawansher Jonsson
-		Kalash Kapoor Karlsson Kattabomman Kesavadas Kolhi Krishnamachari
-		Lagercrantz Larsson LilliehO_O_k Lindberg Lindgren Lindqvist Lohmander Lundgren
-		Magnusson Magsi Mallaah Modhvadia Mohaptra Mudaliar Muhammad Munthe
-		Najabut Narendrasimha Nayaka Nayudu Nilsson Nisser Nordenfelt Nyberg
-		Oltner
-		Parvin Petre Peyron Phukan
-		Rajapopalachari Rajasimha Rajpar Ram Ramgarhia Rani Rao Rawat
-		SO_derberg Sai Sandberg Sastri Selander Sharma Shekha Sob Solangi Sparre Svensson
-		Taseer Taube Thorburn Troilius Tulldahl
-		Vaghela
-		WAE_rn Wallin Westman
-		ur_Rahman
+		Ahluwalia Aideo Akaba Ambani Andreasson Arenius Arvidsson
+		Bachittar_Singh Ballala Baro Bengtsson Bennich Berggren Berglund Bergstedt Bernardotte Bhandari Bhatti Bhil Bhurgari Bjornstjerna Bora
+		Cassel Chandio Chaudhury Cronstedt
+		Dahl Debi Deshmukh Deva Dharmasurya Dogoi Doraisami
+		Eliasson
+		FA_hrAE_us Fredriksson
+		Gunnarsson Gupta Gustavsson
+		HA_kansson Hammarhjelm Hanumathu Herlenius Holm Holmgren
+		JO_nsson Jafar Janak Jansson Jarasandh Johnsson Jonasson
+		Karlsson Krishnamachari Kunwar
+		Lind Lindgren Lundell Lundin Lundqvist
+		Magnusson Mal Martinsson Mattsson Mishra Mohite Mudaliar Muhammad Mulraj
+		Najabut Nalwa Narayan Nayaka Nilsson
+		Olsson
+		Persson Petersson Pettersson Peyron Phadnis Phukan
+		Qasim_Ali
+		Rajadhirajasimha Rajapopalachari Rajpar Rani Rawat Raya Rettig Rosengren Rydin
+		Sahlin Sandberg Sarfaraz Sarki Sastri Selander Selggren Sharma Singh Sirki Sitaramaraju Sob Solangi Sriramulu Svensson
+		Taube Tersmeden Tiwana Tulldahl
+		Ulner
+		Veeresalingam
+		WAE_rn Wadensten Wallin Westman
 	}
 	ethnicities = {
 		1 = indian
@@ -1705,78 +1696,75 @@ sca_south_asian = { # South Asian-Scandinavian (SCA)
 	graphics = european
 }
 
-sca_east_asian = { # East Asian-Scandinavian (SCA)
-	color = hsv { 0.98 0.15 0.51 }
+scandinavian_east_asian = { # East Asian-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.07 0.83 0.33 }
 	religion = protestant
 	traits = { east_asian_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Agda Anna Augusta
-		Britta
-		Elna
-		Fenni
-		Gerda Ginko Gustafva Gyokuran
-		Helena
+		Agda Amalia Anna Asako Augusta
+		Bengta Bingheogak Birgitta
+		Carolina Chikako Christina
+		Erika Eva
+		Ginko Greta Gyokuran
 		Ingrid
-		Jamyang Jeongildang Johanna Josefina
-		Kaho Kajsa Karna Kei Kerstin Kin Kristina
-		Lhakpa Louise
-		Margaretha Maria Mathilda Miki
-		Nobu
-		Phuntsog
-		Qingtang
-		Sayoko Shanziang Sinjeong Sunghee
-		Taiqing Tsewang Tsuneko
-		Ulrika
-		Wilhelmina
-		Xiefen
-		Yeongsuhap Yu
-	}
-	female_common_first_names = {
-		Agda Akew
-		Bengta Bingheogak Birgitta Britta
-		Carolina
-		Elna Emma
-		Fredrika
-		Gerda Greta
-		Hanna Helena
-		Ida Inga Ingrid
-		Jamyang Jin Junying
-		Kaho Karin Kei Kerstin Klara Kumehachi
-		Maja Margaretha Masako
+		Jeongildang Jinhong Josefina Junying
+		Karolina Kei Kin
+		Lhakpa Lovisa
+		Maja Maria Matilda Miki
+		Natsu Nobu
 		Oi
 		Phuntsog
-		Qingtang
-		Sanniang Sayoko Shanziang Shih Sinjeong Sofia Sofie
-		Taiqing
-		Xuanjiao
-		Yu Yunjidang Yunmei
+		Sanna Sanniang Sara Seonhui Shih Sofia
+		Taiqing Tsuneko
+		Wilhelmina
+		Yunmei
+	}
+	female_common_first_names = {
+		Agda Anna Asako Augusta
+		Bingheogak Brita Britta
+		Carolina Charlotta
+		Elna
+		Fenni
+		Gustafva Gyokuran
+		Helena Hwahyeop
+		Jamyang Jin Jinhong Junying
+		Kajsa Karin Kei Kerstin Kin Kristina Kumehachi
+		Lovisa
+		Margaretha Matilda
+		Natsu
+		Sanna Sanniang Sayoko Shih Sinjeong Sofia Sofie Sunghee
+		Teru Tsuneko
+		Ulrika
+		Xiefen
+		Yu Yunmei
 	}
 	common_last_names = {
-		Akiyama Araki Arenius Arichi Axelsson
-		Baochen Berggren Bergman Bergstedt BjO_rck BjO_rk BjO_rkenstam Blom Blomqvist Bo Borg
-		Casparsson Caspersson Ch_ok Chan Chophel Christerson Chung Croneborg
-		Dahl Dahlberg Dewa Dong
-		Ek Ekenman Ekman Eriksson
-		Fang Forsberg FrO_man Fransson Fu
-		Gunnarsson Gustafsson Gyllenram
-		Haeggman Hansson Hasegawa Herlenius Hermansson Holm Holmberg Holmgren Hu Hwan
-		Ichinohe Im Ingelman Inoue
-		Johansson Jons
-		Kabayama Kamimura Kanin Karlsson Kataoka Katsu Katsura Kawakami Kido Kodama Kuroki
-		Lagerberg LagerstrA_le Landgren LilliehO_O_k Lindberg Lindberson Lindgren Lohmander Lu Lundberg Lundin Lundqvist
-		Ma Malmsten Mok Muto
-		Nai-siong Nakamuta Nilsson Nogi NordstrO_m Nozu NystrO_m
-		Okada Okubo Olofsson Olsson
-		Pao Peng Petersson Petre Phach
+		Abrahamsson Adlersparre Akiyama Almquist Andersson Araki Arenius Arichi Arisugawa Arvidsson Axelsson
+		Baochen Berggren Bergman BergstrO_m BillstrO_m Blom Blomqvist Borg
+		Casparsson Cassel Chan Congwen Croneborg
+		Dahlberg Debang Dewa Dyrssen
+		Ekman Enomoto
+		FA_hrAE_us Fengjia Forsberg
+		Gustafsson Gustavsson Gyllenram Gyu
+		Haeggman Hammarhjelm Hasegawa Hau Haung Hedlund Herlenius Holm Holmgren Honjo Huiyin Hwan
+		Ingelman Inoue Isaksson Itagaki
+		Jakobsson Johansson
+		Kabayama Kanin Karlsson Kataoka Katsura Kawakami Kido Kodama Kuroda
+		Larsson Liangyu Lindberson Lindman LindstrO_m Lo Lohmander Lu Lundberg Lundell Lundgren Lundqvist Lyfoung
+		Ma Magnusson Makino Manh Mattsson Meyer Moua
+		Nai-siong Nee Nire Nisser Nogi Nordenfelt NordstrO_m Nozu NystrO_m
+		Oku Olofsson Olsson
+		Pao Petersson Petre Phach Phung
 		Qiu
-		Rengan Rinpoche Ros Rydin Ryding
-		Sahlin Sandberg Selggren Seo Seon Shakabpa Shatra Shimamura Shinjong Shirakawa SjO_berg Sparre StA_lhammar Strom Sundberg Suzuki
-		Tachibana Taek Takashima Takasugi Tashi Taube Thao Thorburn Tiger Ting Trieu Tulldahl
-		Virgin Vue
-		Wangyal Westman Wu
-		Xiuqing Xiuquan
-		Yamagata Yamakawa Yang Yatsen Yong Yui
-		Zhao Zhiming
+		Rengan Rettig Ros Rydin
+		SO_derberg Sahlin Sakura Sao Selggren Sen Seo Shen Shibayama Shinjong Sparre Svensson
+		Tachibana Takasugi Tamon Taube Terauchi Thorburn Thornell Thu Tiger Tulldahl
+		Uehara Ugaki Uggla Ulner
+		Vue
+		WAE_rn Wadensten Wallin Wangyal Wei
+		Xiuquan
+		Yamagata Yamashita Yatsen Ye Yongfu Yui Yunshan
+		Zexu Zhao
 	}
 	ethnicities = {
 		1 = asian
@@ -1784,82 +1772,79 @@ sca_east_asian = { # East Asian-Scandinavian (SCA)
 	graphics = european
 }
 
-sca_african = { # African-Scandinavian (SCA)
-	color = hsv { 0.53 0.37 0.72 }
+scandinavian_african = { # African-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.46 0.73 0.49 }
 	religion = protestant
 	traits = { african_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Adebumi Agda Akua Aluat Amalia Amina Angelamaria Antoinette Assiga
-		Bengta Bintou Brita
-		Caroline Christine
-		Damali
-		Emma Erika
-		Fatime Fatuma Fenni Francoise
-		Gerda Greta Guilly Gustafva
-		Hangbe
-		Ida Inga Ingrid
-		Johanna Josefina
-		Kankazi Karin Karna Karolina Kavidi Kerstin Khalila Klara
-		Lovisa
-		Maja Maria
-		Niyakire Ntlo-Kholo
-		Orrorro
-		Paulette
-		Temwa
+		Adesemi Afua Agda Amalia Anna Assiga
+		Bengta Brita Britta
+		Carolina Charlotta Charlotte Christina
+		Delores
+		Elna Eva
+		Fatimah Fenni
+		Gustafva
+		Helena
+		Ida Ingrid
+		Jeanne Josefina
+		Karolina Kerstin
+		Louise
+		Magogo Margaretha Maria Maria Marie-Louise Marie-Rose Mary Mathilda Menen_Asfaw Mferri
+		Nalubowa Nalunga Nfambe Njinga
+		Pauline
+		Ramasindrazana Ruth
+		Senate Silass Sofia Sylvia
 		Ulrika
-		Virginia
-		Wilhelmina
+		Verina
 	}
 	female_common_first_names = {
-		Abisagi Agda Amalia Anna Araminta
-		Barbara Bengta Britta Bulanda
-		Channa
-		Erika Eva
-		Fenni Francoise Fredrika
+		Agda Akofa Amalia Aminata Anisa Anna Asmau Augusta
+		Bengta Birgitta Bourkou
+		Carolina Charlotta
+		Emma Erika Eva
+		Fenni Florence Fulu
 		Gerda Gustafva
-		Hanna Harriet Helga
-		Ida Inaviposa Inga
-		Josefina Julia
-		Kalsoume Karin Kerstin Kristina
-		Lovisa
-		Margaretha Marie Marie-Claire Maryam Matodzi Musue Mwanakitata
-		Njembot Noura Nyiramakomali
-		Octavia
-		Razafinandriamanitra
-		Sara Sofia Sofie
-		Tejumade Tshepo
-		Vanessa Virginia
+		Helga
+		Inga
+		Josefina Juno
+		Kajsa Karin Katana Kerstin Klara
+		Lena Loyiroosa
+		Maria Mferri Mulikat
+		Nfambe
+		Opondo
+		Pauline
+		Ramasindrazana
+		Samali Sanna Sofie Soraya
+		Tahina Tejumade
+		Ugboaku
+		Veridiana Verina Violanta
 		Wilhelmina
 	}
 	common_last_names = {
-		Abrahamsson Adlersparre Anyieth Ardouin Arenius Audu
-		Bakwna Beaty Beckman Bengtsson Berg Bergman Bergstedt BjO_rkenstam Blaize Blom Borg Brathwaite Brusewitz
-		Carlberg Carlsson Caspersson Christerson Croneborg
-		Dacche Dahl Dahlberg Derrick Diogo Driver Dudu Dumor Dyan Dymally Dyrssen
-		Eato Ek Ekenman Ekman Eliasson Erevu Estupinan
-		FA_hrAE_us Fomumbod Forsberg FrO_man Franklin
-		Gaach Gahindiro Gooch Gustavsson Gyllenram
-		Haeggman Hammarhjelm Hano Harlan Hedlund HeijkenskjO_ld HellstrO_m Holder Holm Holmberg Holmgren
-		Ingelman Iregi Isaksson
-		JO_nsson Jakobsson Jansson Jimenez Jonasson Jons
-		Kacingangu Kamari Karlsson Kat Khomaa Khoza Khumalo Kiapungo Kiarie Kiplagat
-		Lafontant Landgren Lind Lindberg Lundberg Lundgren Lundqvist
-		MA_rtensson Magnusson Maina Manduti Mattsson McCoy Mmbelwa Moorman Moxley Mukaz Munthe Murray Muyila Mzilikazi
-		Ndagushimiye Nganga Nilsson Nimi Njoroge Nordenfelt Nurse NystrO_m
-		Ogbebo Oltner
-		Panyin Pecanha Petersson Petre Pettersson Peyron Pierrot Preston
-		Raja Rigaud Rosengren Roy Roye
-		Sahlin Samuelsson Sayfawa Sehul Selggren SjO_berg Strom Svensson
-		Taube Thornell Tjavikwa Tonkomo Troilius Tulldahl
-		Uggla
-		Virgin
-		Wesley Westman White
-		al-Tasashi
-		bi_Saydu
-		de_Lima_Barreto dos_Santos
-		ibn_Yusuf
-		kaSihayo
-		waMswati wad_Kur wad_Rajab
+		Abelin Adeer Agogoja Akenzua Andersson Anyieth Ardouin Axelsson
+		Bagby Baki Barolong Barreto Bennich Berggren Berglund Bergman Bergstedt Bernardotte BillstrO_m BjO_rkenstam Blomqvist Boisrond-Canal Borges Borno Bwana_Mkuu
+		Carlberg Carlsson Casparsson Cassel Croneborg Cronstedt
+		Dacche Dalatumi Dekiye Derret_ibn_Jawda Dwomo Dyara Dymally
+		Ek Eklund El-Fadl Eliasson EngstrO_m Equiano Eriksson
+		FA_hrAE_us Forsberg Fotso Fredriksson
+		Geffrad Gloucester Gonzalez Granville Guillen Gustavsson Gwaza_Jere
+		Hammarhjelm Hasselrot Hedlund Henriksson Hermansson Higgins Hilton Holm Holmberg
+		Ingelman Isaksson Isot
+		JO_nsson Jakobsson Jansson Jeffrey Johansson Juak Julian
+		Kalagho Karikari Khaari Kinuthia Kukaya
+		Lagercrantz LagerstrA_le Larsson Lerotholi Likaylik LilliehO_O_k Lind Lindberg Lindman Lindqvist LindstrO_m Little Lohmander Lundell Lundin
+		Mabuku Machado_de_Assis Maraire Mattsson McCarroll Mlimo Munthe Mwangi
+		Nisser Njovu Njuguna Nordenfelt NordstrO_m Nyberg Nyembo NystrO_m Nze_Nzoughe
+		Ohuhu Ole_Parasayip Oltner
+		Pennington Perez Persson Pettersson Peyron Pongo
+		Ramanantsoa Razafindramary Rettig Ros Rydin
+		Sahlin Santos Schomburg Selander Stanley Strom Sundberg
+		Taube Tersmeden Tetela-Kusu Thiik Thorburn Tiger Tjimba
+		Uggla Ulner
+		Wallin Washington Wek Williams
+		Yaava Yayyo Yessous
+		ag_Amellal al-Tasashi al-Walid
+		de_Ouro dos_Santos
 	}
 	ethnicities = {
 		1 = african
@@ -1867,72 +1852,66 @@ sca_african = { # African-Scandinavian (SCA)
 	graphics = european
 }
 
-sca_north_asian = { # North Asian-Scandinavian (SCA)
-	color = hsv { 0.82 0.02 0.43 }
+scandinavian_north_asian = { # North Asian-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.95 0.88 0.35 }
 	religion = protestant
 	traits = { north_asian_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Abahai Anna Anna
-		Belek Bengta Birgitta
-		Charlotta Chudur
-		Dondogdulam
+		Abahai Agda Anay-kis Anna
+		Bayartsetseg Belek Belek-maa Bengta Brita Britta
+		Choduraa Christina Chudur
 		Erika
+		Fredrika
 		Gerda
-		Hanna Huixing
-		Ida Ider Inga
-		Johanna
-		Kajsa Kara-Kat Khajidsuren Khertek Kristina
-		Lovisa
+		Haru
+		Ida Imekanu
+		Karolina Khajidsuren Khertek
+		Linggui
 		Maja Margaretha Mathilda
-		Osku-saar Oyuungerel
-		Shizue Stina
-		Umeko
-		Wengjing
-		Xingzhen
-		Yaeko
+		Natalia
+		Sanna Sara Sardana Sofia Sonomyn Stina
+		Wanrong
 	}
 	female_common_first_names = {
-		Abahai Anay-kis Anna Anna
-		Belek-maa Bengta Borbak-kis
-		Carolina
-		Dondogdulam
-		Eva
-		Fenni
-		Haru Helena
-		Ida Imekanu Inga
-		Johanna
-		Kajsa Kara-Kat Karna Khajidsuren Klara
-		Linggui Louise
-		Maria Mathilda
+		Augusta
+		Bayartsetseg Belek-maa Borbak-kis Britta
+		Choduraa Chudur
+		Emma
+		Galina Gustafva
+		Hanna
+		Ida Ider Imekanu Inga Ingrid
+		Kajsa Karna Karolina
+		Lovisa
+		Maja Margaretha Matilda
 		Natalia
 		Oyuungerel
-		Quejing
-		Sainkho Sofie
-		Tuyaa
-		Wengjing Wilhelmina
+		Sainkho Sardana Sofia Sofie Sonomyn
+		Tahkonanna Tuyaa
+		Wengjing
+		Xingzhen
 	}
 	common_last_names = {
-		Aterui Axelsson
-		Bengtsson Berggren BergstrO_m Bicheldey BillstrO_m
-		Damdinbazar
-		Ekenman Eliasson
-		Forsberg
-		Gustafsson
-		Harukor Holmgren
-		Isonash
-		JO_nsson Jakobsson Jamyan Jansson Johnsson
-		Koshamine Krakovetsky Kuular Kuvezin
-		Lagercrantz Lindqvist Linge
-		Mattsson Munthe Munzuk Murdorj
-		Namtchylak Nulgynet
-		Ondar
-		Peyron Potanin
-		Rettig Ros Rosengren
-		Selggren Sevek Shishigin Shoygu Shtyrov SjO_berg Sukhbaatar
-		Tiemei Toka
-		Vanchinbalyn Virgin
-		WAE_rn Wadensten
-		Xiangying Xingde
+		Amar Ando Andreasson
+		Berg Bicheldey Bilyaletdinov Bjornstjerna Brusewitz
+		Carlberg Casparsson Christerson
+		Dahl Damdinbazar
+		Ekenman
+		Fredriksson
+		Genden Gunnarsson
+		HA_kansson Holmgren
+		Jamyan Jansson Jonsson
+		Kang_an Karlsson Keutoranke Koshamine Kuvezin
+		Lagerberg Lindgren Lindman
+		Murdorj
+		Namtchylak
+		Potanin
+		Ros Rosengren Rydin
+		Sevek Shaimiev Shangzhi Shashkov Shishigin Shoygu Shtyrov Sivtsev Strom Sukhbaatar Svensson
+		Tomorbaatar Tulldahl Turushno
+		Ulner
+		Wadensten
+		Xingde
+		Zhanshan
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -1940,74 +1919,79 @@ sca_north_asian = { # North Asian-Scandinavian (SCA)
 	graphics = european
 }
 
-sca_middle_eastern = { # Middle Eastern-Scandinavian (SCA)
-	color = hsv { 0.37 0.49 0.99 }
+scandinavian_middle_eastern = { # Middle Eastern-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.43 0.27 0.18 }
 	religion = protestant
 	traits = { middle_eastern_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Aicha Amalia Augusta Aziza
-		Bayan Bengta Brita Britta
-		Charlotta Christina
-		Fahda Fatima Fredrika
-		Gustafva
-		Helga Huda
-		Inga Ingrid Istir
+		Aicha Amalia Anna
+		Bahiya Brula
+		Carolina
+		Diyana
+		Elna Erika Eva
+		Fatma Fredrika
+		Gerda Ghalia Ghazaleh Greta Gustafva
+		Hawah Helena Helga
+		Ida Iffat Inga Istir
 		Johanna
-		Kajsa Karna Karolina Klara Kristina
-		Leyla
-		Maja Maria Marjane Munavvar
-		Nadia Nahrin Nasiba Nawal Nazli
-		Sakina Sanna Shafri Sofia Sofie Stina Suhaylah Sussan
-		Tabitha Talitha Tassadit
-		Ulrika
-		Zarah Zehra Zina
+		Karolina Kerstin Khalida Klara
+		Layla
+		Maha Maja Margaretha Maria Maryam Matilda Matilda
+		Nada Nesrin
+		Sadika Safinaz Salwa Sara Sayyida Shlama Souhila Svetlana
+		Talitha
+		Wilhelmina
+		Zehra
 	}
 	female_common_first_names = {
-		Anna Anoush Asieh Augusta
-		Bahiya Batoul Bengta Birgitta
+		Agda Amaliya Anna Augusta Ayse
+		Bagiyeh Bahiya Birgitta Brula
 		Carolina Christina
-		Emma
-		Fenni
-		Gerda Ghaliyya Greta
-		Hagigat Hassa Hatice Hawah Helga
-		Ida Iffat Ingrid Insoph Izzet
-		Jilfidan Johanna
-		Kajsa Karolina Kerstin Kristina
-		Lovisa
-		Mathilda Matilda
-		Nada Nadia Nahrin
-		Sadika Sanna Sayyida Shafri Souhila Stina Suhaylah
-		Tafika Talitha Touria
+		Dunya Dwura
+		Elna
+		Fenni Fredrika
+		Greta Gustafva
+		Hatice Hawah Helena Huda
+		Ida Iman Inga Ingrid Izzet
+		Johanna
+		Kajsa Karin Kristina
+		Lolwah
+		Maja Malika Marbita Mariam Maryam Matilda
+		Nawal
+		Safinaz Sakina Sara Shafira Shargiyya Sofia
+		Tassadit
 		Ulrika
-		Walita Wilhelmina
+		Wilhelmina
+		Zina Zuhur
 	}
 	common_last_names = {
-		Abraham Adlersparre Ahmadzade Airom Almquist Arenius Arvidsson Asmar
-		Barzani Beckman Bek Belkadi Berg Berggren Berglund Bey BillstrO_m Bjornstjerna Blom Blomqvist Borg Brusewitz Burhan Butrus
-		Cakin Casparsson Cassel Cronstedt
-		Danielsson Deneche Dyrssen
-		Edigar Ekenman Eklund Ekman Eliasson Eriksson Esfahani
-		Farhani Firnas FrO_man Fransson
-		Gustafsson Gyllenram
-		HA_kansson Haeggman Hammarhjelm Hansson Hedlund HeijkenskjO_ld HellstrO_m Henriksson Herlenius Holmberg Holmgren
-		Ildyrym Ingelman Ishaq
-		JO_nsson Jakobsson Jamshidian Johansson Johnsson Jonsson
-		Kamil Koc
-		LagerstrA_le Landgren Larsson Lind Lindman Lundqvist
-		Martinsson Meyer Mollah Munthe
-		Nakhchevani Nakhchivani Nisser NordstrO_m Nyberg NystrO_m
-		Ocalan Olofsson Olsson Oltner
-		Petersson Petre Peyron
+		Abu_Shadi Adlersparre Airom Almquist Ansari Arenius Axelsson
+		Badirkhan Bajjah Barzani Bek Bengtsson Berggren Berggren Bergstedt BergstrO_m Bernardotte Bet_Abram BjO_rck BjO_rkenstam Bjornstjerna Blom Burhan
+		Cakin Cassel Chemiakin Croneborg Cronstedt
+		Dahl Digna Dyrssen
+		Ek EngstrO_m Eriksson
+		FA_hrAE_us Farhani Fehmy Firnas Fredriksson
+		Gustavsson
+		HA_kansson Haeggman Hammarhjelm Hansson Hasagasi Hasselrot Hedlund HeijkenskjO_ld Henriksson Herlenius Hermansson Holmgren
+		Ildyrym Imalayen Ingelman Isaksson
+		JO_nsson Johansson Jons
+		Kamangar Karayilan Karlsson Kashani Khan Khuzai Koc
+		Larsson LilliehO_O_k Lind Lindman Lindqvist Lohmander Lundell Lundgren Lundin Lundqvist
+		Manas Meshhedi Meyer Mikhail Mollah Mukrani Mulos Munthe
+		Nafash Nakhchevani Nakhchivani Nilsson Nisser NordstrO_m Nyberg NystrO_m
+		Olofsson Ould_Boulkheir
+		Persson Pesyan Petersson Pettersson
 		Qasimzade
-		Rasulzade Rowil Rydin
-		Sadegh Sahlin Sandberg Selggren Shaaban Shafaei Shahbakhti Shilak SjO_berg Soltani Strom
-		Tahirzade Tahmasebi Talishkhan Taube Tersmeden Thorburn Thornell Tulldahl
-		Urabi
-		Wallin Wanly Westman
-		Yalaz
-		Zaghloul Zardabi Zuhr
-		al-Asfawi al-Attar al-Bajuri al-Biblawi al-Fasi al-Habashiya al-Halabi al-Hamawi al-Hasi al-Himsi al-Jazuli al-Majriti al-Murrakushi al-Nablusi al-Qabisi al-Qalasadi al-Rahman al-Ribati al-Safaqisi al-Shami al-Shawiyyati al-Sirti al-Taymuriyya al-Trablusi al-Wujdi al-Zanatawi al-Zarqali
-		ibn_Abd_al-Qadir ibn_Ahmad ibn_Halil ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Salim
+		Rasulzade Rettig Ros Rosengren Rowil Rushd Rydin
+		Sadegh Sahlin Samuelsson Shaaban Soltani Sparre Sundberg
+		Talishkhan Taube Tersmeden Tisbaa Tufail
+		Uggla
+		Virgin
+		WAE_rn Wadensten
+		Yohannan
+		Zahedi
+		al-Araishi al-Askari al-Attar al-Baghdadi al-Fasi al-Gharyani al-Halabi al-Hamawi al-Hasi al-Hijazi al-Mawsili al-Nablusi al-Nadeem al-Qalasadi al-Qayrawani al-Rahman al-Rifi al-Sahrawi al-Shiluhi al-Silawi al-Sirti al-Tanjawi al-Tatwani al-Taymuriyya al-Trablusi al-Wahrani al-Zanatawi al_Nahhas
+		ibn_Khalid ibn_Umar
 	}
 	ethnicities = {
 		1 = arab
@@ -2015,77 +1999,77 @@ sca_middle_eastern = { # Middle Eastern-Scandinavian (SCA)
 	graphics = european
 }
 
-sca_central_asian = { # Central Asian-Scandinavian (SCA)
-	color = hsv { 0.59 0.45 0.45 }
+scandinavian_central_asian = { # Central Asian-Scandinavian (SCA DEN NOR SWE SCN ICL JAN GRN)
+	color = hsv { 0.15 0.82 0.11 }
 	religion = protestant
 	traits = { central_asian_heritage scandinavian_culture_group }
 	male_common_first_names = {
-		Agda Amalia Anna Asylgul Augusta
-		Bakhargul Bayartsetseg Birgitta Brita
-		Carolina
-		Dondogdulam
-		Elna Emma Erika
+		Agda Anna
+		Balzhan Bayan Bengta Brita Britta
+		Demesh
+		Elna Erika
 		Fenni Fredrika
-		Ghazala Gulimina Guljahon Gulrukh Gulsat Gulshat Gustafva
-		Halima Hanna Helga
-		Ider Inga Ingrid Irina
-		Karna Karolina Khajidsuren Klara
-		Lovisa
-		Maja Masrura Muza
-		Nazia Nazokat Nilofar
+		Gerda Guljahon Gulrukh Gustafva
+		Hazrat Helena Helga
+		Inga
+		Johanna
+		Karna Karolina Kiran Klara
+		Louise
+		Matilda Mavjuda Mohlaroyim Muza
+		Nazia Nazokat Nilofar Nizoramo
 		Oyuungerel
-		Robina Roza
-		Sabira Shahlyla Shaima Sofia
-		Ulrika
-		Wilhelmina
-	}
-	female_common_first_names = {
-		Aisha Anna Augusta
-		Bengta Brita Britta
-		Charlotta
-		Dilraba Dondogdulam
-		Elna Erika Eva
-		Fatema
-		Greta Gulnazar Gulshat
-		Hanna Helena
-		Irina
-		Kajsa Karna Karolina Kerstin Kristina Kuluypa
-		Latofat
-		Maja Maria Masrura Mathilda Mohlaroyim Muza
-		Nargiz Nazokat Nilufar Nizoramo
-		Roza
-		Samal Sanna Sediqa Shaima Sofia Stina
-		Tuyaa
+		Riza
+		Samal Sanna Sara Sediqa Shahlyla Shaima Sofia
+		Tattybubu Tuyaa
 		Ulrika
 		Wilhelmina
 		Yulduz
-		Zamira Zeyneb Zilola
+		Zamira Zulfiya
+	}
+	female_common_first_names = {
+		Amalia Anna Augusta
+		Balzhan Birgitta Britta
+		Carolina
+		Dondogdulam
+		Elna Erika
+		Fenni Fredrika
+		Gerda Gozel Greta Gulimina Gulrukh Gulshat
+		Halima Hanna Helena
+		Ida Ingrid
+		Josefina
+		Karna Kiran Kuluypa
+		Madina Maria Masrura Mathilda Matilda Mohlaroyim
+		Nargiz
+		Riza Robina Roza
+		Sabira Samal Sara Sediqa Semsat Shaima Shakardokht Sofia Stina
+		Toktayum
+		Wilhelmina
+		Zilola Zulfiya
 	}
 	common_last_names = {
-		Abelin Adlersparre Ahmedani Amar Amirkhanov Andersson Axelsson
-		Balkhi Bayramov Beckman Berg Berglund Boryak Bukhari
-		Cassel Chagdarjav Christerson
-		Dahlberg Damolla Danielsson
-		Ek Eklund EngstrO_m Eriksson
-		Faysi FrO_man
-		Genden Gizzat
-		Haeggman Hammar Hermansson
-		Ibragimov Ibraimov Isaksson
-		Jamyan Jan
-		Kamal Keshtmand
-		Lagerberg LilliehO_O_k Lundberg
-		Maksum Masanchi
-		Naqshbandi Niyaz
+		Adlersparre Amar
+		Berggren BergstrO_m BillstrO_m BjO_rck Bodoo Borhan
+		Carlberg Choibalsan Croneborg
+		Dahlberg Damdinbazar Damolla Dulatuli
+		Ek Ekenman
+		Faysi Forsberg
+		Genden Gunnarsson Gurmani Gustafsson
+		Hamdan Henriksson Herlenius Hermansson Holm Holmgren Hydyr
+		Ibrahim Ibraimov
+		JO_nsson Jan Javed
+		Karlsson Kasym Keshtmand Khoja Khusainov Konanbai_uli Kutebar_uli
+		Lagercrantz Lindberson Lohmander Lundqvist
+		MA_rtensson Maksum Masanchi
+		Naqshbandi Nisser NordstrO_m Nyberg
 		Oltner
-		Persson Petersson
-		Qasim Qasim_uli
+		Petre Peyron
+		Qambari
 		Rettig
-		SO_derberg Selander Shinwari Shoshak-ula Sukhbaatar Sultan-Galiev
-		Taube Thorburn Tiger Tore Tserendorj Tukay
-		Uggla Ulner
+		Shinwari Shoshak-ula Strom Sultan-Galiev Sundberg
+		Taunsvi Tore Tserendorj
 		Vanchinbalyn
-		Wadensten Waxitov
-		Yamasev Yazdani
+		Waxitov Westman
+		Yazdani
 	}
 	ethnicities = {
 		1 = central_asian
@@ -11053,512 +11037,6 @@ kuk_central_asian = { # Central Asian-Danubian (KUK)
 	graphics = european
 }
 
-danish_indigenous_american = { # Indigenous American-Danish (DEN)
-	color = hsv { 0.97 0.91 0.97 }
-	religion = protestant
-	traits = { indigenous_american_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amalie Annestine Azayamankawin
-		Catharine
-		Elisabeth Erendira Ermelina
-		Frances
-		Josephte
-		Louise
-		Mitiarjuk
-		Regine Rosalie Rosanna
-		Thyra
-		Vilhelmine
-	}
-	female_common_first_names = {
-		Anna
-		Barbe
-		Catharine Chipeta Claudeen
-		Dorothea
-		Elisabeth Erendira
-		Frederikke
-		Irene
-		Louise
-		Martina
-		Naduah
-		Rosa
-		Susan
-		Vilhelmine
-	}
-	common_last_names = {
-		Ahlefeldt Alakannuark Asp-Persson
-		Bang Berger Bonde
-		Carlsen Carr Corahua
-		Dannemand Danneskjold-Samso
-		Eberlin
-		Fernandez
-		Gyldenfeldt
-		Hambro Hoffmann Huichaman
-		Lacerte Laessoe Lovenbalk
-		Matses Morales Mylius
-		Oxholm
-		Pop
-		Rael Reed
-		Sapa Sivuarapik
-		Teul Thawikila Trampe
-		Velazquez
-		Wadenstierna Wood
-		de_Meza
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-danish_southeast_asian = { # Southeast Asian-Danish (DEN)
-	color = hsv { 0.24 0.45 0.08 }
-	religion = protestant
-	traits = { southeast_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Abbhantripaja Adorndibyanibha Anna
-		Caroline Catharine Charlotte Charm
-		Dorothea
-		Elisabeth
-		Frederikke
-		Javalit
-		Regine
-		Sulafa
-		Trinidad
-		Vichitra
-		Zeina
-	}
-	female_common_first_names = {
-		Anna
-		Catharine Chandra Charlotte
-		Fatmawati
-		Irene
-		Kham-Oun Koming
-		Louise
-		Nengah
-		Prabai Prabha
-		Sari
-		Thyra
-		Ulrikke
-		Vilhelmine
-	}
-	common_last_names = {
-		Asp-Persson
-		Bagyidaw Bako Bang
-		Carlsen Cuong
-		Dannemand Daukom
-		Eberlin Em
-		Folsach
-		Gyldenfeldt
-		Haack Hafiedz Hambro
-		Kesogihen Klauman
-		Lahpai Lawi Leuenbach Lilipaly Lovenbalk
-		Marip Mylius
-		Obelitz
-		Riayat_Shah
-		Sabran Salihin Sinamo Sinn Snguon Stemman Supho
-		Urne
-		Wadenstierna
-		Zytphen-Adeler
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-danish_indigenous_oceanic = { # Indigenous Oceanic-Danish (DEN)
-	color = hsv { 0.6 0.88 0.53 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Alanieta Amalie Anna
-		Catharine
-		Dorothea
-		Eleonore Elisabeth
-		Haleloke Hariata
-		Iami
-		Kaliko Kekahili
-		Rahela Regine
-		Tauta
-		Vilhelmine
-	}
-	female_common_first_names = {
-		Abigail
-		Caroline Catharine
-		Dagmar Dorothea
-		Eidingab Elisabeth Eomien
-		Kahiliopua Kauwahine
-		Lanihau Louise
-		Na_awa Noelene
-		Regine
-		Vilhelmine
-	}
-	common_last_names = {
-		Ahlefeldt Asp-Persson
-		Bonde
-		Carlsen
-		Haack Hanaike Haxthausen
-		Iaukea
-		Juul
-		Kaluna Kamakau Kanahele Kaunamano Kaybaybaw Krogh
-		Michaelsen
-		Nahakuelua Neergaard Noongar
-		Obelitz Oxholm
-		Palalin Punahoa
-		Rudao
-		Schack-Schackenborg SiApenKotan
-		Tao Te_Fuli Tetabo Thao Thygeson Trampe
-		Urne
-		Wadenstierna Wangkatha
-		Zytphen-Adeler
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-danish_south_asian = { # South Asian-Danish (DEN)
-	color = hsv { 0.39 0.17 0.28 }
-	religion = protestant
-	traits = { south_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Ahilyabai Amalie Anna Annestine
-		Catharine Chaobiton Charlotte
-		Elisabeth
-		Fathima
-		Gangabai Gopikabai
-		Kalsoom
-		Louise
-		Meena
-		Vilhelmine
-		Yumsangbi
-	}
-	female_common_first_names = {
-		Anna Annestine Asha
-		Catharine
-		Divyeshwari Dorothea
-		Eleonore
-		Frederikke
-		Kalsoom
-		Rahima Razia
-		Sada Saraswati
-		Tehmina Thyra
-		Ulrikke
-	}
-	common_last_names = {
-		Ahlefeldt Aideo Alwani Asp-Persson
-		Baro Berger Bhandari Bonde Bowa_Sahib
-		Dalawa Deva Doraisami
-		Falsen
-		Guntelberg Gyldenfeldt
-		Haack Hambro Haxthausen
-		Kattabomman
-		Leuenbach Lovenbalk
-		Magsi Mehta Muhammad Mulraj
-		Narendrasimha Neergaard
-		Phadnis
-		Rawat
-		Sastri Schack-Schackenborg Suenson
-		Taseer Trampe
-		Wadenstierna
-		Zytphen-Adeler
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-danish_east_asian = { # East Asian-Danish (DEN)
-	color = hsv { 0.36 0.63 0.34 }
-	religion = protestant
-	traits = { east_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anna Asako
-		Caroline Catharine
-		Dagmar Dorothea
-		Elisabeth
-		Irene
-		Jinhong
-		Ngawang
-		Qingtang
-		Regine Rengetsu
-		Shanziang Sunghee
-		Yeongsuhap
-	}
-	female_common_first_names = {
-		Amalie
-		Caroline Charlotte
-		Dorothea
-		Elisabeth
-		Frederikke
-		Junying
-		Lhakpa
-		Natsu Ngawang Nobu
-		Seonhui Sunghee
-		Thyra
-		Vilhelmine
-		Yunmei
-	}
-	common_last_names = {
-		Arichi Asp-Persson
-		Bonde
-		Dakai Dannemand Danneskjold-Samso
-		Falsen Folsach
-		Guntelberg
-		Haung Haxthausen
-		Kabayama Khanh
-		Leuenbach Lovenbalk
-		Michaelsen Muto
-		Nee
-		Obelitz Osumi
-		Schack-Schackenborg Seon Sun
-		Taek Thao Thu Thygeson Trampe
-		Ugaki Urne
-		Vue
-		Wangyal
-		Yamakawa Yui
-		Zytphen-Adeler
-		de_Meza
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-danish_african = { # African-Danish (DEN)
-	color = hsv { 0.04 0.76 0.08 }
-	religion = protestant
-	traits = { african_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Afua Aisha Anna Annestine
-		Caroline
-		Dagmar
-		Eleonore Esiteri
-		Frederikke Fulu
-		Inankinso Irene
-		Jalila
-		Nwaoluchi
-		Ulrikke
-		Verina
-	}
-	female_common_first_names = {
-		Annestine
-		Caroline Charlotte
-		Dorothea
-		Eleonore Elisabeth
-		Florida
-		Irene
-		Joanna
-		Magogo Mawuena
-		Naomi
-		Silass
-		Turai
-		Ulrikke
-		Yobnesh
-	}
-	common_last_names = {
-		Achebe Anya-Nya Asp-Persson
-		Bagby Bang Bauza Berger Bonde
-		Carlsen
-		Dannemand Dzakpe
-		Factor Falsen Firmin
-		Gyldenfeldt
-		Haack Hambro Haxthausen
-		Juul
-		Klauman
-		Laessoe
-		Mahammitt Makoto McCoy Munsensa
-		Nganga Nggam Ngwale
-		Oxholm
-		Planchet
-		Trampe
-		Wedel-Heinen Wek Wells
-		Yaava
-		de_Meza
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-danish_north_asian = { # North Asian-Danish (DEN)
-	color = hsv { 0.24 0.93 0.07 }
-	religion = protestant
-	traits = { north_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amalie Anna
-		Borbak-kis
-		Catharine Choduraa Chudur
-		Eleonore Elisabeth
-		Huixing
-		Imekanu
-		Linggui Louise
-		Shizue
-		Ulrikke
-		Vilhelmine
-		Wanrong
-	}
-	female_common_first_names = {
-		Bayartsetseg
-		Caroline
-		Dagmar Dondogdulam
-		Elisabeth
-		Frederikke
-		Huixing
-		Imekanu Irene
-		Louise
-		Quejing
-		Regine
-		Sonomyn
-		Vilhelmine
-		Xingzhen
-		Yaeko
-	}
-	common_last_names = {
-		Ahlefeldt Amar Anchimaa
-		Berger Bodoo Bonde
-		Choibalsan
-		Danneskjold-Samso
-		Falsen Folsach
-		Gyldenfeldt
-		Haxthausen
-		Jamyan
-		Kang_an Khovalyg Klauman Krogh Kuvezin
-		Leuenbach Lovenbalk
-		Murdorj
-		Namtchylak Neergaard
-		Obelitz Oxholm
-		Pinigin Potanin
-		Sevek Shaimiev Shangzhi
-		Tiemei Trampe Tumat
-		Urne
-		Xiangying
-		de_Meza
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-danish_middle_eastern = { # Middle Eastern-Danish (DEN)
-	color = hsv { 0.5 0.23 0.78 }
-	religion = protestant
-	traits = { middle_eastern_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amalie Anna Annestine Asieh
-		Catharine Charlotte
-		Eleonore Elisabeth
-		Haifa
-		Irene
-		Marsha
-		Raya
-		Sedigheh Sussan
-		Touria
-		Wardiya
-	}
-	female_common_first_names = {
-		Albina
-		Batoul
-		Caroline Catharine
-		Dagmar
-		Frederikke
-		Insoph Irene
-		Nahrin Nawal Nesrin
-		Regine
-		Sadika
-		Ulrikke
-		Vilhelmine
-		Zeliha
-	}
-	common_last_names = {
-		Ahlefeldt Asmar
-		Bahgoury Bang Berger Butrus
-		Deneche
-		Engineri
-		Ganjavi Gyldenfeldt
-		Haack Hambro
-		Klauman Krogh
-		Lovenbalk
-		Meshhedi Mylius
-		Neergaard
-		Obelitz Oxholm
-		Pasha
-		Shirazi Soltani Suenson
-		Talishkhan Tanut
-		Urne
-		Wedel-Heinen
-		Yohannan
-		Ziyad Zytphen-Adeler
-		al-Hamawi al-Hijazi
-		de_Meza
-		ibn_Fuad ibn_Umar
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-danish_central_asian = { # Central Asian-Danish (DEN)
-	color = hsv { 0.49 0.36 1.0 }
-	religion = protestant
-	traits = { central_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amalie Annestine
-		Catharine Charlotte
-		Dilraba
-		Elisabeth
-		Gulimina
-		Irene
-		Roza
-		Sediqa Shaima
-		Ulrikke
-		Vilhelmine
-		Yulduz
-		Zeyneb Zilola
-	}
-	female_common_first_names = {
-		Aksoltan Amalie Anna Annestine
-		Caroline
-		Dagmar
-		Khajidsuren
-		Louise
-		Mavjuda
-		Nargiz
-		Regine Riza Robina
-		Thyra Tuyaa
-		Zulfiya
-	}
-	common_last_names = {
-		Ahlefeldt Ahmedani
-		Babajan Baitursynov Bang Berger Boryak Bugti
-		Dannemand
-		Falsen
-		Haack Hydyr
-		Jamyan Juul
-		Kamal Kasym Khoja Klauman Konanbai_uli Krogh Kutebar_uli
-		Laessoe Leuenbach Lovenbalk
-		Maksum Michaelsen Murdorj
-		Neergaard
-		Oxholm
-		Qasim
-		Schack-Schackenborg Sultan-Galiev
-		Tukay
-		Urne
-		Vanchinbalyn
-		de_Meza
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 finnish_indigenous_american = { # Indigenous American-Finnish (FIN)
 	color = hsv { 0.55 0.87 0.62 }
 	religion = protestant
@@ -12049,1374 +11527,6 @@ finnish_central_asian = { # Central Asian-Finnish (FIN)
 		Sihvo Stadius
 		Talvela Tinchurin Tuompo
 		Wallenius Wetzer
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-norwegian_indigenous_american = { # Indigenous American-Norwegian (NOR JAN)
-	color = hsv { 0.62 0.86 0.28 }
-	religion = protestant
-	traits = { indigenous_american_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amaranta Anne Azayamankawin
-		Barbe Bertha Birgitte
-		Catharina Christiane Cindoche Cleofas
-		Delilah
-		Eldrid Elisabeth Elise Elvia Emilia Ermegaard Evelina
-		Grace
-		Halldis Hendrikke Hermana
-		Inga Ingebor Inger Isani
-		Jacqueline Jadal_q-eganga Jensenette Johanne Juana
-		Karen Kari Karoline Kristine Kung_Jaadee
-		Laureana Louise Lyndia
-		Maren Margrethe Marie Marit
-		Petrine
-		Ragnhild Rebecca
-		Sara Savina Sharon Sigrid Skil_Kew_Wat Sophie Susan
-		Tekarihogen Thelma Tonarcy Topsannah Tora
-		Ubalda
-		Vera
-		Ximena
-		Yahima
-	}
-	female_common_first_names = {
-		Alliquippa Alvide Anne
-		Bartira Bertha Berthe Birgitte
-		Camilla Catharina Charlotte Chony Christiane Conradine Crucita
-		Delfina
-		Elen Ermegaard Eufrosina
-		Freda
-		Hendrikke Hermana
-		Inez Ingebor Inger Irene
-		Jensine Johanne Josephte Judy
-		Kateri
-		Maren Margarida Maria Maria Marie Marthe Mary Modesta
-		Nampeyo Nicoline
-		Pearl Petra
-		Ragnhild Rebecca Rigoberta Rosa Rosalina Rosanna
-		Sanna Sara Sigrid Siri Susanne
-		Tekarihogen Thelma Tinima Tishynah Toepay Tora
-		Veronica
-		Woryi
-		Yuisa
-	}
-	common_last_names = {
-		Ahuactzin Andreassen Ayegua
-		Balchen Bratzland
-		Cabrera Canchata Cano Carlsen Chambi Choquehuanca Christiansen
-		Dahl Downing
-		Egge Evaloarjuk
-		Frisvold
-		Guayasamin Gundersen
-		Hardage Harriss Henriksen Hjermann Huvestad
-		Jaatun Jacobsen Jensen Johannessen
-		Kaldager
-		Lamar Lambrechts Landrum Larsen Lazarte Lie Lincoman Lundegaard
-		McQueen Mongelos Moxo
-		Nilsen
-		Olsen
-		Puk Puri
-		Rolfsen Roncaglia Rye
-		Sandoval Sumac
-		Thorsen Tonto
-		Ueland
-		Valeriano
-		Weidemann Wiborg With
-		Xaxalpa
-		Yanomamo
-		Zachai Zicotencatl
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-norwegian_southeast_asian = { # Southeast Asian-Norwegian (NOR JAN)
-	color = hsv { 0.69 0.73 0.34 }
-	religion = protestant
-	traits = { southeast_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Alette Alvide Amirah Anna Augusta Aut
-		Bertha Berthe Bich Bismai
-		Catalina Charm Christine
-		Debsirindra
-		Elise Ermegaard
-		Fatimah
-		Gustava
-		Halldis Hendrikke Hilchen
-		Inga Ingebor
-		Kadek Karen Kari Khampinh Kristine
-		Librada Lucia
-		Made Mai_Loan Maimunah Maren Maria Marit Marthe Megawati
-		Nadia Nan_Ni_Ni Naw_Paw Nicoline Noura
-		Petra Petrine Pheng
-		Ros
-		Samira Sanna Sari Siri Soepiah Sophie Susanne
-		Thea Thiha Trinidad
-		Vara Vichitra
-		Yen
-		Zaleha Zuhur
-	}
-	female_common_first_names = {
-		Alette Amanah Ane Anne Aut
-		Bandhavanna Bawk_Ja Bertha Bismai Bunlei
-		Camilla Catharina Charm Christiane Christine Conradine
-		Dorothea
-		Eldrid Elisabeth Elise
-		Fatmawati
-		Gustava
-		Hanna Hendrikke Hilchen
-		Ingeborg Inger
-		Jacobine Jensenette Josephine
-		Kari Koming
-		Leona
-		Made Mai_Loan Maren Margrethe Marit Martha Mey
-		Nan_Moe_Moe Nan_Ni_Ni Nang_Khin Naw_Paw Noura Nur_Maznah Nyoman
-		Pheng
-		Rafidah Ragnhild
-		Samira Siri Sirikit Susanne
-		Tatiek Thin Tora
-		Valaya
-		Wayan
-		Yayuk
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Amin Andersen
-		Bago Balchen Bendahara Berasa Berge Bloch Borresen
-		Christiansen
-		Diwa Dizon
-		Falsen Fleicher
-		Gjeranger Gundersen
-		Hansen Henriksen Hpu Hung
-		J_Orgensen Jacobsen Johansen
-		Kaldager
-		Lahtaw Lambrechts Larsen Lek Lie Longga Lundegaard
-		M_Oller Meka Mien_Trinh Mong
-		Nilsen
-		Olsen Ongkili
-		Pelmelay Pettersen
-		Raja_Ahmad Riwut Rolfsen Rye
-		Saraan Schmidt Si Snguon Sulayman
-		Thorsen Tie Tinendung Tuan
-		U
-		Vika Vinh_San
-		Wiborg
-		Yuktanandana
-		al-Khairat
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-norwegian_indigenous_oceanic = { # Indigenous Oceanic-Norwegian (NOR JAN)
-	color = hsv { 0.7 0.22 0.16 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Ado Ana Ane Anne Auli_i
-		Biho Birgitte
-		Catharina Christine
-		Eibiaun Elise Elizabeth Ermegaard
-		Giwas Gustava
-		Helga Hendrikke Hulijun
-		Inga Ingeborg Irene
-		Jensine Johanne Josephine
-		Kacaw Karen Kari Karoline Kauwa Kauwahine Kekelaokalani Kina_u Kipa
-		Lucia
-		Maria Marie Martha Marthe Mary Mele Mevevo Miriama Mona
-		Na_awa Naata Namahana Namokuelua Noelene
-		Oline
-		Panai Petrine
-		Sara Siri Sophie Sorong Susanne
-		Ta_Puea Thea Tiahuia Tora
-		Xinyi
-		Yamup
-	}
-	female_common_first_names = {
-		Ahia Alette Alvide Ana Ane Anna
-		Catharina Christine Conradine
-		Elen Elise Eomien
-		Gewas Gustava
-		Haleloke Halldis Hanna Helga Hermana Hulijun
-		Ingebor Ingeborg Irene
-		Jacinta Jacobine Jensine Johanne
-		Kaha Kahupeka Kamaikui Karen Kauwahine Kekahili Kina_u Kristine
-		Lucy
-		Maile Mareta Maria Marie Marthe Mary Mayaw Mele Mevevo Mindup Mona
-		Naata Nicoline
-		Parengaope Pauahi Petrine Pomare
-		Salote Sigrid Sophie Sorong Sumay Susanne
-		Ta_Puea Tauta Thea
-	}
-	common_last_names = {
-		Adeler Alapai Andersen Andreassen
-		Banuve Bauro Bloch Bunurong
-		Carlsen Christiansen
-		Dahl Danapan
-		Egge
-		Feletoa Frisvold
-		Haili Hansen Hund Huvestad
-		Iaukea Ielemia
-		J_Orgensen Jacobsen Jensen
-		Kahanamoku Kaldager Kaunamano Kawelo Kekuku Kenena
-		Lambrechts Lanne Lund
-		M_Oller M_Orch Maeakafa Moen Munthe
-		Nahakuelua Nahaolelua Nahinu Nannup Nawahi Nilsen Nowlein
-		Olsen
-		Panena Pedersen
-		Raouparah Rein Rolfsen Rye
-		Sapwasap Sissener
-		Tawaia Tokatake
-		Ukeke
-		Waipa Wangkatha With
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-norwegian_south_asian = { # South Asian-Norwegian (NOR JAN)
-	color = hsv { 0.25 0.78 0.89 }
-	religion = protestant
-	traits = { south_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Alette Anjali Augusta
-		Barbara Berthe Bibhusita
-		Catharina Chandrakanti Chaobiton Christiane
-		Datar Degiri Dipali Divyeshwari Dorothea
-		Elen Elisabeth Elise
-		Fateh
-		Ganga Gayatri Giribala
-		Halldis Hendrikke
-		Iffat Indira Inga Ingebor Irene
-		Jacobine Jensine Johanne Josephine
-		Kamlesh Karoline Konusana Kuranganayani
-		Maji Malati Maren Margrethe Maria Marit
-		Parbati Petra Petrine Pushpalata
-		Ragnhild Rangammal Razia Rupamanjari
-		Sangita Sanjukta Sanna Sheorajvati Siri Sophie Sunita Susanne
-		Tarana
-		Yogmaya
-		Zohra
-	}
-	female_common_first_names = {
-		Anandibai Ane Anjali Anna Anne Anuradha Asha Asma
-		Barbara Bertha Bhawana Birgitte
-		Catharina Chindodi Christine Conradine
-		Datar
-		Elen Elise
-		Fateh Fathima
-		Gangabai Gustava
-		Hanna Helga Hendrikke
-		Iffat Inga Ingebor Inger
-		Jacobine Jensenette Jind Johanne Josephine
-		Kamlesh Karoline Kishore
-		Lucia
-		Margrethe Marie Marthe Mehtab
-		Ragnhild Rajini Rangammal Rasamanohari Razia Riffat
-		Sada Sangita Sanjukta Saraswati Sheorajvati Sitara Soyarabai Sunita Susanne Syeda
-		Thea Tora
-		Yumsangbi
-	}
-	common_last_names = {
-		Adeler Akaba Alokzai Andreassen
-		Balchen Ban Bratzland
-		Carlsen
-		Daudpota Deshmukh
-		Egge
-		Fleicher Frisvold
-		Gabol Gujar
-		Henriksen Hund
-		J_Orgensen Jacobsen Jafar Jensen Johannessen
-		Karlsen Kaur Kolhi
-		Lambrechts Lundegaard
-		M_Oller M_Orch Mehta Moen
-		Naidu Nalwa Narendrasimha Nayudu Neupane Nielsen Nilsen
-		Pansara Parmar Phadnis
-		Qaim
-		Rajadhirajasimha Ram Ramgarhia Rein Rolfsen Rye
-		S_Orensen Sarki Singh Sissener Sitaramaraju
-		Tajuddin Taseer Thorsen
-		Ueland
-		Valmiki
-		Weidemann Wodeyar
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-norwegian_east_asian = { # East Asian-Norwegian (NOR JAN)
-	color = hsv { 0.25 0.33 0.22 }
-	religion = protestant
-	traits = { east_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Ane Anna Asako
-		Barbara Bertha
-		Chikako Christiane
-		Dorothea
-		Eldrid Elen Elisabeth
-		Ginko Gyokuran
-		Hermana
-		Inga
-		Jensine Jinhong Johanne Junying
-		Kaho Karen Kari Kei
-		Lhakpa
-		Maren Marie Marthe Miki
-		Petra
-		Qingtang
-		Sara Sayoko Seonhui Shih Sophie Susanne
-		Taiqing Teru Tsuneko
-		Xiugu
-		Yeongsuhap Yu Yunjidang Yunmei
-	}
-	female_common_first_names = {
-		Akew Anne
-		Bertha Bingheogak Birgitte
-		Camilla Chikako
-		Dorothea
-		Ginko Gustava
-		Hanna Hendrikke Hwahyeop
-		Ingeborg Irene
-		Jacobine Jensine Jin Josephine Junying
-		Karoline Kei Kumehachi
-		Lucia
-		Maren Masako Miki
-		Ngawang
-		Petra
-		Qingtang
-		Ragnhild Rengetsu
-		Sara Seonhui Shanziang Shih Sinjeong Siri Susanne
-		Tora Toyoko
-		Xiefen
-		Yu Yunmei
-	}
-	common_last_names = {
-		Adeler Andersen Andreassen Araki Arisugawa
-		Balchen Bloch
-		Carlsen Chan
-		Debang Den
-		Frisvold
-		Gulbranson Gundersen
-		Hasegawa Henriksen Hjermann Hu Hund
-		J_Orgensen Jiang Jin Johannessen Johansen
-		Kato Kawakami Khanh
-		Liangyu Loftesnaes Lund
-		M_Orch Moen Mok Munthe
-		Nielsen Nilsen Nire
-		Okada Olsen
-		Pedersen
-		Rengan Rinpoche Rolfsen Rye
-		Si Sissener
-		Taek Thao Thorsen Thu Tian Trieu
-		Ueda
-		Vika Vue
-		Wangyal With
-		Xiuqing
-		Zexu Zhao
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-norwegian_african = { # African-Norwegian (NOR JAN)
-	color = hsv { 0.86 0.94 0.6 }
-	religion = protestant
-	traits = { african_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Adelina Adesemi Aisha Alette Anna Ataui
-		Barbara Bertha
-		Catarina Conradine Cubah
-		Dorothea
-		Elen Ermegaard
-		Fatuma
-		Gustava
-		Halima Halldis Hanna Hendrikke
-		Idowu Inga Ingebor
-		Jacobine Jensenette Jensine Johanne Josephine
-		Karen Kari Khadija
-		Laakeeri
-		Magogo Maren Maria Mariana Marie Martha Marthe Masika Matuka Mkabayi Musue
-		Najjuka Nandi Neshani Niyakire Njembot Nondwe Nthatisi
-		Oceanna
-		Ragnhild
-		Safia Samali Sara Saraki Siri Susanne
-		Temwa Thea
-		Vera
-		Winney
-	}
-	female_common_first_names = {
-		Alette Ane Anna Argentine Augusta
-		Barbara Beatriz Bertha
-		Catharina Christine Conradine Coralie
-		Dorothea
-		Elisabeth Erna
-		Francoise
-		Gada
-		Hadiza Hangbe Hanna Hazel Helga
-		Ingebor Inger
-		Jacobine Jensenette Jensine Jokate Josephine
-		Karen Kari Karoline
-		Maren Margrethe Marie Myra
-		Nawaguma Nizpah Nthomeng Ntlo-Kholo Nyamazana
-		Oline Oluremi Opondo Orrorro
-		Paulette Petra Petrine
-		Rose
-		Samali Sehin_Mikael Senate Siri Susanne
-		Teresa Thea Tora Turai
-		Victoria
-		Wawira
-		Youma
-		Zenab
-	}
-	common_last_names = {
-		Andreassen Atangana
-		Balchen Behle Berge Bezon Bolia Borresen Brentzon
-		Dahl
-		Egge Egues
-		Falsen Fodio
-		Gaocho Garay Gjeranger
-		Hansen Henriksen Huvestad
-		Ibrahim
-		J_Orgensen Jacobsen Johansen
-		Lambrechts Larsen Lie Loguen Lundegaard
-		M_Oller M_Orch Ma-Dyigen Madiou Makoto Matsaba MoC_ambique Mukaz Munthe Muwayi
-		Ndi Ndunduma Nielsen
-		Olsen
-		Panyin Pettersen
-		Ramogi Repilado Rye
-		Saxon Schmidt Sissener
-		Thorsen Tofa
-		Ueland
-		Wescott Woldetinsae
-		al-Sharif
-		kaMpande
-		vaZemba
-		waMswati
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-norwegian_north_asian = { # North Asian-Norwegian (NOR JAN)
-	color = hsv { 0.57 0.23 0.11 }
-	religion = protestant
-	traits = { north_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anay-kis Anna Anne Augusta
-		Barbara Belek-maa Bertha Berthe
-		Choduraa Christiane Chudur
-		Dorothea
-		Eldrid
-		Galina Gustava
-		Halldis Huixing
-		Imekanu
-		Khajidsuren Kristine
-		Lucia
-		Nicoline
-		Oline Osku-saar
-		Petrine
-		Ragnhild
-		Sainkho Sardana Sonomyn
-		Tahkonanna Tora
-		Wanrong Wengjing
-		Xingzhen
-	}
-	female_common_first_names = {
-		Abahai Anna Anne Augusta
-		Belek-maa Berthe Borbak-kis
-		Conradine
-		Dondogdulam
-		Elen Elisabeth Ermegaard
-		Halldis Haru Helga Huixing
-		Ingeborg Irene
-		Jacobine Josephine
-		Khertek
-		Marie Martha
-		Natalia
-		Osku-saar Oyuungerel
-		Quejing
-		Sainkho Sardana Susanne
-		Thea Tuyaa
-		Wengjing
-		Zoya
-	}
-	common_last_names = {
-		Adeler Andersen Aterui
-		Balchen Berg Bicheldey Bilyaletdinov Bloch Bodoo Bratzland Brentzon
-		Chaoke Christiansen
-		Egge
-		Falsen Fleicher Frisvold
-		Gjeranger Gundersen
-		Jacobsen Jamyan Johannessen
-		Keutoranke Koshamine Kuvezin
-		Larsen Lie Linge
-		Munthe Munzuk Murdorj
-		Namtchylak Nulgynet
-		Okhlopkov
-		Pettersen Potanin
-		Rein Rolfsen Rye
-		Sat Shaimiev Shangzhi Shoygu Shtyrov Sukhbaatar
-		Thorsen Tomorbaatar Turushno
-		Vanchinbalyn Vika
-		Wiborg With
-		Xingde
-		Zhanshan
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-norwegian_middle_eastern = { # Middle Eastern-Norwegian (NOR JAN)
-	color = hsv { 0.77 0.34 0.84 }
-	religion = protestant
-	traits = { middle_eastern_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Aaliyah Albina Amaliya Ane Anne Anoush Arram Augusta Ayse Aziza
-		Bibi_Khatoom
-		Christine
-		Diyana Dorothea Dwura
-		Eldrid Elisabeth Emina
-		Gustava
-		Hassa Hendrikke Hermana Huda
-		Ingebor Ingeborg Inger Irene Izzet
-		Jacobine Jensine Jilfidan Josephine
-		Kap-Ipha Karen Karoline Khannah
-		Lucia
-		Maren Marie Marit Marta Martha Marthe Maryam
-		Nawal Nura Nuriyya
-		Petra
-		Ragnhild Rebqah
-		Samiye Sanna Shlama Sigrid Sophie Souhila Sussan Svetlana
-		Tafika Tora Touria
-		Zehra
-	}
-	female_common_first_names = {
-		Aaliyah Aicha Aisha Alaviyya Alvide Amaliya Amina Ane Anna Augusta
-		Bagiyeh Bertha Berthe Birgitte
-		Camilla Christiane Christine Conradine
-		Diyana
-		Ermegaard
-		Ghalia Ghaliyya Ghazaleh Gustava
-		Haifa Hamida Hendrikke Hermana
-		Iman Ingeborg Irene Istir
-		Jacobine Jensenette Josephine
-		Karen Kari Khadija
-		Lolwah
-		Marbita Maren Marit Marthe Mastoureh Mihrengiz Munavvar
-		Nuriyya
-		Petra Petrine
-		Ragnhild
-		Sanna Shafri Shamura Shlama Sophie Souhila Sultana
-		Tora
-		Walita
-		Zehra Zeina Zuhur
-	}
-	common_last_names = {
-		Abd_al-Rahman Abraham Adeler Ahmadbek Akbarzade
-		Bajjah Bek Bloch Bratzland Brentzon
-		Carlsen Carstensen Christiansen
-		Fleicher Frisvold
-		Guchev Gundersen
-		Henriksen Huvestad
-		Jamshidian Jensen Johannessen Johansen
-		Kaldager
-		Lund
-		M_Oller M_Orch Manas Moen Munthe
-		Nielsen Nilsen
-		Olsen Ould_Boulkheir
-		Pedersen Pettersen
-		Rolfsen
-		Sabiri Sadegh Sharvit Sissener
-		Tanut
-		Urabi
-		Vika
-		Weidemann
-		Zardabi Ziyad
-		al-Basri al-Himsi al-Idrisi al-Jaza_iri al-Rahman al-Tanjawi al-Wujdi
-		ibm_Kamil ibn_Abd_Allah ibn_Ahmad ibn_Fuad ibn_Halil ibn_Ja_far
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-norwegian_central_asian = { # Central Asian-Norwegian (NOR JAN)
-	color = hsv { 0.79 0.71 0.21 }
-	religion = protestant
-	traits = { central_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Aksoltan Alette Ane Anne Asylgul
-		Bakhargul Balzhan Barbara Bayartsetseg Bertha Birgitte
-		Conradine
-		Dilraba
-		Elen Elisabeth Ermegaard
-		Ghazala Gozel Gulimina Guljahon Gulnazar Gulrukh
-		Halima Halldis
-		Ingebor Ingeborg Inger Irene
-		Jacobine Jensenette Jensine Johanne
-		Karen Kari Karoline Khursheda
-		Latofat Lucia
-		Madina Maren Marthe Mohlaroyim
-		Nazia Nazokat Nilufar
-		Oyuungerel
-		Ragnhild Robina Roza
-		Sanna Sara Sediqa Semsat Shaima Sophie Susanne
-		Tattybubu Thea Tuyaa
-		Zamira Zeyneb Zilola
-	}
-	female_common_first_names = {
-		Aisha Aksoltan Alette Alvide Asylgul Augusta
-		Bakhargul Balzhan Barbara Bertha Berthe
-		Camilla Christine
-		Dondogdulam
-		Eldrid Elen Elisabeth Ermegaard
-		Fatema
-		Gulimina Gulsat
-		Halima Halldis Hazrat
-		Inga Inger Irene
-		Jacobine Johanne Josephine
-		Karen Kari Khursheda Kiran
-		Latofat
-		Madina Maria Marit Masrura Mavjuda Medeniyet Muza
-		Nazia Nicoline Nilufar Nizoramo
-		Oline
-		Petra Petrine
-		Ragnhild Riza Robina Roza
-		Sanna Sara Semsat Shahlyla Shakardokht
-		Thea Tuyaa
-		Zeyneb Zilola
-	}
-	common_last_names = {
-		Abdulbaqi Adeler Agumov Amar Andersen Andreassen Arif Aytakov
-		Bahadur Bayramov Berge Bloch Bodoo Boryak Bratzland Bugti
-		Carstensen Choibalsan Christiansen
-		Dahl
-		Egge
-		Falsen
-		Gizzat Gjeranger Gulbranson Gundersen
-		Hamdan Huvestad Hydyr
-		Jan Javed Jensen
-		Kaldager Kamal Konanbai_uli Kutebar_uli
-		Lambrechts Larsen Lie Loftesnaes Lundegaard
-		M_Orch Masanchi Murdorj
-		Naqshbandi
-		Pedersen Pettersen
-		Qasim Qurbani
-		Rolfsen
-		Schmidt Shinwari Sukhbaatar
-		Thorsen
-		Vika
-		Waxitov Wiborg
-		Yamasev Yanbayev Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-swedish_indigenous_american = { # Indigenous American-Swedish (SWE SCN)
-	color = hsv { 0.33 0.5 0.0 }
-	religion = protestant
-	traits = { indigenous_american_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anacaona Augusta
-		Barbe Bengta Brita
-		Carolina Charlotta Charlotte Christina
-		Delilah
-		Emma Erika
-		Fredrika
-		Geronima Gustafva
-		Hanna Helga
-		Ingrid
-		Jadal_q-eganga Joana Josefina
-		K-woiyang Karolina Kawisenhawe Kristina
-		Laura Lovisa Luzmila
-		Madeline Maja Maria Matilda MayataakwipiiwehS_i Mercedes Mina Mineru
-		Nonhelema
-		Sanna Sara Sofia Sofia Stina
-		Teresa Thelma Topsannah Tuhbenahneequay
-		Ulrika
-		Violeta
-		Wenega
-		Yahima
-	}
-	female_common_first_names = {
-		Alliquippa Anacaona Anna Augusta
-		Bengta Birgitta Brita
-		Carolina Celsa Charlotta Christina Cindoche Concepcion
-		Emma
-		Fredrika
-		Gerda Glecia
-		Hanna Helen Helena Helga
-		Ida Ingrid
-		Jenny Jovita Julia Julie
-		Kajsa Karna Karolina Klara
-		Lido Lovisa Luzmila Lyndia
-		Matilda Methoataske
-		Pablita
-		Qawkuna
-		Rosanna Rosella
-		Sanna Sofia Stina
-		Tekakwitha
-		Wakhan_Inazin_Win Wenega Wilhelmina
-		Ximena
-		Yulaka
-	}
-	common_last_names = {
-		Abelin Adlersparre Aliwen Alvarez_2 Anderson Andersson Arenius Arthur Arvidsson Assiniwi Axelsson
-		Beckman Bengtsson Bennich Berg Berggren Berglund Bergman BjO_rk Bjornstjerna Blom Borg Box Bruce Brusewitz Buffalo Bumeatt Bushead
-		Cahoost Cajahuanca Cal Canchata Carlsson Caspersson Ceh Chee Chiguay Chihuan Chino Choc Condori Crawfeeder Croneborg
-		Da_ghaaii Daaxan Dahlberg Danielsson Douglas Dunbeans Duta
-		Ek Ekenman Eklund Ekman Eriksson Estrada
-		Folsom Foyelkay FrO_man Fransson Fredriksson Fry
-		Ge Gleska Grubworm Gustafsson Gustavsson Gyllenram
-		Hammar Hansson Hasselrot Hedlund Henriksson Herlenius Hermansson Holm Holmberg Holmgren Huste
-		Ipeelee Irgittuq
-		Jansson Jemison Jonasson Jons
-		Kaingang Kispokotha Kramarae Kumlafken
-		Lagerberg Lagercrantz Larico Lind Lindberson Lindqvist LindstrO_m Lohmander Loloma Lundell Lundin Lundqvist
-		Magana Malmsten Marifil Mayahuel McDaniel Melifilu Montour
-		Naat_aa Nanku Nilsson Nordenfelt Nyberg
-		Olofsson Olsson Opessa
-		Paillacar Palacios Pecan_Wakpa Piatote Pineda Plummer
-		Rettig Rojas Roncaglia
-		SO_derberg Sahlin Samuelsson Sandoval Sankier Selander Selggren StA_lhammar Steele Strom
-		Tamoios Tecu Telles Tersmeden Teton Thorburn Thornell Timpson Tlaxca
-		Ulner
-		Vargas
-		WAE_rn Walkingstick Warren Westman Wia_ne
-		Yankvleufu Yoholo
-		Zachai
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-swedish_southeast_asian = { # Southeast Asian-Swedish (SWE SCN)
-	color = hsv { 0.26 0.49 0.99 }
-	religion = protestant
-	traits = { southeast_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Abbhantripaja Agda Aminah Augusta
-		Bellaetrix Birgitta Brijida Britta
-		Carmen Carolina Chandra Charlotta Chudharatana
-		Debsirindra
-		Eva
-		Fatimah
-		Greta
-		Hearn Helga
-		Ida Inga
-		Javalit Johanna
-		Kajsa Karna Kerstin Khampeng Khampinh Kristina
-		Loan Louise Lovisa
-		Maria Matilda
-		Nang_Khin Naw_Paw Nengah
-		Rafidah
-		Samathi Sanna Sirabhorn Sofia Sofie Stina
-		Trinidad Tuu
-		Valaya
-		Wayan_Balik Wilhelmina
-		Zaleha
-	}
-	female_common_first_names = {
-		Agda Aishah Aminah Anna Atiqah
-		Birgitta Britta Bunlei
-		Carolina Chudharatana
-		Debsirindra
-		Emma Eva
-		Fatimah Fenni Fredrika
-		Gerda Greta Gustafva
-		Hanna
-		Johanna
-		Karolina Kham-Oun Khampeng
-		Loan Louise Lovisa
-		Mai Mai_Loan Maimunah Maja Mathilda
-		Nadia
-		Prabha
-		Rafidah
-		Sanna Sara Sofie Stina Supayalat
-		Teodora Thiha
-		Ulrika
-		Vanthy Vara
-		Wayan Wilhelmina
-		Yaovabha
-		Zaharah Zuhur
-	}
-	common_last_names = {
-		Aadzam Abrahamsson Alaeddin Almquist Amin Andersson Andreasson Angkat Arenius Asarul Axelsson
-		Bada Bago Bagyidaw Bako Bangun Baw Bendahara Bengtsson Berggren Bergman BergstrO_m Bintang BjO_rkenstam Bjornstjerna Borg Bouma Bunnag Buu_Lan
-		Carlsson Casparsson Caspersson Chan Che Cheng Chichalerm Christerson Cuong
-		Devahastin Diaz_2 Dizon Dyrssen
-		Eklund Eng
-		FA_hrAE_us Forsberg Fransson Fredriksson
-		Gustafsson
-		Haeggman Hafiedz Hammar Hammarhjelm Hansson Hashim Hedlund HeijkenskjO_ld Henriksson Herlenius Hermansson Hkawt Hmu Holm Hpu
-		JO_nsson Jakobsson Jansson Jikiri Johansson Johnsson Jons
-		Kaloko Kaw Khairuddin
-		LagerstrA_le Lahpai Lahtaw Landgren Larsson LilliehO_O_k Lind Lindberg Lindgren Lindman Long Lundberg Lundell Lundgren
-		Magnusson Malmsten Mangali Mangudadatu Maran Mey
-		Nan Nawng Nge Nisser Nordenfelt NordstrO_m Nyaring
-		Olofsson Olsson Oltner
-		Padang Pasi Pattinama Pelmelay Petersson Petre Peyron Phahonyothin Plata Pyatin
-		Quang
-		Raja_Inu Ratang Reachea Rettig Riwut Rosengren
-		SO_derberg Sabran Sahidulla Saovabha Saraan Saw Selander Selggren Sepuh Sin Sinamo Sinn Snguon Soe Som StA_lhammar Strom Suka Sumontame
-		Tersmeden Than Thi Thorburn Thornell
-		U Uggla Ulner Usman
-		WAE_rn Wallin Westman
-		al-Khairat
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-swedish_indigenous_oceanic = { # Indigenous Oceanic-Swedish (SWE SCN)
-	color = hsv { 0.69 0.52 0.13 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amalia Analea Anna Augusta
-		Bengta Britta
-		Charlotta Christina
-		Eibiaun Erika
-		Fenni Fredrika
-		Giwas Gustafva
-		Hariata Haupa
-		Ida Inga Ingrid
-		Jiahui
-		Kalitiang Kamaikui Kamamalu Karna Karolina Kerstin Kipa Klara
-		Louise
-		Manjula Mareta Mary Mathilda Matilda Mavivo Mevevo Miriama
-		Namokuelua Noelene
-		Panai Papapaunauapu Pauahi
-		Salote Sanna Sofie Stina
-		Tain Tauta
-		Ulrika
-		Xinyi
-	}
-	female_common_first_names = {
-		Agda Ana
-		Bengta Brita Britta
-		Carolina Christina
-		Eidukiri Eigamoiya Erika
-		Fenni
-		Helena Helga Hulijun
-		Iami Igay Inaina Inga Ingrid
-		Kaha Kajsa Kalitiang Kamamalu Karin Karolina Kauwahine Kerstin Kristina
-		Lanihau Laura Louise Lovisa
-		Maja Maria Matilda Miriama Mona
-		Na_awa Namahana Noelene
-		Papapaunauapu
-		Sara Stina Sumay
-		Tauta Te_Kona Tiahuia
-		Ulrika
-		Wilhelmina
-		Yamup
-	}
-	common_last_names = {
-		Alapai Almquist Andreasson Ataarangikaahu
-		Banuve Bennich Berglund Bipikane BjO_rk Blomqvist Borg Bunurong
-		Christerson Ciro
-		Dahl Danapan
-		Eklund Ekman Eliasson EngstrO_m
-		FA_hrAE_us Feletoa Forsberg FrO_man Fredriksson
-		Gustavsson Gyllenram
-		Haeggman Hakuole Hanaike Hansson Hasselrot Hayung Hermansson Ho_opi_i Hohopa
-		Ielemia
-		JO_nsson Jakobsson Johnsson Jonsson
-		Kaai Kaapana Kahanamoku Kahanawai Kalama Kaluna Kamakau Kamauoha Kanahele Kapaa Kapena Karotu Kawelo Kaybaybaw Kekuku Kenena Kociang
-		Lagercrantz Lakeba Landgren Larsson Lind Lindberson LindstrO_m Loganimoce Lundberg Lundqvist
-		Mahealani Maikai Martinsson Mattsson Meyer Moengangongo Momoa Mullagh
-		Nahinu Nainoa Nilsson Nisser Noongar NordstrO_m Nowlein Nungurray NystrO_m
-		Pacidal Pavao Persson Petersson Petre Piianaia
-		Qaljupayare Qaraniqio
-		Rettig Ros Rosengren Rydin Ryuzo
-		SO_derberg Sandberg Selggren Shiqatafu SiAman SiApenKotan Siqeya SjO_berg StA_lhammar Strom Sundberg Svensson
-		Tao Tawaia Te_Fuli Thao Thornell Troilius Tupou
-		Uggla
-		Vendegou
-		Wadensten Waipa Waipuilani Wallin Wonga
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-swedish_south_asian = { # South Asian-Swedish (SWE SCN)
-	color = hsv { 0.37 0.72 0.6 }
-	religion = protestant
-	traits = { south_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anna Asha
-		Bengta Bhawana Bibhusita Britta
-		Carolina Chandrakanti Chaobiton Charlotta
-		Durga
-		Elna Emma Erika
-		Fenni Fredrika
-		Ganga Gangabai Greta Gustafva
-		Hanna Helena
-		Ida Indira
-		Jind Johanna Josefina
-		Kristina Kuranganayani
-		Lata
-		Maja Manjula Margaretha Maria Matilda Meena
-		Parbati
-		Ranjana Razia
-		Sanjukta Sanna Sara Sheitamala Sitara Sunita
-		Tehmina Thangamma
-		Ulrika
-		Yogmaya
-		Zohra
-	}
-	female_common_first_names = {
-		Amalia Asma Augusta
-		Birgitta Brita
-		Carolina Charlotta
-		Datar
-		Elna Erika Eva
-		Fateh Fathima Fenni
-		Gerda Giribala Gopikabai Greta
-		Hanna
-		Indira Ingrid
-		Johanna Josefina
-		Kamlesh Karolina Kristina
-		Lakshmi Laxmi Louise Lovisa
-		Maryam Meena
-		Nidhi
-		Pushpalata
-		Rangammal Razia Riffat
-		Sangita Saraswati Sheitamala Sofia Sofie Soyarabai Stina Sudhamani Sunita Syeda
-		Ulrika Usha
-		Wilhelmina
-	}
-	common_last_names = {
-		Abelin Ahluwalia Akaba Ali Alwani Appa_Sahib
-		Ballal Ballala Bamzai Berg Berggren Bergstedt Bernardotte Bhandari Bibi BjO_rck BjO_rkenstam Blom Blomqvist Bora Bowa_Sahib Bulfati
-		Carlsson Casparsson Caspersson Chandio Chaudhury Christerson
-		Dahl Danielsson Debi Devi Dhillon
-		Ek Ekman Eliasson Eriksson
-		Forsberg
-		Gupta Gustavsson
-		Haeggman Hammarhjelm Hanumathu Hedlund HeijkenskjO_ld Herlenius Holmgren
-		Ingelman
-		Janak Jarasandh Jawansher Johansson
-		Kalpar Kattabomman Kaur Khomba Krishnamachari
-		Lind Lindberg Lindgren Lindman LindstrO_m Lundell Lundgren
-		MA_rtensson Magsi Mallaah Malmsten Martinsson Mehta Meyer Modhvadia Mohaptra Muhammad
-		Naidu Najabut Nalwa Narayan Nayaka Nayudu Nilsson Nisser Nordenfelt NordstrO_m Nyberg NystrO_m
-		Olsson
-		Pansara Parmar Persson Purnananda
-		Rajadhirajasimha Rajpar Rawat Ros Rydin
-		Sahlin Sandberg Sarfaraz Sarki Sharma Shekha Sirki Sob Solangi
-		Tajuddin Taseer Tersmeden Thorburn Troilius Tulldahl
-		Ulner
-		Vaghela Valmiki
-		Wadensten
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-swedish_east_asian = { # East Asian-Swedish (SWE SCN)
-	color = hsv { 0.05 0.87 0.73 }
-	religion = protestant
-	traits = { east_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anna Asako
-		Bengta
-		Carolina Charlotta Chikako Christina
-		Emma Eva
-		Fredrika
-		Gerda Gustafva Gyokuran
-		Helena
-		Jamyang
-		Kaho Karna Karolina Kei Kerstin Kin Kristina
-		Lovisa
-		Maja Masako Mathilda
-		Natsu Ngawang Nobu
-		Oi
-		Qingtang
-		Rengetsu
-		Sanna Seonhui Shanziang Sinjeong Sofie Stina
-		Taiqing Teru Tsuneko
-		Ulrika
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Agda Amalia
-		Bingheogak Birgitta Britta
-		Carolina Charlotta
-		Elna Emma Eva
-		Gerda Ginko Greta Gustafva Gyokuran
-		Hanna
-		Inga
-		Jin Jinhong
-		Kaho Kajsa Kei Kerstin Kin Kristina
-		Lhakpa Louise
-		Matilda Miki
-		Natsu
-		Qingtang
-		Sanniang Sayoko Shanziang Sinjeong Sofie
-		Teru Tsuneko
-		Ulrika
-		Wilhelmina
-		Xiefen
-		Yeongsuhap Yunjidang Yunmei
-	}
-	common_last_names = {
-		Abrahamsson Akiyama Andersson Andreasson Arenius Arichi Axelsson
-		Baochen Baozhen Bennich Berg Berggren Bergstedt BergstrO_m BillstrO_m BjO_rk BjO_rkenstam Bjornstjerna Bo
-		Cassel Ch_ok Christerson Congwen Croneborg Cronstedt
-		Dahl Dahlberg Dakai Danielsson Debang
-		Eklund Eliasson Eriksson
-		Fang Fransson
-		Gunnarsson Gyllenram Gyu
-		Haeggman Hammar Hammarhjelm Hau HellstrO_m Her Herlenius Holm Holmgren Holmgren Hwan
-		Ichinohe Im Isaksson Itagaki
-		Jip Jonsson
-		Kamio Katsu Kawakami Kuroki
-		Lagerberg Lagercrantz Landgren Lind Lindman Lo Lu Lundell Lundgren Lyfoung
-		MA_rtensson Magnusson Malmsten Martinsson Minami Munthe Muto
-		Nakamuta Nee Nilsson Nisser Nogi Nordenfelt NordstrO_m Nyberg
-		Okada Olofsson Olsson Omura Osumi Oyama
-		Peng Petre Pettersson Peyron Phach Phung
-		Rengan Rydin Ryding
-		Sahlin Sakura Samuelsson Sao Sato Seon Shakabpa Shatra Shen Shibayama Shimamura Shirakawa StA_lhammar Sun Suzuki
-		Taek Takashima Tashi Taube Terauchi Tersmeden Thorburn Thornell Thu Tiger Trieu Tsuboi Tulldahl
-		Ueda Uehara Ugaki Uggla Uryu
-		Virgin Vue
-		Wallin Wei Westman
-		Xin Xiuqing Xiuquan
-		Yamakawa Yang Yashiro Yong Yongfu
-		Zexu Zhao Zhiming
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-swedish_african = { # African-Swedish (SWE SCN)
-	color = hsv { 0.57 0.31 0.63 }
-	religion = protestant
-	traits = { african_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Adeline Agda Ajok Akofa Amalia Araminta Augusta
-		Birgitta Britta
-		Charlotta Charlotte Christina
-		Ella Elna Emma Emose Erika Erna
-		Faduma Francisca Fredrika
-		Gerda Greta
-		Hanna Hester Hwanjile
-		Ifeoma Ingrid
-		Jilfidan Josefina
-		Kameria
-		Louisa Lovisa
-		Mabamba Magogo Maja Margaretha Maria Miriam
-		Ngina Nwaoluchi
-		Sanna Sara Sofie
-		Thandi Thobeka Tshiambuaya
-		Ulrika
-		Wawira Wilhelmina
-	}
-	female_common_first_names = {
-		Abibatu Adella Agda Aluat Amy Augusta
-		Bengta Brita
-		Catarina Cecile Channa Charlotte Chima
-		Elna Eva
-		Gada Gerda Greta Gustafva
-		Hanna Helga
-		Ida Inga Ingrid
-		Karin Kerstin Khalila Klara
-		Lovisa
-		Mabamba Magogo Mahawa Maja Margaretha Maritcha Matilda Matilda Myra
-		Ngenzahayo Ngqumbazi
-		Oluremi
-		Paula
-		Regina
-		Safiya Samali Sehin_Mikael Sofia
-		Ulrika
-		Vanessa
-		Wilhelmina
-	}
-	common_last_names = {
-		Abelin Abrahamsson Achebe Adeer Adlersparre Ali_Ibrahimu Almquist Amadu Andersson Axelsson
-		Baba Baki Bari Bauza Beaty Bello Bennich Berg Bergman BergstrO_m Bernardotte BillstrO_m BjO_rck BjO_rk Blomqvist Bolia Borg Bwana_Mkuu
-		Carlberg Carlsson Casparsson Caspersson Cassel Christerson Cipfumba
-		Dahlberg Dalatumi Danielsson Dillard Driver Du_Bois Dyrssen
-		Eato Eklund Ekpe Eliasson Estupinan Ewuare Eyamba
-		Farhenga Fofie Forsberg FrO_man Fredriksson
-		Gessesse Glover Gunnarsson Gustavsson Gwaza_Jere
-		Hammar Harrison HeijkenskjO_ld HellstrO_m Henriksson Hermansson Holm Holmgren Horse House Hurtado Hyppolite
-		Ibn_Ismail Ingelman
-		Jabari Jakobsson Jasper Jeune Johnsson Jonsson
-		KaMdlela Karlsson Kinyanjui Kiplagat Kodu Koro
-		Lagercrantz LagerstrA_le Landgren LilliehO_O_k Lind Lindberg Lindberson Lindgren Lundberg Lundgren Lundqvist
-		Machado_de_Assis Martinsson Mbangu Meyer Mink Mkunkhuntha Moorman Msemwa Mukusedi Munthe Musinga
-		Ndi Nyambe Nyberg
-		Oltner
-		Paate Peraza Perry Petersson Petre Pettersson Peyron Plessy Preston
-		Ros Rugamba Rutarindwa
-		Safi Salnave Salomon Selander Selggren Serushambo Silva Solee Sparre Svensson
-		Taube Tersmeden Thorburn Thornell Tjimba Tonyon Torkula Tsiranana
-		Ulner Uthman
-		WAE_rn Wadensten Wallin
-		Yabarow
-		Zamor
-		al-Tasashi as-Sarhir
-		bi_Faruku
-		p_Bitek
-		wad_Ajang wad_Nyakwac
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-swedish_north_asian = { # North Asian-Swedish (SWE SCN)
-	color = hsv { 0.34 0.83 0.79 }
-	religion = protestant
-	traits = { north_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Abahai Agda Amalia Augusta
-		Bayartsetseg Belek Belek-maa Bengta Birgitta Britta
-		Carolina
-		Galina
-		Helga
-		Ida Imekanu Inga
-		Kara-Kat Kerstin Kristina
-		Lovisa
-		Maja Mathilda
-		Oyuungerel
-		Quejing
-		Sainkho Sara Shizue Sofia Sonomyn
-		Tahkonanna Tuyaa
-		Wengjing
-		Yaeko
-		Zoya
-	}
-	female_common_first_names = {
-		Amalia Anna Augusta
-		Bayartsetseg Belek-maa Bengta Birgitta Borbak-kis Britta
-		Carolina Choduraa
-		Dondogdulam
-		Elna
-		Galina Greta
-		Helga Huixing
-		Ingrid
-		Josefina
-		Karna Karolina Klara
-		Maja Mathilda
-		Natalia
-		Oyuungerel
-		Quejing
-		Sofie Sonomyn
-		Tahkonanna Tuyaa
-		Umeko
-		Wengjing
-		Xingzhen
-	}
-	common_last_names = {
-		Abelin Almquist Amar Andreasson Aterui
-		Bennich Berglund BergstrO_m Bernardotte Bilyaletdinov BjO_rck BjO_rk Borg
-		Caspersson Cassel Chagdarjav Chaoke Choibalsan
-		Damdinbazar
-		Ek Ekenman
-		Forsberg
-		Genden Gyllenram
-		Haeggman Holmberg Holmgren
-		Isonash
-		Kang_an Krakovetsky Kuular
-		Lind Lindman
-		Nulgynet
-		Okhlopkov
-		Rosengren Rydin
-		Selggren Sevek Shaimiev Shakushine Shashkov Shoygu Shtyrov Sivtsev Sukhbaatar
-		Taube Tserendorj Tumat
-		Vanchinbalyn
-		WAE_rn Wallin
-		Xingde
-		Zhanshan
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-swedish_middle_eastern = { # Middle Eastern-Swedish (SWE SCN)
-	color = hsv { 0.66 0.05 0.98 }
-	religion = protestant
-	traits = { middle_eastern_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amaliya Anna Anoush
-		Bengta Britta
-		Dwura
-		Emmita Erika Eva
-		Fenni
-		Gerda
-		Hatice Helga
-		Ida Inga Ingrid
-		Jamila Josefina
-		Kajsa Kap-Ipha Karna Karolina Kerstin Kristina
-		Layla Leyla Louise
-		Maja Marsha Munavvar
-		Nasiba Nawal Nesrin Noura Nurefsun
-		Sadika Saffet Sakina Salwa Sanna Sara Shamura Shirin Shlama Sofie Stina Svetlana
-		Ulrika
-		Wilhelmina
-		Zarah
-	}
-	female_common_first_names = {
-		Agda Aicha Aisha Alaviyya Amalia Arram
-		Bagiyeh Bahiya Batoul Birgitta Brita Britta
-		Christina
-		Elna
-		Fredrika
-		Gerda Greta Gustafva
-		Hediya Helga Heyran
-		Inga Izzet
-		Johanna
-		Karolina Klara Kristina
-		Layla Louise
-		Maja Maria Marta Mastoureh Mathilda
-		Nahrin Nurefsun Nuriyya
-		Saffet Sayyida Shafira Shafri Shamura Shirin Sofia Sofie Stina
-		Tafika
-		Ulrika
-		Walita
-		Zeliha
-	}
-	common_last_names = {
-		Adlersparre Ahmadbek Airom Akbas Almquist Andersson Ansari Arenius Arvidsson Asmar Axelsson
-		Barzani Beckman Berg Berglund Bergman Bergstedt BergstrO_m Bet_Abram Bey BillstrO_m BjO_rck Bjornstjerna Brusewitz Buldan Buzarjomehri
-		Cassel Chemiakin Croneborg Cronstedt
-		Dahl Dahlberg Davallu Deneche
-		Ek Ekenman Ekman El_Saadawi Eliasson EngstrO_m Ercman Esfahani
-		FA_hrAE_us Firnas Forsberg FrO_man
-		Gustafsson Gustavsson
-		Habachy Hammar Hasagasi Herlenius Hermansson Holm Holmberg Holmgren
-		Iftaten Ildyrym Isaksson
-		JO_nsson Jahanbani Jakobsson Jansson Johansson Johnsson
-		Karlsson Kashani Khaldon Kosalay
-		Lagerberg Landgren LilliehO_O_k Lind Lindberg Lindgren Lundberg Lundgren Lundin
-		Messaoudi Mikhail Mokarzel Mollah
-		Nakhchevani Natkho NordstrO_m Nyberg NystrO_m
-		Oltner Ould_Boulkheir
-		Pasha Petersson Petre Pettersson Peyron
-		Rokni Rosengren Rushd Rydin
-		SO_derberg Sabiri Sahlin Selggren Shafaei Shahbakhti Shilak Shirazi SjO_berg Soltani Strom Sundberg
-		Tabrizi Tanut Taube Tersmeden Thornell Tiger Tisbaa Troilius Tufail Tulldahl
-		Uggla
-		Virgin
-		Wanly
-		Yalaz Yohannan
-		Zuhr
-		al-Askari al-Attar al-Bajuri al-Bishri al-Fasi al-Hasi al-Jaza_iri al-Nadeem al-Najdi al-Qalasadi al-Qayrawani al-Quwaysini al-Ribati al-Shami al-Shawiyyati al-Sirti al-Tatwani al-Zanatawi al_Nahhas
-		ibn_Abu_Bakr ibn_Ali ibn_Halil ibn_Hasan ibn_Hisham ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Umar
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-swedish_central_asian = { # Central Asian-Swedish (SWE SCN)
-	color = hsv { 0.29 0.44 0.49 }
-	religion = protestant
-	traits = { central_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Agda Anna
-		Balzhan Bengta Birgitta Brita Britta
-		Charlotta
-		Erika Eva
-		Fredrika
-		Gulimina Guljahon Gulnazar Gulrukh Gulsat
-		Ida Inga Ingrid Irina
-		Josefina
-		Karin Karna Khajidsuren Khursheda Kiran Klara
-		Lovisa
-		Madina Maja Margaretha Matilda Mavjuda Muza
-		Nazia Nilufar
-		Oyuungerel
-		Riza Roza
-		Sanna Shahlyla Shaima Shakardokht Sofia Sofie Stina
-		Tattybubu Toktayum
-		Yulduz
-		Zamira
-	}
-	female_common_first_names = {
-		Agda Aisha Aksoltan Amalia Asylgul
-		Bakhargul Balzhan Birgitta
-		Carolina Charlotta
-		Demesh
-		Elna Emma Erika
-		Fatema Fenni Fredrika
-		Ghazala Gozel Gulrukh
-		Halima Hanna Helena
-		Ida Inga Irina
-		Johanna Josefina
-		Karolina Khursheda Kiran Kuluypa
-		Maja Margaretha Maria Masrura Mathilda Matilda Muza
-		Nargiz Nilofar Nizoramo
-		Roza
-		Sara Shahlyla Sofia
-		Ulrika
-		Yulduz
-		Zamira Zeyneb
-	}
-	common_last_names = {
-		Adlersparre Almquist Amar Arif
-		Bahadur Bayramov Beckman Bengtsson BillstrO_m BjO_rck BjO_rk Bodoo Borg Borhan Brusewitz Bugti
-		Casparsson Choibalsan Croneborg
-		Dahlberg Damdinbazar Dulatuli
-		Ekenman
-		Fransson
-		Genden Gizzat Gulkhani Gurmani
-		Hamdan Hammarhjelm Hasselrot Holmberg Hydyr
-		Jakobsson Jamyan Jan Johnsson
-		Kasym Kutebar Kutebar_uli
-		LagerstrA_le Larsson Lindman Lundgren
-		Masanchi Murdorj
-		Naqshbandi Nurali
-		Olsson
-		Peyron
-		Qambari Qasim Qurbani
-		Rettig Ros Ryding
-		Sandberg Shinwari Shoshak-ula SjO_berg
-		Taunsvi Thorburn Thornell Tore
-		Vanchinbalyn Virgin
-		WAE_rn Waxitov Westman
-		Yazdani
 	}
 	ethnicities = {
 		1 = central_asian
@@ -47857,50 +45967,51 @@ khmer_central_asian = { # Central Asian-Khmer (CAM)
 	graphics = east_asian
 }
 
-chi_indigenous_american = { # Indigenous American-Chinese (CHI)
-	color = hsv { 0.31 0.01 0.43 }
+chinese_indigenous_american = { # Indigenous American-Chinese (CHI)
+	color = hsv { 0.69 0.6 0.53 }
 	religion = mahayana
 	traits = { indigenous_american_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Amalia Ana
-		Delilah
-		Luzmila
-		Peahchepeahso Pearl
+		Evelina
+		Hercilia
+		Junying
+		Kecharte
+		Margarita
 		Qingtang
-		Sanniang Shanziang Shih
-		Taiqing
-		Wakhan_Inazin_Win
-		Yu Yunmei
+		Shanziang Shih
+		Tishynah Tonarcy
+		Woryi
+		Xiefen Xiugu Xuanjiao
 	}
 	female_common_first_names = {
-		Akew
-		Elvia
+		Emilia
 		Felipa
-		Ines
-		Jinhong Juanita Junying
-		Laura
-		Matilde
-		Rosanna
-		Taiqing
-		Xiefen Xuanjiao
+		Helene_2
+		Junying
+		Laureana
+		Qingtang
+		Ramita
+		Sanniang Shanziang Shih
+		Teresa Topahhdewin
+		Xuanjiao
 		Yu
 	}
 	common_last_names = {
-		Arredondo
-		Bernal
-		Chino
+		Bernardino
 		Dong
-		Galeana Garcia
-		Largos Lu
-		Shen Sun
-		Tian
-		Wei Wu
-		Xicara
-		Yahgulanaas
-		Zhao
+		Fang
+		Hicks Hu
+		Jin
+		Kohkophapi
+		Levinanco Lu
+		Naat_aa
+		Piugattuk Puri
+		Qiu
+		Tehee Tian
+		Wu
 	}
 	ethnicities = {
 		1 = native_american
@@ -47908,52 +46019,48 @@ chi_indigenous_american = { # Indigenous American-Chinese (CHI)
 	graphics = east_asian
 }
 
-chi_southeast_asian = { # Southeast Asian-Chinese (CHI)
-	color = hsv { 0.81 0.62 0.28 }
+chinese_southeast_asian = { # Southeast Asian-Chinese (CHI)
+	color = hsv { 0.09 0.58 0.37 }
 	religion = mahayana
 	traits = { southeast_asian_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Akew Amirah
-		Bismai
-		Fatima
-		Junying
-		Pun
-		Rafidah
-		Samathi Shanziang Shih
-		Vara
-		Xuanjiao
+		Akew
+		Bandhavanna
+		Di
+		Fatmawati
+		Hsinbyumashin
+		Khampeng
+		Mai_Loan
+		Ros
+		Sanniang Shanziang Shih
+		Xiefen
 		Yu Yunmei
 	}
 	female_common_first_names = {
-		Akew Aminah
-		Bismai
-		Jin Jinhong
-		Lien
-		Made
-		Nur_Maznah
-		Pun
-		Ros
-		Shih
-		Taiqing
-		Xiefen
-		Yunmei
+		Aishah Akew
+		Brijida
+		Chudharatana
+		Fatin
+		Junying
+		Made Megawati
+		Naw_Paw
+		Shanziang
+		Xiugu Xuanjiao
+		Yu Yunmei
 	}
 	common_last_names = {
-		Cuong
-		Dimaporo
+		Bago
+		Dong
 		Fang
-		Intharavong
 		Jin
-		Ongkili
-		Padang Pak
-		Saovabha Sinhaseni
-		Tian Ting
-		Wei Wu
-		Ye
-		Zhao
+		Mey
+		Pak Pelmelay Peng Phonphayuhasena
+		Qiu
+		Saovabha Shen
+		Tian Tinendung Ting Turutan
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -47961,43 +46068,46 @@ chi_southeast_asian = { # Southeast Asian-Chinese (CHI)
 	graphics = east_asian
 }
 
-chi_indigenous_oceanic = { # Indigenous Oceanic-Chinese (CHI)
-	color = hsv { 0.09 0.52 0.4 }
+chinese_indigenous_oceanic = { # Indigenous Oceanic-Chinese (CHI)
+	color = hsv { 0.15 0.2 0.14 }
 	religion = mahayana
 	traits = { indigenous_oceanic_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Jin Junying
-		Kaha Kauwahine Kusui
-		Mareta
-		Qingtang
-		Salote Sumay
-		Taiqing Tuhikura
-		Xiefen Xiugu
-		Yu
+		Akew Analea
+		Jinhong Junying
+		Kaha Kekahili
+		Laura
+		Maria
+		Ruawehea
+		Shih
+		Taiqing
+		Xiefen Xinyi Xiugu
 	}
 	female_common_first_names = {
-		Ahia
-		Elizabeth
-		Jin
-		Mary Mayaw
-		Parengaope
-		Qingtang
-		Sanniang Shih Sumay
-		Taiqing Tuhikura
+		Abigail
+		Jin Junying
+		Kamaikui Kamamalu Kina_u
+		Miriama
+		Shanziang
+		Taiqing Te_Tahuna Tuhikura
 		Xiugu Xuanjiao
+		Yu
 	}
 	common_last_names = {
-		Aki
-		Ho_opi_i Hu
-		Kaapana Kamakau Kamauoha Kenena
-		Sasala Shen
-		Tetabo Tian Ting
-		Wei Wu
+		Dong
+		Hayung Ho_opi_i Hu
+		Kamakahi
+		Mensile
+		Ngapora
+		Piianaia
+		Qiu
+		Sun
+		Tian Ting Tupou
+		Waipa Wu
 		Ye
-		Zhao
 	}
 	ethnicities = {
 		1 = polynesian
@@ -48005,51 +46115,48 @@ chi_indigenous_oceanic = { # Indigenous Oceanic-Chinese (CHI)
 	graphics = east_asian
 }
 
-chi_european = { # European-Chinese (CHI)
-	color = hsv { 0.84 0.55 0.48 }
+chinese_european = { # European-Chinese (CHI)
+	color = hsv { 0.67 0.78 0.75 }
 	religion = mahayana
 	traits = { european_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Akew
-		Giuseppina
-		Izabela
-		Jin Junying
-		Kolomba
-		Marieta
-		Paule
-		Shanziang Suzanna
-		Ursuline
-		Xuanjiao
-		Yu Yunmei
+		Adele_2 Akew Amanda
+		Elmarie
+		Jaroslava Jin Junying
+		Qingtang
+		Soteria
+		Wilhelmine
+		Xiugu Xuanjiao
+		Yunmei
+		Zdena
 	}
 	female_common_first_names = {
-		Annewies
-		Francisca
-		GabriE_la Gertrudis
-		JiA_na Jin Jinhong
-		Selina Shih
-		Terez
-		Xiefen Xiugu Xuanjiao
+		Benedita
+		Clarissa
+		Daria
+		Jin Junying
+		Maria_Joaquina
+		Pauline Petra
+		Sanniang Shih
+		Xiefen Xuanjiao
 		Yunmei
+		Zuzana
 	}
 	common_last_names = {
-		Bausan
-		Carmichael Carrascosa
-		Fang
-		Greeff
+		Dong
+		Esquillan
+		Fransman
 		Jiang
-		Lombardo Lu
-		Miloradovic
-		Nardiz
-		Peng
-		Quijano
-		Shen
+		Ma Manjarres Mergenthaler
+		Nugen
+		Sabinin Shen Sibiriak Sun
 		Tian
-		Wei
+		Wu
 		Ye
+		Zais
 	}
 	ethnicities = {
 		1 = caucasian
@@ -48057,50 +46164,47 @@ chi_european = { # European-Chinese (CHI)
 	graphics = east_asian
 }
 
-chi_south_asian = { # South Asian-Chinese (CHI)
-	color = hsv { 0.26 0.08 0.36 }
+chinese_south_asian = { # South Asian-Chinese (CHI)
+	color = hsv { 0.3 0.37 0.55 }
 	religion = mahayana
 	traits = { south_asian_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Anandibai
-		Haripriya
-		Jin Junying
-		Konusana
+		Dimple
+		Jind Jinhong
+		Kishore
+		Lata
 		Qingtang
-		Radhabai Rangammal Rohini
-		Shih
-		Taiqing Tehmina
-		Xiugu Xuanjiao
+		Rangammal Rupamanjari
+		Sitara
+		Taiqing
+		Xiefen Xiugu
+		Yu Yunmei
 	}
 	female_common_first_names = {
-		Akew
-		Haripriya
+		Gangabai Gayatri Gopikabai
+		Iffat
 		Jinhong Junying
-		Konusana
-		Lakshmi
-		Manjula
-		Ranjana
-		Shanziang Sudhamani
-		Tarana
-		Xiefen Xuanjiao
-		Yu
+		Qingtang
+		Radhabai
+		Sanniang Shanziang Sheitamala Shih
+		Usha
+		Xiefen
 	}
 	common_last_names = {
-		Hu
-		Jarasandh Jiang Jin
+		Aideo
+		Ban
+		Chandio
+		Doraisami
+		Fang
+		Gowda
 		Lu
-		Ma Mallaah
-		Najabut
-		Parmar
-		Rajpar Ramgarhia
-		Sarfaraz
-		Vaghela
-		Wu
-		Ye
-		Zhao
+		Naidu
+		Shen Sob Sun
+		Taseer Tian Ting
+		Wei Wu
 	}
 	ethnicities = {
 		1 = indian
@@ -48108,49 +46212,45 @@ chi_south_asian = { # South Asian-Chinese (CHI)
 	graphics = east_asian
 }
 
-chi_african = { # African-Chinese (CHI)
-	color = hsv { 0.89 0.45 0.91 }
+chinese_african = { # African-Chinese (CHI)
+	color = hsv { 0.76 0.4 0.31 }
 	religion = mahayana
 	traits = { african_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Belaynesh
-		Gloria
-		Noloyiso Nyiraburunga
-		Qingtang
-		Sanniang Shanziang Soukda
-		Vanessa
-		Xiugu Xuanjiao
+		Akew Aluat
+		Jinhong
+		Mantsebo Mariana Medina Mmanthatisi
+		Ndate_Yalla
+		Orrorro
+		Shanziang Shih
+		Xiefen
 		Yu Yunmei
-		Zenab
 	}
 	female_common_first_names = {
-		Akew
-		Catarina Cristina
-		Ida
-		Jinhong
-		Neema Nomaka
-		Sanniang Shanziang Sy
-		Timemenne
-		Xiefen Xuanjiao
-		Yu
+		Caroline Cristina
+		Dadji
+		Jin Jinhong
+		Kabon Kovambo
+		Nawaguma
+		Sanniang Sibusile
+		Xiefen Xiugu
+		Yu Yunmei
 	}
 	common_last_names = {
-		Abagba Amari
-		Banna Black
-		Dong
-		Fang
 		Hu
-		Ma
-		Ngwale
-		Ohuhu
-		Penick
-		Shen
-		Tian
-		Uthman
-		Wei Wu
+		Jabari Jiang
+		Karikari
+		Mamili Mwale Mzilikazi
+		Pandeiro Peng
+		Qiu
+		Rumfa
+		Tian Ting
+		Wei
+		Young
+		Zhao
 	}
 	ethnicities = {
 		1 = african
@@ -48158,53 +46258,49 @@ chi_african = { # African-Chinese (CHI)
 	graphics = east_asian
 }
 
-chi_north_asian = { # North Asian-Chinese (CHI)
-	color = hsv { 0.98 0.99 0.07 }
+chinese_north_asian = { # North Asian-Chinese (CHI)
+	color = hsv { 0.07 0.74 0.38 }
 	religion = mahayana
 	traits = { north_asian_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Akew Anna
-		Galina
-		Jin Jinhong Junying
+		Anna
+		Jinhong Junying
 		Linggui
 		Natalia
-		Oyuungerel
-		Shih Sonomyn
-		Wanrong
-		Xuanjiao
-		Yu
+		Qingtang Quejing
+		Sanniang Shanziang Shizue
+		Tahkonanna Tuyaa
+		Xiefen Xuanjiao
 	}
 	female_common_first_names = {
-		Belek-maa
+		Bayartsetseg
 		Choduraa
-		Galina
+		Dondogdulam
+		Haru
 		Imekanu
-		Jinhong
-		Natalia
-		Oyuungerel
-		Qingtang
+		Jin Jinhong Junying
+		Linggui
 		Shih
 		Taiqing
-		Wanrong
-		Xuanjiao
-		Yu Yunmei
+		Umeko
+		Xiefen Xuanjiao
 	}
 	common_last_names = {
-		Dong
-		Harukor
-		Jin
-		Krakovetsky
-		Namtchylak Nemtushkin
-		Okhlopkov
+		Bilyaletdinov Bodoo
+		Fang
+		Hu
+		Isonash
+		Jiang
+		Kang_an Khovalyg
+		Ma
+		Nemtushkin
 		Peng Pinigin
-		Qiu
-		Shen Shtyrov Sivtsev
+		Shen Sun
 		Wei
-		Ye
-		Zhao
+		Xingde
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -48212,48 +46308,47 @@ chi_north_asian = { # North Asian-Chinese (CHI)
 	graphics = east_asian
 }
 
-chi_middle_eastern = { # Middle Eastern-Chinese (CHI)
-	color = hsv { 0.82 0.15 0.1 }
+chinese_middle_eastern = { # Middle Eastern-Chinese (CHI)
+	color = hsv { 0.57 0.68 0.67 }
 	religion = mahayana
 	traits = { middle_eastern_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Akew
-		Bagiyeh
-		Iffat
-		Jamila Jin Junying
-		Khadija
+		Arram
+		Jin Jinhong
 		Qingtang
-		Safinaz Sanniang Shargiyya
-		Taiqing
-		Xiefen
-		Zohra
+		Saffet Shafira Sussan
+		Touria
+		Xiefen Xuanjiao
+		Yu Yunmei
+		Zainab Zina
 	}
 	female_common_first_names = {
-		Alaviyya Asieh
-		Insoph
-		Jinhong Junying
-		Khalida
-		Latifa
-		Mariam
-		Sanniang Shanziang Shih Sultana
-		Xiefen Xiugu
+		Aicha
+		Bagiyeh Bahiya
+		Junying
+		Maryam Munavvar
+		Qingtang
+		Sanniang Shafira Shanziang
+		Tamara
+		Xiefen Xuanjiao
+		Yu
 	}
 	common_last_names = {
-		Bajjah
-		Fang
-		Ganjavi
-		Jiang
+		Abraham Ahmadbek
+		Elbaroudy
+		Jiang Jin
 		Ma
 		Qiu
-		Sun
+		Rasulzade
+		Shaaban Sun
 		Tian
-		Wei
+		Wanly
 		Ye
-		al-Faransawi al-Nawawi al-Qabisi al-Shami al-Shiluhi
-		ibn_Abd_al-Qadir
+		Zhao
+		al-Araishi al-Gharyani
 	}
 	ethnicities = {
 		1 = arab
@@ -48261,51 +46356,46 @@ chi_middle_eastern = { # Middle Eastern-Chinese (CHI)
 	graphics = east_asian
 }
 
-chi_central_asian = { # Central Asian-Chinese (CHI)
-	color = hsv { 0.69 0.1 0.04 }
+chinese_central_asian = { # Central Asian-Chinese (CHI)
+	color = hsv { 0.9 0.9 0.61 }
 	religion = mahayana
 	traits = { central_asian_heritage sinosphere han_chinese }
 	obsessions = {
 		opium
 	}
 	male_common_first_names = {
-		Dilraba
-		Gulsat
-		Hazrat
-		Jin
+		Akew
+		Gulrukh
+		Jin Junying
 		Medeniyet Muza
-		Qingtang
-		Riza
-		Shanziang Shih
-		Taiqing
-		Yu Yunmei
-		Zamira
-	}
-	female_common_first_names = {
-		Fatema
-		Gulsat
-		Ider
-		Jin Jinhong
-		Mohlaroyim
-		Nilofar Nizoramo
-		Qingtang
-		Shanziang
-		Taiqing Tattybubu
-		Xiefen
+		Nargiz
+		Sabira Shanziang Shih
+		Taiqing Tattybubu Toktayum
 		Yu
 	}
+	female_common_first_names = {
+		Bayartsetseg
+		Dondogdulam
+		Guljahon
+		Hazrat
+		Khajidsuren
+		Qingtang
+		Sanniang Shanziang Shih
+		Tattybubu
+		Xiugu Xuanjiao
+		Yu Yulduz
+	}
 	common_last_names = {
-		Chagdarjav
-		Damdinbazar Dashtyari Dong
+		Aytakov
 		Fang
-		Gulkhani
-		Hamdan Hu
-		Khoja
-		Nurali
-		Qiu
-		Sun
-		Tukay
-		Wei Wu
+		Hu
+		Jamyan
+		Kasym Keshtmand Khoja Khusainov
+		Peng
+		Shen Sun
+		Tian
+		Wei
+		Yamasev Yanbayev
 		Zhao
 	}
 	ethnicities = {
@@ -62554,371 +60644,6 @@ isr_central_asian = { # Central Asian-Israeli (ISR)
 	graphics = european
 }
 
-icelandic_indigenous_american = { # Indigenous American-Icelandic (ICL)
-	color = hsv { 0.23 0.83 0.81 }
-	religion = protestant
-	traits = { indigenous_american_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Agnes Amaranta
-		Briet
-		Julie
-		Lyndia
-		Rosa Rosalyn
-		Vilhelmina
-	}
-	female_common_first_names = {
-		Agnes
-		Claudeen
-		Juana
-		Kung_Jaadee
-		Matilde
-		Rosa
-		Thorfhildur
-		Vilhelmina
-	}
-	common_last_names = {
-		Asgeirsson
-		Benediktsson
-		Caetes Crane
-		Deerhead
-		Eggers Eldjarn
-		Hafstein Hansen Hermannsson
-		Kunuk Kvlapi
-		Le_Shaw
-		Osorio
-		Pek
-		Stefansson
-		Thordarson
-		Yanomamo
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-icelandic_southeast_asian = { # Southeast Asian-Icelandic (ICL)
-	color = hsv { 0.93 0.77 0.8 }
-	religion = protestant
-	traits = { southeast_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Aut
-		Hansina Hsinbyumashin
-		Rosa
-		Steinunn
-		Teodora
-		Vilhelmina
-		Yen
-	}
-	female_common_first_names = {
-		Debsirindra
-		Hansina
-		Maimunah
-		Nang_Khin
-		Regina
-		Steinunn Sunarti
-		Thorfhildur
-	}
-	common_last_names = {
-		Bako Bandula Benediktsson Bjornsson
-		Em
-		Hafstein Hansen Hermannsson
-		Kaloko Kuman Kye
-		Lasa
-		Magnusson
-		Plata
-		Saraan Stefansson
-		Thorhallson Thurs
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-icelandic_indigenous_oceanic = { # Indigenous Oceanic-Icelandic (ICL)
-	color = hsv { 0.41 0.04 0.56 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Ahia
-		Briet
-		Eibiaun
-		Giwas
-		Hansina
-		Mevevo
-		Steinunn
-		Vilhelmina
-	}
-	female_common_first_names = {
-		Agnes Alanieta
-		Kamamalu
-		Mindup Miriama
-		Regina Rosa
-		Vilhelmina
-	}
-	common_last_names = {
-		Bauro Bjarnasen Boyd
-		Eldjarn
-		Hafstein Hansen Hermannsson
-		Johanesson Jonsson
-		Kalama Kaunamano Kekuku
-		Lanne
-		Magnusson Momoa
-		Nowlein
-		Thordarson Totonu
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-icelandic_south_asian = { # South Asian-Icelandic (ICL)
-	color = hsv { 0.08 0.22 0.43 }
-	religion = protestant
-	traits = { south_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Bhawana
-		Chandrakanti
-		Fateh
-		Hansina
-		Riffat Rosa
-		Steinunn
-		Thorfhildur
-	}
-	female_common_first_names = {
-		Briet
-		Durga
-		Hansina
-		Moran
-		Rahima Regina
-		Steinunn
-		Zohra
-	}
-	common_last_names = {
-		Acharya Ali
-		Bjornsson
-		Das
-		Eldjarn
-		Gupta
-		Hafstein Hansen
-		Jawansher Johanesson
-		Rajpar
-		Sarki Sob Steinthosson
-		Taseer Thordarson Thorhallson Thorlaksson
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-icelandic_east_asian = { # East Asian-Icelandic (ICL)
-	color = hsv { 0.03 0.43 0.46 }
-	religion = protestant
-	traits = { east_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Agnes
-		Miki
-		Ngawang
-		Oi
-		Rosa
-		Thorfhildur Toyoko
-		Vilhelmina
-	}
-	female_common_first_names = {
-		Asako
-		Briet
-		Ginko
-		Hansina
-		Jamyang
-		Rosa
-		Steinunn
-		Taiqing
-	}
-	common_last_names = {
-		Asgeirsson
-		Baozhen Benediktsson
-		Congwen
-		Eggers Eldjarn
-		Fang
-		Hafstein Hermannsson Huiyin
-		Johanesson
-		Kawakami
-		Muto
-		Qiu
-		Steinthosson
-		Thorlaksson
-		Uehara
-		Yashiro
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-icelandic_african = { # African-Icelandic (ICL)
-	color = hsv { 0.36 0.76 0.6 }
-	religion = protestant
-	traits = { african_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Agnes
-		Josefina
-		Nina
-		Oceanna
-		Rasendranoro Rosa
-		Steinunn
-		Vilhelmina
-	}
-	female_common_first_names = {
-		Agnes
-		Hansina
-		Regina
-		Sehin_Mikael Siti Soraya
-		Thobeka
-		Vilhelmina
-	}
-	common_last_names = {
-		Arnorsson Asgeirsson
-		Benediktsson Bira Bjarnasen
-		Hafstein Hansen Hermannsson
-		Jonsson
-		Kuai
-		Leyva
-		McCoy Minika Muhsini
-		Nsungu
-		Ohuhu
-		Thordarson
-		wad_Kwadker
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-icelandic_north_asian = { # North Asian-Icelandic (ICL)
-	color = hsv { 0.38 0.23 0.3 }
-	religion = protestant
-	traits = { north_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Agnes
-		Chudur
-		Ider Imekanu
-		Linggui
-		Regina
-		Steinunn
-		Thorfhildur
-	}
-	female_common_first_names = {
-		Anna
-		Belek-maa Briet
-		Hansina
-		Linggui
-		Regina
-		Tahkonanna
-		Vilhelmina
-	}
-	common_last_names = {
-		Asgeirsson Aterui
-		Bjarnasen
-		Chaoke
-		Hansen Hermannsson
-		Jamyan Johanesson Jonsson
-		Murdorj
-		Ondar
-		Sat Shangzhi Shoygu Sivtsev Steinthosson
-		Thordarson Thorhallson
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-icelandic_middle_eastern = { # Middle Eastern-Icelandic (ICL)
-	color = hsv { 0.86 0.55 0.65 }
-	religion = protestant
-	traits = { middle_eastern_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Agnes Albina
-		Hansina
-		Latifa
-		Mastoureh
-		Regina
-		Sayyida
-		Vilhelmina
-	}
-	female_common_first_names = {
-		Agnes
-		Diyana
-		Emmita
-		Hansina Hassa
-		Nazli
-		Thorfhildur
-		Vilhelmina
-	}
-	common_last_names = {
-		Benediktsson
-		Eldjarn
-		Hafstein Hansen Hermannsson
-		Jonsson
-		Khuzai
-		Oezal
-		Steinthosson
-		Thordarson Thurs
-		Wanly
-		al-Biblawi al-Miknasi al-Nadeem al-Shiluhi
-		ibm_Kamil ibn_Ja_far
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-icelandic_central_asian = { # Central Asian-Icelandic (ICL)
-	color = hsv { 0.9 0.08 0.68 }
-	religion = protestant
-	traits = { central_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Briet
-		Hansina
-		Irina
-		Nazia Nilufar Nizoramo
-		Steinunn
-		Thorfhildur
-	}
-	female_common_first_names = {
-		Agnes
-		Bayan Briet
-		Gozel
-		Nazia Nizoramo
-		Thorfhildur
-		Vilhelmina
-	}
-	common_last_names = {
-		Amirkhanov Arnorsson Asgeirsson
-		Bahadur Bjornsson
-		Choibalsan
-		Gizzat
-		Hafstein
-		Johanesson
-		Khusainov
-		Magnusson Maksum
-		Nurali
-		Stefansson Sultan-Galiev
-		Thorhallson Thorlaksson
-		Yamasev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 ara_indigenous_american = { # Indigenous American-Arab (ARA)
 	color = hsv { 0.56 0.03 0.72 }
 	religion = shiite
@@ -71282,527 +69007,6 @@ nah_central_asian = { # Central Asian-Anahuacan (NAH)
 		1 = central_asian
 	}
 	graphics = decentralised_americas
-}
-
-grn_indigenous_american = { # Indigenous American-Greenlandic (GRN)
-	color = hsv { 0.6 1.0 0.45 }
-	religion = protestant
-	traits = { indigenous_american_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amalie Anna Anna
-		Delilah
-		Eleonore Elizabeth
-		Helen
-		Irene
-		Josephine
-		Louise
-		Shirley Silvia
-		Thyra
-		Ubalda Ulrikke
-		Vilhelmine
-	}
-	female_common_first_names = {
-		Amalie Amanda Anna
-		Caroline
-		Dorothea
-		Elisabeth Ermelina
-		Felipa
-		Josephte
-		Kecharte Kung_Jaadee
-		Louise
-		Pablita Pamahas
-		Regine
-		Vilhelmine
-	}
-	common_last_names = {
-		Ahlefeldt Alvarez Alvarez_2 Asp-Persson Aukan
-		Barley Broom
-		Carlsen Curruchic
-		Daaxan
-		Eberlin
-		Falling Falsen Folsach
-		Guaman Gyldenfeldt
-		Hambro
-		Krogh
-		Leuenbach Lovenbalk Lyons
-		Michaelsen
-		Neergaard
-		Obelitz
-		Pickens Puma
-		Quelin
-		Rain
-		Sankier Schack-Schackenborg Steele Stemman
-		Trudell
-		Urne
-		Wedel-Heinen
-		Zapotitla
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-grn_southeast_asian = { # Southeast Asian-Greenlandic (GRN)
-	color = hsv { 0.63 0.53 0.11 }
-	religion = protestant
-	traits = { southeast_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anna Annestine
-		Brijida
-		Catharine Charlotte
-		Dorothea
-		Elisabeth
-		Kham-Oun Khampinh
-		Laisa
-		Mai_Loan
-		Sirikit Sunarti
-		Thyra
-		Ulrikke
-		Wayan_Balik
-	}
-	female_common_first_names = {
-		Amalie Amanah Annestine
-		Bellaetrix Brijida
-		Charlotte
-		Elisabeth
-		Irene
-		Kadek Ketut
-		Louise
-		Nan_Moe_Moe
-		Regine
-		Tuu
-		Vanthy Vilhelmine
-	}
-	common_last_names = {
-		Ahlefeldt
-		Bang Berger
-		Danneskjold-Samso
-		Eberlin
-		Falsen
-		Gajah Guntelberg Gyldenfeldt
-		Hambro Han Haxthausen Hutasingha
-		Juul
-		Krogh
-		Leuenbach Lovenbalk
-		Maran Mylius
-		Nan
-		Oxholm
-		Riayat_Shah
-		Sabran Salihin Sepuh Sieng Suka
-		Tie Tinendung Trampe
-		U
-		Vinh_San
-		Wadenstierna Weisapy
-		Yuktanandana
-		vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-grn_indigenous_oceanic = { # Indigenous Oceanic-Greenlandic (GRN)
-	color = hsv { 0.84 0.22 0.65 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Analea
-		Biho
-		Charlotte
-		Dagmar
-		Eidukiri Eleonore Elisabeth
-		Kekelaokalani Kipa
-		Louise
-		Mele
-		Regine
-		Tarore Te_Kona
-		Ulrikke
-		Vilhelmine
-	}
-	female_common_first_names = {
-		Amalie Anna
-		Caroline
-		Eleonore Eomien
-		Irene
-		Kacaw Kala
-		Louise Lucy
-		Noelene
-		Pauahi
-		Tauta Te_Tahuna Thyra
-		Ulrikke
-	}
-	common_last_names = {
-		Ahlefeldt Akaka Asp-Persson
-		Bang Berger Bipikane
-		Cakobau Carlsen Cokanauto
-		Danapan Dannemand
-		Folsach
-		Guntelberg Gyldenfeldt
-		Kahanamoku Koahou
-		Leuenbach
-		Mahealani
-		Nahakuelua Namoriki Neergaard Ngapora Nowlein
-		Pavao Piianaia
-		Sapwasap Schack-Schackenborg SiApenKotan Stemman Suenson
-		Thygeson
-		Wadenstierna Wangkatha Wedel-Heinen Wherowhero
-		Zytphen-Adeler
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-grn_south_asian = { # South Asian-Greenlandic (GRN)
-	color = hsv { 0.37 0.43 0.92 }
-	religion = protestant
-	traits = { south_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anandibai
-		Caroline Catharine
-		Dagmar Dimple Dipali Divyeshwari
-		Eleonore
-		Frederikke
-		Gayatri
-		Irene
-		Kamlesh
-		Louise
-		Rama
-		Sheitamala
-		Thyra
-	}
-	female_common_first_names = {
-		Annestine Anuradha
-		Caroline Catharine Charlotte
-		Eleonore Elisabeth
-		Gopikabai
-		Kalsoom Konusana
-		Malati Maryam
-		Pushpalata
-		Regine
-		Sunita
-		Thyra
-	}
-	common_last_names = {
-		Ahlefeldt Akaba Asp-Persson
-		Bang Berger Bibi Bonde
-		Carlsen Chandio
-		Dannemand Das Devi Dhillon
-		Eberlin
-		Gabol
-		Hanumathu Haxthausen
-		Juul
-		Kalash Kapoor Kolhi
-		Michaelsen
-		Naidu
-		Oxholm
-		Parmar
-		Qasim_Ali
-		Rajasimha
-		Schack-Schackenborg Sharma Sob Sriramulu Suenson
-		Trampe
-		Urne
-		Wedel-Heinen
-		de_Meza
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-grn_east_asian = { # East Asian-Greenlandic (GRN)
-	color = hsv { 0.45 0.95 0.11 }
-	religion = protestant
-	traits = { east_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anna
-		Catharine
-		Dorothea
-		Frederikke
-		Ginko
-		Hwahyeop
-		Jin Jinhong
-		Louise
-		Regine Rengetsu
-		Taiqing
-		Ulrikke
-		Vilhelmine
-		Xiefen
-		Yu
-	}
-	female_common_first_names = {
-		Akew Amalie Anna
-		Dagmar Dorothea
-		Jinhong
-		Lhakpa Louise
-		Nobu
-		Oi
-		Regine
-		Sanniang Seonhui
-		Teru Thyra
-		Vilhelmine
-	}
-	common_last_names = {
-		Arichi
-		Bonde
-		Danneskjold-Samso Dewa Dzasa
-		Falsen
-		Gyldenfeldt
-		Hau
-		Im
-		Juul
-		Klauman Krogh
-		Laessoe Lovenbalk
-		Mylius
-		Neergaard
-		Osumi Oxholm
-		Qiu
-		Schack-Schackenborg Seon Shatra Shimamura Stemman Suzuki
-		Takasugi Terauchi Ting Trampe
-		Urne
-		Wadenstierna Wedel-Heinen Wei Wu
-		Zhiming Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-grn_african = { # African-Greenlandic (GRN)
-	color = hsv { 0.96 0.74 0.47 }
-	religion = protestant
-	traits = { african_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anna
-		Catharine Charlotte
-		Elisabeth Elisabeth
-		Frederikke
-		Irene
-		Kamboi
-		Mwanakitata Myra
-		Redoshi Regina Regine
-		Sy
-		Turai
-		Ulrikke
-	}
-	female_common_first_names = {
-		Adelia
-		Catharine Charlotte
-		Dagmar Dorothea
-		Eleonore Elisabeth Elizabeth Emtithal
-		Guilly
-		Katherine
-		Louise
-		Ntlo-Kholo
-		Sughiya
-		Ulrikke
-		Verina
-	}
-	common_last_names = {
-		Asp-Persson
-		Berger Buqul
-		Chizimu
-		Dannemand Diawara Domingue Dua
-		Eberlin Elkins
-		Findley
-		Ginocho Gyldenfeldt
-		Haack Haxthausen Husani
-		Juul
-		Khaumab Klauman Kwayi
-		Mari Mylius
-		Ndagushimiye Neergaard Nkulenu
-		Overton
-		Stemman Suenson
-		Trampe
-		Wadenstierna Wedel-Heinen
-		Zamor Zytphen-Adeler
-		al-Tasashi
-		de_Meza
-		vaZemba
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-grn_north_asian = { # North Asian-Greenlandic (GRN)
-	color = hsv { 0.34 0.0 0.94 }
-	religion = protestant
-	traits = { north_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Amalie Anna Annestine
-		Belek-maa
-		Caroline Catharine Chudur
-		Huixing
-		Ider Irene
-		Kara-Kat
-		Oyuungerel
-		Regine
-		Thyra
-		Wengjing
-		Yaeko
-	}
-	female_common_first_names = {
-		Anay-kis Anna
-		Bayartsetseg Belek
-		Caroline
-		Dagmar
-		Eleonore
-		Frederikke
-		Galina
-		Imekanu Irene
-		Linggui Louise
-		Regine
-		Shizue
-		Vilhelmine
-	}
-	common_last_names = {
-		Anchimaa
-		Bonde
-		Danneskjold-Samso
-		Eberlin
-		Genden Gyldenfeldt
-		Haack Harukor Haxthausen
-		Isonash
-		Keutoranke Klauman Krakovetsky Krogh
-		Laessoe Lovenbalk
-		Mylius
-		Nemtushkin Nulgynet
-		Obelitz Okhlopkov Ondar
-		Potanin
-		Schack-Schackenborg Shakushine Shishigin Sivtsev Stemman Sukhbaatar
-		Thygeson Tomorbaatar
-		Urne
-		Wedel-Heinen
-		Xingde
-		Zhanshan
-		de_Meza
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-grn_middle_eastern = { # Middle Eastern-Greenlandic (GRN)
-	color = hsv { 0.54 0.11 0.38 }
-	religion = protestant
-	traits = { middle_eastern_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Aisha Annestine Anoush
-		Caroline Charlotte
-		Dorothea
-		Frederikke
-		Istir
-		Khalida
-		Louise
-		Marta
-		Nasiba
-		Sayyida Sultana
-		Ulrikke
-		Vilhelmine
-	}
-	female_common_first_names = {
-		Anna
-		Catharine Charlotte
-		Dorothea
-		Elisabeth
-		Hassa Hawah
-		Irene
-		Latifa
-		Nahrin
-		Sedigheh
-		Tabitha Tassadit Thyra
-		Ulrikke
-		Zarah
-	}
-	common_last_names = {
-		Abraham Abu_Shadi Ahlefeldt Ahmadbek Akbarzade
-		Berger Bin_Mesbah
-		Carlsen
-		Eberlin Elbaroudy
-		Falsen
-		Gyldenfeldt
-		Haack
-		Imalayen
-		Klauman
-		Leuenbach Lovenbalk
-		Michaelsen Mulos Mylius
-		Obelitz
-		Rushd
-		Schack-Schackenborg
-		Tanut Taymur Thygeson Trampe
-		Urne
-		Wadenstierna
-		al-Baitar al-Gharyani al-Mawsili al-Wujdi al-Zanatawi
-		ibn_Abd_al-Qadir ibn_Uthman
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-grn_central_asian = { # Central Asian-Greenlandic (GRN)
-	color = hsv { 0.18 0.52 0.06 }
-	religion = protestant
-	traits = { central_asian_heritage scandinavian_culture_group }
-	male_common_first_names = {
-		Anna Annestine
-		Bayartsetseg
-		Caroline
-		Eleonore
-		Irene
-		Kiran
-		Louise
-		Regine Riza Robina Roza
-		Shahlyla
-		Vilhelmine
-		Zilola Zulfiya
-	}
-	female_common_first_names = {
-		Amalie Anna Asylgul
-		Balzhan Bayartsetseg
-		Caroline Charlotte
-		Irene
-		Louise
-		Nargiz Nazokat Nilofar
-		Shakardokht
-		Thyra
-		Vilhelmine
-		Zeyneb
-	}
-	common_last_names = {
-		Asp-Persson
-		Babajan Bayramov Berger Bonde Bugti Bukhari
-		Danneskjold-Samso Dashtyari Dulatuli
-		Eberlin
-		Falsen Faysi
-		Haack Hambro Hydyr
-		Ibrahim
-		Jamyan Jan Juul
-		Leuenbach Lovenbalk
-		Michaelsen Mylius
-		Naqshbandi Nurali
-		Oxholm
-		Qurbani
-		Stemman Sukhbaatar
-		Tinchurin Trampe
-		Vanchinbalyn
-		Wedel-Heinen
-		Yamasev
-		Zytphen-Adeler
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
 }
 
 sami_indigenous_american = { # Indigenous American-Sami (SMI)
@@ -90902,36 +88106,35 @@ trh_middle_eastern = { # Middle Eastern-Turkestani (TRH)
 	graphics = east_asian
 }
 
-bht_indigenous_american = { # Indigenous American-Indian (BHT)
-	color = hsv { 0.42 0.27 0.83 }
+indian_indigenous_american = { # Indigenous American-Indian (BHT)
+	color = hsv { 0.08 0.23 0.16 }
 	religion = hindu
 	traits = { indigenous_american_heritage hindustani }
 	male_common_first_names = {
-		Chipeta
-		Elizabeth
-		Gangabai
-		Juana
-		Radhabai Rani
-		Soyarabai
-		Thelma
+		Barbe
+		Gangabai Gopikabai
+		Martina Maxima
+		Rani
+		Susan
+		Umabai
 	}
 	female_common_first_names = {
-		Ahilyabai
-		Gangabai Glecia Gopikabai
-		Julie
+		Anandibai
+		Gangabai
+		Jadal_q-eganga Juanita
 		Laurencita
-		Umabai
-		Woryi
+		Radhabai
+		Soyarabai
+		Wenega
 	}
 	common_last_names = {
-		Appa_Sahib
-		Banyacya Bhandari
-		Chino
-		Gujar
-		Hernandez
-		Marifil Mohite
+		Ballal Bhandari Bowa_Sahib
+		Jusayuu
+		Kalash
+		Loloma
+		McCamin
 		Phadnis
-		Quelin
+		WahaToya Watt
 	}
 	ethnicities = {
 		1 = native_american
@@ -90939,34 +88142,34 @@ bht_indigenous_american = { # Indigenous American-Indian (BHT)
 	graphics = south_asian
 }
 
-bht_southeast_asian = { # Southeast Asian-Indian (BHT)
-	color = hsv { 0.09 0.94 0.75 }
+indian_southeast_asian = { # Southeast Asian-Indian (BHT)
+	color = hsv { 0.1 0.13 0.15 }
 	religion = hindu
 	traits = { southeast_asian_heritage hindustani }
 	male_common_first_names = {
-		Anandibai
-		Kadek
-		Librada Lien
-		Rani
-		Siti Soyarabai
+		Ahilyabai
+		Laisa Librada
+		Naw_Paw
+		Pun
+		Radhabai Rani
 		Umabai
 	}
 	female_common_first_names = {
-		Abbhantripaja Ahilyabai Anandibai
-		Bawk_Ja
-		Gopikabai
-		Librada
-		Radhabai
-		Valaya
+		Ahilyabai
+		Fatin Fatmawati
+		Radhabai Rani
+		Siti
+		Umabai
+		Wayan
 	}
 	common_last_names = {
-		Ballal Bhandari Bowa_Sahib
+		Appa_Sahib Asarul
+		Bagyidaw Ballal Bhandari
 		Gujar
-		Kalash
-		Mangali Muadzam
-		Riwut
-		Sieng
-		Trong_Hiep
+		Inswang
+		Lilipaly
+		Rao
+		Supho
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -90974,34 +88177,36 @@ bht_southeast_asian = { # Southeast Asian-Indian (BHT)
 	graphics = south_asian
 }
 
-bht_indigenous_oceanic = { # Indigenous Oceanic-Indian (BHT)
-	color = hsv { 0.44 0.9 0.22 }
+indian_indigenous_oceanic = { # Indigenous Oceanic-Indian (BHT)
+	color = hsv { 0.67 0.32 0.07 }
 	religion = hindu
 	traits = { indigenous_oceanic_heritage hindustani }
 	male_common_first_names = {
-		Ado Anandibai
-		Giwas Gopikabai
-		Iami
-		Naata
-		Rani
+		Ahilyabai
+		Gangabai
+		Jiahui
+		Kekahili
+		Maile
+		Radhabai
 		Soyarabai
+		Whakaawi
 	}
 	female_common_first_names = {
 		Ahilyabai
-		Gangabai Gopikabai
-		Kauwahine
-		Namokuelua
+		Mele Mindup Miriama
 		Rani
-		Te_Tahuna Tiahuia
+		Soyarabai
+		Tain
+		Umabai
 	}
 	common_last_names = {
-		Apoliona
-		Ballal Bhandari
+		Akina Appa_Sahib Ataarangikaahu
+		Bowa_Sahib
 		Gujar
-		Kamakahi Kekumano
-		Napuaelua Narayan
-		Palalin
-		Rao
+		Kalash Kaunamano
+		Phadnis
+		Raouparah
+		Tuwana
 	}
 	ethnicities = {
 		1 = polynesian
@@ -91009,33 +88214,36 @@ bht_indigenous_oceanic = { # Indigenous Oceanic-Indian (BHT)
 	graphics = south_asian
 }
 
-bht_european = { # European-Indian (BHT)
-	color = hsv { 0.0 0.08 0.08 }
+indian_european = { # European-Indian (BHT)
+	color = hsv { 0.55 0.08 0.34 }
 	religion = hindu
 	traits = { european_heritage hindustani }
 	male_common_first_names = {
-		Ahilyabai Anandibai Anna_Maria
-		Danelle
-		Letizia
-		Rosalie
+		Ahilyabai
+		Eulalia
+		Gangabai
+		Larysa Louise-Victorine
+		Nora
 		Soyarabai
 		Umabai
 	}
 	female_common_first_names = {
-		Ahilyabai Anandibai
-		Gopikabai
-		Janet
-		Kajsa Katarina Kristina
+		Birgitta
+		Gangabai Geraldine
+		Judith
+		Luetta
 		Rani
+		Soyarabai
+		Umabai
 	}
 	common_last_names = {
-		Appa_Sahib
-		Bhandari Bowa_Sahib
-		Fitzgerald
-		Kalash Kiessling Kranig
-		Rao
-		Sidor
-		Xylinakos
+		Alvarez Appa_Sahib
+		Bowa_Sahib
+		Kalash Kilpatrick
+		Linhares
+		Marling Mohite
+		Narayan
+		Vela
 	}
 	ethnicities = {
 		1 = caucasian
@@ -91043,36 +88251,35 @@ bht_european = { # European-Indian (BHT)
 	graphics = south_asian
 }
 
-bht_east_asian = { # East Asian-Indian (BHT)
-	color = hsv { 0.7 0.17 0.92 }
+indian_east_asian = { # East Asian-Indian (BHT)
+	color = hsv { 0.27 0.46 0.19 }
 	religion = hindu
 	traits = { east_asian_heritage hindustani }
 	male_common_first_names = {
-		Ahilyabai
-		Gopikabai Gyokuran
-		Jin Junying
-		Qingtang
+		Ahilyabai Asako
+		Gangabai Gopikabai
+		Ngawang
 		Radhabai
-		Soyarabai
+		Sinjeong
+		Xiefen
 	}
 	female_common_first_names = {
-		Gopikabai
-		Miki
-		Radhabai Rani
-		Sayoko
-		Umabai
-		Xiefen Xuanjiao
+		Anandibai
+		Gangabai Gyokuran
+		Natsu
+		Rani
+		Seonhui Soyarabai Sunghee
 	}
 	common_last_names = {
-		Akiyama Appa_Sahib
-		Bhandari
-		Kalash
-		Manh
+		Akiyama
+		Ballal
+		Kalash Katsura
 		Narayan
+		Okubo
 		Phadnis
-		Sun
-		Terauchi
-		Zhao
+		Rao
+		Shirakawa
+		Tian
 	}
 	ethnicities = {
 		1 = asian
@@ -91080,38 +88287,35 @@ bht_east_asian = { # East Asian-Indian (BHT)
 	graphics = south_asian
 }
 
-bht_african = { # African-Indian (BHT)
-	color = hsv { 0.48 0.73 0.76 }
+indian_african = { # African-Indian (BHT)
+	color = hsv { 0.94 0.12 0.21 }
 	religion = hindu
 	traits = { african_heritage hindustani }
 	male_common_first_names = {
-		Ahilyabai Amy
-		Gopikabai
-		Halima
-		Jane
-		Maryam
-		Soyarabai
-		Umabai
+		Abisagi Ahilyabai Anandibai
+		Gangabai
+		Jawahir
+		Saraki Soyarabai
+		Tapiwa
 	}
 	female_common_first_names = {
-		Ahilyabai Anandibai
-		Basuuta
-		Mahawa Mantsebo
-		Rani
-		Shariffa
-		Umabai
+		Afua Ahilyabai Anandibai
+		Emose
+		Ngenzahayo
+		Radhabai Rani
+		Soraya
 	}
 	common_last_names = {
 		Appa_Sahib
-		Bhandari
-		Edmonson
-		Khumalo
-		Mohite
+		Ballal
+		Dillard
+		Hakawona
+		Kalash
+		Matou
 		Narayan
-		Qadi
 		Rao
-		Teklehaymanot
-		wad_Kur
+		Wattara
+		Yabarow
 	}
 	ethnicities = {
 		1 = african
@@ -91119,34 +88323,35 @@ bht_african = { # African-Indian (BHT)
 	graphics = south_asian
 }
 
-bht_north_asian = { # North Asian-Indian (BHT)
-	color = hsv { 0.56 0.11 0.23 }
+indian_north_asian = { # North Asian-Indian (BHT)
+	color = hsv { 0.71 0.1 0.84 }
 	religion = hindu
 	traits = { north_asian_heritage hindustani }
 	male_common_first_names = {
 		Ahilyabai
+		Borbak-kis
 		Gangabai Gopikabai
-		Sardana Shizue Soyarabai
-		Tuyaa
-		Wanrong
+		Ider
+		Oyuungerel
+		Shizue Soyarabai
 	}
 	female_common_first_names = {
-		Ahilyabai Anandibai
-		Chudur
-		Gopikabai
-		Natalia
-		Tahkonanna
+		Ahilyabai Anna
+		Dondogdulam
+		Linggui
+		Rani
+		Sardana Soyarabai
 		Umabai
-		Zoya
 	}
 	common_last_names = {
-		Amar Aterui
-		Ballal Bhandari Bowa_Sahib
-		Harukor
-		Kalash
-		Potanin
-		Rao
-		Shoygu
+		Bowa_Sahib
+		Choibalsan
+		Kalash Keutoranke
+		Linge
+		Mohite Murdorj
+		Narayan
+		Phadnis
+		Sat
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -91154,33 +88359,33 @@ bht_north_asian = { # North Asian-Indian (BHT)
 	graphics = south_asian
 }
 
-bht_middle_eastern = { # Middle Eastern-Indian (BHT)
-	color = hsv { 0.3 0.31 0.42 }
+indian_middle_eastern = { # Middle Eastern-Indian (BHT)
+	color = hsv { 0.24 0.98 0.63 }
 	religion = hindu
 	traits = { middle_eastern_heritage hindustani }
 	male_common_first_names = {
 		Ahilyabai
-		Gangabai Gopikabai
-		Heyran
-		Nasiba
-		Sadika Soyarabai Svetlana
+		Emmita
+		Gopikabai
+		Rani
+		Shargiyya Souhila Soyarabai
+		Tamara
 	}
 	female_common_first_names = {
-		Anandibai
-		Emmita
-		Ghazaleh
-		Mihrengiz
+		Ahilyabai
+		Gangabai
+		Marjane Marta
 		Radhabai Rani
-		Shafri Soyarabai
+		Sayyida
+		Tabitha
 	}
 	common_last_names = {
-		Ahmadzade Airom Appa_Sahib
-		Belkadi Bowa_Sahib
-		Kamil
+		Abraham Airom Akbarzade
+		Ballal Bhandari Bowa_Sahib
+		Gujar
 		Mohite
-		Narayan
-		Rao
-		al-Jazuli
+		Talishkhan
+		al-Arusi
 	}
 	ethnicities = {
 		1 = arab
@@ -91188,32 +88393,36 @@ bht_middle_eastern = { # Middle Eastern-Indian (BHT)
 	graphics = south_asian
 }
 
-bht_central_asian = { # Central Asian-Indian (BHT)
-	color = hsv { 0.78 0.05 0.14 }
+indian_central_asian = { # Central Asian-Indian (BHT)
+	color = hsv { 0.46 0.62 0.48 }
 	religion = hindu
 	traits = { central_asian_heritage hindustani }
 	male_common_first_names = {
-		Anandibai Asylgul
-		Gangabai Gopikabai Guljahon
-		Latofat
-		Muza
+		Gangabai
+		Hazrat
+		Mohlaroyim
+		Nazia
+		Radhabai Rani
 		Soyarabai
+		Tursunoy
 	}
 	female_common_first_names = {
 		Ahilyabai Anandibai
-		Gulrukh
-		Masrura
-		Radhabai Rani Riza
-		Semsat
+		Gopikabai
+		Kuluypa
+		Nilofar Nizoramo
+		Riza
+		Soyarabai
 	}
 	common_last_names = {
-		Amirkhanov Appa_Sahib
-		Bhandari Boryak
-		Hamdan
-		Masanchi Mohite
+		Appa_Sahib
+		Bhandari Bugti
 		Narayan
 		Phadnis
-		Qasim_uli
+		Qambari Qasim_uli
+		Rao
+		Tomorbaatar
+		Waxitov
 	}
 	ethnicities = {
 		1 = central_asian
@@ -132441,35 +129650,36 @@ moro_central_asian = { # Central Asian-Moro (SUL MGD)
 	graphics = east_asian
 }
 
-idn_indigenous_american = { # Indigenous American-Indonesian (IDN)
-	color = hsv { 0.18 0.11 0.65 }
+indonesian_indigenous_american = { # Indigenous American-Indonesian (IDN)
+	color = hsv { 0.04 0.95 0.21 }
 	religion = sunni
 	traits = { indigenous_american_heritage malay_culture }
 	male_common_first_names = {
-		Antonia
-		Geronima
-		Megawati
-		Sheila
-		Tatiek
-		Yayuk
+		Jovita
+		Paula
+		Rosella
+		Siti Soimah Sunarti
 	}
 	female_common_first_names = {
-		Blanca
-		Inez
-		Jovita
+		Alacie
+		Heyoon_Yoyikt
+		Jadal_q-eganga
 		Megawati
-		Soepiah Soimah
+		Sunarti
+		Tatiek
 	}
 	common_last_names = {
-		Arreak
-		Crawfeeder
+		Alaeddin
+		Chihuan
 		Djalaluddin
-		Evaloarjuk
+		Emiruddin
+		Grimmett
 		Khairuddin
-		Mufakhir
-		Oklahombi
-		Salihin Sepuh Sisa
-		Tajul Tucker
+		Nurus
+		Parave
+		Sepuh Sumac
+		Watt
+		Yaguarete
 	}
 	ethnicities = {
 		1 = native_american
@@ -132477,33 +129687,31 @@ idn_indigenous_american = { # Indigenous American-Indonesian (IDN)
 	graphics = east_asian
 }
 
-idn_indigenous_oceanic = { # Indigenous Oceanic-Indonesian (IDN)
-	color = hsv { 0.07 0.96 0.23 }
+indonesian_indigenous_oceanic = { # Indigenous Oceanic-Indonesian (IDN)
+	color = hsv { 0.43 0.78 0.01 }
 	religion = sunni
 	traits = { indigenous_oceanic_heritage malay_culture }
 	male_common_first_names = {
-		Gewas
-		Mayaw
-		Siti Soimah Sunarti
-		Tarore
+		Kamamalu
+		Maile
+		Soimah Sunarti
+		Tatiek
+		Whakaawi
 	}
 	female_common_first_names = {
-		Eidukiri
-		Hariata
-		Kahiliopua
-		Megawati
-		Soepiah
-		Yayuk
+		Kaha
+		Maria Megawati
+		Pane
+		Siti
+		Tatiek
 	}
 	common_last_names = {
-		Binoka
-		Djalaluddin
-		Hohopa
-		Kamakahi Khairuddin
-		Mufakhir Muttakin
+		Banuve
+		Kanahele Kauhi Khairuddin
+		Maeakafa Mufakhir Muttakin
+		Natadiningrat
 		Salihin Sepuh
-		Tuwana
-		Waiamau Wangkatha
+		Te_Fuli Thao
 	}
 	ethnicities = {
 		1 = polynesian
@@ -132511,36 +129719,30 @@ idn_indigenous_oceanic = { # Indigenous Oceanic-Indonesian (IDN)
 	graphics = east_asian
 }
 
-idn_european = { # European-Indonesian (IDN)
-	color = hsv { 0.46 0.25 0.48 }
+indonesian_european = { # European-Indonesian (IDN)
+	color = hsv { 0.03 0.87 0.41 }
 	religion = sunni
 	traits = { european_heritage malay_culture }
 	male_common_first_names = {
-		Ieva
-		Jensenette
-		Megawati
-		Soepiah Soimah
-		Yolanda
+		Herminia
+		Lena LuI_sa
+		Soimah Sunarti
+		Yayuk
 	}
 	female_common_first_names = {
-		Grizelda
-		Marie
-		Siti Soepiah
+		Ercilia
+		Magdalena Marthese
+		Soepiah Sunarti
 		Tatiek
-		Victoire
 	}
 	common_last_names = {
-		Akbaruddin
-		Bellairs
-		Djalaluddin
-		Johnson
-		Kilpatrick
-		Laperiere
-		Mufakhir Muttakin
+		Akbaruddin Alaeddin Ayres
+		Emiruddin
+		Fortescue
+		Hadzhinikolov Hegglin
+		Mallin Mufakhir Muttakin
 		Natadiningrat
-		Palliser
-		Tajul
-		Velutini
+		Peyron
 	}
 	ethnicities = {
 		1 = caucasian
@@ -132548,37 +129750,34 @@ idn_european = { # European-Indonesian (IDN)
 	graphics = east_asian
 }
 
-idn_south_asian = { # South Asian-Indonesian (IDN)
-	color = hsv { 0.15 0.23 1.0 }
+indonesian_south_asian = { # South Asian-Indonesian (IDN)
+	color = hsv { 0.14 0.17 0.91 }
 	religion = sunni
 	traits = { south_asian_heritage malay_culture }
 	male_common_first_names = {
-		Anjali
-		Indira
+		Jind
 		Megawati
 		Parbati
-		Soimah
-		Yayuk
+		Soepiah Sunarti
+		Thangamma
 	}
 	female_common_first_names = {
-		Ahilyabai
-		Fahmida
-		Manjula
-		Sunarti
+		Asma
+		Moran
+		Nidhi
+		Soimah Sunarti
 		Tatiek
-		Yayuk
 	}
 	common_last_names = {
-		Akbaruddin Alaeddin
-		Ban
-		Djalaluddin
-		Emiruddin
-		Gupta
-		Kalpar
-		Phadnis
-		Rajasimha
-		Sepuh Sharma
-		Tajul
+		Akaba
+		Bhil Bora
+		Chandio
+		Debi
+		Jawansher
+		Khairuddin
+		Mufakhir Muttakin
+		Natadiningrat
+		Salihin Sepuh
 	}
 	ethnicities = {
 		1 = indian
@@ -132586,32 +129785,34 @@ idn_south_asian = { # South Asian-Indonesian (IDN)
 	graphics = east_asian
 }
 
-idn_east_asian = { # East Asian-Indonesian (IDN)
-	color = hsv { 0.47 0.68 0.86 }
+indonesian_east_asian = { # East Asian-Indonesian (IDN)
+	color = hsv { 0.51 0.51 0.04 }
 	religion = sunni
 	traits = { east_asian_heritage malay_culture }
 	male_common_first_names = {
-		Megawati
-		Natsu Nobu
-		Oi
-		Siti
-		Yayuk
+		Bingheogak
+		Lhakpa
+		Siti Soimah Sunarti
+		Taiqing
 	}
 	female_common_first_names = {
-		Chikako
-		Natsu
-		Siti Sunarti
-		Taiqing Tatiek
+		Hwahyeop
+		Megawati
+		Soimah
+		Xiugu
+		Yayuk Yu
 	}
 	common_last_names = {
 		Akbaruddin Alaeddin
-		Hau
-		Ichinohe
-		Minami
-		Natadiningrat Nurus
-		Okada
-		Salihin Sepuh Sun
-		Xiuquan
+		Baozhen
+		Djalaluddin
+		Khairuddin
+		Mufakhir
+		Oyama
+		Tachibana Tajul
+		Ueda
+		Wu
+		Zicai
 	}
 	ethnicities = {
 		1 = asian
@@ -132619,33 +129820,36 @@ idn_east_asian = { # East Asian-Indonesian (IDN)
 	graphics = east_asian
 }
 
-idn_african = { # African-Indonesian (IDN)
-	color = hsv { 0.5 0.06 0.8 }
+indonesian_african = { # African-Indonesian (IDN)
+	color = hsv { 0.61 0.94 0.21 }
 	religion = sunni
 	traits = { african_heritage malay_culture }
 	male_common_first_names = {
-		Claire
-		Marie
-		Soepiah Sunarti
-		Wawira
+		Amethyste
+		Henrietta
+		Megawati
+		Nandi
+		Soepiah
 		Yayuk
 	}
 	female_common_first_names = {
-		Kabon
-		Mukashema Mussasa
-		Soepiah Soimah Sunarti
+		Kimpa_Vita
+		Shariffa Soepiah
+		Tatiek
+		Wangu
+		Yayuk
 	}
 	common_last_names = {
-		Bowman
+		Agogoja
 		Djalaluddin
-		Emiruddin
-		Kiapungo
-		Muhammad_Raja
-		Natadiningrat Nurus
-		Rugamba
-		Salihin Susso
+		Foryoh
+		Gahindiro
+		Mufakhir Muttakin
+		Natadiningrat
+		Pennington
+		Sepuh Seyoum
 		Tajul
-		Yaava
+		Valdes
 	}
 	ethnicities = {
 		1 = african
@@ -132653,31 +129857,32 @@ idn_african = { # African-Indonesian (IDN)
 	graphics = east_asian
 }
 
-idn_north_asian = { # North Asian-Indonesian (IDN)
-	color = hsv { 0.2 0.98 0.85 }
+indonesian_north_asian = { # North Asian-Indonesian (IDN)
+	color = hsv { 0.45 0.39 0.15 }
 	religion = sunni
 	traits = { north_asian_heritage malay_culture }
 	male_common_first_names = {
-		Anna
-		Siti Soepiah Sunarti
-		Tahkonanna
-		Yaeko
-	}
-	female_common_first_names = {
-		Anay-kis
-		Natalia
-		Quejing
-		Soepiah
-		Tatiek
+		Chudur
+		Khajidsuren Khertek
+		Siti Sunarti
 		Yayuk
 	}
+	female_common_first_names = {
+		Kara-Kat Khertek
+		Oyuungerel
+		Siti Sunarti
+		Tatiek
+	}
 	common_last_names = {
-		Akbaruddin
-		Emiruddin
-		Khairuddin Koshamine
+		Akbaruddin Alaeddin
+		Bicheldey
+		Chaoke
+		Damdinbazar Djalaluddin
+		Kang_an Kuvezin
+		Mufakhir
 		Natadiningrat
-		Sat Sepuh Shaimiev Shtyrov Sivtsev
-		Tajul Tserendorj
+		Okhlopkov
+		Salihin
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -132685,32 +129890,29 @@ idn_north_asian = { # North Asian-Indonesian (IDN)
 	graphics = east_asian
 }
 
-idn_middle_eastern = { # Middle Eastern-Indonesian (IDN)
-	color = hsv { 0.84 0.35 0.09 }
+indonesian_middle_eastern = { # Middle Eastern-Indonesian (IDN)
+	color = hsv { 0.57 0.26 0.6 }
 	religion = sunni
 	traits = { middle_eastern_heritage malay_culture }
 	male_common_first_names = {
-		Leyla
-		Megawati
-		Sakina Shirin Soimah Sunarti
+		Aaliyah Ayse
+		Dunya
+		Soepiah Soimah Sunarti
 	}
 	female_common_first_names = {
-		Ayse
-		Melek
-		Sefika Sunarti
-		Tatiek
-		Yayuk
+		Saffet Soimah Sunarti Svetlana
+		Tamara Tatiek
 	}
 	common_last_names = {
-		Djalaluddin
-		Esfahani
-		Hasagasi
-		Muttakin
+		Akbaruddin
+		Buldan
+		Davallu Djalaluddin
+		El_Saadawi
+		Kamangar
+		Mufakhir Mukrani
 		Natadiningrat Nurus
-		Rowil
-		Sepuh Shaaban
-		Tajul
-		al-Askari al-Hasi
+		Sepuh
+		al-Tilimsani
 	}
 	ethnicities = {
 		1 = arab
@@ -132718,30 +129920,30 @@ idn_middle_eastern = { # Middle Eastern-Indonesian (IDN)
 	graphics = east_asian
 }
 
-idn_central_asian = { # Central Asian-Indonesian (IDN)
-	color = hsv { 0.98 0.8 0.34 }
+indonesian_central_asian = { # Central Asian-Indonesian (IDN)
+	color = hsv { 0.03 0.18 0.55 }
 	religion = sunni
 	traits = { central_asian_heritage malay_culture }
 	male_common_first_names = {
-		Khursheda
+		Dondogdulam
+		Guljahon
 		Megawati
-		Nazia
-		Sima Siti Sunarti
+		Semsat Soimah
+		Tatiek
 	}
 	female_common_first_names = {
-		Dondogdulam
-		Halima
-		Sunarti
-		Tatiek
-		Yayuk Yulduz
+		Latofat
+		Samal Sediqa Siti Soepiah Sunarti
 	}
 	common_last_names = {
-		Alaeddin
-		Balkhi
+		Balkhi Bodoo
+		Damdinbazar Damolla
 		Emiruddin
-		Keshtmand Khairuddin Khoja Konanbai_uli
-		Masanchi Mazari Mufakhir Muttakin
-		Natadiningrat
+		Gurmani
+		Kasym Khairuddin
+		Mufakhir
+		Natadiningrat Nurus
+		Salihin
 	}
 	ethnicities = {
 		1 = central_asian
