@@ -300,7 +300,10 @@ special_culture_list = [
                    ['GER', 'PRU', 'WES', 'POM', 'ANH', 'BRA', 'BRE', 'DZG', 'FRM', 'HAM', 'HAN', 'HES',
                     'HOL', 'LUB', 'MEC', 'NAS', 'OLD', 'SAX', 'NGF', 'COB', 'MEI', 'WEI', 'SCW', 'HEK',
                     'LIP', 'SCM', 'MST', 'WLD', 'RHE', 'AUS', 'BAD', 'BAV', 'WUR', 'SGF', 'HOH', 'SCH',
-                    'HRE', 'RHN'])
+                    'HRE', 'RHN']),
+    UnitedCultures("American", "yankee",
+                   ['USA', 'CSA', 'FSA', 'CAL', 'DES', 'TEX', 'NEN', 'ORG', 'UOM', 'NCR', 'SCR', 'CLI',
+                    'GRG', 'FLR'])
 ]
 
 def special_cultures_to_dict(special_culture_list):

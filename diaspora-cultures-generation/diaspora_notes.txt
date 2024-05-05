@@ -13,7 +13,6 @@ Files on Windows: D:\SteamLibrary\steamapps\common\Victoria 3\game
 All tags with just 1 accepted culture generally use that culture as the diaspora name
 Some cultures/tags are united with others:
     amhara, oromo, tigray -> ethiopian
-    yankee, dixie -> american
     han -> chinese
     anglo_canadian -> canadian
     franco_canadian -> quebecois
@@ -22,6 +21,7 @@ Some cultures/tags are united with others:
         north_italian, south_italian -> italian
         british, scottish -> british
         north_german, south_german -> german
+        yankee, dixie -> american
 
 Most others just use the country name to name the diaspora
     Exceptions: maghrebi, bedouin, yemenite, dutch, platinean, miskito, nahua
