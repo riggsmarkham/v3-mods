@@ -38037,43 +38037,51 @@ bal_central_asian = { # Central Asian-Balinese (BAL)
 	graphics = east_asian
 }
 
-hakka_indigenous_american = { # Indigenous American-Hakka (LAN)
-	color = hsv { 0.62 0.39 0.79 }
+chinese_indigenous_american = { # Indigenous American-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.69 0.6 0.53 }
 	religion = mahayana
-	traits = { indigenous_american_heritage han_chinese }
+	traits = { indigenous_american_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Akew Angelica
-		Judy Junying
-		Kung_Jaadee
-		Louisa
-		Mercedes
-		Pamahas
+		Evelina
+		Hercilia
+		Junying
+		Kecharte
+		Margarita
 		Qingtang
-		Rigoberta
-		Shih
+		Shanziang Shih
+		Tishynah Tonarcy
+		Woryi
 		Xiefen Xiugu Xuanjiao
 	}
 	female_common_first_names = {
-		Ahuhwuthtakum Akew
-		Casimira
-		Felicita
-		Jin
-		Margarida Martha Mitiarjuk
-		Shih
-		Taiqing
-		Wakhan_Inazin_Win
-		Xiefen Xiugu
+		Emilia
+		Felipa
+		Helene_2
+		Junying
+		Laureana
+		Qingtang
+		Ramita
+		Sanniang Shanziang Shih
+		Teresa Topahhdewin
+		Xuanjiao
 		Yu
 	}
 	common_last_names = {
-		Bumeatt
-		Dakai
-		Hoffmann
-		Iturri
-		Marifil
-		Walepushana
-		Yatsen Yucheng Yunshan
-		Zicai
+		Bernardino
+		Dong
+		Fang
+		Hicks Hu
+		Jin
+		Kohkophapi
+		Levinanco Lu
+		Naat_aa
+		Piugattuk Puri
+		Qiu
+		Tehee Tian
+		Wu
 	}
 	ethnicities = {
 		1 = native_american
@@ -38081,42 +38089,48 @@ hakka_indigenous_american = { # Indigenous American-Hakka (LAN)
 	graphics = east_asian
 }
 
-hakka_southeast_asian = { # Southeast Asian-Hakka (LAN)
-	color = hsv { 0.66 0.38 0.87 }
+chinese_southeast_asian = { # Southeast Asian-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.09 0.58 0.37 }
 	religion = mahayana
-	traits = { southeast_asian_heritage han_chinese }
+	traits = { southeast_asian_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Akew Amanah
-		Fatin
-		Javalit Jin Junying
-		Prabha
-		Qingtang
-		Samathi
-		Taiqing Teodora
-		Vara
-		Xiugu
-		Yu
+		Akew
+		Bandhavanna
+		Di
+		Fatmawati
+		Hsinbyumashin
+		Khampeng
+		Mai_Loan
+		Ros
+		Sanniang Shanziang Shih
+		Xiefen
+		Yu Yunmei
 	}
 	female_common_first_names = {
-		Adibah Akew
-		Jin Jinhong Junying
-		Kadek Ketut
-		Made Mai_Loan
-		Rafidah
+		Aishah Akew
+		Brijida
+		Chudharatana
+		Fatin
+		Junying
+		Made Megawati
+		Naw_Paw
 		Shanziang
-		Vanthy
-		Xiefen Xiugu
+		Xiugu Xuanjiao
+		Yu Yunmei
 	}
 	common_last_names = {
-		Che
-		Diwa
-		Nawng
+		Bago
+		Dong
+		Fang
+		Jin
+		Mey
+		Pak Pelmelay Peng Phonphayuhasena
 		Qiu
-		Sinn
-		Turutan
-		Xiuqing Xiuquan
-		Yatsen
-		Zicai
+		Saovabha Shen
+		Tian Tinendung Ting Turutan
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -38124,39 +38138,46 @@ hakka_southeast_asian = { # Southeast Asian-Hakka (LAN)
 	graphics = east_asian
 }
 
-hakka_indigenous_oceanic = { # Indigenous Oceanic-Hakka (LAN)
-	color = hsv { 0.6 0.44 0.03 }
+chinese_indigenous_oceanic = { # Indigenous Oceanic-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.15 0.2 0.14 }
 	religion = mahayana
-	traits = { indigenous_oceanic_heritage han_chinese }
+	traits = { indigenous_oceanic_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Gewas
-		Jiahui Jinhong
-		Kamaikui
+		Akew Analea
+		Jinhong Junying
+		Kaha Kekahili
 		Laura
-		Naata Noelene
-		Shanziang Shih
-		Taiqing Tauta
+		Maria
+		Ruawehea
+		Shih
+		Taiqing
+		Xiefen Xinyi Xiugu
+	}
+	female_common_first_names = {
+		Abigail
+		Jin Junying
+		Kamaikui Kamamalu Kina_u
+		Miriama
+		Shanziang
+		Taiqing Te_Tahuna Tuhikura
 		Xiugu Xuanjiao
 		Yu
 	}
-	female_common_first_names = {
-		Akew
-		Jiahui Jin Jinhong Junying
-		Kahiliopua Kipa
-		Mele
-		Panai Peishan
-		Qingtang
-		Taiqing Te_Kona
-		Xuanjiao
-	}
 	common_last_names = {
-		Bunurong
-		Hohopa
-		SiAman
-		Tyuienon
-		Xiuqing Xiuquan
-		Yatsen Yucheng Yunshan
-		_I_i
+		Dong
+		Hayung Ho_opi_i Hu
+		Kamakahi
+		Mensile
+		Ngapora
+		Piianaia
+		Qiu
+		Sun
+		Tian Ting Tupou
+		Waipa Wu
+		Ye
 	}
 	ethnicities = {
 		1 = polynesian
@@ -38164,43 +38185,48 @@ hakka_indigenous_oceanic = { # Indigenous Oceanic-Hakka (LAN)
 	graphics = east_asian
 }
 
-hakka_european = { # European-Hakka (LAN)
-	color = hsv { 0.75 0.92 0.15 }
+chinese_european = { # European-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.67 0.78 0.75 }
 	religion = mahayana
-	traits = { european_heritage han_chinese }
+	traits = { european_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Clementina
-		Dragojla
-		Esma Evgenia
-		Herculana
-		Jin Jinhong
-		Marinda
+		Adele_2 Akew Amanda
+		Elmarie
+		Jaroslava Jin Junying
 		Qingtang
-		Rose
-		Sanniang
-		Taiqing
+		Soteria
+		Wilhelmine
 		Xiugu Xuanjiao
+		Yunmei
+		Zdena
 	}
 	female_common_first_names = {
-		Darinka
-		Ermegaard Ester
-		Jinhong Jozefa
-		Pamelia PropI_cia
-		Rosina
+		Benedita
+		Clarissa
+		Daria
+		Jin Junying
+		Maria_Joaquina
+		Pauline Petra
 		Sanniang Shih
-		Taiqing
 		Xiefen Xuanjiao
 		Yunmei
+		Zuzana
 	}
 	common_last_names = {
-		Coffey Compes
-		Fengjia
-		Labatut
-		Marnezos
-		Puig
-		Rengan
-		Xiuqing
-		Yatsen Yongfu
+		Dong
+		Esquillan
+		Fransman
+		Jiang
+		Ma Manjarres Mergenthaler
+		Nugen
+		Sabinin Shen Sibiriak Sun
+		Tian
+		Wu
+		Ye
+		Zais
 	}
 	ethnicities = {
 		1 = caucasian
@@ -38208,41 +38234,47 @@ hakka_european = { # European-Hakka (LAN)
 	graphics = east_asian
 }
 
-hakka_south_asian = { # South Asian-Hakka (LAN)
-	color = hsv { 0.62 0.8 0.62 }
+chinese_south_asian = { # South Asian-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.3 0.37 0.55 }
 	religion = mahayana
-	traits = { south_asian_heritage han_chinese }
+	traits = { south_asian_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Anjali
-		Bibhusita
-		Maji Maryam
+		Dimple
+		Jind Jinhong
+		Kishore
+		Lata
 		Qingtang
-		Rajini Rohini
-		Sanniang Shanziang Sunita
+		Rangammal Rupamanjari
+		Sitara
 		Taiqing
-		Xiefen Xuanjiao
-		Yu
+		Xiefen Xiugu
+		Yu Yunmei
 	}
 	female_common_first_names = {
+		Gangabai Gayatri Gopikabai
+		Iffat
 		Jinhong Junying
-		Lakshmi
-		Maryam
 		Qingtang
 		Radhabai
-		Sampat Sanniang Shanziang Shih
-		Taiqing Tarana
-		Umabai
-		Yumsangbi
+		Sanniang Shanziang Sheitamala Shih
+		Usha
+		Xiefen
 	}
 	common_last_names = {
-		Bhandari
-		Gabol
-		Narayan
-		Phukan
-		Raya Rengan
-		Xiuqing
-		Yatsen Yucheng
-		Zicai
+		Aideo
+		Ban
+		Chandio
+		Doraisami
+		Fang
+		Gowda
+		Lu
+		Naidu
+		Shen Sob Sun
+		Taseer Tian Ting
+		Wei Wu
 	}
 	ethnicities = {
 		1 = indian
@@ -38250,42 +38282,45 @@ hakka_south_asian = { # South Asian-Hakka (LAN)
 	graphics = east_asian
 }
 
-hakka_african = { # African-Hakka (LAN)
-	color = hsv { 0.27 0.42 0.1 }
+chinese_african = { # African-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.76 0.4 0.31 }
 	religion = mahayana
-	traits = { african_heritage han_chinese }
+	traits = { african_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Akew Amalia_2
-		Francisca
-		Gertrudes
-		Janie
-		Nwanyieze
-		Paula
-		Sanniang Serwaa_Nyarko Shanziang Shih
-		Taiqing
+		Akew Aluat
+		Jinhong
+		Mantsebo Mariana Medina Mmanthatisi
+		Ndate_Yalla
+		Orrorro
+		Shanziang Shih
+		Xiefen
 		Yu Yunmei
 	}
 	female_common_first_names = {
-		Akew Alice
-		Jinhong
-		Khalo
-		Nandi Ndate_Yalla
-		Qingtang
-		Salama Samali Shih
-		Ugboaku
-		Xiefen Xuanjiao
-		Yunmei
+		Caroline Cristina
+		Dadji
+		Jin Jinhong
+		Kabon Kovambo
+		Nawaguma
+		Sanniang Sibusile
+		Xiefen Xiugu
+		Yu Yunmei
 	}
 	common_last_names = {
-		Dakai
-		Fengjia
-		Hanamab
-		Muhammad
-		Naweej
+		Hu
+		Jabari Jiang
+		Karikari
+		Mamili Mwale Mzilikazi
+		Pandeiro Peng
 		Qiu
-		Torkula
-		Yucheng Yunshan
-		al-Kabir
+		Rumfa
+		Tian Ting
+		Wei
+		Young
+		Zhao
 	}
 	ethnicities = {
 		1 = african
@@ -38293,43 +38328,49 @@ hakka_african = { # African-Hakka (LAN)
 	graphics = east_asian
 }
 
-hakka_north_asian = { # North Asian-Hakka (LAN)
-	color = hsv { 0.44 0.88 0.83 }
+chinese_north_asian = { # North Asian-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.07 0.74 0.38 }
 	religion = mahayana
-	traits = { north_asian_heritage han_chinese }
+	traits = { north_asian_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Haru
-		Ider
+		Anna
 		Jinhong Junying
-		Khajidsuren
+		Linggui
+		Natalia
 		Qingtang Quejing
-		Shanziang Shih
-		Taiqing
-		Umeko
-		Wanrong
-		Xingzhen Xuanjiao
+		Sanniang Shanziang Shizue
+		Tahkonanna Tuyaa
+		Xiefen Xuanjiao
 	}
 	female_common_first_names = {
-		Akew
-		Galina
+		Bayartsetseg
+		Choduraa
+		Dondogdulam
 		Haru
-		Jin
-		Natalia
-		Qingtang
-		Sainkho
-		Tahkonanna Tuyaa
-		Xiefen Xiugu
-		Yu Yunmei
-		Zoya
+		Imekanu
+		Jin Jinhong Junying
+		Linggui
+		Shih
+		Taiqing
+		Umeko
+		Xiefen Xuanjiao
 	}
 	common_last_names = {
-		Khovalyg
-		Qiu
-		Shashkov Sivtsev
-		Tserendorj
-		Xiuqing
-		Yucheng Yunshan
-		Zhanshan Zicai
+		Bilyaletdinov Bodoo
+		Fang
+		Hu
+		Isonash
+		Jiang
+		Kang_an Khovalyg
+		Ma
+		Nemtushkin
+		Peng Pinigin
+		Shen Sun
+		Wei
+		Xingde
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -38337,39 +38378,47 @@ hakka_north_asian = { # North Asian-Hakka (LAN)
 	graphics = east_asian
 }
 
-hakka_middle_eastern = { # Middle Eastern-Hakka (LAN)
-	color = hsv { 0.85 0.2 0.1 }
+chinese_middle_eastern = { # Middle Eastern-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.57 0.68 0.67 }
 	religion = mahayana
-	traits = { middle_eastern_heritage han_chinese }
+	traits = { middle_eastern_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Akew Albina
-		Jin
-		Khadija
-		Marta Munavvar
-		Nasiba
+		Arram
+		Jin Jinhong
 		Qingtang
-		Safinaz Shih Sussan
-		Taiqing
-		Xuanjiao
-		Yunmei
+		Saffet Shafira Sussan
+		Touria
+		Xiefen Xuanjiao
+		Yu Yunmei
+		Zainab Zina
 	}
 	female_common_first_names = {
-		Akew
-		Bayan Bethani
-		Ghalia
-		Jin Junying
-		Sanniang Sefika
-		Taiqing
-		Walita
-		Xiefen Xiugu
-		Zarah Zuhur
+		Aicha
+		Bagiyeh Bahiya
+		Junying
+		Maryam Munavvar
+		Qingtang
+		Sanniang Shafira Shanziang
+		Tamara
+		Xiefen Xuanjiao
+		Yu
 	}
 	common_last_names = {
-		#
-		Xiuqing Xiuquan
-		Yatsen Yongfu
-		Zaghloul Zicai
-		al-Araishi al-Nablusi al-Qalasadi
+		Abraham Ahmadbek
+		Elbaroudy
+		Jiang Jin
+		Ma
+		Qiu
+		Rasulzade
+		Shaaban Sun
+		Tian
+		Wanly
+		Ye
+		Zhao
+		al-Araishi al-Gharyani
 	}
 	ethnicities = {
 		1 = arab
@@ -38377,41 +38426,47 @@ hakka_middle_eastern = { # Middle Eastern-Hakka (LAN)
 	graphics = east_asian
 }
 
-hakka_central_asian = { # Central Asian-Hakka (LAN)
-	color = hsv { 0.26 0.12 0.54 }
+chinese_central_asian = { # Central Asian-Chinese (LAN CHI FRS YUE HNA AHU ZHI SHN GUI GNG SIH SHA XIB TPG)
+	color = hsv { 0.9 0.9 0.61 }
 	religion = mahayana
-	traits = { central_asian_heritage han_chinese }
+	traits = { central_asian_heritage sinosphere han_chinese }
+	obsessions = {
+		opium
+	}
 	male_common_first_names = {
-		Bakhargul
-		Jin Jinhong Junying
-		Latofat
-		Masrura
-		Nizoramo
-		Oyuungerel
-		Qingtang
-		Sanniang Shakardokht
-		Taiqing
-		Xuanjiao
-		Zamira
+		Akew
+		Gulrukh
+		Jin Junying
+		Medeniyet Muza
+		Nargiz
+		Sabira Shanziang Shih
+		Taiqing Tattybubu Toktayum
+		Yu
 	}
 	female_common_first_names = {
-		Aisha Akew
 		Bayartsetseg
-		Jin Jinhong
-		Mavjuda Mohlaroyim
-		Nazokat Nizoramo
-		Samal Shanziang Shih
-		Xiefen
-		Yunmei
+		Dondogdulam
+		Guljahon
+		Hazrat
+		Khajidsuren
+		Qingtang
+		Sanniang Shanziang Shih
+		Tattybubu
+		Xiugu Xuanjiao
+		Yu Yulduz
 	}
 	common_last_names = {
-		Agumov
-		Dakai
-		Maksum Masanchi
-		Qambari
-		Tukay
-		Xiuquan
-		Yatsen Yongfu Yucheng
+		Aytakov
+		Fang
+		Hu
+		Jamyan
+		Kasym Keshtmand Khoja Khusainov
+		Peng
+		Shen Sun
+		Tian
+		Wei
+		Yamasev Yanbayev
+		Zhao
 	}
 	ethnicities = {
 		1 = central_asian
@@ -39270,443 +39325,6 @@ khmer_central_asian = { # Central Asian-Khmer (CAM)
 		Sieng
 		Tinchurin Tong
 		Yamasev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-chinese_indigenous_american = { # Indigenous American-Chinese (CHI)
-	color = hsv { 0.69 0.6 0.53 }
-	religion = mahayana
-	traits = { indigenous_american_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Evelina
-		Hercilia
-		Junying
-		Kecharte
-		Margarita
-		Qingtang
-		Shanziang Shih
-		Tishynah Tonarcy
-		Woryi
-		Xiefen Xiugu Xuanjiao
-	}
-	female_common_first_names = {
-		Emilia
-		Felipa
-		Helene_2
-		Junying
-		Laureana
-		Qingtang
-		Ramita
-		Sanniang Shanziang Shih
-		Teresa Topahhdewin
-		Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Bernardino
-		Dong
-		Fang
-		Hicks Hu
-		Jin
-		Kohkophapi
-		Levinanco Lu
-		Naat_aa
-		Piugattuk Puri
-		Qiu
-		Tehee Tian
-		Wu
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-chinese_southeast_asian = { # Southeast Asian-Chinese (CHI)
-	color = hsv { 0.09 0.58 0.37 }
-	religion = mahayana
-	traits = { southeast_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Bandhavanna
-		Di
-		Fatmawati
-		Hsinbyumashin
-		Khampeng
-		Mai_Loan
-		Ros
-		Sanniang Shanziang Shih
-		Xiefen
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Aishah Akew
-		Brijida
-		Chudharatana
-		Fatin
-		Junying
-		Made Megawati
-		Naw_Paw
-		Shanziang
-		Xiugu Xuanjiao
-		Yu Yunmei
-	}
-	common_last_names = {
-		Bago
-		Dong
-		Fang
-		Jin
-		Mey
-		Pak Pelmelay Peng Phonphayuhasena
-		Qiu
-		Saovabha Shen
-		Tian Tinendung Ting Turutan
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-chinese_indigenous_oceanic = { # Indigenous Oceanic-Chinese (CHI)
-	color = hsv { 0.15 0.2 0.14 }
-	religion = mahayana
-	traits = { indigenous_oceanic_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew Analea
-		Jinhong Junying
-		Kaha Kekahili
-		Laura
-		Maria
-		Ruawehea
-		Shih
-		Taiqing
-		Xiefen Xinyi Xiugu
-	}
-	female_common_first_names = {
-		Abigail
-		Jin Junying
-		Kamaikui Kamamalu Kina_u
-		Miriama
-		Shanziang
-		Taiqing Te_Tahuna Tuhikura
-		Xiugu Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Dong
-		Hayung Ho_opi_i Hu
-		Kamakahi
-		Mensile
-		Ngapora
-		Piianaia
-		Qiu
-		Sun
-		Tian Ting Tupou
-		Waipa Wu
-		Ye
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-chinese_european = { # European-Chinese (CHI)
-	color = hsv { 0.67 0.78 0.75 }
-	religion = mahayana
-	traits = { european_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Adele_2 Akew Amanda
-		Elmarie
-		Jaroslava Jin Junying
-		Qingtang
-		Soteria
-		Wilhelmine
-		Xiugu Xuanjiao
-		Yunmei
-		Zdena
-	}
-	female_common_first_names = {
-		Benedita
-		Clarissa
-		Daria
-		Jin Junying
-		Maria_Joaquina
-		Pauline Petra
-		Sanniang Shih
-		Xiefen Xuanjiao
-		Yunmei
-		Zuzana
-	}
-	common_last_names = {
-		Dong
-		Esquillan
-		Fransman
-		Jiang
-		Ma Manjarres Mergenthaler
-		Nugen
-		Sabinin Shen Sibiriak Sun
-		Tian
-		Wu
-		Ye
-		Zais
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-chinese_south_asian = { # South Asian-Chinese (CHI)
-	color = hsv { 0.3 0.37 0.55 }
-	religion = mahayana
-	traits = { south_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Dimple
-		Jind Jinhong
-		Kishore
-		Lata
-		Qingtang
-		Rangammal Rupamanjari
-		Sitara
-		Taiqing
-		Xiefen Xiugu
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Gangabai Gayatri Gopikabai
-		Iffat
-		Jinhong Junying
-		Qingtang
-		Radhabai
-		Sanniang Shanziang Sheitamala Shih
-		Usha
-		Xiefen
-	}
-	common_last_names = {
-		Aideo
-		Ban
-		Chandio
-		Doraisami
-		Fang
-		Gowda
-		Lu
-		Naidu
-		Shen Sob Sun
-		Taseer Tian Ting
-		Wei Wu
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-chinese_african = { # African-Chinese (CHI)
-	color = hsv { 0.76 0.4 0.31 }
-	religion = mahayana
-	traits = { african_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew Aluat
-		Jinhong
-		Mantsebo Mariana Medina Mmanthatisi
-		Ndate_Yalla
-		Orrorro
-		Shanziang Shih
-		Xiefen
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Caroline Cristina
-		Dadji
-		Jin Jinhong
-		Kabon Kovambo
-		Nawaguma
-		Sanniang Sibusile
-		Xiefen Xiugu
-		Yu Yunmei
-	}
-	common_last_names = {
-		Hu
-		Jabari Jiang
-		Karikari
-		Mamili Mwale Mzilikazi
-		Pandeiro Peng
-		Qiu
-		Rumfa
-		Tian Ting
-		Wei
-		Young
-		Zhao
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-chinese_north_asian = { # North Asian-Chinese (CHI)
-	color = hsv { 0.07 0.74 0.38 }
-	religion = mahayana
-	traits = { north_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Anna
-		Jinhong Junying
-		Linggui
-		Natalia
-		Qingtang Quejing
-		Sanniang Shanziang Shizue
-		Tahkonanna Tuyaa
-		Xiefen Xuanjiao
-	}
-	female_common_first_names = {
-		Bayartsetseg
-		Choduraa
-		Dondogdulam
-		Haru
-		Imekanu
-		Jin Jinhong Junying
-		Linggui
-		Shih
-		Taiqing
-		Umeko
-		Xiefen Xuanjiao
-	}
-	common_last_names = {
-		Bilyaletdinov Bodoo
-		Fang
-		Hu
-		Isonash
-		Jiang
-		Kang_an Khovalyg
-		Ma
-		Nemtushkin
-		Peng Pinigin
-		Shen Sun
-		Wei
-		Xingde
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-chinese_middle_eastern = { # Middle Eastern-Chinese (CHI)
-	color = hsv { 0.57 0.68 0.67 }
-	religion = mahayana
-	traits = { middle_eastern_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Arram
-		Jin Jinhong
-		Qingtang
-		Saffet Shafira Sussan
-		Touria
-		Xiefen Xuanjiao
-		Yu Yunmei
-		Zainab Zina
-	}
-	female_common_first_names = {
-		Aicha
-		Bagiyeh Bahiya
-		Junying
-		Maryam Munavvar
-		Qingtang
-		Sanniang Shafira Shanziang
-		Tamara
-		Xiefen Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Abraham Ahmadbek
-		Elbaroudy
-		Jiang Jin
-		Ma
-		Qiu
-		Rasulzade
-		Shaaban Sun
-		Tian
-		Wanly
-		Ye
-		Zhao
-		al-Araishi al-Gharyani
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-chinese_central_asian = { # Central Asian-Chinese (CHI)
-	color = hsv { 0.9 0.9 0.61 }
-	religion = mahayana
-	traits = { central_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Gulrukh
-		Jin Junying
-		Medeniyet Muza
-		Nargiz
-		Sabira Shanziang Shih
-		Taiqing Tattybubu Toktayum
-		Yu
-	}
-	female_common_first_names = {
-		Bayartsetseg
-		Dondogdulam
-		Guljahon
-		Hazrat
-		Khajidsuren
-		Qingtang
-		Sanniang Shanziang Shih
-		Tattybubu
-		Xiugu Xuanjiao
-		Yu Yulduz
-	}
-	common_last_names = {
-		Aytakov
-		Fang
-		Hu
-		Jamyan
-		Kasym Keshtmand Khoja Khusainov
-		Peng
-		Shen Sun
-		Tian
-		Wei
-		Yamasev Yanbayev
-		Zhao
 	}
 	ethnicities = {
 		1 = central_asian
@@ -63693,391 +63311,6 @@ miao_central_asian = { # Central Asian-Miao (QIA)
 	graphics = east_asian
 }
 
-min_indigenous_american = { # Indigenous American-Min (FRS)
-	color = hsv { 0.18 0.92 0.68 }
-	religion = mahayana
-	traits = { indigenous_american_heritage han_chinese }
-	male_common_first_names = {
-		Akew Angelica
-		Chony Concepcion
-		Elena
-		Jin Jinhong Junying
-		Margarita
-		Savina Shanziang
-		Taiqing
-		Wakhan_Inazin_Win
-		Xiugu
-	}
-	female_common_first_names = {
-		Akew
-		Bartolina
-		Claudia
-		Freda
-		Jin Junying
-		Kaniehtiio
-		Otellie
-		Shirley
-		Taiqing Theresa
-		Xiefen Xiugu Xuanjiao
-	}
-	common_last_names = {
-		Bravo
-		Fu
-		Haymond Huiyin Huste
-		Nai-siong
-		Suarez
-		Tucker
-		Xin
-		Zexu
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-min_southeast_asian = { # Southeast Asian-Min (FRS)
-	color = hsv { 0.7 0.35 0.42 }
-	religion = mahayana
-	traits = { southeast_asian_heritage han_chinese }
-	male_common_first_names = {
-		Adibah Adorndibyanibha
-		Ketut
-		Made Megawati
-		Nan_Ni_Ni
-		Qingtang
-		Sanniang Shih
-		Taiqing
-		Vara
-		Xiugu Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Akew
-		Bandhavanna Bunlei
-		Charm
-		Faridah
-		Jin Junying
-		Laisa
-		Mey
-		Qingtang
-		Shih
-		Vara
-		Xiugu Xuanjiao
-	}
-	common_last_names = {
-		Bago Bako Baochen
-		Debang
-		Nee Nhkum
-		Ongkili
-		Polphantin
-		Shu
-		Xin
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-min_indigenous_oceanic = { # Indigenous Oceanic-Min (FRS)
-	color = hsv { 0.2 0.86 0.65 }
-	religion = mahayana
-	traits = { indigenous_oceanic_heritage han_chinese }
-	male_common_first_names = {
-		Haupa
-		Jin Junying
-		Kahupeka Kaliko
-		Mindup
-		Namahana
-		Qingtang
-		Shih
-		Whakaawi
-		Xiefen Xiugu
-		Yamup Yunmei
-	}
-	female_common_first_names = {
-		Ado
-		Biho
-		Kahiliopua Kalitiang
-		Mele Mona
-		Pauahi
-		Qingtang
-		Shanziang
-		Xiefen Xiugu Xuanjiao
-		Yu Yunmei
-	}
-	common_last_names = {
-		Debang
-		Ma_ufanga Mullagh
-		Nai-siong Namoriki Nee
-		Sasala Shu
-		Tao
-		Zexu
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-min_european = { # European-Min (FRS)
-	color = hsv { 0.67 0.91 0.12 }
-	religion = mahayana
-	traits = { european_heritage han_chinese }
-	male_common_first_names = {
-		Blandine
-		Carlota
-		Enriqueta
-		Iulia
-		Jacobine Jin Junying
-		Modeste
-		Pizchine
-		Shih
-		Xiefen Xuanjiao
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Akew
-		Brigitta
-		Cora
-		Emilia
-		Junying
-		Marcia
-		Nadazhda
-		Roosje
-		Sanniang Shanziang Shih
-		Winifred
-		Xiefen
-		Yu
-	}
-	common_last_names = {
-		Baochen Baozhen Bettschart Bleidorn Boza
-		Cardena
-		Huiyin
-		Lacoste
-		Sen
-		Zexu
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-min_south_asian = { # South Asian-Min (FRS)
-	color = hsv { 0.71 0.6 0.81 }
-	religion = mahayana
-	traits = { south_asian_heritage han_chinese }
-	male_common_first_names = {
-		Ahilyabai Akew
-		Firoza
-		Junying
-		Marudhar
-		Qingtang
-		Saraswati Shih Sitara Syeda
-		Usha
-		Xuanjiao
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Akew
-		Chindodi
-		Divyeshwari
-		Gopikabai
-		Jin Jind Jinhong
-		Lata
-		Rani
-		Sanniang Shanziang Shih
-		Xiefen
-		Yakada
-	}
-	common_last_names = {
-		Akaba Ali
-		Baochen
-		Damjee
-		Fu
-		Nai-siong Nalwa
-		Sen Shu
-		Valmiki
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-min_african = { # African-Min (FRS)
-	color = hsv { 0.93 0.59 0.62 }
-	religion = mahayana
-	traits = { african_heritage han_chinese }
-	male_common_first_names = {
-		Akew
-		Carolyn
-		Jin Josefina
-		Lena
-		Mabamba
-		Ngina
-		Qingtang
-		Samia Shih Susan
-		Xiefen Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Akew
-		Hwanjile
-		Jinhong Junying
-		Kankazi
-		Mulikat
-		Nwametu Nyamazana
-		Sanniang Siti Susan
-		Xiefen Xiugu
-		Yunmei
-	}
-	common_last_names = {
-		Baozhen
-		Debang
-		Equiano
-		Huiyin
-		Mbewe Mujahid
-		Nee
-		Oku
-		Shu
-		Yohannes
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-min_north_asian = { # North Asian-Min (FRS)
-	color = hsv { 0.05 0.42 0.09 }
-	religion = mahayana
-	traits = { north_asian_heritage han_chinese }
-	male_common_first_names = {
-		Belek-maa
-		Chudur
-		Ider
-		Jinhong
-		Quejing
-		Sanniang Shanziang
-		Tahkonanna Taiqing
-		Xiefen
-		Yaeko Yu Yunmei
-		Zoya
-	}
-	female_common_first_names = {
-		Dondogdulam
-		Haru
-		Jinhong Junying
-		Qingtang
-		Sainkho Sanniang Sardana Shih Shizue
-		Wengjing
-		Xuanjiao
-		Yunmei
-		Zoya
-	}
-	common_last_names = {
-		Ando
-		Baochen
-		Debang
-		Nulgynet
-		Sen Shaimiev
-		Toka
-		Xiangying Xin
-		Zexu
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-min_middle_eastern = { # Middle Eastern-Min (FRS)
-	color = hsv { 0.51 0.66 0.97 }
-	religion = mahayana
-	traits = { middle_eastern_heritage han_chinese }
-	male_common_first_names = {
-		Aaliyah Akew
-		Fatima
-		Ghazaleh
-		Jinhong Junying
-		Melek
-		Nahrin Nazli
-		Shih
-		Walita
-		Xiefen Xuanjiao
-		Yunmei
-	}
-	female_common_first_names = {
-		Aicha Anoush
-		Bayan
-		Fahda Fatma
-		Jinhong
-		Shamura Shih
-		Tafika
-		Xiefen Xiugu Xuanjiao
-		Yu Yunmei
-	}
-	common_last_names = {
-		Bajjah Baochen Bey
-		Debang
-		Esfahani
-		Khaldon
-		Nai-siong
-		Shu
-		Xin
-		ibn_Ishaq
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-min_central_asian = { # Central Asian-Min (FRS)
-	color = hsv { 0.34 0.09 0.28 }
-	religion = mahayana
-	traits = { central_asian_heritage han_chinese }
-	male_common_first_names = {
-		Akew
-		Bakhargul Balzhan
-		Dilraba
-		Gozel Guljahon
-		Jin Junying
-		Qingtang
-		Samal Shanziang
-		Taiqing Tursunoy
-		Xiefen
-	}
-	female_common_first_names = {
-		Gulimina Gulnazar
-		Hazrat
-		Junying
-		Khursheda
-		Mavjuda
-		Riza
-		Sabira Sanniang Shanziang Shih
-		Xiefen Xuanjiao
-		Yunmei
-	}
-	common_last_names = {
-		Aytakov
-		Baochen Baozhen
-		Jamyan
-		Khusainov
-		Nai-siong
-		Shoshak-ula Shu
-		Tinchurin
-		Xin
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
 yi_indigenous_american = { # Indigenous American-Yi (YUN)
 	color = hsv { 0.05 0.77 0.31 }
 	religion = animist
@@ -64494,425 +63727,6 @@ yi_central_asian = { # Central Asian-Yi (YUN)
 		Sultan-Galiev Sun
 		Ting
 		Wei Wu
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-yue_indigenous_american = { # Indigenous American-Yue (YUE)
-	color = hsv { 0.43 0.13 0.6 }
-	religion = mahayana
-	traits = { indigenous_american_heritage han_chinese }
-	male_common_first_names = {
-		Adela
-		Celsa
-		Elena Eliza
-		Gowongo Grace
-		Jinhong Junying
-		Polikissut
-		Qingtang
-		Sanniang Shanziang
-		Taiqing
-		Yu
-	}
-	female_common_first_names = {
-		Akew
-		Beatrice
-		Gahonnoneh
-		Haya
-		Jinhong
-		Lydia
-		MayataakwipiiwehS_i
-		Paula
-		Sanniang Shanziang Shih
-		Woryi
-		Xiugu Xuanjiao
-	}
-	common_last_names = {
-		Cajahuanca
-		Hernandez
-		Ixtlilxochitl
-		Jiang Jin
-		Manning Motso
-		Peng Potter Pritchett
-		Qiu
-		Shen Sun
-		Ting Torga
-		Wu
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-yue_southeast_asian = { # Southeast Asian-Yue (YUE)
-	color = hsv { 0.59 0.0 0.83 }
-	religion = mahayana
-	traits = { southeast_asian_heritage han_chinese }
-	male_common_first_names = {
-		Abbhantripaja Adibah Aishah Akew
-		Jinhong
-		Kadek
-		Naw_Paw
-		Qingtang
-		Samathi Shih
-		Taiqing
-		Yu Yunmei
-		Zuhur
-	}
-	female_common_first_names = {
-		Adorndibyanibha Akew
-		Di
-		Jin Junying
-		Kham-Oun
-		Mey
-		Nengah
-		Sanniang Shanziang Soimah
-		Thin
-		Xiugu
-		Yunmei
-	}
-	common_last_names = {
-		Dong
-		Hu
-		Kompyang Kye
-		Leng
-		Ma Mabini
-		Nan
-		Peng Phahonyothin
-		Raja_Ahmad
-		Sun
-		Tian
-		Wei
-		Ye Yuktanandana
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-yue_indigenous_oceanic = { # Indigenous Oceanic-Yue (YUE)
-	color = hsv { 0.57 0.39 0.09 }
-	religion = mahayana
-	traits = { indigenous_oceanic_heritage han_chinese }
-	male_common_first_names = {
-		Ahia
-		Eibiaun Elizabeth
-		Jinhong
-		Kahiliopua Kauwahine
-		Lanihau
-		Qingtang
-		Shih
-		Taiqing Te_Marama
-		Xuanjiao
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Ana
-		Jin Jinhong Junying
-		Kahiliopua Kala Kusui
-		Maile
-		Pauahi Pomare
-		Taiqing
-		Xiefen
-		Yu Yunmei
-	}
-	common_last_names = {
-		Aki
-		Banuve
-		Dong
-		Fang
-		Jiang
-		Lakeba
-		Ma Maeakafa
-		Peng
-		Siqeya Sun
-		Tian Ting Tuabayi Tuwana Tyuienon
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-yue_european = { # European-Yue (YUE)
-	color = hsv { 0.8 0.83 0.91 }
-	religion = mahayana
-	traits = { european_heritage han_chinese }
-	male_common_first_names = {
-		Aletta
-		Fanny
-		Jin Junying
-		Laureana
-		Martina
-		Olive
-		Sanniang Shanziang Shih Stefania
-		Theodora
-		Xiugu
-		Yunmei
-	}
-	female_common_first_names = {
-		Akew Alva
-		Charlotte
-		Eveline
-		Jinhong
-		Minerva
-		Nino
-		Qingtang
-		Samra Shanziang Shih
-		Taiqing
-		Xuanjiao
-		Zacharati
-	}
-	common_last_names = {
-		Barreto Berry
-		Cruikshank
-		Fang
-		Gregoric
-		Jiang
-		Lefebvre
-		Ma
-		Permillion
-		Shen
-		Ting
-		Wei Wu
-		Yordanov
-		Zhao
-		van_den_Berg
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-yue_south_asian = { # South Asian-Yue (YUE)
-	color = hsv { 0.47 0.2 0.37 }
-	religion = mahayana
-	traits = { south_asian_heritage han_chinese }
-	male_common_first_names = {
-		Anuradha Asha
-		Fahmida
-		Haripriya
-		Jind Junying
-		Shanziang Sheorajvati Shih
-		Taiqing Tarana
-		Xiefen Xiugu Xuanjiao
-	}
-	female_common_first_names = {
-		Akew
-		Bhawana
-		Fahmida Fateh
-		Jin Jinhong Junying
-		Kamlesh Kuranganayani
-		Qingtang
-		Radhabai
-		Taiqing
-		Xiefen
-		Yakada
-	}
-	common_last_names = {
-		Baro Bhandari Bulfati
-		Dalawa Dong
-		Hu
-		Jin
-		Nalwa
-		Qiu
-		Rajadhirajasimha Rayanna
-		Shen Solanki
-		Wu
-		Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-yue_african = { # African-Yue (YUE)
-	color = hsv { 0.69 0.54 0.79 }
-	religion = mahayana
-	traits = { african_heritage han_chinese }
-	male_common_first_names = {
-		Adesemi Aissa Akew
-		Inankinso
-		Jin
-		Moussa Mussasa
-		Neema Nozamile
-		Sanniang Shanziang
-		Xiefen Xiugu Xuanjiao
-	}
-	female_common_first_names = {
-		Ida
-		Josefina Junying
-		Laakeeri
-		Octavia
-		Sanniang Shih Sy
-		Taiqing Trinidad
-		Wema
-		Xiefen Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Atobatele
-		Bakgalakgadi Barclay
-		Fang
-		Garnet
-		Hu
-		Jiang
-		Lu
-		Ma Mwamba
-		Panyin Pinchback
-		Ting
-		Wei
-		Ye
-		Zedoko
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-yue_north_asian = { # North Asian-Yue (YUE)
-	color = hsv { 0.5 0.75 0.08 }
-	religion = mahayana
-	traits = { north_asian_heritage han_chinese }
-	male_common_first_names = {
-		Akew Anna
-		Belek-maa
-		Jinhong
-		Natalia
-		Osku-saar
-		Sardana Shih
-		Xiefen Xingzhen Xuanjiao
-		Yu Yunmei
-		Zoya
-	}
-	female_common_first_names = {
-		Anna
-		Bayartsetseg
-		Dondogdulam
-		Jinhong Junying
-		Kara-Kat Khertek
-		Natalia
-		Sanniang Shanziang Shih
-		Taiqing
-		Xiugu
-		Yaeko
-	}
-	common_last_names = {
-		Amar Ando Aterui
-		Jiang Jin
-		Keutoranke
-		Linge
-		Ma
-		Peng
-		Qiu
-		Sat Sukhbaatar
-		Tomorbaatar
-		Wu
-		Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-yue_middle_eastern = { # Middle Eastern-Yue (YUE)
-	color = hsv { 0.34 0.7 0.04 }
-	religion = mahayana
-	traits = { middle_eastern_heritage han_chinese }
-	male_common_first_names = {
-		Anoush Aziza
-		Batoul
-		Iffat
-		Junying
-		Marjane
-		Saffet Sanniang Shirin
-		Xiefen Xiugu Xuanjiao
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Asieh
-		Bethani
-		Hamida
-		Jinhong Junying
-		Khalida
-		Maha Maria Marjane
-		Shih
-		Taiqing
-		Xiefen Xiugu
-		Yu
-	}
-	common_last_names = {
-		Buldan
-		Edigar
-		Hu
-		Jiang
-		Karayilan
-		Lu
-		Ma
-		Peng
-		Qasimzade
-		Shen Sun
-		Wanly
-		Zhao
-		al-Baitar al-Jazuli al-Qudsi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-yue_central_asian = { # Central Asian-Yue (YUE)
-	color = hsv { 0.99 0.73 0.41 }
-	religion = mahayana
-	traits = { central_asian_heritage han_chinese }
-	male_common_first_names = {
-		Bayartsetseg
-		Jin
-		Mohlaroyim
-		Nargiz
-		Qingtang
-		Samal Sanniang Shaima Shanziang Sonomyn
-		Taiqing
-		Xiugu
-		Yunmei
-		Zeyneb
-	}
-	female_common_first_names = {
-		Aisha Aksoltan Asylgul
-		Ghazala
-		Irina
-		Jin
-		Qingtang
-		Sanniang Shakardokht Shanziang Sima
-		Xiefen Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Damolla
-		Gizzat
-		Hu
-		Jin
-		Kasym
-		Muhammad_uli
-		Naqshbandi
-		Peng
-		Qiu Qurbani
-		Shen
-		Taunsvi Tian Ting
-		Wei
-		Yanbayev
 	}
 	ethnicities = {
 		1 = central_asian
@@ -73889,1827 +72703,6 @@ eot_central_asian = { # Central Asian-Transjordanians (EOT)
 		1 = central_asian
 	}
 	graphics = arabic
-}
-
-han_indigenous_american = { # Indigenous American-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.42 0.05 0.58 }
-	religion = mahayana
-	traits = { indigenous_american_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew Antonia
-		Frances
-		Gregoria
-		Ines Inez Isabel
-		Jinhong
-		Qingtang
-		Rosalie
-		Sanniang
-		Xiefen Xuanjiao
-		Yunmei
-	}
-	female_common_first_names = {
-		Akew
-		Evelina
-		Jinhong Julie
-		Louise
-		Marta
-		Rosella
-		Sanniang Sara Shih
-		Taiqing
-		Woryi
-		Xiefen Xuanjiao
-	}
-	common_last_names = {
-		Buck
-		Espejo
-		Jin
-		Lu
-		Ma Mays Morales Motsai
-		Qiu
-		Thankja Ting Torga Tupinamba
-		Wei Wu
-		Zhao
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-han_southeast_asian = { # Southeast Asian-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.92 0.22 0.2 }
-	religion = mahayana
-	traits = { southeast_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Jin Jinhong
-		Kham-Oun Khamune
-		Librada
-		Shanziang Shih Sulafa
-		Teodora
-		Vara
-		Wayan_Balik
-		Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Adibah Akew Aminah
-		Di
-		Hinh
-		Junying
-		Mai
-		Nan_Ni_Ni Naw_Paw
-		Shih
-		Taiqing
-		Xuanjiao
-		Yu Yunmei
-	}
-	common_last_names = {
-		Basa
-		Diaz_2 Dimaporo
-		Fang
-		Hu Hutasingha
-		Pasi Peng Praband
-		Qiu
-		Suka Sumontame
-		Wei Wu
-		Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-han_indigenous_oceanic = { # Indigenous Oceanic-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.0 0.44 0.7 }
-	religion = mahayana
-	traits = { indigenous_oceanic_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Abigail
-		Haleloke
-		Igay
-		Jinhong Junying
-		Miriama
-		Na_awa Naata
-		Sanniang Shanziang
-		Taiqing Tuhikura
-		Xiugu
-		Yu
-	}
-	female_common_first_names = {
-		Akew
-		Eibiaun Elizabeth
-		Junying
-		Kaliko
-		Manjula Miriama
-		Ruawehea
-		Salote Shanziang Shih
-		Taiqing
-		Xiefen
-		Yunmei
-	}
-	common_last_names = {
-		Fang
-		Hortense
-		Jiang
-		Kekuku Kosang
-		Lahilahi
-		Ma
-		Pavao Peng Punahoa
-		Ryuzo
-		Tian Tuabayi
-		Wei
-		Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-han_european = { # European-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.32 0.06 0.48 }
-	religion = mahayana
-	traits = { european_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew Alva Antoneta Aurelija
-		Eurydice
-		Florena
-		Juana
-		Lizete
-		Qingtang
-		Sanniang Shih
-		Taiqing
-		Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Adelaida Akew Alcira
-		Ernestine
-		Gabriella Guzeppa
-		Jin Junying Justina
-		Qingtang
-		Shanziang Shih
-		Tereza
-		Xiugu
-	}
-	common_last_names = {
-		Berger
-		Dong
-		Fortescue Fumaz
-		Gilchrist
-		Hepp Hu
-		Kaldager
-		Peng
-		Qiu
-		Shen
-		Tian Ting
-		Vika Voinard
-		Wei
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-han_south_asian = { # South Asian-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.82 0.74 1.0 }
-	religion = mahayana
-	traits = { south_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Anuradha
-		Durga
-		Fahmida
-		Jin Jinhong
-		Malati Marudhar
-		Nidhi
-		Sanniang Shih
-		Tehmina
-		Xiugu Xuanjiao
-		Yunmei
-	}
-	female_common_first_names = {
-		Datar
-		Giribala
-		Junying
-		Maji Mehtab
-		Rajini
-		Sanjukta Sanniang Shanziang
-		Taiqing Thangamma
-		Xiefen Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Baro
-		Devi
-		Hu
-		Jin
-		Kalash
-		Ma Mulraj
-		Peng
-		Qasim_Ali Qiu
-		Rajapopalachari
-		Shen Singh
-		Tian
-		Vaghela
-		Wei
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-han_african = { # African-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.31 0.67 0.71 }
-	religion = mahayana
-	traits = { african_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Bourkou
-		Cubah
-		Fatime
-		Jilfidan Jin Jinhong Junying
-		Kalsoume
-		Mthaniya
-		Qingtang
-		Shih Soukda
-		Xiugu Xuanjiao
-	}
-	female_common_first_names = {
-		Carolyn
-		Jin Jinhong
-		Ngqumbazi Nizpah Nwanyieze
-		Ririkumutima
-		Samia Sanniang Sarah
-		Xiefen Xiugu Xuanjiao
-		Yunmei
-	}
-	common_last_names = {
-		Balete
-		Dekiye
-		Fang
-		Gamab
-		Jiang
-		Lu
-		Madiou Musa_Quanto Muyila Mzilikazi
-		Rwogera
-		Shen Sun
-		Tian
-		Wu
-		Ye
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-han_north_asian = { # North Asian-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.06 0.37 0.45 }
-	religion = mahayana
-	traits = { north_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Belek Belek-maa
-		Huixing
-		Jinhong
-		Linggui
-		Natalia
-		Qingtang Quejing
-		Shih Sonomyn
-		Xiugu
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Belek-maa
-		Dondogdulam
-		Jin
-		Khajidsuren
-		Linggui
-		Natalia
-		Oyuungerel
-		Qingtang
-		Taiqing
-		Wanrong
-		Xiefen Xiugu
-		Yu Yunmei
-	}
-	common_last_names = {
-		Chagdarjav
-		Damdinbazar
-		Fang
-		Hu
-		Jin
-		Kang_an Khovalyg
-		Munzuk
-		Qiu
-		Shangzhi Shashkov
-		Tian Ting
-		Wei
-		Xingde
-		Zhao
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-han_middle_eastern = { # Middle Eastern-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.81 0.16 0.89 }
-	religion = mahayana
-	traits = { middle_eastern_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Aaliyah Akew
-		Emina
-		Hediya
-		Jin Jinhong
-		Maha
-		Nuriyya
-		Sanniang
-		Tafika Taiqing
-		Xiefen Xiugu
-		Zainab
-	}
-	female_common_first_names = {
-		Akew
-		Emina
-		Fayza
-		Ghaliyya
-		Hamida Huda
-		Kap-Ipha
-		Qingtang
-		Sanniang Shanziang
-		Taiqing
-		Walita
-		Xiugu
-		Yunmei
-	}
-	common_last_names = {
-		Airom
-		Chemiakin
-		Dong
-		Fang
-		Jahanbani
-		Lu
-		Peng
-		Shahbakhti Sun
-		Taymur Tian Ting
-		Wu
-		al-Mawsili al-Shami al-Shawiyyati
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-han_central_asian = { # Central Asian-Han (HNA AHU ZHI SHN GUI SIH SHA)
-	color = hsv { 0.95 0.82 0.49 }
-	religion = mahayana
-	traits = { central_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew Asylgul
-		Gulimina
-		Junying
-		Khursheda Kiran
-		Mohlaroyim
-		Qingtang
-		Sanniang Shanziang Shih Sima
-		Tursunoy
-		Xiugu
-	}
-	female_common_first_names = {
-		Akew
-		Bayan
-		Fatema
-		Jinhong
-		Khajidsuren
-		Medeniyet
-		Nargiz
-		Shih
-		Taiqing Tattybubu Tuyaa
-		Xiugu
-		Yu Yunmei
-	}
-	common_last_names = {
-		Agumov
-		Babajan Bayramov Bodoo
-		Dong
-		Fang
-		Hamdan
-		Keshtmand
-		Lu
-		Muhammad_uli
-		Qiu
-		Sukhbaatar Sun
-		Ting
-		Wu
-		Zhao
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-gng_indigenous_american = { # Indigenous American-Da Cheng (GNG)
-	color = hsv { 0.57 0.93 0.74 }
-	religion = mahayana
-	traits = { indigenous_american_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Delilah
-		Joana Junying
-		Nilda
-		Rosa
-		Sanniang Shih
-		Taiqing Toepay
-		Verna Violeta
-		Xiefen
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Blance
-		Casimira
-		Elena
-		Jin Jinhong
-		Polikissut
-		Rowena
-		Sadie Sanniang Shanziang
-		Wahnenauhi
-		Xiugu
-		Yu Yunmei
-	}
-	common_last_names = {
-		Beaver
-		Choc Coppinger
-		Falling Fang
-		Honyestewa Hu
-		Jiang Jin
-		Ma
-		Peck Peng
-		Qiu
-		Swimmer
-		Tamoios
-		Ye
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-gng_southeast_asian = { # Southeast Asian-Da Cheng (GNG)
-	color = hsv { 0.33 0.61 0.5 }
-	religion = mahayana
-	traits = { southeast_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Hinh
-		Jin Junying
-		Laisa
-		Naw_Paw
-		Pheng
-		Qingtang
-		Thanh Thin Trinidad
-		Xiugu Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Akew
-		Di
-		Jin Jinhong
-		Khampinh
-		Laisa
-		Made
-		Qingtang
-		Soepiah Supayalat
-		Xiefen Xiugu
-		Yu
-		Zaleha
-	}
-	common_last_names = {
-		Berasa
-		Emiruddin
-		Hu
-		Jiang Jin
-		Ma Meka
-		Ne_Myo
-		Qiu
-		Ratang Riwut
-		Shen
-		Than
-		Vong
-		Wu
-		Zhao
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-gng_indigenous_oceanic = { # Indigenous Oceanic-Da Cheng (GNG)
-	color = hsv { 0.93 0.53 0.23 }
-	religion = mahayana
-	traits = { indigenous_oceanic_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Jinhong Junying
-		Kahupeka Kaliko
-		Maile
-		Na_awa
-		Sarojini Shih
-		Tain Taiqing Te_Tahuna
-		Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Ado Akew Alanieta
-		Junying
-		Kahiliopua
-		Namahana
-		Pacidal Papapaunauapu
-		Qingtang
-		Sanniang Shih
-		Xiefen Xinyi
-		Yunmei
-	}
-	common_last_names = {
-		Dong
-		Ho_opi_i Hu
-		Jin
-		Lu
-		Nahakuelua Nahinu Namoriki
-		Qiu
-		Shen Shiqatafu Sun
-		Tetabo Tian Tuabayi
-		Wonga
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-gng_european = { # European-Da Cheng (GNG)
-	color = hsv { 0.33 0.51 0.31 }
-	religion = mahayana
-	traits = { european_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		ElisabE_t
-		Junying
-		Karolina
-		Lavilla
-		Nina
-		Pastoriza
-		Qingtang
-		Sanniang
-		Taiqing Tatiana
-		Xuanjiao
-		Yu Yunmei
-		Zulima
-	}
-	female_common_first_names = {
-		Akew
-		Blanche
-		Duminka
-		Jinhong Jutta
-		Kajsa
-		Maria_Anna May
-		Sanniang Selina Shih
-		Taiqing
-		Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Caspersson Coutenceau
-		Fang
-		Hu
-		Ingalls
-		Jiang Jin
-		Kirk
-		Martin
-		Peng
-		Remenyi Rossi
-		Sun
-		Ye
-		Zeerleder Zhao
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-gng_south_asian = { # South Asian-Da Cheng (GNG)
-	color = hsv { 0.12 0.4 0.4 }
-	religion = mahayana
-	traits = { south_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Durga
-		Fateh
-		Gayatri
-		Jin Jinhong
-		Kamlesh
-		Rangammal
-		Shanziang Shih
-		Taiqing Tarana Tehmina
-		Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Akew Anandibai Asma
-		Jinhong
-		Radhabai
-		Sampat Savita Shanziang Sheitamala Shih
-		Taiqing Thangamma
-		Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Ban
-		Hu
-		Jin
-		Kesavadas Kolhi
-		Lu
-		Nalwa Nayudu
-		Parmar Peng
-		Shen Solanki
-		Tian
-		Wei Wu
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-gng_african = { # African-Da Cheng (GNG)
-	color = hsv { 0.56 0.68 0.94 }
-	religion = mahayana
-	traits = { african_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Adelia Aisha
-		Celestina
-		Dandara
-		Jin Jinhong Junying
-		Moza Musue
-		Sanniang
-		Tembandumba
-		Xiefen Xiugu
-		Yunmei
-	}
-	female_common_first_names = {
-		Celestina Chima
-		Fatim Fatimah Felipa
-		Guilly
-		Jinhong Junying
-		Khalo
-		Sanniang
-		Taiqing
-		Xuanjiao
-		Yu Yunmei
-	}
-	common_last_names = {
-		Aragao
-		Conze
-		Dartiguenave Dhoobow
-		Fang Fidalgo
-		Hammuda
-		Jin
-		Orshi
-		Peng
-		Shen Sun
-		Tian Ting
-		Zhao
-		nyasoro
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-gng_north_asian = { # North Asian-Da Cheng (GNG)
-	color = hsv { 0.12 0.29 0.89 }
-	religion = mahayana
-	traits = { north_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Huixing
-		Ider
-		Junying
-		Osku-saar
-		Qingtang Quejing
-		Sanniang
-		Tahkonanna Tuyaa
-		Umeko
-		Xiefen Xiugu Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Akew Anay-kis
-		Belek Borbak-kis
-		Chudur
-		Ider
-		Jin Jinhong
-		Qingtang
-		Sainkho
-		Xiugu Xuanjiao
-		Yu
-		Zoya
-	}
-	common_last_names = {
-		Choibalsan
-		Hu
-		Keutoranke Koshamine Kuvezin
-		Lu
-		Munzuk
-		Qiu
-		Sat Shchapov Shen Sun
-		Ting Tumat
-		Wei
-		Zhao
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-gng_middle_eastern = { # Middle Eastern-Da Cheng (GNG)
-	color = hsv { 0.72 0.4 0.57 }
-	religion = mahayana
-	traits = { middle_eastern_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Aaliyah Akew
-		Dwura
-		Jamila Jinhong
-		Marsha
-		Nasiba
-		Qingtang
-		Sanniang Shafri
-		Taiqing
-		Yu Yunmei
-		Zuhur
-	}
-	female_common_first_names = {
-		Akew
-		Bayan
-		Jinhong Junying
-		Nada
-		Sanniang Sefika Shirin Sultana
-		Tabitha
-		Xiefen
-		Yu Yunmei
-		Zainab
-	}
-	common_last_names = {
-		Asmar
-		Dong
-		Hasagasi
-		Imalayen
-		Jiang
-		Koc
-		Lu
-		Qiu
-		Talishkhan Tanut Ting
-		Wei Wu
-		Ye
-		al-Majriti al-Rifi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-gng_central_asian = { # Central Asian-Da Cheng (GNG)
-	color = hsv { 0.86 0.31 0.03 }
-	religion = mahayana
-	traits = { central_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Junying
-		Masrura
-		Roza
-		Sanniang Semsat Shakardokht Shanziang
-		Tursunoy
-		Xiefen Xiugu Xuanjiao
-		Yulduz Yunmei
-		Zulfiya
-	}
-	female_common_first_names = {
-		Akew Asylgul
-		Demesh
-		Halima
-		Ider
-		Jin Junying
-		Medeniyet Mohlaroyim
-		Shanziang
-		Taiqing Tuyaa
-		Yu Yunmei
-	}
-	common_last_names = {
-		Bugti
-		Dong
-		Fang
-		Hu Hydyr
-		Jan Jiang
-		Khoja
-		Ma Muhammad_uli
-		Naqshbandi
-		Peng
-		Qiu
-		Ting Tomorbaatar
-		Vanchinbalyn
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-xib_indigenous_american = { # Indigenous American-Xibei (XIB)
-	color = hsv { 0.06 0.23 0.47 }
-	religion = mahayana
-	traits = { indigenous_american_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Amalia
-		Barbara
-		Claudia
-		Jacqueline Junying
-		Lucy
-		Qingtang
-		Sanniang Shanziang
-		Taiqing
-		Wahnenauhi
-		Xiefen
-		Yulaka Yunmei
-	}
-	female_common_first_names = {
-		Haayiitaapama Helene_2
-		Jin Jinhong Junying
-		Laura
-		Madeline
-		Qingtang
-		Savina Shanziang
-		Taiqing Topsannah
-		Wakhan_Inazin_Win
-		Yu
-	}
-	common_last_names = {
-		Alakannuark
-		Dong
-		Gleska
-		Hu
-		Jiang Johnson Jopara
-		Lu
-		Noguera
-		Oklahombi
-		Qiu
-		Sapa Shen
-		Teul Tian
-		Zhao
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-xib_southeast_asian = { # Southeast Asian-Xibei (XIB)
-	color = hsv { 0.76 0.37 0.42 }
-	religion = mahayana
-	traits = { southeast_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Bich Bunlei
-		Jinhong
-		Leona Librada
-		Naw_Ohn
-		Rafidah
-		Shanziang Sunarti
-		Taiqing
-		Xiefen Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Adibah Aishah
-		Bawk_Ja
-		Javalit Jinhong
-		Nokiang
-		Qingtang
-		Sanniang Shanziang Supayalat
-		Taiqing Trinidad
-		Xiugu
-		Yu
-	}
-	common_last_names = {
-		Berutu
-		Dong
-		Fang
-		Jiang
-		Kyi
-		Longga
-		Mong
-		Natadiningrat
-		Padang
-		Saw Sinn Sun
-		Ting
-		Wei
-		Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-xib_indigenous_oceanic = { # Indigenous Oceanic-Xibei (XIB)
-	color = hsv { 0.56 0.56 0.9 }
-	religion = mahayana
-	traits = { indigenous_oceanic_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Ana
-		Hulijun
-		Jinhong
-		Kahupeka
-		Lucy
-		Mindup
-		Qingtang
-		Shanziang
-		Taiqing Tarore Tiahuia
-		Xiugu
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Akew
-		Eidingab
-		Kaliko
-		Lucy
-		Na_awa Naata
-		Qingtang
-		Sanniang Shanziang Shih Sorong
-		Taiqing Tauta
-		Yu
-	}
-	common_last_names = {
-		Ciro
-		Dong
-		Hu
-		Jiang Jin
-		Kaluna Kapahu Kapena
-		Lu
-		Muolo
-		Nahaolelua
-		Pukui
-		Qaljupayare Qiu
-		Sun
-		Zhao
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-xib_european = { # European-Xibei (XIB)
-	color = hsv { 1.0 0.13 0.5 }
-	religion = mahayana
-	traits = { european_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Berthe
-		Clementina
-		Iuliana
-		Jin Jinhong
-		Ketevan
-		Louise
-		Margarethe Marthe
-		Shanziang Shih
-		Taiqing
-		Yunmei
-	}
-	female_common_first_names = {
-		Eudora
-		Greta
-		Lavilla Lucrezia
-		Nino
-		Paolina
-		Qingtang
-		Sanniang Shih
-		Tomasa
-		Xiefen Xiugu Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Achard
-		Bevan
-		Cardena
-		Fang
-		Hu
-		Jiang
-		Leppik Lu
-		Prieur Pugioni
-		Semple Shen StA_lhammar Sun
-		Tian
-		Zhao
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-xib_south_asian = { # South Asian-Xibei (XIB)
-	color = hsv { 0.59 0.85 1.0 }
-	religion = mahayana
-	traits = { south_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Anjali
-		Bhawana Bibhusita
-		Gangabai Giribala
-		Jin
-		Nageswari
-		Qingtang
-		Rangammal
-		Shanziang Shih
-		Taiqing
-		Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Asha
-		Gayatri
-		Jin Jinhong
-		Malati
-		Rupamanjari
-		Sada Sanniang Shanziang
-		Taiqing
-		Umabai Upendramma
-		Xuanjiao
-		Yunmei
-	}
-	common_last_names = {
-		Ali
-		Chaudhury
-		Fang
-		Hu
-		Jafar Jiang
-		Lu
-		Peng
-		Rajpar
-		Shen Singh Sriramulu
-		Tian
-		Vaghela
-		Wu
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-xib_african = { # African-Xibei (XIB)
-	color = hsv { 0.79 0.65 0.43 }
-	religion = mahayana
-	traits = { african_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Caroline
-		Elizabeth
-		Jinhong
-		Magogo Maritcha Masika
-		Shih
-		Taiqing Tembandumba
-		Xiugu Xuanjiao
-		Youma Yunmei
-	}
-	female_common_first_names = {
-		Adelina Akew
-		Cristina
-		Faduma
-		Hasna
-		Jin
-		Laakeeri
-		Mary
-		Nyandeng
-		Qingtang
-		Xiefen Xuanjiao
-		Yu Yunmei
-	}
-	common_last_names = {
-		Ageerdit
-		Brathwaite Brown
-		Dong
-		Lu
-		Mbangu
-		Nta Ntomba
-		Oculi
-		Qiu
-		Shen Sun
-		Vincent
-		Wu
-		Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-xib_north_asian = { # North Asian-Xibei (XIB)
-	color = hsv { 0.69 0.1 0.28 }
-	religion = mahayana
-	traits = { north_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Belek
-		Dondogdulam
-		Galina
-		Ider Imekanu
-		Osku-saar
-		Sanniang Shanziang
-		Tahkonanna Taiqing
-		Xiefen Xiugu Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Anay-kis Anna
-		Haru
-		Imekanu
-		Jin Jinhong
-		Khertek
-		Qingtang
-		Sainkho Sardana Shanziang Shih
-		Xiugu
-		Yu
-	}
-	common_last_names = {
-		Amar Anchimaa
-		Linge
-		Ma
-		Ondar
-		Qiu
-		Shen Shtyrov Sukhbaatar
-		Ting Toka
-		Wei Wu
-		Yadrintsev Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-xib_middle_eastern = { # Middle Eastern-Xibei (XIB)
-	color = hsv { 0.11 0.43 0.84 }
-	religion = mahayana
-	traits = { middle_eastern_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Anoush
-		Fahda Fatima
-		Iffat
-		Jinhong Junying
-		Khalida
-		Maria
-		Sanniang
-		Tamara
-		Xiefen Xiugu Xuanjiao
-		Yu
-	}
-	female_common_first_names = {
-		Aisha Akew
-		Jinhong Junying
-		Khalida
-		Maryam Mihrengiz
-		Nazli
-		Qingtang
-		Sakina Shanziang
-		Taiqing
-		Walita
-		Xuanjiao
-	}
-	common_last_names = {
-		Buzarjomehri
-		Fang
-		Hu
-		Jin
-		Lu
-		Mehmandar Mollah
-		Ould_Boulkheir
-		Qiu
-		Shahbakhti
-		Ting
-		Wanly Wu
-		Zhao
-		al-Idrisi
-		ibn_Muhammad
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-xib_central_asian = { # Central Asian-Xibei (XIB)
-	color = hsv { 0.07 0.47 0.18 }
-	religion = mahayana
-	traits = { central_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Dilraba Dondogdulam
-		Jinhong
-		Kiran
-		Masrura
-		Oyuungerel
-		Qingtang
-		Sanniang Sediqa
-		Taiqing
-		Xiefen
-		Yu Yunmei
-		Zamira
-	}
-	female_common_first_names = {
-		Aisha
-		Demesh
-		Irina
-		Jin Jinhong
-		Kiran Kuluypa
-		Qingtang
-		Semsat Shanziang
-		Xiugu Xuanjiao
-		Yunmei
-		Zeyneb
-	}
-	common_last_names = {
-		Amirkhanov
-		Babajan Baitursynov
-		Dong
-		Fang
-		Hu
-		Jin
-		Kutebar
-		Maksum
-		Peng
-		Shen Shoshak-ula Sun
-		Taunsvi Ting Tore
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-tpg_indigenous_american = { # Indigenous American-Taiping (TPG)
-	color = hsv { 0.76 0.96 0.51 }
-	religion = mahayana
-	traits = { indigenous_american_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Barbe
-		Candida Carola
-		Jin
-		Nonhelema
-		Pamahas
-		Rowena
-		Shih Sofia
-		Taiqing
-		Xiefen
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Ann
-		Jin Jinhong
-		Lido
-		Margaret Methoataske
-		Qingtang
-		Shanziang
-		Tekarihogen Teresa Tonarcy
-		Xiugu
-		Yu Yunmei
-	}
-	common_last_names = {
-		Carrera
-		Dong
-		Fang
-		Hokolesqua
-		Kalinago Kramarae
-		Lazarte Lu
-		Manzanero Matus
-		Peng
-		Rivera
-		Sun
-		Tian Ting
-		Zhao
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-tpg_southeast_asian = { # Southeast Asian-Taiping (TPG)
-	color = hsv { 0.09 0.24 0.17 }
-	religion = mahayana
-	traits = { southeast_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Amirah
-		Bahira
-		Chudharatana
-		Hearn
-		Jin
-		Ketut
-		Nengah
-		Shanziang Shih
-		Taiqing Teodora
-		Xuanjiao
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Adibah
-		Bismai
-		Jinhong
-		Mai
-		Pun
-		Sanniang Shanziang Supayalat
-		Taiqing Tuu
-		Xiefen Xiugu Xuanjiao
-		Yayuk
-	}
-	common_last_names = {
-		Basa Bye
-		Inswang
-		Lu
-		Ma
-		Nge
-		Peng
-		Riwut
-		Sang Shen Suka Sumontame Sun
-		Tian
-		Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-tpg_indigenous_oceanic = { # Indigenous Oceanic-Taiping (TPG)
-	color = hsv { 0.19 0.16 0.31 }
-	religion = mahayana
-	traits = { indigenous_oceanic_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Jin
-		Kalitiang
-		Mayaw Miriama
-		Namokuelua
-		Salote Sanniang Shih
-		Te_Tahuna Tiahuia
-		Xiefen Xuanjiao
-		Yunmei
-	}
-	female_common_first_names = {
-		Biho
-		Eibiaun
-		Hulijun
-		Jinhong
-		Kala Kaliko
-		Mareta
-		Qingtang
-		Shanziang
-		Whakaawi
-		Xiefen Xuanjiao
-		Yu Yunmei
-	}
-	common_last_names = {
-		Apoliona
-		Cokanauto
-		Dong
-		Fang
-		Jin
-		Kaai Kociang
-		Lu
-		Namoriki
-		Pacidal
-		SiNan
-		Tian Ting Tuabayi
-		Wu
-		Zhao
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-tpg_european = { # European-Taiping (TPG)
-	color = hsv { 0.44 0.21 0.63 }
-	religion = mahayana
-	traits = { european_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Benigna
-		Darejan
-		Ghjulia
-		Jin
-		Nura
-		Olivia
-		Qingtang
-		Rigoberta
-		Taiqing
-		Vassiliki
-		Xiefen Xuanjiao
-		Yunmei
-	}
-	female_common_first_names = {
-		AdelaI_da Akew
-		Birgitta
-		Clementina
-		Fatme
-		Giustiniana
-		Jinhong
-		Narcisca Nathalie
-		Shanziang
-		Taiqing
-		Xiefen Xiugu
-		Yu
-	}
-	common_last_names = {
-		Boyd
-		Day
-		Fang
-		Hauszmann Hu
-		Jelacic Jiang
-		Mari Muguerza
-		Peng
-		Qiu
-		Rossouw
-		Shen Shivachev
-		Tian
-		Wei
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-tpg_south_asian = { # South Asian-Taiping (TPG)
-	color = hsv { 0.52 0.86 0.51 }
-	religion = mahayana
-	traits = { south_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Fateh
-		Jinhong
-		Kamlesh
-		Malati
-		Radhabai Rahima
-		Sanniang Shanziang Shih Syeda
-		Taiqing Tehmina
-		Yunmei
-	}
-	female_common_first_names = {
-		Akew
-		Giribala
-		Jin
-		Meena
-		Rama Razia
-		Savita
-		Tarana Tehmina
-		Xiefen Xiugu Xuanjiao
-		Yu Yunmei
-	}
-	common_last_names = {
-		Bachittar_Singh
-		Chaudhury
-		Das Deshmukh Dong
-		Hu
-		Jiang
-		Ma
-		Parvin Peng Phadnis
-		Rawat
-		Sarki
-		Wei
-		Ye
-		Zhao
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-tpg_african = { # African-Taiping (TPG)
-	color = hsv { 0.57 0.94 0.35 }
-	religion = mahayana
-	traits = { african_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Dossou
-		Igirgi
-		Jin Jinhong Jokate
-		Mabela Mawuena
-		Nthatisi
-		Safia Sanniang Shih
-		Xiugu
-		Yu Yunmei
-	}
-	female_common_first_names = {
-		Akew
-		Christine
-		Jinhong Junying
-		Mulikat
-		Nogaweni Nthatisi
-		Octavia Opondo
-		Qingtang
-		Shih
-		Taiqing
-		Verina
-		Xuanjiao
-	}
-	common_last_names = {
-		Beyala
-		Hu
-		Issa
-		Jiang
-		Khoza
-		Lerotholi
-		Msume
-		Peng
-		Sun
-		Tian Ting
-		Wescott Wu
-		Zamnagawa Zhao
-		de_Benguela
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-tpg_north_asian = { # North Asian-Taiping (TPG)
-	color = hsv { 0.98 0.53 0.52 }
-	religion = mahayana
-	traits = { north_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Belek-maa
-		Jinhong
-		Khajidsuren
-		Linggui
-		Natalia
-		Qingtang
-		Sanniang Shanziang Shizue
-		Wengjing
-		Xiefen Xiugu Xuanjiao
-		Yaeko
-	}
-	female_common_first_names = {
-		Anna
-		Huixing
-		Jinhong
-		Kara-Kat
-		Osku-saar
-		Qingtang
-		Sanniang Shanziang Shih
-		Tahkonanna
-		Wengjing
-		Xiugu
-		Yaeko Yunmei
-	}
-	common_last_names = {
-		Bilyaletdinov
-		Fang
-		Genden
-		Hu
-		Jin
-		Linge
-		Ma
-		Qiu
-		Shakushine Shen Sukhbaatar
-		Tiemei Tserendorj
-		Wei
-		Xiangying
-		Zhao
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-tpg_middle_eastern = { # Middle Eastern-Taiping (TPG)
-	color = hsv { 0.0 0.64 0.89 }
-	religion = mahayana
-	traits = { middle_eastern_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Fadhma
-		Junying
-		Maha
-		Nawal Nesrin
-		Sanniang Shanziang
-		Tabitha Tassadit
-		Walita
-		Xiugu Xuanjiao
-		Yunmei
-	}
-	female_common_first_names = {
-		Bahira Batoul Bayan
-		Fahda
-		Hagigat
-		Qingtang
-		Sadika Samiye Shanziang Shih
-		Xiefen Xiugu Xuanjiao
-		Yu
-	}
-	common_last_names = {
-		Farhani
-		Gorgi
-		Hu
-		Jin
-		Ould_Boulkheir
-		Peng
-		Qiu
-		Rasulzade
-		Tian
-		Wei
-		Ye
-		Zhao
-		al-Najdi al-Shiluhi
-		ibn_Hasan ibn_Hisham
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-tpg_central_asian = { # Central Asian-Taiping (TPG)
-	color = hsv { 0.86 0.14 0.57 }
-	religion = mahayana
-	traits = { central_asian_heritage sinosphere han_chinese }
-	obsessions = {
-		opium
-	}
-	male_common_first_names = {
-		Akew
-		Gozel Gulnazar
-		Jin Jinhong
-		Madina
-		Nilufar Nizoramo
-		Qingtang
-		Riza
-		Sanniang Shanziang
-		Xiugu
-		Zamira
-	}
-	female_common_first_names = {
-		Akew
-		Bakhargul
-		Gulshat
-		Jinhong
-		Latofat
-		Masrura
-		Nazokat
-		Qingtang
-		Sabira Sanniang
-		Taiqing
-		Xiefen Xiugu
-		Zilola
-	}
-	common_last_names = {
-		Agumov Ahmedani Amar
-		Fang
-		Hamdan
-		Ibraimov
-		Jin
-		Lu
-		Ma Mazari
-		Shen
-		Tian Tserendorj
-		Waxitov Wei
-		Zhao
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
 }
 
 kurdish_indigenous_american = { # Indigenous American-Kurdish (KUR)

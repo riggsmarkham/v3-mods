@@ -289,7 +289,9 @@ class UnitedCultures:
 special_culture_list = [
     UnitedCultures("Indian", "marathi", ['BHT']),
     UnitedCultures("Indonesian", "javan", ['IDN']),
-    UnitedCultures("Chinese", "han", ['CHI']),
+    UnitedCultures("Chinese", "han",
+                   ['CHI', 'HNA', 'AHU', 'ZHI', 'SHN', 'GUI', 'GNG', 'SIH', 'SHA', 'XIB', 'TPG', 'LAN',
+                    'FRS', 'YUE']),
     UnitedCultures("Scandinavian", "swedish",
                    ['SCA', 'SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL']),
     UnitedCultures("Italian", "north_italian",
