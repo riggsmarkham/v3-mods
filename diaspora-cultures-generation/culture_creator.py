@@ -394,16 +394,19 @@ def create_diaspora_cultures(countries, cultures, heritages, special_cultures, e
                 new_culture.code = key + '_' + heritage.name_code
                 if new_culture.code in existing_culture_dict:
                     continue
-                random.seed(new_culture.code)
                 new_culture.name = heritage.name + '-' + name_suffix
+                random.seed(new_culture.code)
                 new_culture.color = [round(random.random(), 2), round(random.random(), 2),  round(random.random(), 2)]
 
                 new_culture.heritage = heritage.code
                 if 'african_settler' in new_culture.other_traits:
                     new_culture.other_traits.remove('african_settler')
 
+                random.seed(new_culture.code)
                 new_culture.male_common_first_names = mix_names(heritage.male_common_first_names, source_culture.male_common_first_names)
+                random.seed(new_culture.code)
                 new_culture.female_common_first_names = mix_names(heritage.female_common_first_names, source_culture.female_common_first_names)
+                random.seed(new_culture.code)
                 new_culture.common_last_names = mix_names(heritage.common_last_names, source_culture.common_last_names)
                 new_culture.male_noble_first_names = []
                 new_culture.female_noble_first_names = []
