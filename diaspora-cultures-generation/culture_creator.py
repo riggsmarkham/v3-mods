@@ -463,13 +463,15 @@ def write_assignment_effect(cultures, existing_culture_dict, fully_existent_tags
             code_culture_dict[code] = []
         code_culture_dict[code].append(culture.code)
         culture_heritage_dict[culture.code] = heritage
+    all_new_cultures = [culture.code for culture in cultures]
     for existing_code in existing_culture_dict:
+        replacement_code = existing_culture_dict[existing_code]
         code = re.search(pattern, existing_code).group(1)
         heritage = re.search(pattern, existing_code).group(2)
         if code not in code_culture_dict:
             code_culture_dict[code] = []
-        code_culture_dict[code].append(existing_culture_dict[existing_code])
-        culture_heritage_dict[existing_culture_dict[existing_code]] = heritage
+        code_culture_dict[code].append(replacement_code)
+        culture_heritage_dict[replacement_code] = heritage
     for tag, code in fully_existent_tags.items():
         code_country_dict[code] = [tag]
     with open(filename, 'w', encoding='utf-8-sig') as file:
@@ -490,6 +492,8 @@ def write_assignment_effect(cultures, existing_culture_dict, fully_existent_tags
                 file.write("\t\t\t}\n\t\t}\n")
             for culture in code_culture_dict[code]:
                 file.write(f"\t\tset_variable = {{ name = {culture_heritage_dict[culture]}_diaspora_culture value = cu:{culture} }}\n")
+                if culture not in all_new_cultures:
+                    file.write(f"\t\tset_variable = {culture_heritage_dict[culture]}_diaspora_spawned\n")
         file.write("\t}\n}\n")
 
 write_assignment_effect(new_cultures, existing_culture_dict, fully_existent_tags,
