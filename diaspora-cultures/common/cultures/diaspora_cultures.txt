@@ -3538,7 +3538,7 @@ french_central_asian = { # Central Asian-French (FRA PRC)
 	graphics = european
 }
 
-american_indigenous_american = { # Indigenous American-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
+american_indigenous_american = { # Indigenous American-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR ASA)
 	color = hsv { 0.03 0.62 0.58 }
 	religion = protestant
 	traits = { indigenous_american_heritage anglophone }
@@ -3628,7 +3628,7 @@ american_indigenous_american = { # Indigenous American-American (USA CSA FSA CAL
 	graphics = european
 }
 
-american_southeast_asian = { # Southeast Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
+american_southeast_asian = { # Southeast Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR ASA)
 	color = hsv { 0.15 0.23 0.23 }
 	religion = protestant
 	traits = { southeast_asian_heritage anglophone }
@@ -3719,7 +3719,7 @@ american_southeast_asian = { # Southeast Asian-American (USA CSA FSA CAL DES NEN
 	graphics = european
 }
 
-american_indigenous_oceanic = { # Indigenous Oceanic-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
+american_indigenous_oceanic = { # Indigenous Oceanic-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR ASA)
 	color = hsv { 0.06 0.08 0.63 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage anglophone }
@@ -3803,7 +3803,7 @@ american_indigenous_oceanic = { # Indigenous Oceanic-American (USA CSA FSA CAL D
 	graphics = european
 }
 
-american_south_asian = { # South Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
+american_south_asian = { # South Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR ASA)
 	color = hsv { 0.6 0.92 0.39 }
 	religion = protestant
 	traits = { south_asian_heritage anglophone }
@@ -3881,7 +3881,7 @@ american_south_asian = { # South Asian-American (USA CSA FSA CAL DES NEN TEX ORG
 	graphics = european
 }
 
-american_east_asian = { # East Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
+american_east_asian = { # East Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR ASA)
 	color = hsv { 0.05 0.16 0.49 }
 	religion = protestant
 	traits = { east_asian_heritage anglophone }
@@ -3962,7 +3962,7 @@ american_east_asian = { # East Asian-American (USA CSA FSA CAL DES NEN TEX ORG U
 	graphics = european
 }
 
-american_north_asian = { # North Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
+american_north_asian = { # North Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR ASA)
 	color = hsv { 0.01 0.62 0.93 }
 	religion = protestant
 	traits = { north_asian_heritage anglophone }
@@ -4039,7 +4039,7 @@ american_north_asian = { # North Asian-American (USA CSA FSA CAL DES NEN TEX ORG
 	graphics = european
 }
 
-american_middle_eastern = { # Middle Eastern-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
+american_middle_eastern = { # Middle Eastern-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR ASA)
 	color = hsv { 0.03 1.0 0.43 }
 	religion = protestant
 	traits = { middle_eastern_heritage anglophone }
@@ -4125,7 +4125,7 @@ american_middle_eastern = { # Middle Eastern-American (USA CSA FSA CAL DES NEN T
 	graphics = european
 }
 
-american_central_asian = { # Central Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
+american_central_asian = { # Central Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR ASA)
 	color = hsv { 0.19 0.88 0.83 }
 	religion = protestant
 	traits = { central_asian_heritage anglophone }
@@ -15028,7 +15028,7 @@ lux_central_asian = { # Central Asian-Luxembourgian (LUX)
 	graphics = european
 }
 
-brazilian_indigenous_american = { # Indigenous American-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+brazilian_indigenous_american = { # Indigenous American-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI AGJ)
 	color = hsv { 0.99 0.05 0.79 }
 	religion = catholic
 	traits = { indigenous_american_heritage lusophone }
@@ -15092,7 +15092,7 @@ brazilian_indigenous_american = { # Indigenous American-Brazilian (PRA BRZ PNI P
 	graphics = european
 }
 
-brazilian_southeast_asian = { # Southeast Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+brazilian_southeast_asian = { # Southeast Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI AGJ)
 	color = hsv { 0.79 0.92 0.42 }
 	religion = catholic
 	traits = { southeast_asian_heritage lusophone }
@@ -15155,7 +15155,7 @@ brazilian_southeast_asian = { # Southeast Asian-Brazilian (PRA BRZ PNI PAU EQT C
 	graphics = european
 }
 
-brazilian_indigenous_oceanic = { # Indigenous Oceanic-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+brazilian_indigenous_oceanic = { # Indigenous Oceanic-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI AGJ)
 	color = hsv { 0.11 0.23 0.04 }
 	religion = catholic
 	traits = { indigenous_oceanic_heritage lusophone }
@@ -15217,7 +15217,7 @@ brazilian_indigenous_oceanic = { # Indigenous Oceanic-Brazilian (PRA BRZ PNI PAU
 	graphics = european
 }
 
-brazilian_south_asian = { # South Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+brazilian_south_asian = { # South Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI AGJ)
 	color = hsv { 0.29 0.47 0.25 }
 	religion = catholic
 	traits = { south_asian_heritage lusophone }
@@ -15280,7 +15280,7 @@ brazilian_south_asian = { # South Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG B
 	graphics = european
 }
 
-brazilian_east_asian = { # East Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+brazilian_east_asian = { # East Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI AGJ)
 	color = hsv { 0.7 0.22 0.02 }
 	religion = catholic
 	traits = { east_asian_heritage lusophone }
@@ -15349,7 +15349,7 @@ brazilian_east_asian = { # East Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI
 	graphics = european
 }
 
-brazilian_north_asian = { # North Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+brazilian_north_asian = { # North Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI AGJ)
 	color = hsv { 0.21 0.73 0.4 }
 	religion = catholic
 	traits = { north_asian_heritage lusophone }
@@ -15412,7 +15412,7 @@ brazilian_north_asian = { # North Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG B
 	graphics = european
 }
 
-brazilian_middle_eastern = { # Middle Eastern-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+brazilian_middle_eastern = { # Middle Eastern-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI AGJ)
 	color = hsv { 0.66 0.25 0.06 }
 	religion = catholic
 	traits = { middle_eastern_heritage lusophone }
@@ -15474,7 +15474,7 @@ brazilian_middle_eastern = { # Middle Eastern-Brazilian (PRA BRZ PNI PAU EQT CTR
 	graphics = european
 }
 
-brazilian_central_asian = { # Central Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
+brazilian_central_asian = { # Central Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI AGJ)
 	color = hsv { 0.14 0.22 0.71 }
 	religion = catholic
 	traits = { central_asian_heritage lusophone }

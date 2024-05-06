@@ -376,7 +376,26 @@ existing_culture_dict = {
     "afro_brazilian_central_asian": "brazilian_central_asian"
 }
 
-fully_existent_tags = {
+additional_tag_assignments = {
+    "american_indigenous_american": ["ASA"],
+    "american_southeast_asian": ["ASA"],
+    "american_indigenous_oceanic": ["ASA"],
+    "american_south_asian": ["ASA"],
+    "american_east_asian": ["ASA"],
+    "american_north_asian": ["ASA"],
+    "american_middle_eastern": ["ASA"],
+    "american_central_asian": ["ASA"],
+    "brazilian_indigenous_american": ["AGJ"],
+    "brazilian_southeast_asian": ["AGJ"],
+    "brazilian_indigenous_oceanic": ["AGJ"],
+    "brazilian_south_asian": ["AGJ"],
+    "brazilian_east_asian": ["AGJ"],
+    "brazilian_north_asian": ["AGJ"],
+    "brazilian_middle_eastern": ["AGJ"],
+    "brazilian_central_asian": ["AGJ"]
+}
+
+fully_defined_tags = {
     "ASA": "afro_american",
     "AGJ": "afro_brazilian"
 }
@@ -437,6 +456,11 @@ def create_diaspora_cultures(countries, cultures, heritages, special_cultures, e
                 new_culture.tags.append(code)
     return new_cultures
 
+def update_tags(cultures, additional_tag_assignments):
+    for culture in cultures:
+        if culture.code in additional_tag_assignments:
+            culture.tags.extend(additional_tag_assignments[culture.code])
+
 def write_cultures_to_files(cultures, culture_filename, culture_name_filename):
     with open(culture_filename, 'w', encoding='utf-8-sig') as culture_file, \
         open(culture_name_filename, 'w', encoding='utf-8-sig') as culture_name_file:
@@ -448,9 +472,10 @@ def write_cultures_to_files(cultures, culture_filename, culture_name_filename):
 culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
 culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures_l_english.yml"
 new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list, special_culture_dict, existing_culture_dict)
+update_tags(new_cultures, additional_tag_assignments)
 write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
 
-def write_assignment_effect(cultures, existing_culture_dict, fully_existent_tags, filename):
+def write_assignment_effect(cultures, existing_culture_dict, fully_defined_tags, filename):
     pattern = '^(\w+)_(indigenous_american|southeast_asian|indigenous_oceanic|european|south_asian|east_asian|african|north_asian|middle_eastern|central_asian)'
     code_country_dict = {}
     code_culture_dict = {}
@@ -459,20 +484,19 @@ def write_assignment_effect(cultures, existing_culture_dict, fully_existent_tags
         code = re.search(pattern, culture.code).group(1)
         heritage = re.search(pattern, culture.code).group(2)
         if code not in code_country_dict:
-            code_country_dict[code] = culture.tags
+            code_country_dict[code] = list(filter(lambda x: x not in fully_defined_tags, culture.tags))
             code_culture_dict[code] = []
         code_culture_dict[code].append(culture.code)
         culture_heritage_dict[culture.code] = heritage
     all_new_cultures = [culture.code for culture in cultures]
-    for existing_code in existing_culture_dict:
-        replacement_code = existing_culture_dict[existing_code]
+    for existing_code, replacement_code in existing_culture_dict.items():
         code = re.search(pattern, existing_code).group(1)
         heritage = re.search(pattern, existing_code).group(2)
         if code not in code_culture_dict:
             code_culture_dict[code] = []
         code_culture_dict[code].append(replacement_code)
         culture_heritage_dict[replacement_code] = heritage
-    for tag, code in fully_existent_tags.items():
+    for tag, code in fully_defined_tags.items():
         code_country_dict[code] = [tag]
     with open(filename, 'w', encoding='utf-8-sig') as file:
         first_line = True
@@ -496,5 +520,5 @@ def write_assignment_effect(cultures, existing_culture_dict, fully_existent_tags
                     file.write(f"\t\tset_variable = {culture_heritage_dict[culture]}_diaspora_spawned\n")
         file.write("\t}\n}\n")
 
-write_assignment_effect(new_cultures, existing_culture_dict, fully_existent_tags,
+write_assignment_effect(new_cultures, existing_culture_dict, fully_defined_tags,
                         "diaspora-cultures/common/scripted_effects/diaspora_assignment_effect.txt")
