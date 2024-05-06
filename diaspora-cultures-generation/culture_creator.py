@@ -43,9 +43,9 @@ class Culture:
         self.heritage = traits[[idx for idx, s in enumerate(traits) if s.endswith('heritage')][0]]
         self.other_traits = list(filter(lambda x: not x.endswith('heritage'), traits))
 
-        self.male_common_first_names = re.search(r'.*male_common_first_names\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
-        self.female_common_first_names = re.search(r'.*female_common_first_names\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
-        self.common_last_names = re.search(r'.*common_last_names\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
+        self.male_common_first_names = check_for_list(input, 'male_common_first_names')
+        self.female_common_first_names = check_for_list(input, 'female_common_first_names')
+        self.common_last_names = check_for_list(input, 'common_last_names')
         self.male_noble_first_names = check_for_list(input, 'male_noble_first_names')
         self.female_noble_first_names = check_for_list(input, 'female_noble_first_names')
         self.noble_last_names = check_for_list(input, 'noble_last_names')
@@ -129,7 +129,7 @@ def check_for_list(input, key):
         return match.group(1).strip().split()
     else:
         return []
-    
+
 def name_lines(name_list):
     grouped_names = {}
     for name in name_list:
