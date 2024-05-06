@@ -126,9 +126,21 @@ def check_for_list(input, key):
     pattern = '.*\s' + key + '\s*=\s*{([^}]*)}.*'
     match = re.search(pattern, input, re.DOTALL)
     if match != None:
-        return match.group(1).strip().split()
+        text = match.group(1).strip()
+        if '#' in text:
+            return remove_commented_lines(text).split()
+        else:
+            return text.split()
     else:
         return []
+    
+def remove_commented_lines(input):
+    lines = input.splitlines()
+    for i, line in enumerate(lines):
+        if '#' in line:
+            hash_index = line.index('#')
+            lines[i] = line[:hash_index]
+    return '\n'.join(lines)
 
 def name_lines(name_list):
     grouped_names = {}
