@@ -317,7 +317,14 @@ special_culture_list = [
                    ['ALD', 'CON', 'MAS', 'MOR', 'MGB', 'TRI', 'TUN', 'TRZ', 'OUA']), # SAH, TUG, AIT are only berber
     UnitedCultures("Arab", "bedouin",
                    ['ARA', 'EOT', 'EGY', 'IRQ', 'SYR', 'LEB', 'PAL', 'ABU', 'HDJ', 'NEJ', 'OMA', 'JAB',
-                    'BHN', 'MAH', 'KAT', 'LAH', 'YEM', 'ZAI'])
+                    'BHN', 'MAH', 'KAT', 'LAH', 'YEM', 'ZAI']),
+    UnitedCultures("Caribeño", "caribeno", ['DOM']),
+    UnitedCultures("West Indian", "afro_caribbean",
+                   ['WIN', 'JAM', 'BAH']),
+    UnitedCultures("Sierra Leonean", "afro_caribbean", ['SIL']),
+    UnitedCultures("Liberian", "afro_american", ['LIB']),
+    UnitedCultures("Haitian", "afro_antillean", ['HAI']),
+    UnitedCultures("Romanian", "romanian", ['TRS'])
 ]
 
 def special_cultures_to_dict(special_culture_list):
@@ -329,14 +336,47 @@ def special_cultures_to_dict(special_culture_list):
 
 special_culture_dict = special_cultures_to_dict(special_culture_list)
 
-def create_diaspora_cultures(countries, cultures, heritages, special_cultures) -> list:
+existing_culture_dict = {
+    "american_african": "afro_american",
+    "maghrebi_african": "haratin",
+    "brazilian_african": "afro_brazilian",
+    "caribeno_african": "afro_caribeno",
+    "mkt_african": "afro_caribbean",
+    "lou_african": "afro_antillean",
+    "haratin_middle_eastern": "bidan",
+    "afro_american_european": "dixie",
+    "afro_american_indigenous_american": "american_indigenous_american",
+    "afro_american_southeast_asian": "american_southeast_asian",
+    "afro_american_indigenous_oceanic": "american_indigenous_oceanic",
+    "afro_american_south_asian": "american_south_asian",
+    "afro_american_east_asian": "american_east_asian",
+    "afro_american_north_asian": "american_north_asian",
+    "afro_american_middle_eastern": "american_middle_eastern",
+    "afro_american_central_asian": "american_central_asian",
+    "afro_brazilian_european": "brazilian",
+    "afro_brazilian_indigenous_american": "brazilian_indigenous_american",
+    "afro_brazilian_southeast_asian": "brazilian_southeast_asian",
+    "afro_brazilian_indigenous_oceanic": "brazilian_indigenous_oceanic",
+    "afro_brazilian_south_asian": "brazilian_south_asian",
+    "afro_brazilian_east_asian": "brazilian_east_asian",
+    "afro_brazilian_north_asian": "brazilian_north_asian",
+    "afro_brazilian_middle_eastern": "brazilian_middle_eastern",
+    "afro_brazilian_central_asian": "brazilian_central_asian"
+}
+
+fully_existent_tags = {
+    "ASA": "afro_american",
+    "AGJ": "afro_brazilian"
+}
+
+def create_diaspora_cultures(countries, cultures, heritages, special_cultures, existing_culture_dict) -> list:
     new_cultures = []
     new_culture_dict = {}
     for code, country in countries.items():
         source_culture, key, name_suffix = None, "", ""
         if code in special_cultures:
             source_culture = cultures[special_cultures[code].original_culture]
-            key = convert_to_ascii(special_cultures[code].name.lower())
+            key = convert_to_ascii(special_cultures[code].name.lower()).replace(' ', '_')
             name_suffix = special_cultures[code].name
         elif len(country['cultures']) > 1:
             source_culture = cultures[country['cultures'][0]]
@@ -352,6 +392,8 @@ def create_diaspora_cultures(countries, cultures, heritages, special_cultures) -
             for heritage in filter(lambda x: x.code != source_culture.heritage, heritages):
                 new_culture = deepcopy(source_culture)
                 new_culture.code = key + '_' + heritage.name_code
+                if new_culture.code in existing_culture_dict:
+                    continue
                 random.seed(new_culture.code)
                 new_culture.name = heritage.name + '-' + name_suffix
                 new_culture.color = [round(random.random(), 2), round(random.random(), 2),  round(random.random(), 2)]
@@ -390,19 +432,31 @@ def write_cultures_to_files(cultures, culture_filename, culture_name_filename):
 
 culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
 culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures_l_english.yml"
-new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list, special_culture_dict)
+new_cultures = create_diaspora_cultures(country_info, culture_dict, heritage_list, special_culture_dict, existing_culture_dict)
 write_cultures_to_files(new_cultures, culture_filename, culture_name_filename)
 
-def write_assignment_effect(cultures, filename):
-    pattern = '^(\w+)_(?:indigenous_american|southeast_asian|indigenous_oceanic|european|south_asian|east_asian|african|north_asian|middle_eastern|central_asian)'
+def write_assignment_effect(cultures, existing_culture_dict, fully_existent_tags, filename):
+    pattern = '^(\w+)_(indigenous_american|southeast_asian|indigenous_oceanic|european|south_asian|east_asian|african|north_asian|middle_eastern|central_asian)'
     code_country_dict = {}
     code_culture_dict = {}
+    culture_heritage_dict = {}
     for culture in cultures:
         code = re.search(pattern, culture.code).group(1)
+        heritage = re.search(pattern, culture.code).group(2)
         if code not in code_country_dict:
             code_country_dict[code] = culture.tags
             code_culture_dict[code] = []
         code_culture_dict[code].append(culture.code)
+        culture_heritage_dict[culture.code] = heritage
+    for existing_code in existing_culture_dict:
+        code = re.search(pattern, existing_code).group(1)
+        heritage = re.search(pattern, existing_code).group(2)
+        if code not in code_culture_dict:
+            code_culture_dict[code] = []
+        code_culture_dict[code].append(existing_culture_dict[existing_code])
+        culture_heritage_dict[existing_culture_dict[existing_code]] = heritage
+    for tag, code in fully_existent_tags.items():
+        code_country_dict[code] = [tag]
     with open(filename, 'w', encoding='utf-8-sig') as file:
         first_line = True
         file.write("set_diaspora_cultures = {\n")
@@ -420,7 +474,8 @@ def write_assignment_effect(cultures, filename):
                     file.write(f"\t\t\t\tc:{tag.upper()} ?= this\n")
                 file.write("\t\t\t}\n\t\t}\n")
             for culture in code_culture_dict[code]:
-                file.write(f"\t\tset_variable = {{ name = {culture[len(code) + 1:]}_diaspora_culture value = cu:{culture} }}\n")
+                file.write(f"\t\tset_variable = {{ name = {culture_heritage_dict[culture]}_diaspora_culture value = cu:{culture} }}\n")
         file.write("\t}\n}\n")
 
-write_assignment_effect(new_cultures, "diaspora-cultures/common/scripted_effects/diaspora_assignment_effect.txt")
+write_assignment_effect(new_cultures, existing_culture_dict, fully_existent_tags,
+                        "diaspora-cultures/common/scripted_effects/diaspora_assignment_effect.txt")

@@ -1,31 +1,34 @@
-Existing diaspora cultures:
-afro_american - USA area, African
-dixie - New Africa, European
-afro_brazilian - Brazil area, African
-brazilian - Brazil area, European
-afro_caribbean - Caribbean area-Anglophone, African
-afro_caribeno - Caribbean area-Hispanophone, African
-caribeno - Caribbean area-Hispanophone, European
-afro_antillean - Caribbean area-Francophone (+ Louisiana), African
-haratin - Maghreb, African
-bidan - Mauritania, Middle Eastern
-
 Files on Windows: D:\SteamLibrary\steamapps\common\Victoria 3\game
 
-All tags with just 1 accepted culture generally use that culture as the diaspora name
+Existing diaspora cultures:
+    afro_american - USA area, African
+    dixie - New Africa, European
+    afro_brazilian - Brazil area, African
+    brazilian - Brazil area, European
+    afro_caribbean - Caribbean area-Anglophone, African
+    afro_caribeno - Caribbean area-Hispanophone, African
+    caribeno - Caribbean area-Hispanophone, European
+    afro_antillean - Caribbean area-Francophone (+ Louisiana), African
+    haratin - Maghreb, African
+    bidan - Mauritania, Middle Eastern
+
 Some cultures/tags are united with others:
     icelandic, swedish, danish, norwegian -> scandinavian
     north_italian, south_italian -> italian
     british, scottish -> british
     north_german, south_german -> german (protestant)
     yankee, dixie -> american
-    anglo_canadian -> canadian
-    franco_canadian -> quebecois
     brazilian, amazonic, nordestino, paulista, sulista -> brazilian
     han, hakka, min, yue -> chinese
     amhara, oromo, tigray -> ethiopian
     maghrebi, bidan, berber (some) -> maghrebi
     mashriqi, misri, yemenite, bedouin -> arab (sunni)
+
+Renamed cultures:
+    anglo_canadian -> canadian
+    franco_canadian -> quebecois
+    afro_caribbean -> west_indian, sierra_leonean
+    afro_american -> liberian
 
 Most others just use the country name to name the diaspora
     Exceptions: dutch, platinean, miskito, nahua
@@ -34,6 +37,7 @@ The South American cultures need to be accounted for (along with all other cultu
 Every instance of added homelands also needs to be accounted for
 Maybe add Latin Americans as a group? Maybe remove North Asians?
 Need to correct the heritage for haratin
+Maybe change the language for berber
 
 Native Americans need to not immediately get assimilated in the US or Canada
 Also Africans in South Africa or Oceanians in Australia

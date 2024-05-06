@@ -3745,95 +3745,6 @@ american_east_asian = { # East Asian-American (USA CSA FSA CAL DES NEN TEX ORG U
 	graphics = european
 }
 
-american_african = { # African-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
-	color = hsv { 0.25 0.36 0.13 }
-	religion = protestant
-	traits = { african_heritage anglophone }
-	male_common_first_names = {
-		Addie Adelaide Ajok Akofa Alice Almira Amalia_2 Amanda Aminata Anna Antoinette Araminta Athenais Augusta Azubah
-		Bertha
-		Cecile Celia Channa Charlotte
-		Delima
-		Ebla Eleanor Eleura Elida Elizabeth Ella Elnora Emily Esther Evelina
-		Fanny Fatime Felipa Florena Florida Frances Funke
-		Geraldine Gertrude Glathia Grace
-		Hadje Hangbe Hannah Henriette Hephzibah Hersilie Huldah
-		Jane Jeanne Joanna Judith Julia Julia
-		Kouta Kovambo
-		Lavilla Leonora Louisa Louisa Lucy
-		Mabamba Mahala Mahawa Masika Matilda Melissa Menen_Asfaw Minerva Moza Mthethwa
-		Nancy Nawaguma Nolitha
-		Olive Orrorro
-		Palmira Pamela Puella
-		Rachel Ramasindrazana Redoshi Regina Ririkumutima Roxana Ruth Ruth
-		Sadie Safia Salma Satronia Senate Simone Susannah Suzanne Sy Sylvia
-		Tahina Thobeka Tirunesh
-		Ugboaku
-		Yda
-		Zara
-	}
-	female_common_first_names = {
-		Abisagi Addie Afua Agnes Alice Alice Amanda Aminata Antoinette Arlevia Ataui Awkusaku Azubah
-		Bertha
-		Carmen Catharine Charlotte Clara Cordelia Cynthia
-		Dadji Daisy Damali Deborah Delia Djaili Domitila
-		Edzimbi Elida Eliza Ella Ella Emily Estelle Esther Ethel Ethelinda Eudora Eunice Eva
-		Frances
-		Geraldine Graceanna
-		Hadiza Hadja Halima Helen Henriette
-		Jalila Jane Janie Josephine Judith
-		Kamboi Krotoa
-		Laakeeri Lena Leonora Lilian Louisa Lucretia Lydia
-		Mabel Mafory Mahala Malika Malvina Martha Matuka Melissa Minerva Mudima Mulikat
-		Nancy Ndate_Yalla Ngina Njembot Njinga Nolitha Nthatisi Nyamazana
-		Opo_Olu
-		Palmira Pamela Phoebe Puella
-		Ranavalona Roxana Ruth
-		Salma Samali Samia Senate Sylvia
-		Tamara Touty Tsehai Tshiambuaya Turai
-		Ursula
-		Vanessa
-		Wambui Winifred
-		Zeruviah
-	}
-	common_last_names = {
-		Abagba Abd_al-Aziz Abercrombie Adeniran Agassiz Ageerdit Ahmad Akenzua Akerman Akperan Aldrich Amadu Amiri Andrews Aragao Asani Asiba Atabong Atangana Atasa Atobatele Ayiec
-		Bakri Bakwna Bamangwato Banguro Bany Bari Barnum Batsapong Beaty Beeman Bello Bennett Benson Berger Best Bira Bitgood Black Blaine Blinn Blodgett Boakai Bokote Bonsu Borges Borno Bowlegs Bowman Brander Briggs Brinsmade Brodhead Broh Bryan Buchanan Bucknor Buford Burnside Butama Butler
-		Cambreleng Cameron Cass Catlin Chamberlain Chandler Chizimu Claflin Clarkson Clay Cleveland Cooper Coyle Craft Crittenden Crocker Croman Crouch
-		Dale Dana Dayton Delaney Dembele Demissie Depre Dhoobow Ditend Domingue Dornblaser Douglas Draper Dudu Dunn Dyan Dyara Dymally
-		Eabisa Eaton Egan Erevu Estupinan Everett
-		Factor Fairchild Faraji Farma Farnsworth Faxon Fess Fitts Flo Foss Foster Fowler Fraser Frelinghuysen Fry
-		Gaach Gaocho Garay Gardiner Gardner Garfield Garrison Geffrad Gibbs Gilbert Gitau Goldrick Gooding Grannis Grant Green Griffin Grimes Grinstead Gurney Gxarha
-		Hackleman Hagaman Hall Halleck Hamblen Hammatt Hancock Harris Harrison Hawkins Hawley Hayes Hazeltine Heckman Henson Herrick Hishima Hitchcock Hlatshwayo Hoag Hodgeman Holder Holland Hollingsworth Houston Huldy Humphreys Hungbo Hunt Hurlbutt
-		Iginac Imara Ingalls Isbell Isot Issa
-		Jaabi Jackson Jalali Janvier Jasper Jeune Johnson Johnson Jones Juma Juuk
-		KaMdlela Kacingangu Kalombo Kamong Kandie Kane Kaneketela Kanene Kayuni Kelley Kern Keyes Keyna Khalid Kiarie Kilpatrick Kimball Kindo Kingibe Kinnard Konneh Kony
-		Lacey Lane Lassalle Lawton Leggett Lightner Little Littlejohn Livermore Logan Long Loverin Lytle
-		Ma-Dyigen Ma_N_Sangou Ma_Nombo Machado_de_Assis Maharero Maina Mamba Mamohato Manduti Marsh Mbole McClellan McIntosh McKinley McMahon McPherson Meigs Meredith Mideksa Miller Mkasiwa Mlimo MoC_ambique Mohammed Moru Moshoeshoe Mpanzu Mukusedi Muteba Mutiwapangome Muyila Muzinga Mwale
-		Naglee Naluma Naweej Ndunduma Newkirk Nggam Nickerson Nimi Niquette Njoroge Njovu Nowlin Ntomba Nudd Nugen Nujumi Nyuot
-		Ochiltree Oculi Oglesby Oglevee Ole_Koyati Oliveira Oneko Orme Osborn
-		Palmer Parsons Pearson Peck Pendleton Penhallow Penick Pennypacker Pershing Peterson Philbrick Phillips Pitanga Pongo Prempeh Prentiss Price
-		Qaalib Quinby
-		Ramsay Ransom Rice Riviere-Herard Roberts Rodriguez Rosewater Rugamba
-		Saget Salnave Samba Sanborn Santos Sayfawa Scammon Schenck Seitz Sekyere Serushambo Shackelford Shepard Sherman Shinn Sickles Simbwaye Sinclair Slocum Snodgrass Snowden Songomeno Soshangane Spearing Stannard Stevens Stevenson Stolworthy
-		Tallmadge Tandy Tetela-Kusu Thatcher Thompson Thorndike Tiffany Todd Tonmansa Totten Troucey Tsiranana Turchin Turner
-		Ullman
-		Valdes Vincent
-		Walker Wallace Walley Ward Waring Washburn Weaver Webb Webster Weed Weiu West Wheaton Whipple Whitcomb Whittlesey Wibird Wiggins Willcox Williams Wingate Wood Woodbury Woodward
-		Yaago Yessous Young
-		Zamnagawa Zamor Zook
-		ag_Amellal ag_Muhammad al-Kabir al-Sharif al-Tasashi as-Sarhir
-		bi_Isa
-		dos_Reis
-		p_Bitek
-		wad_Ajang wad_Rajab
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
 american_north_asian = { # North Asian-American (USA CSA FSA CAL DES NEN TEX ORG UOM NCR SCR CLI GRG FLR)
 	color = hsv { 0.01 0.62 0.93 }
 	religion = protestant
@@ -4066,695 +3977,6 @@ american_central_asian = { # Central Asian-American (USA CSA FSA CAL DES NEN TEX
 		1 = central_asian
 	}
 	graphics = european
-}
-
-afro_american_indigenous_american = { # Indigenous American-Afro-American (ASA LIB)
-	color = hsv { 0.45 0.29 0.43 }
-	religion = protestant
-	traits = { indigenous_american_heritage anglophone }
-	male_common_first_names = {
-		Adella Akat Alacie Alfonsita Anacaona Anna
-		Callie Caroline Celia Charlotte Chony
-		Eliza Elizabeth Elizabeth
-		Florida
-		Helen Helene_2
-		Inez
-		Janie Josephine Juno
-		Kaniehtiio Khapkhaponimi
-		Lena Lucy Lydia
-		Mabel Margaretta Margarida Maritcha Martha Mary MayataakwipiiwehS_i Micael Musette Myra
-		Oceanna Octavia Otellie
-		Polikissut Polly
-		Rosalina Rose Rowena Ruth
-		Sadie Silvia
-		Thelma Tonarcy Topahhdewin
-		Victoria Virginia
-		Wahnenauhi Wenega
-	}
-	female_common_first_names = {
-		Adela Alice Ana Anna Azayamankawin
-		Bettiola
-		Callie Charlotte Chipeta Coralie
-		Daisy
-		Elizabeth Ella
-		Florence
-		Ida
-		Jacqueline Jadal_q-eganga Jane Janequeo Janie Josephine Julia Juno
-		Kaniehtiio Katherine Kawisenhawe
-		Lena Lucy Lydia
-		Mabel Madeline Martina Mary Melnea Mercedes Michele Myra
-		Naomi Nonhelema Norma
-		Oceanna
-		Peahchepeahso
-		Ramona Rosella Ruth
-		Sara Susan
-		Tishynah Toepay Tyonajanegen
-		Vera Virginia
-		Wakantakawin Winney
-	}
-	common_last_names = {
-		Ahuactzin Alvarez Amuylifko Arguedas Arthur Ayegua
-		Bagby Baldridge Banks Barrientos Baumfree Beaty Beaver Benson Black Blackstone Bruce Burns
-		Canek Cass Ceh Chalahgawtha Chambi Chandler Cheeseman Chino Chuaie Coleman Cowart Crants Cunningham
-		Dale Delagado Delaney Derrick Dick Dillard Dossen Du_Bois Dumont Duta
-		Eato Edmonson Elkins Evaloarjuk
-		Factor Fairbanks Fields Fields Fleetwood Forten Franklin
-		Gardiner Gardner Gayles Gooding Goodridge Grahamn Green Grimmett Grimshaw Grubworm Guarani Guayasamin
-		Harmon Harrison Higgins Hood Horton Huachua
-		Ipeelee Ishii Israel
-		Jacobs Jasper Jayaliyuu
-		Karaja Kary Kohkophapi Kramarae
-		Lacerte Lawton Le_Shaw Little Lomahaftewa Love
-		Mahammitt Mankiller Marifil Marrs Martin Matses Matus McCarroll Mescalero Minkins Moorman Mosby Moxley Moxo
-		Nateges Neal Newby
-		Opessa Ortiz Overall Overton
-		Parsons Peckuwe Pillancar Pimienta Pinn Plessy Postlewaite Psday Putnam
-		Quilca Quispe
-		Rael Rivero Roberts Robinson Rodas Ross Roye
-		Sanders Sankier Sapuana Scottron Sims Singleton Smith Spearing Spriggs Stanley Stephenson Suarez
-		Taquiri Tehee Teyoc Thompson Tiffany Tletla Toledo Torga Toryo Tupinamba
-		Uliyuu
-		Valeriano Vargas
-		Waikimill Ward Waring Warner Warren Weeks Weems Wells Williams
-		Xavante Xaxalpa
-		Yucra
-		Zapotitla Zendejas
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-afro_american_southeast_asian = { # Southeast Asian-Afro-American (ASA LIB)
-	color = hsv { 0.56 1.0 0.81 }
-	religion = protestant
-	traits = { southeast_asian_heritage anglophone }
-	male_common_first_names = {
-		Adella Adorndibyanibha Aishah Anna Anna
-		Bettiola Bismai
-		Carmen Chandra Charm Christine Coralie
-		Elizabeth
-		Fatin
-		Guilly
-		Henrietta Hester
-		Irene
-		Jane Juno
-		Kadek Katherine Ketut Khamune Koming
-		Leona
-		Mabel Maimunah Margaretta Mary
-		Nan_Moe_Moe Naomi
-		Oceanna
-		Pheng
-		Redoshi Rose Ruth
-		Samathi Sarah Soimah Susan
-		Tahira Tatiek Thanh Thao
-		Valaya Verina Vichitra Victoria
-		Winney
-		Yaovabha Yen
-		Zaharah Zaleha
-	}
-	female_common_first_names = {
-		Aishah Alice Amanah Amirah Atiqah
-		Bellaetrix Bettiola Bich Bismai Brijida Bunlei
-		Celia Chandra Charm Christine Chudharatana Coralie
-		Elizabeth Ella
-		Guilly
-		Harriet Henrietta Hester
-		Jane Janie Juno
-		Kadek Katherine Khamune Koming
-		Lena Leona Lien Lucy
-		Mai Margaretta Maritcha Martha Melnea Myra
-		Naw_Ohn Naw_Paw
-		Redoshi Rose Ruth
-		Sadie Sharena Siti Susan
-		Tahira Thongsy
-		Wayan Wayan_Balik
-		Yayuk
-	}
-	common_last_names = {
-		Aadzam Alaeddin Ali Amin Angkat Anuvong Asarul
-		Bada Bagby Bagyidaw Banks Barclay Basa Baumfree Baw Bell Bendahara Benson Berasa Berutu Bintang Blackstone Brander Brown Bun Burns
-		Capah Catto Cebolt Cheng Chester Cromwell Cuney
-		Dabayin Dalton Daukom Delaney Desdunes Devahastin Diaz_2 Djalaluddin Dorsey Downing Driver
-		Elkins
-		Factor Fairbanks Fields Fleetwood Forten Franklin
-		Gardner Garnet Gibson Goodridge Grahamn Green Griffin Grimshaw
-		Hafiedz Harlan Hawkins Higgins Hill Hmu Horton Hutasingha
-		Inswang
-		Jasper Jeffrey Jikiri Jones
-		Kesogihen Khai Koroh Kridakorn
-		Lahtaw Latimer Law_Paw Leiwakabessy Lek Little
-		Mahammitt Marip Marrs Maung Meka Mien_Lam Min Mink Moorman Mosby Moxley Murray Murshidul Myo
-		Natadiningrat Nell Newby Ngakan Nien Ningkan Non Nyaring
-		Oeray Overall
-		Pak Payne Pendleton Phahonyothin Plata Plessy Praband Preston Price Priest Putnam Pyatin
-		Quang
-		Raja_Inu Reachea Riayat_Shah Rinong Roberts Robinson Roye
-		Sali Saovabha Saraan Saw Saxon Scottron Si Sieng Silpikul Sims Sli Snowden Som Stanley Sulayman Summerville Supho Sweet
-		Tajul Talbert Teasman Thephatsadin Thompson Thura Tie Tinendung Trong_Hiep
-		Usman
-		Vinh_San
-		Ward Weeks Wesley White Williams
-		Ya Yancy
-		al-Khairat
-		del_Pilar
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-afro_american_indigenous_oceanic = { # Indigenous Oceanic-Afro-American (ASA LIB)
-	color = hsv { 0.81 0.09 0.16 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage anglophone }
-	male_common_first_names = {
-		Adeline Ado Analea Anna
-		Bertha Bettiola Biho
-		Caroline Charlotte Coralie
-		Eidingab Eigamoiya Elizabeth Elizabeth Ella
-		Florence
-		Giwas Guilly
-		Haleloke Henrietta Hulijun
-		Ida
-		Jane Janie Josephine Juno
-		Kahupeka Kala Kaliko Kalitiang Kalukuna Katherine
-		Lanihau Lena
-		Margaretta Maritcha Mary Mary Mavivo Mindup Miriama Myra
-		Na_awa Naomi
-		Octavia
-		Parengaope Pomare
-		Redoshi
-		Salote
-		Ta_Puea Tain Te_Kona
-		Virginia
-		Xinyi
-	}
-	female_common_first_names = {
-		Abigail Adeline Adella Ahia Alice Ana
-		Bertha Biho
-		Caroline Christine
-		Elizabeth Elizabeth Eomien
-		Florence
-		Giwas
-		Helen Hulijun
-		Ida Igay
-		Jane Janie Josephine Juno
-		Kalitiang Kamaikui Kauwa Kauwahine
-		Lucy
-		Manjula Margaretta Maria Maritcha Mary Melnea Mevevo Mona Musette Myra
-		Naata Namokuelua
-		Oceanna Octavia
-		Pane Papapaunauapu Pauahi
-		Rahela Redoshi Rose Ruawehea Ruth
-		Tauta Te_Tahuna
-		Victoria
-		Xinyi
-	}
-	common_last_names = {
-		Akaka Aki Alapai Anderson Apoliona
-		Bagby Baiteke Barclay Bauro Beaty Binoka Blackstone Bowlegs Brander Bunurong Burns
-		Catto Cheeseman Coleman Craft
-		Dalton Danapan Demas Desdunes Dorsey
-		Eato Edmonson
-		Fairbanks Feletoa Fields Fields Fleetwood Fossett
-		Gardiner Gloucester Gooch Goodridge
-		Hakuole Harlan Hawkins Hiwauli Ho_opi_i Hohopa Hortense
-		Jacobs Jasper Jeffrey
-		Kaapana Kahanawai Kamakahi Kamakau Kanahele Kapahu Kapena Karotu Kauhi Kaunamano Kaybaybaw Kosang
-		Lahilahi Lanne Lawton Little Loganimoce
-		Ma_ufanga Maeakafa Mahammitt Mahealani Maikai Marrs Meachum Mink Minkins Momoa
-		Nahinu Nainoa Namoriki Napuaelua Nawahi Newby Ngapora Noongar Nungurray
-		Pacidal Pinn Plessy Preston Pua Pukui Purvis
-		Qaljupayare
-		Raouparah Roberts Robinson Roxborough
-		Sanders Saxon Shiqatafu SiAman SiNan Skivring Snowden Spriggs Sweet
-		Talbert Tawaia Tiffany Totonu Tuabayi Tupou Tuwana Tyuienon
-		Vendegou
-		Waipa Wangkatha Warner Weems Wells Wescott Wesley Wiggins Wilkinson Windich Wonga
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-afro_american_european = { # European-Afro-American (ASA LIB)
-	color = hsv { 0.94 0.18 0.48 }
-	religion = protestant
-	traits = { european_heritage anglophone }
-	male_common_first_names = {
-		Adeline Adella Agda Alice Amy Anna Anna Annestine Araminta
-		Berta Bertha Bridgetena Bulah
-		Celia Charlotte Christine Clotilde
-		Elisabeta Elise Elizabeth Eugenie
-		Florida Florina
-		Galina Giovanna
-		Harriet Helen
-		Ida Irene
-		Janie Jewa Josephine Justina
-		Katherine
-		Mabel Maritcha Melnea Myra
-		Paulina
-		Ragnhild Rebecca Redoshi Rosaline Rose
-		Sadie Sarah Sirma Sophia Sophie
-		Teodora Tulia
-		Vera
-		Zofia Zulima
-	}
-	female_common_first_names = {
-		Alma Ane Anghjula Anna Anna Ariel Avelina
-		Benvenuta Bertha
-		Callie Caroline Catharina Clara Coralie
-		Daisy
-		Elizabeth Ella Elmire Elsie Elzbieta Eufemia Eulalia_2
-		Florida
-		Guilly
-		Harriet
-		Inga
-		Jacqueline Jana
-		Karen
-		Lidija LuI_sa Lucy
-		Maria_Enrichetta Marie_Elisabeth Maritcha Marjorie Martha Mary Minerva Myra
-		Naghwe Naomi
-		Oceanna Octavia Olha
-		Redoshi Rosette Ruhije Ruth
-		Sadie Sarah Sofia
-		Virginia
-		Winney
-	}
-	common_last_names = {
-		Anderson Andrione Arciniegas Armendariz
-		Bagby Barclay Bazaine Beaty Bej_Ndroque Bej_Verlaci Bell Benson Bezerra_da_Rocha_Morais Blackstone Bloomfield Bowman Brander Brankovic
-		Cantor Catic Cebolt Chandler Cholokashvili Cliett Cook Coquilhat Cromwell Crummell Cuney
-		DE_gousE_e DI_ez Dalton Davidson Delaup Delseny Deppert Desdunes Desgrande Dillard Dillwyn Dodashvili Dorsey Downing Dyce
-		Eato Edmonson Edwards Elkins Ellis Ensley Europe
-		Farina Fields Fields Finnie Fleetwood Forten Franklin Frutos
-		Gachet Garnet Gayles Gerlich Gloucester Green Grimshaw
-		Hapiy Harlan Hawkins Higgins Hill Hilton
-		Izso
-		Jacobs Joplin Juarez
-		Karakalos Karvelas Kaufman Keppie
-		Latimer LaviN_a Lawton Little
-		Magruder Mahammitt Mancinone Marmaduke Marrast Meziornu Miaja Miles Miller Minkins Moia Moorman Mosby
-		Newby
-		Olascoaga Olbers
-		Pahlevanian Paraskevopoulos Payne Pinchback Porro Preadzynski Preston Price Priest Purvis Putnam
-		RA_z Rallis Ramsden Rice Ripoll Robinson Ross Roye
-		Saint-Beuve Salihovic Sanders Scodrea Scottron Sibbald Simpson Sims Singleton Singleton Siotto_Pintor Slemp Smith Snead Snowden Speirs Spriggs Stanley Stephenson Stutzer Summerville
-		Teasman Tiffany Tilkens Tomsic Trujillo Tubman
-		Vanderpool Varthalitis
-		Weems Wenk White Whitehurst Williams Wyeth
-		Yancy Yarghuzh
-		ZavalI_a
-		de_Broqueville de_Gerlache de_Lea_Plaza de_Oliveira_Salgado_Bueno de_Waha
-		le_Hon
-		van_Wesembeke
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-afro_american_south_asian = { # South Asian-Afro-American (ASA LIB)
-	color = hsv { 0.78 0.23 0.18 }
-	religion = protestant
-	traits = { south_asian_heritage anglophone }
-	male_common_first_names = {
-		Ahilyabai Anna Anna Asma
-		Bhawana
-		Callie Caroline Chindodi
-		Daisy Datar Degiri
-		Elizabeth Ella
-		Fateh Florence Florida
-		Gayatri
-		Harriet Helen Henrietta
-		Ida Irene
-		Jane Janie Jind Josephine Juno
-		Kishore Kuranganayani
-		Laila Lata
-		Mabel Manjula Mary Maryam Melnea Musette
-		Nageswari
-		Octavia
-		Parbati
-		Rama Ranjana Riffat Rose Rupamanjari Ruth
-		Sada Sadie Sampat Sarah Sheitamala Sitara Sunita Syeda
-	}
-	female_common_first_names = {
-		Adella Anna Araminta
-		Bertha Bhawana
-		Caroline Clara Coralie
-		Dipali Durga
-		Fateh Florida
-		Guilly
-		Helen Hester
-		Irene
-		Jane Janie Juno
-		Kalsoom Konusana
-		Laxmi Lucy
-		Maji Margaretta Martha Marudhar Mary Musette
-		Nageswari Naomi
-		Oceanna Octavia
-		Parbati
-		Radhabai Rangammal Ranjana Rohini Rupamanjari Ruth
-		Sadie Saraswati Sunita
-		Tarana Tehmina Thangamma
-		Umabai Upendramma Usha
-		Victoria
-		Winney
-		Yogmaya Yumsangbi
-		Zohra
-	}
-	common_last_names = {
-		Acharya Ahluwalia Akaba Ambani
-		Bachittar_Singh Ballala Ban Banks Baumfree Bell Bora Bowa_Sahib Brander Bulfati
-		Cass Catto Cebolt Chandio Chandler Cheeseman Craft Cromwell
-		Dale Dalton Damjee Das Daudpota Debi Desdunes Devi Dhillon Dogoi Doraisami Dorsey Dossen Driver
-		Factor Fields Fleetwood Fox
-		Gabol Garnet Glover Green Griffin Gujar Gupta
-		Hanumathu Harmon Harrison Hill Holland Horse
-		Jacobs Jafar Janak
-		Kalpar Kapoor Kattabomman Khomba Krishnamachari
-		Marrs McCoy Mehta Mishra Mohite Muhammad Mulraj
-		Nalwa Narayan Narendrasimha Nayudu Nell Neupane Newby
-		Overton
-		Parmar Parsons Payne Pennington Phukan Pinn Postlewaite Preston Purnell
-		Qasim_Ali
-		Rajasimha Rajpar Ramgarhia Rao Rawat Roberts Roye
-		Sarfaraz Sarki Shekha Simpson Sirki Sitaramaraju Skivring Snowden Sob Solanki Spriggs Sriramulu Stephenson Sweet
-		Tajuddin Talbert
-		Valmiki Vanderpool
-		Waring Warner Wells Wesley Williams
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-afro_american_east_asian = { # East Asian-Afro-American (ASA LIB)
-	color = hsv { 0.73 0.02 0.64 }
-	religion = protestant
-	traits = { east_asian_heritage anglophone }
-	male_common_first_names = {
-		Adella Akew Alice Anna Anna
-		Caroline Celia Charlotte
-		Elizabeth
-		Harriet
-		Jamyang Jeongildang Jinhong Josephine Juno
-		Katherine Kei Kin Kumehachi
-		Margaretta Martha Masako Musette
-		Naomi Natsu Nobu
-		Oceanna Octavia
-		Qingtang
-		Redoshi Rengetsu Ruth
-		Sayoko Seonhui Sinjeong
-		Toyoko
-		Victoria Virginia
-		Xiefen Xuanjiao
-		Yeongsuhap Yu Yunjidang Yunmei
-	}
-	female_common_first_names = {
-		Adeline
-		Bingheogak
-		Callie Charlotte Chikako
-		Daisy
-		Florence Florida
-		Ginko Guilly Gyokuran
-		Harriet Helen Hester
-		Ida
-		Jamyang Janie Jinhong
-		Kaho Katherine Kei Kumehachi
-		Lena Lhakpa Lucy
-		Mabel Martha Miki Musette Myra
-		Naomi Ngawang
-		Oceanna
-		Rengetsu
-		Sayoko Seonhui Shanziang Shih
-		Toyoko Tsuneko
-		Winney
-		Xuanjiao
-		Yunjidang Yunmei
-	}
-	common_last_names = {
-		Akiyama Arisugawa
-		Baozhen Baumfree Black Blackstone Bo Bowlegs Bowman Brander Brown
-		Cao Cass Catto Cebolt Chester Chung Coleman Congwen Cromwell Crummell Cuney
-		Dakai Demas Desdunes Dossen Downing Du_Bois Dzasa
-		Edmonson Ensley Europe
-		Fields Fleetwood Forten Franklin Fu
-		Gardner Gayles Gloucester Glover Gooch Grahamn Green Guk Gyu
-		Harlan Harrison Hau Hilton Horse Horton Houston Hu Huiyin
-		Im Inoue
-		Jasper Jeffrey Jiang Jin
-		Kabayama Kamimura Kamio Katsu Khanh Kodama Kuroda Kuroki
-		Latimer Little Lo Lu Lungshar
-		Ma Manh McCoy Mosby Moua Moxley Muto
-		Nai-siong Nakamuta Nee Newby Nogi
-		Okada Oku Omura Osumi Overton Oyama
-		Payne Pennington Pinn Purnell Purvis Putnam
-		Qiu
-		Robinson Ross Roxborough Roye
-		Saigo Sakura Sato Sen Seo Seon Shakabpa Shen Shimamura Shirakawa Si Simpson Sims Snowden Stanley Stephenson Sweet
-		Tachibana Takashima Tamon Tashi Thompson Tian Tiffany Ting Tubman
-		Uehara Uryu
-		Vue
-		Ward Warner Wells Wesley White Wilkinson
-		Xin Xiuquan
-		Yamakawa Yamaya Yang Yong Yucheng Yui
-		Zhiming Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-afro_american_north_asian = { # North Asian-Afro-American (ASA LIB)
-	color = hsv { 0.74 0.43 0.77 }
-	religion = protestant
-	traits = { north_asian_heritage anglophone }
-	male_common_first_names = {
-		Abahai Anay-kis Anna Anna Araminta
-		Belek Belek-maa Bettiola
-		Charlotte Choduraa Christine Chudur
-		Dondogdulam
-		Elizabeth
-		Galina
-		Harriet Hester
-		Ider
-		Josephine Juno
-		Kara-Kat Khajidsuren
-		Maritcha Mary Musette
-		Octavia Oyuungerel
-		Sadie Sarah Sonomyn
-		Wanrong
-		Xingzhen
-		Yaeko
-		Zoya
-	}
-	female_common_first_names = {
-		Adella Alice Anna Anna
-		Bayartsetseg Belek-maa
-		Celia Charlotte Chudur
-		Galina Guilly
-		Haru Henrietta
-		Ider Imekanu Irene
-		Josephine
-		Kara-Kat Khertek
-		Margaretta Mary
-		Naomi
-		Quejing
-		Rose Ruth
-		Sainkho Sonomyn Susan
-		Virginia
-		Wanrong Wengjing Winney
-		Yaeko
-		Zoya
-	}
-	common_last_names = {
-		Anchimaa Ando Aterui
-		Baumfree Bicheldey Bodoo Bowman
-		Cass Chagdarjav Chaoke Choibalsan Cook Cuney
-		Eato Edmonson Elkins
-		Fossett
-		Grahamn
-		Higgins House
-		Isonash
-		Keutoranke Koshamine Kuular
-		Latimer
-		Meachum Mink Moorman Munzuk
-		Namtchylak Nemtushkin Newby Nulgynet
-		Ondar
-		Parsons Payne Pinigin
-		Roxborough
-		Sat Sevek Shangzhi Shashkov Spriggs Summerville
-		Teasman Toka Tomorbaatar Turushno
-		Vanchinbalyn
-		Washington Wells White Whitehurst
-		Zhanshan
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-afro_american_middle_eastern = { # Middle Eastern-Afro-American (ASA LIB)
-	color = hsv { 0.55 0.22 0.85 }
-	religion = protestant
-	traits = { middle_eastern_heritage anglophone }
-	male_common_first_names = {
-		Aaliyah Adeline Adella Anna Arram
-		Batoul Bettiola
-		Celia Christine Clara
-		Daisy Dunya
-		Elizabeth Emmita
-		Fahda Fatma Florence
-		Ghalia
-		Harriet Helen
-		Insoph Istir
-		Katherine
-		Lena
-		Mabel Maha Margaretta Maritcha Marta Martha Maryam Musette Myra
-		Nada Nahrin Naomi
-		Rose Ruth
-		Saffet Sarah Sedigheh Seniye Shafira Souhila Sultana Susan Svetlana
-		Talitha Tassadit Touria
-		Verina Victoria
-		Wardiya
-		Zainab
-	}
-	female_common_first_names = {
-		Aaliyah Adeline Alaviyya Amaliya Anna Anna Araminta Asieh
-		Bertha Bethani Brula
-		Callie Christine Clara
-		Emmita
-		Fadhma Florence Florida
-		Ghaliyya Ghazaleh
-		Hagigat Hamida Hassa Helen Henrietta Hester
-		Ida Izzet
-		Juno
-		Lena
-		Mabel Maha Margaretta Maria Martha Melnea Musette
-		Nada Noura
-		Oceanna Octavia
-		Rose Ruth
-		Sayyida Shafri Shamura Souhila Sulafa Sultana Susan
-		Tafika Talitha
-		Virginia
-		Wardiya
-	}
-	common_last_names = {
-		#
-		Abd_al-Rahman Abraham Ahmadbek Akbas Anderson Ansari
-		Bahgoury Baumfree Beaty Bek Benson Bet_Abram Bin_Mesbah Black Brown Burns
-		Cakin Chemiakin Chester Coleman Cook Craft Crummell Cuney
-		Dale Davallu Delaney Demas Deneche Derrick Desdunes Dorsey Dossen Downing
-		Eczacibashi Edmonson El_Saadawi Elkins Ensley Ercman Esfahani
-		Factor Farhani Fields Fleetwood Fox Franklin
-		Galloway Ganjavi Gardiner Gayles Gooch Goodridge Gorgi
-		Harlan Harmon Hilton Holland Hood Horse Houston
-		Ildyrym Imalayen
-		Jacobs Jamshidian Jeffrey Joplin
-		Kamil Khaldon Khan Kosalay
-		Lawton Little
-		Mahammitt Meachum Meshhedi Moorman Moxley Mukrani Murray
-		Nagi Nakhchivani
-		Oezal
-		Parsons Pinchback Plessy Priest Purnell Purvis Putnam
-		Qasimzade
-		Rice Roberts Rokni Ross Rowil Russell
-		Sabiri Sanders Shaaban Shafaei Simpson Sims Singleton Smith Spearing Spriggs Stephenson Summerville
-		Tabrizi Tahirzade Tahmasebi Talbert Taymur Tisbaa Tubman Tufail
-		Urabi
-		Ward Weeks Weems Wescott Wesley White Whitehurst Wiggins
-		Yalaz Yancy
-		Zaghloul Zahedi Ziyad Zuhr
-		al-Askari al-Baghdadi al-Gharyani al-Habashiya al-Halabi al-Hijazi al-Himsi al-Miknasi al-Misurati al-Najdi al-Nawawi al-Qabisi al-Ribati al-Rifi al-Sahrawi al-Shawiyyati al-Silawi al-Susawi al-Tunusi al-Warqali al-Wujdi al-Zanatawi al_Nahhas
-		ibm_Kamil ibn_Abd_Allah ibn_Ahmad ibn_Fuad ibn_Halil ibn_Hasan ibn_Hisham ibn_Umar
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-afro_american_central_asian = { # Central Asian-Afro-American (ASA LIB)
-	color = hsv { 0.92 0.79 0.62 }
-	religion = protestant
-	traits = { central_asian_heritage anglophone }
-	male_common_first_names = {
-		Adella Aksoltan Anna Asylgul
-		Bayan Bettiola
-		Caroline Celia Charlotte Clara
-		Daisy Demesh
-		Elizabeth
-		Florence
-		Guljahon Gulnazar Gulrukh Gulshat
-		Halima Helen
-		Ida
-		Jane Janie Josephine
-		Katherine Khajidsuren Kuluypa
-		Mabel Martha Mary Mavjuda Medeniyet Melnea Musette Myra
-		Naomi Nargiz Nazia Nilofar Nizoramo
-		Oyuungerel
-		Redoshi Roza Ruth
-		Semsat Shakardokht
-		Tattybubu Tursunoy Tuyaa
-		Verina Victoria
-		Yulduz
-		Zeyneb Zilola
-	}
-	female_common_first_names = {
-		Adella Alice Asylgul
-		Bayartsetseg
-		Callie Caroline Charlotte Christine Clara
-		Daisy Demesh
-		Elizabeth Ella
-		Florence
-		Ghazala Gulimina Guljahon Gulnazar
-		Hazrat Henrietta Hester
-		Ider
-		Jane Janie Josephine Juno
-		Katherine Khursheda Kiran
-		Latofat Lena
-		Madina Martha Mary Masrura Musette Muza Myra
-		Naomi Nargiz Nazia Nazokat Nilofar
-		Oceanna Octavia
-		Robina Roza
-		Sabira Samal Shaima Sonomyn Susan
-		Tattybubu Toktayum
-	}
-	common_last_names = {
-		Ahmedani Anderson
-		Babajan Bagby Baitursynov Balkhi Bayramov Beaty Black Borhan Bowman Bukhari
-		Chagdarjav Choibalsan
-		Dale Delaney Dulatuli
-		Edmonson
-		Fleetwood
-		Galloway Genden Gooch Griffin Gurmani
-		Harrison Higgins Houston Hydyr
-		Ibragimov Ibrahim Ibraimov
-		Jamyan Jan Javed
-		Khoja Khusainov Kutebar_uli
-		Masanchi Mazari McCarroll Meachum Moorman Mosby Moxley
-		Nell Niyaz
-		Pinchback Pinn Postlewaite Price Purvis
-		Qambari Qasim
-		Saxon Skivring Smith Stephenson Sweet
-		Taunsvi Tore Tukay
-		Vanchinbalyn Vanderpool
-		Waring Waxitov Wescott Wiggins
-		Yamasev Yanbayev Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
 }
 
 lou_indigenous_american = { # Indigenous American-Louisianian (LOU)
@@ -5143,87 +4365,6 @@ lou_east_asian = { # East Asian-Louisianian (LOU)
 	graphics = european
 }
 
-lou_african = { # African-Louisianian (LOU)
-	color = hsv { 0.67 0.22 0.48 }
-	religion = catholic
-	traits = { african_heritage francophone }
-	male_common_first_names = {
-		Ada Agnes Akofa Aluat Amelie Amina Anisa Anne Arabang
-		Berenice Blandine
-		Catarina Catherine Cecile Charlotte Constance
-		Drusilla
-		Eurydice
-		Fatimah Florastine Fulu
-		Gabrielle
-		Igirgi Ilhan Inaviposa
-		Jeanne Justine
-		Kalsoume Kameria Khadija Khalila
-		Mariana Marie Miriam Modeste
-		Ndate_Yalla Nina Nizpah Njinga Nomaka Nontathu
-		Obeah Obianuju Odette Ophelia
-		Redoshi Rita Rosette
-		Sabine Samali Seraphine Severine Sughiya Sylvie
-		Ursuline
-		Wema
-	}
-	female_common_first_names = {
-		Abisagi Adelia Adella Agnes Aicha Aisha Alice Angelamaria Anne
-		Barbara Blandine
-		Charlotte Christine Claudette
-		Debora Drusilla
-		Emtithal Eurydice
-		Florastine Florida Folashade
-		Gabrielle Georgie
-		Idowu
-		Jeanne Josefina Josephine
-		Katana Khalila Krotoa
-		Leopauline
-		Marie Marie-Madeleine Maryam Miriam Modeste
-		Njinga Nthomeng Ntlo-Kholo
-		Ophelia
-		Penehupifo
-		Rita Rose
-		Sabine Senate Severine Sophie Sylvie
-		Tembandumba Thandi
-		Ugboaku Ursuline
-		Veridiana Vuyiswa
-		Wawira
-		Yolande
-	}
-	common_last_names = {
-		Alexis Anzelmo Arceneaux Aucoin Authement Ayuel
-		Bakgalakgadi Balete Barclay Bellocq Bertinot Bertus Blaize Bonsu Bordelon Bowlegs Brister
-		Cailloux Chachere Chege Cimtunga Conze Coupar Creaux
-		Delaney Delaroderie Delaup Dorgenois
-		Efa Ehengbuda Estilette
-		Faraji Fields Fontenot
-		Gbanka Geffrad Gisclair Gooding Guillotte
-		Hebert
-		Istre
-		Jearnmard Jeffrey Juak
-		Khamisi Khoza Kony Kwayi
-		Lafitte Lambert Landry Lherisson
-		Martinet Metoyer Mikael Minika Montegut Montoucet Moorman Murray Musinga Mutara Mwaita
-		Nganga Nicaud Nze_Nzoughe
-		O-Naimab Ouedraogo Overall
-		Pavy Peltier Pitot Prieur Purvis
-		Qadir
-		Rabon Rilleux Robideaux Roffignac Roman Rosembraise
-		Saghanughu Sarebresole Schexnayder Senyamwisa Shixiri Sibille Simien Simoneaux
-		Talbert Tayrab Teurlings Tonmansa Trevigne
-		Vallencourt Vandage Vercher Villa
-		Wells Wilkinson
-		Yohannes
-		Zeringue
-		al-Kanemi al-Mahdi
-		da_Lima de_Reggio
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
 lou_north_asian = { # North Asian-Louisianian (LOU)
 	color = hsv { 0.04 0.9 0.84 }
 	religion = catholic
@@ -5457,541 +4598,6 @@ lou_central_asian = { # Central Asian-Louisianian (LOU)
 		1 = central_asian
 	}
 	graphics = european
-}
-
-afro_brazilian_indigenous_american = { # Indigenous American-Afro-Brazilian (AGJ)
-	color = hsv { 0.13 0.22 0.38 }
-	religion = catholic
-	traits = { indigenous_american_heritage lusophone }
-	male_common_first_names = {
-		Adela Adelia Amalia_2
-		Cristina
-		Domitila
-		Emilia
-		Felipa Felipa Francisca
-		Gregoria
-		Haayiitaapama Hercilia
-		Julie
-		Lindaura
-		Maria Micael
-		Narcisa Nilda
-		Otellie
-		Veridiana
-	}
-	female_common_first_names = {
-		Adelia Amalia_2 Anna Azayamankawin
-		Beatriz
-		Crucita
-		Domitila
-		Felipa Francisca
-		Gregoria
-		Isabel
-		Julie
-		Lido
-		Mariana Mary
-		Narcisa
-		Peahchepeahso
-		Teresa
-		Wakantakawin
-		Yuisa
-	}
-	common_last_names = {
-		Aragao Aranha Arredondo
-		Barbosa
-		Congo Crawfeeder
-		Estrada
-		Fidalgo
-		Gil Grasshopper Guerrero
-		Kayupi
-		Mescalero MoC_ambique Motso
-		Nahui Nibonri
-		Otelo
-		Pahnaixte Pandeiro Pecanha
-		Robinson Rodrigues Roncaglia Ruddle
-		Santos
-		Teixeira Teyoc
-		Vandal
-		Zendejas
-		de_Ouro de_Sousa dos_Palmares dos_Reis
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-afro_brazilian_southeast_asian = { # Southeast Asian-Afro-Brazilian (AGJ)
-	color = hsv { 0.15 0.32 0.45 }
-	religion = catholic
-	traits = { southeast_asian_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2
-		Bahira
-		Cristina
-		Domitila
-		Faridah Felipa Francisca
-		Gertrudes
-		Julia
-		Kadek Khamune
-		Lien
-		Mai Maria
-		Nan_Moe_Moe
-		Prabha
-		Teresa
-		Vichitra Violanta
-		Yayuk
-	}
-	female_common_first_names = {
-		Aishah
-		Beatriz
-		Cristina
-		Dandara
-		Emilia
-		Felipa
-		Gertrudes
-		Josefina Julia
-		Kadek Khampinh
-		Mai_Loan Mariana
-		Nur_Maznah
-		Prabai Pun
-		Ros
-		Sunarti
-		Teresa
-		Valaya
-	}
-	common_last_names = {
-		Aragao Aranha
-		Borges
-		Congo
-		Djalaluddin
-		Em
-		Fidalgo
-		Gil Gomes
-		Lilipaly
-		Min MoC_ambique
-		Ningkan Nyaring
-		Pandeiro Pecanha Pelmelay Pereira Phahonyothin Pitanga Polphantin
-		Raja_Ahmad
-		Santos Sieng Silpikul Silva Sinn Soe
-		Tie
-		Vong
-		al-Marhum
-		de_Ouro dos_Reis dos_Santos
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-afro_brazilian_indigenous_oceanic = { # Indigenous Oceanic-Afro-Brazilian (AGJ)
-	color = hsv { 0.7 0.11 0.85 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage lusophone }
-	male_common_first_names = {
-		Ahia Amalia_2
-		Beatriz Biho
-		Emilia
-		Felipa Francisca
-		Inaina Isabel
-		Jiahui
-		Kaha Kahupeka
-		Maria Mayaw Mevevo
-		Narcisa
-		Pacidal Papapaunauapu
-		Veridiana Violanta
-	}
-	female_common_first_names = {
-		Abigail Adelia Amalia_2 Ana
-		Beatriz
-		Cristina
-		Eidingab
-		Isabel
-		Jacinta Julia
-		Maria Mariana
-		Naata Narcisa Noelene
-		Tarore Tauta Te_Kona Te_Marama
-		Veridiana
-	}
-	common_last_names = {
-		Apaka Aragao Aranha
-		Barbosa Bunurong
-		Ciro Congo
-		Filho
-		Gil Gomes
-		Kapena
-		Maeakafa Mahealani MoC_ambique
-		Nahakuelua Nahinu Nainoa Nawahi Nowlein
-		Oliveira Otelo
-		Panena Pereira Pitanga Pua
-		Raouparah
-		SiAman Siqeya
-		Wherowhero
-		de_Benguela de_Cruz_e_Sousa de_Lima_Barreto de_Sousa dos_Reis
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-afro_brazilian_european = { # European-Afro-Brazilian (AGJ)
-	color = hsv { 0.42 0.57 0.46 }
-	religion = catholic
-	traits = { european_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2
-		Bulah
-		Carmen
-		Dandara Domitila
-		Ethelinda
-		Felipa
-		Giuseppina
-		Ingebor Isabel
-		Jewa Josefina Julia
-		Luetta
-		Millicent
-		Susanne
-		Veridiana Violanta
-		Xenia
-		Yvonne
-	}
-	female_common_first_names = {
-		Aino Amalia_2
-		Beatriz
-		Cristina
-		Esperanza
-		Flora Francisca
-		Gertrudes Giustiniana
-		Hripsime
-		Ivana
-		Josefina Julia
-		Maria Mariana Melanie
-		Nora
-		Ruslana
-		Sibella
-		Veridiana
-	}
-	common_last_names = {
-		Bahia Bartoli Bertoldi Blanc Byrne
-		Clive Croft
-		Edel
-		Fidalgo Filho Friedel
-		Gardescu Gil
-		Heiskanen
-		Kimball
-		Lienhard
-		Mamiani
-		Paim Pandeiro Pecanha Pereira
-		Rebolledo Rodrigues
-		Santos Sartoris
-		Teixeira
-		Verdaguer
-		Winant
-		da_Lima de_Benguela de_Cruz_e_Sousa de_Lima_Barreto dos_Palmares dos_Reis
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-afro_brazilian_south_asian = { # South Asian-Afro-Brazilian (AGJ)
-	color = hsv { 0.24 0.13 0.9 }
-	religion = catholic
-	traits = { south_asian_heritage lusophone }
-	male_common_first_names = {
-		Amalia_2
-		Chaobiton
-		Domitila
-		Emilia
-		Fathima Francisca
-		Ganga
-		Iffat Isabel
-		Josefina
-		Kalsoom
-		Laila Laxmi
-		Mariana
-		Narcisa
-		Rasamanohari Rupamanjari
-		Teresa
-		Violanta
-		Zohra
-	}
-	female_common_first_names = {
-		Adelia Anandibai
-		Beatriz Bhawana
-		Cristina
-		Dimple Domitila
-		Emilia
-		Fahmida
-		Gertrudes
-		Josefina
-		Mariana
-		Nidhi
-		Rupamanjari
-		Sheitamala Sudhamani Sunita
-		Teresa
-		Violanta
-		Yakada
-	}
-	common_last_names = {
-		Akaba Alokzai Aragao Assuncao
-		Bahia
-		Chandio
-		Dalawa Daudpota Deshmukh Devi Dogoi Doraisami
-		Fidalgo Filho
-		Gil
-		Jafar
-		MoC_ambique Mudaliar
-		Nunes
-		Otelo
-		Pecanha Pereira Phadnis Pitanga
-		Ram Rao Rodrigues
-		Santos Sastri Sob Sriramulu
-		Teixeira
-		de_Souza dos_Santos
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-afro_brazilian_east_asian = { # East Asian-Afro-Brazilian (AGJ)
-	color = hsv { 0.66 0.36 0.26 }
-	religion = catholic
-	traits = { east_asian_heritage lusophone }
-	male_common_first_names = {
-		Adelia Amalia_2 Asako
-		Beatriz
-		Carmen
-		Domitila
-		Junying
-		Maria Mariana
-		Narcisa Nobu
-		Oi
-		Phuntsog
-		Seonhui Shanziang Sunghee
-		Tsewang
-		Veridiana Violanta
-		Yunmei
-	}
-	female_common_first_names = {
-		Beatriz
-		Cristina
-		Domitila
-		Felipa Francisca
-		Ginko
-		Jinhong
-		Lhakpa
-		Maria
-		Narcisa Natsu Ngawang
-		Taiqing Teresa Tsuneko
-		Veridiana Violanta
-		Xiugu Xuanjiao
-		Yunjidang
-	}
-	common_last_names = {
-		Arichi Assuncao
-		Bahia Baozhen Barbosa
-		Ch_ok Chung
-		Filho
-		Gomes
-		Huiyin
-		Katsu
-		MoC_ambique Moua Muto
-		Nogi
-		Oliveira Osumi
-		Paim Pandeiro Pecanha Phach Phung Pitanga
-		Qiu
-		Saigo Shirakawa
-		Ugaki
-		Yamamoto
-		da_Lima de_Lima_Barreto de_Ouro de_Souza dos_Reis dos_Santos
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-afro_brazilian_north_asian = { # North Asian-Afro-Brazilian (AGJ)
-	color = hsv { 0.38 0.79 0.61 }
-	religion = catholic
-	traits = { north_asian_heritage lusophone }
-	male_common_first_names = {
-		Abahai Amalia_2 Anay-kis
-		Beatriz Belek Belek-maa
-		Carmen Cristina
-		Dandara
-		Gertrudes
-		Ider Isabel
-		Julia
-		Linggui
-		Maria
-		Shizue
-		Tuyaa
-		Umeko
-		Violanta
-		Yaeko
-	}
-	female_common_first_names = {
-		Abahai Adelia Amalia_2
-		Belek
-		Carmen Cristina
-		Dondogdulam
-		Francisca
-		Huixing
-		Isabel
-		Josefina
-		Maria
-		Oyuungerel
-		Quejing
-		Shizue
-		Teresa
-		Umeko
-		Violanta
-		Wanrong
-		Yaeko
-	}
-	common_last_names = {
-		Aragao Aranha Aterui
-		Bahia
-		Chaoke
-		Gil Gomes
-		Harukor
-		Isonash
-		Keutoranke Khovalyg
-		Linge
-		Machado_de_Assis
-		Namtchylak Nulgynet
-		Otelo
-		Paim Pecanha Pereira Pinigin Pitanga
-		Sevek Shakushine Sivtsev
-		Toka Turushno
-		Vanchinbalyn
-		Xiangying
-		da_Lima de_Benguela de_Lima_Barreto dos_Palmares dos_Reis dos_Santos
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-afro_brazilian_middle_eastern = { # Middle Eastern-Afro-Brazilian (AGJ)
-	color = hsv { 0.26 0.33 0.07 }
-	religion = catholic
-	traits = { middle_eastern_heritage lusophone }
-	male_common_first_names = {
-		Beatriz
-		Carmen Cristina
-		Dandara Domitila
-		Emmita
-		Fadhma Felipa
-		Haifa
-		Isabel Izzet
-		Khadija
-		Mariana Marjane Melek
-		Nadia Narcisa
-		Saffet
-		Teresa
-		Zeina
-	}
-	female_common_first_names = {
-		Bahira Beatriz
-		Carmen
-		Domitila
-		Emilia
-		Fayza Francisca
-		Hagigat Hamida Hassa Heyran
-		Josefina
-		Maria
-		Nadia Narcisa Nasiba
-		Sultana Sussan
-		Veridiana Violanta
-	}
-	common_last_names = {
-		Ahmadzade Aragao Aranha Assuncao
-		Barbosa
-		El_Saadawi
-		Fidalgo
-		Gomes
-		Jamshidian
-		Kosalay
-		Manas MoC_ambique Mokarzel
-		Otelo
-		Paim Pandeiro Pecanha
-		Rodrigues
-		Sadegh
-		Talishkhan Tanut
-		Zardabi
-		al-Attar al-Binzarti al-Halabi al-Hijazi al-Quwaysini
-		da_Lima de_Benguela de_Sousa de_Souza dos_Palmares
-		ibn_Umar ibn_Uthman
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-afro_brazilian_central_asian = { # Central Asian-Afro-Brazilian (AGJ)
-	color = hsv { 0.55 0.9 0.15 }
-	religion = catholic
-	traits = { central_asian_heritage lusophone }
-	male_common_first_names = {
-		Adelia Amalia_2
-		Carmen
-		Dandara Demesh
-		Felipa Francisca
-		Gertrudes Ghazala
-		Ider
-		Josefina Julia
-		Muza
-		Nazokat Nilofar
-		Robina
-		Shakardokht
-		Tuyaa
-		Violanta
-		Zeyneb
-	}
-	female_common_first_names = {
-		Amalia_2
-		Bakhargul Bayan Beatriz
-		Emilia
-		Felipa Francisca
-		Gertrudes Gulrukh
-		Halima
-		Ider Irina Isabel
-		Khursheda
-		Maria Mariana Masrura Medeniyet Mohlaroyim
-		Veridiana
-	}
-	common_last_names = {
-		Aranha Arif Assuncao
-		Bahia Bayramov Borges Bukhari
-		Choibalsan
-		Dulatuli
-		Fidalgo
-		Gizzat Gomes Gurmani
-		Ibrahim Ibraimov
-		Javed
-		Kasym
-		MoC_ambique Murdorj
-		Naqshbandi Nunes
-		Oliveira
-		Pitanga
-		Santos Silva
-		Tore Tserendorj
-		Yanbayev Yazdani
-		da_Lima de_Lima_Barreto de_Sousa de_Souza dos_Palmares
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
 }
 
 amazonian_southeast_asian = { # Southeast Asian-Amazonian (AMZ)
@@ -15237,60 +13843,6 @@ brazilian_east_asian = { # East Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI
 	graphics = european
 }
 
-brazilian_african = { # African-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
-	color = hsv { 0.89 0.89 0.86 }
-	religion = catholic
-	traits = { african_heritage lusophone }
-	male_common_first_names = {
-		Adebumi Amalia_2
-		Bulanda
-		Domitila
-		Emilia
-		Fanny
-		Guilly
-		Isabel
-		Josephine Julia
-		Mukashema
-		Nandi Nyamazana
-		Teresa
-		Veridiana Violanta
-	}
-	female_common_first_names = {
-		Adelia Asmau
-		Beatriz
-		Emilia
-		Faduma Francisca
-		Josefina Josephine
-		Mabela Maria Mariana
-		Najjuka Nwametu
-		Sy
-		Timemenne
-		Veridiana
-	}
-	common_last_names = {
-		Bittencourt Boum Bowman Brandao Brander Bwana_Mkuu
-		Cabral_da_Silva Caldwell Costa
-		Dartiguenave Dekiye
-		Findley Frontin
-		Galvao Gamab Gil
-		Jasper
-		Labatut
-		Maciel Magaya Maurity Melekot Moreira Mutiwapangome
-		Nujumi
-		Osorio_2
-		Pinto
-		Rice Rondon
-		Saldanha_da_Gama
-		Tavares Thiik
-		Vargas
-		Younga
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
 brazilian_north_asian = { # North Asian-Brazilian (PRA BRZ PNI PAU EQT CTR MNG BHI)
 	color = hsv { 0.21 0.73 0.4 }
 	religion = catholic
@@ -20297,61 +18849,57 @@ swi_central_asian = { # Central Asian-Swiss (SWI)
 	graphics = european
 }
 
-trs_indigenous_american = { # Indigenous American-Transylvanian (TRS)
-	color = hsv { 0.29 0.76 0.96 }
-	religion = catholic
-	traits = { indigenous_american_heritage hungarian_culture_group }
+romanian_indigenous_american = { # Indigenous American-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.01 0.15 0.82 }
+	religion = orthodox
+	traits = { indigenous_american_heritage romanian_culture_group }
 	male_common_first_names = {
-		Azayamankawin
-		Cayetana
-		Emilia
-		Flora Frances Fruzina
-		Gowongo
-		Judit
-		Methoataske Milena
-		Nina
-		Polixenia
-		Riza
-		Sharon Skil_Kew_Wat
-		Tinima Topahhdewin
-		Zsuzsanna
+		Adela Amalia Ana
+		Casiguaya Cindoche
+		Daria
+		Ecaterina Elisa Elizabeth Eugenia Evelina
+		Lina Lucretia
+		Maritica
+		Tinima
+		Wakanmaniwin
 	}
 	female_common_first_names = {
-		Amaranta Anna
-		Bertha Brigitta
-		Emilia
-		Haya
-		Judit
-		Kornelia
-		Louise
-		Maria Milena Mineru
-		Rosalina Rozalia
-		Samantha
-		Terez
-		Vera
-		Wakhan_Inazin_Win
+		Adela
+		Blanca
+		Constanta
+		Dora
+		Ecaterina Erendira Eugenia
+		Heyoon_Yoyikt
+		Iuliana
+		Juana
+		Laura Laurencita Lucy
+		Maria Maritica
+		Nilda
 	}
 	common_last_names = {
-		Amuylifko Apponyi Arawa
-		Bacher Beothy Bororo
-		Cheek Cibecue Clarence Crane
-		Daaxan Damjanich Dilson
-		Guayasamin Gungl
-		Hauszmann Horthy
-		Ixtlilxochitl
-		Joseffy
-		Katona Keler Kogutowicz
-		Lesperance Lyingfish
-		Mikszath Molnar
-		Nagy-Sandor
-		Ottinger
-		Peck Perczel Perryman
-		Remenyi Rohr
-		Sarris Scrimsher
-		Tillohash Torga Torok
-		Varga Vecsey
-		Walkingstick
-		Xiloj
+		Aguilar Alakannuark Anastasiade Anderson Argetoianu Arredondo Assiniwi Aurelian Averescu Ayllapan
+		Baldescu Baltazar Berechet Berindei Bernal Bogdan
+		Cajigas Cariadgi Carrillo Chambi Chino Choquehuanca Christecu Cihoski Clompe Coanda Coman CrA_ciun Cratunescu Culcer Curumilla Cuza
+		Diamandescu Dobrescu Dobrovici Dolecsko DomA_S_nean Dunbeans
+		Evaloarjuk
+		Falcoianu Filipescu Fixico Florescu
+		Gantz Garoiu Gilbreath Grigorescu Guayana
+		Hokolesqua Huanitzin Hubert Humetewa
+		Iliescu Ionascu Ionescu Ionitiu Ishii
+		Jopara
+		Ketahtoh Kondorossy Koslinski Kramarae Kretzulescu Kumlafken
+		Lahovary Lamar Lasley Latciu Longboat Lyons
+		Man Manzanero Mardarescu Matus Melifilu Mena Moga Montour Motsai Murgescu
+		Ocelotl Orozco
+		PA_rvu Panaitescu Pekowi Petrescu Pierce Pillancar Plagino Poenaru Popescu Potter Prezan
+		Redcloud Reed Ridge Rivarola Rivera Robescu Roman
+		Salterfield Schitiu Seneca Sfetescu Slaniceanu Socolescu Steflea Sterian Stinghe Suciu
+		Tautu Tenescu Teton Thankja Trudell Tuyuc
+		Ungallaq Unquen
+		Velasquez Verzea Voicu
+		WahaToya Warren Watt Wood
+		Yoholo
+		Zah Zendejas
 	}
 	ethnicities = {
 		1 = native_american
@@ -20359,57 +18907,60 @@ trs_indigenous_american = { # Indigenous American-Transylvanian (TRS)
 	graphics = european
 }
 
-trs_southeast_asian = { # Southeast Asian-Transylvanian (TRS)
-	color = hsv { 0.17 0.08 0.36 }
-	religion = catholic
-	traits = { southeast_asian_heritage hungarian_culture_group }
+romanian_southeast_asian = { # Southeast Asian-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.63 0.27 0.82 }
+	religion = orthodox
+	traits = { southeast_asian_heritage romanian_culture_group }
 	male_common_first_names = {
-		Amalia_2 Aminah
-		Bertha
-		Emma
-		Flora Fruzina
-		Hinh
-		Judit
-		Milena
-		Nan_Ni_Ni Nokiang
-		Samathi Supayalat
-		Trinidad Tuu
-		Vara Vilma
-		Zsuzsanna
+		Adela Amanah
+		Bahira
+		Constanta
+		Dora
+		Elena Elisabeta Eugenia
+		Hearn Hinh
+		Iulia
+		Maria
+		Nokiang
+		Sari
+		Tuu
+		Yaovabha
 	}
 	female_common_first_names = {
-		Bertha Brigitta
-		Chudharatana
-		Fatimah Fruzina
-		Hinh
-		Khamune Kornelia
-		Mai Mey Milena
-		Nina
-		Polixenia
-		Rozalia
-		Sirabhorn Soepiah Sulafa
-		Zsuzsanna
+		Bahira Bandhavanna
+		Constanta
+		Daria Di Dora
+		Elisa
+		Fatima
+		Glicheria
+		Iuliana
+		Lucretia
+		Maritica
+		Sunarti
+		Valaya Vara
+		Zeina
 	}
 	common_last_names = {
-		Aulich
-		Bacher Barieng Baross Bintang Bothmer
-		Che
-		Diaz_2
-		Egressy
-		Goldziher Gungl
-		Hauszmann Heller
-		Joseffy
-		Kaloko Kaufman Knezich Kogutowicz Kye
-		Lahtaw Langkau Lasa Lazar Lek
-		Maran Molnar Muttakin
-		Nan Ngakan
-		Ongkili Ottinger
-		Padang
-		Remenyi
-		Sin Soe Szemere
-		Tersztyansky Tinendung Trong_Hiep
-		Varga Vecsey
-		Ya
+		Alaeddin Ali Anastasiade Angelescu Angkat Antonescu Apostol Aurelian Averescu
+		Bago Baiulescu Barozzi Baw Bendahara Berasa Berindei Berlescu Berutu Bintang Bogdan Borlovan Bragadiru Buu_Lan
+		Cazacu Chan Che Chichalerm Christecu Coman Crainiceanu Cuong Cuteanu
+		Daukom David Dimaporo Djalaluddin DoboS_an Dobrescu Dobrovici Dolecsko
+		Em
+		Firea Flechtenmacher Fleva
+		Gajah Gantz Garoiu Gheorghiu GrofS_orean
+		Hkawt Holban Hubert
+		Iancovescu Iatropol Iliescu Inswang Ionascu Ionitiu
+		Jacinto Janjalani
+		Kaloko Khairuddin Kondorossy Kretzulescu Kye Kyi
+		Lahovary Langkau LazA_r Leiwakabessy Long Longga Lupescu
+		Mangudadatu Manolescu Manu Maran Mardarescu Marinescu Mien_Lam Mirea Murshidul
+		Nakpil Ngakan Nhkum Nocon
+		Padang Pak Panaitescu Pattinama Plagino Polphantin Praband Pyatin
+		Rabibadhana Reachea Riayat_Shah Riwut Rizal Roman
+		Salajan Saraan Schitiu Sepuh Sfetescu Sieng Sinn Socaciu Soe Steflea Sterian Stroescu Suka Sulau Sumontame
+		Tautu Teodorescu Tinendung Tuan Turutan
+		U
+		Vardala Vartolomeu Vatamanu Vidrighin Vinh_San Volvoreanu
+		al-Khairat
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -20417,56 +18968,52 @@ trs_southeast_asian = { # Southeast Asian-Transylvanian (TRS)
 	graphics = european
 }
 
-trs_indigenous_oceanic = { # Indigenous Oceanic-Transylvanian (TRS)
-	color = hsv { 0.93 0.01 0.29 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage hungarian_culture_group }
+romanian_indigenous_oceanic = { # Indigenous Oceanic-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.94 0.23 0.93 }
+	religion = orthodox
+	traits = { indigenous_oceanic_heritage romanian_culture_group }
 	male_common_first_names = {
-		Amalia_2
-		Bertha Biho Brigitta
-		Elizabeth Emilia Emma
-		Flora Fruzina
-		Haleloke Hana
-		Igay
-		Milena Mindup
-		Papapaunauapu
-		Ruawehea
-		Sorong
-		Terez
+		Daria Dora
+		Elisa Eomien
+		Glicheria
+		Inaina Iulia Iuliana
+		Kaha Kahiliopua Kalitiang
+		Maria Maritica
+		Namahana Namokuelua
+		Ta_Puea
 	}
 	female_common_first_names = {
-		Ado Amalia_2 Anna
-		Brigitta
-		Emilia Emma
-		Judit
-		Kahiliopua Kamamalu Kipa
-		Lanihau
-		Mona
-		Namokuelua
-		Pacidal Polixenia
-		Riza
-		Tain
-		Zsuzsanna
+		Abigail Ado Ahia Ana
+		Daria Dora
+		Ecaterina Eigamoiya
+		Gewas
+		Iulia Iuliana
+		Jiahui
+		Laura Lucretia
+		Maria
+		Ta_Puea
 	}
 	common_last_names = {
-		Apaka Aulich
-		Baiteke Bauro Beothy
-		Dessewffy
-		Farkas
-		Goldziher
-		Haili Hayung Heller Ho_opi_i Horthy
-		Izso
-		Jaszai Joseffy
-		Kamakau Kanahele Kapena Kekumano Keler Knezich Kogutowicz
-		Lahilahi Liszt
-		Maeakafa Makalua
-		Nahinu Ngapora
-		Perczel Poeltenberg Pua
-		Raouparah Remenyi
-		SiApenKotan SiNan Szechenyi Szemere
-		Torok Tuabayi
-		Varga
-		Wonga
+		Aki Alapai Anastasiade Angelescu Angelescu Antonescu Apostol Ataarangikaahu Aurelian Averescu
+		Baldescu Banuve Berechet Binoka Bipikane Bragadiru Bunurong
+		Cakobau Cazacu Cernat Coanda Cokanauto Cratunescu Culcer Cuza
+		David Dobrovici Dumitrescu
+		Fleva Florescu Frimu
+		Gheorghian Gheorghiu GrofS_orean
+		Haili Hakuole Hayung Hohopa Holban
+		Iatropol Iaukea Iliasevici Iliescu Ionascu
+		Kaapana Kahanamoku Kahanawai Kahauolopua Kaluna Kamauoha Kanahele Kekuku Kondorossy Koslinski Kretzulescu
+		Lahilahi Lakeba Lanne LazA_r Loganimoce Lupu
+		Mahealani Maikai Makalua Malo Man Marian Marinescu Mensile Moengangongo Moga Momoa Mullagh Murgescu
+		Nahakuelua Nahinu Namoriki Napuaelua Nedelcovici Ngapora Noongar Nowlein Nungurray
+		PA_rvu Palalin Panaitescu Pavao Petrescu Piianaia Plagino Poenaru Popescu Prezan Punahoa
+		Qaljupayare Qaraniqio
+		Raouparah Ryuzo
+		Salajan Samsonovici Schitiu Scodrea Sfetescu Slaniceanu Socolescu
+		Tawaia Te_Fuli Teodorescu Tetabo Timcic Tokatake Tuabayi Tudoran Tupou Tuwana
+		Vaitoianu Vardala Vatamanu Volvoreanu
+		Waiamau Waipuilani Wangkatha Wonga
+		Yatauyungana
 	}
 	ethnicities = {
 		1 = polynesian
@@ -20474,54 +19021,53 @@ trs_indigenous_oceanic = { # Indigenous Oceanic-Transylvanian (TRS)
 	graphics = european
 }
 
-trs_south_asian = { # South Asian-Transylvanian (TRS)
-	color = hsv { 0.12 0.98 0.25 }
-	religion = catholic
-	traits = { south_asian_heritage hungarian_culture_group }
+romanian_south_asian = { # South Asian-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.98 0.41 0.6 }
+	religion = orthodox
+	traits = { south_asian_heritage romanian_culture_group }
 	male_common_first_names = {
-		Ahilyabai Amalia_2
-		Bertha Brigitta
-		Flora Fruzina
+		Anjali
+		Degiri Dora
+		Elena Elisa Elisabeta Eugenia
 		Gopikabai
-		Judit
-		Lakshmi Lata Laxmi
-		Polixenia
-		Rajini Riza Rohini
-		Sada Sangita
-		Terez
+		Iulia Iuliana
+		Lakshmi
+		Maritica
+		Pushpalata
+		Rajini Rani
+		Yumsangbi
 	}
 	female_common_first_names = {
-		Ahilyabai Anjali
-		Bertha Brigitta
-		Datar
-		Emilia Emma
-		Kishore
-		Meena Mehtab Milena
-		Nina
-		Rama Rangammal Riza
+		Adela
+		Chaobiton
+		Dipali
+		Ecaterina Eugenia
+		Fateh
+		Giribala Gopikabai
+		Indira Iulia Iuliana
+		Lucretia
+		Malati Maria Maritica
 		Syeda
-		Vilma
-		Zsuzsanna
 	}
 	common_last_names = {
-		Akaba Ali Apponyi Aulich
-		Bacher Ballala Baross Bhurgari Bjaeen
-		Dalawa Damjee Das Dessewffy
-		Farkas
-		Heller Horthy
-		Izso
-		Jarasandh Jaszai
-		Kaur Keler Khomba Kiss Kogutowicz
-		Lazar
-		Mikszath Modhvadia
-		Nagy-Sandor
-		Ottinger
-		Parvin
-		Ram Ramgarhia Rayanna Remenyi
-		Sarfaraz Schweidel Solanki Szechenyi
-		Varga Veeresalingam
-		Wodeyar
-		ur_Rahman
+		Acharya Aideo Ali Alwani Ambani Antonescu Apostol Argetoianu
+		Ballala Baro Bhatti Bhil Bjaeen Bogdan Bora Borlovan Bulfati
+		Cariadgi Cazacu Chandio Clompe Coanda Costache Covaci CrA_ciun Crainiceanu Culcer Cuza
+		Dalawa Damjee Daudpota David Devi Diamandescu Dobrovici Dogoi DomA_S_nean Dona
+		Falcoianu Flechtenmacher Fleva Florescu
+		Gheorghian Gheorghiu Gujar Gupta
+		Hanumathu Harjeu
+		Ionascu Ionescu Ionitiu
+		Janak Jarasandh
+		Kalash Kattabomman Kaur Kesavadas Kolhi Krishnamachari
+		Latciu LazA_r Luchide Lupu
+		Magsi Mal Man Marian Marinescu Mehta Mishra Modhvadia Mohaptra Mohite Mudaliar Murgescu
+		Naidu Najabut Nalwa Narendrasimha Nayudu Nedelcovici
+		Pansara Parvin Petrescu Popescu Prezan
+		Rajasimha Rajpar Ramgarhia Rao Raya Rayanna
+		Sarfaraz Sarki Scodrea Sfetescu Shekha Singh Sitaramaraju Slaniceanu Socolescu Solangi Steflea Sterian Stinghe Stroescu
+		Tatarascu Tautu Tenescu Teodorescu Timcic
+		Vaghela Vartolomeu Vatamanu Veeresalingam Volvoreanu
 	}
 	ethnicities = {
 		1 = indian
@@ -20529,61 +19075,58 @@ trs_south_asian = { # South Asian-Transylvanian (TRS)
 	graphics = european
 }
 
-trs_east_asian = { # East Asian-Transylvanian (TRS)
-	color = hsv { 0.46 0.57 0.15 }
-	religion = catholic
-	traits = { east_asian_heritage hungarian_culture_group }
+romanian_east_asian = { # East Asian-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.02 0.02 0.73 }
+	religion = orthodox
+	traits = { east_asian_heritage romanian_culture_group }
 	male_common_first_names = {
-		Anna
-		Emma
-		Flora
-		Judit
-		Kin Kumehachi
-		Lhakpa
-		Nina
-		Polixenia
-		Qingtang
-		Rengetsu Riza
-		Shih
-		Taiqing Terez Toyoko
-		Xiefen
-		Zsuzsanna
+		Ana
+		Dora
+		Elisa Eugenia
+		Iulia Iuliana
+		Jin Junying
+		Kumehachi
+		Maria Maritica
+		Seonhui Sinjeong
+		Tsewang
+		Yu Yunjidang
 	}
 	female_common_first_names = {
-		Asako
-		Bertha
-		Emilia Emma
-		Flora Fruzina
-		Jin Junying
-		Kei Kin
-		Maria
-		Nina
-		Rozalia
-		Shanziang
+		Adela Ana
+		Chikako
+		Elena Elisa
+		Ginko Glicheria
+		Iulia Iuliana
+		Kaho
+		Lucretia
+		Nobu
+		Seonhui
 		Xiefen Xiugu
-		Yu
-		Zsuzsanna
+		Yunjidang
 	}
 	common_last_names = {
-		Baozhen Baross Batthyany
-		Damjanich Den Dong
-		Farkas
-		Goldziher Gungl
-		Heller Horthy
-		Katona Katsura Kaufman Kawakami Keler Kiss Knezich Kodama Kuroda
-		Liszt
-		Ma Mikszath Molnar
-		Nozu
-		Okada Oku Ottinger
-		Poeltenberg
-		Remenyi
-		Sato Shibayama Suzuki Szechenyi
-		Takashima
-		Ugaki
-		Varga
-		Wangyal
-		Ye Yongfu
-		Zexu Zhao
+		Akiyama Anastasiade Angelescu Antonescu Apostol Arisugawa Aurelian
+		Baldescu Berechet Berlescu Bo Bogdan
+		Cao Cariadgi Cernat Cha Chophel Cihoski Clompe Coanda Congwen Crainiceanu Critescu Culcer Cuteanu Cuza
+		David Debang DoboS_an Dolecsko Dona Dragalina Dumitrescu Dzasa
+		Falcoianu Filipescu Firea Fleva Frimu Froza
+		Gantz Gheorghiu Guk
+		Harjeu Hau Her Holban Honjo Hubert Hwan
+		Iatropol Ichinohe Iliasevici Iliescu
+		Kabayama Kamimura Kanin Kataoka Kato Katsu Katsura Kawakami Kodama Koslinski
+		Lahovary Latciu LazA_r Liangyu Lo Luchide Lungshar Lupu Lyfoung
+		Ma Man Manolescu Manu Masaki Minami Mok Muto
+		Nai-siong Nakamuta Nire
+		Okada Oku Osumi Oyama
+		Pao Peng Petrovici Phach Phung Popescu
+		Rengan
+		Salajan Sao Sato Scodrea Sen Seon Sfetescu Shatra Shen Shinjong Shirakawa Si Socolescu Steflea Stinghe
+		Taek Tashi Tautu Teodorescu Tian
+		Ueda Ugaki
+		Vardala Vartolomeu Vatamanu Verzea Vidrighin Voicu Vue
+		Xiuqing
+		Yamagata Yamaya
+		Zicai
 	}
 	ethnicities = {
 		1 = asian
@@ -20591,52 +19134,60 @@ trs_east_asian = { # East Asian-Transylvanian (TRS)
 	graphics = european
 }
 
-trs_african = { # African-Transylvanian (TRS)
-	color = hsv { 0.92 0.6 0.72 }
-	religion = catholic
-	traits = { african_heritage hungarian_culture_group }
+romanian_african = { # African-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.82 0.93 0.42 }
+	religion = orthodox
+	traits = { african_heritage romanian_culture_group }
 	male_common_first_names = {
-		Adebumi Adesemi Amalia_2 Anna Ataui
-		Bertha Brigitta
-		Chima
-		Emma
-		Flora Fruzina
-		Judit
-		Kankazi
-		Medina Melnea
-		Riza
-		Sadie Silass
+		Adela Adella Ana Athenais
+		Constanta
+		Damali Danai Dora
+		Eugenia
+		Fatuma
+		Glicheria
+		Iulia
+		Maria
+		Nailantei Nalubowa
+		Sidibe
 	}
 	female_common_first_names = {
-		Amalia_2 Ataui
-		Brigitta
-		Emma
-		Hangbe
-		Judit
-		Maria Maryam Milena
-		Nalubowa Neshani Nina
-		Riza Rozalia
-		Senate Shariffa
-		Vuyiswa
-		Zenebework
+		Adela Aicha
+		Bintou
+		Charwe Constanta
+		Elisa Elisabeta
+		Iulia Iuliana
+		Maria Maria Maritica
+		Najjuka
+		Oluremi
+		Salama
+		Tirunesh
 	}
 	common_last_names = {
-		Bakgalakgadi Batthyany Beothy
-		Coulibaly
-		Dalton Damjanich
-		Egressy
-		Galloway Goldziher
-		Jones Joseffy
-		Kandeya Katona Keyna Kiss Knezich Kogutowicz
-		Liszt
-		Mikszath Mkunkhuntha Mnywasele Molnar Mukusedi Muna Mutara
-		Njoroge
-		Perczel Poeltenberg Purvis
-		Remenyi
-		Schweidel Seged Smith Soshangane Szechenyi Szemere Szlavic
-		Tersztyansky Tona Tonkomo
-		bi_Hama
-		de_Cruz_e_Sousa
+		Agu Akengbedo Anastasiade Anyieth Argetoianu Ayiec
+		Baiulescu Baki Banna Barbosa Barozzi Batlokwa Berechet Berindei Berlescu Bragadiru
+		Cariadgi Chandler Christecu Cihoski Ciuperca Coanda Coman Costache CrA_ciun Crainiceanu Critescu Culcer Cuteanu
+		Digna DoboS_an Dobrovici Dona Dorsey Dossen Dragalina
+		Entabeni
+		Farma Fields Filipescu Firea Frimu
+		Gaocho Gardescu Gemeda Gheorghiu Gomes Goodridge Gqunu Green GrofS_orean
+		Hagos Hano Harjeu Higgins Hill Holban Hubert
+		Iancovescu Iliasevici Iliescu Ionitiu
+		Jaabi Joplin Juak
+		Kabe Kanneh Keenadiid Kiplagat Kondorossy Kretzulescu Kwira
+		Latciu LazA_r Legitime Little Lupescu Lupu
+		Maceo Man Manolescu Mardarescu Marinescu Miller Mkasiwa Mosi Murgescu Mvemba
+		Ndiga Nimi Nkulenu Nyambe
+		Obote Onyeso
+		Pereira Petrovici Peya Plagino Poenaru
+		Rice Rutarindwa
+		Sachi Samsonovici Sanders Scodrea Seeku Senyamwisa Sfetescu Shixiri Socaciu Stanley Sterian Stinghe Stroescu
+		Tatarascu Tautu Tembo Tenescu Tiffany Timcic
+		Valdes Vardala Vatamanu
+		Wairia
+		Zamnagawa
+		as-Sarhir
+		bi_Sori
+		kaSihayo
 	}
 	ethnicities = {
 		1 = african
@@ -20644,60 +19195,59 @@ trs_african = { # African-Transylvanian (TRS)
 	graphics = european
 }
 
-trs_north_asian = { # North Asian-Transylvanian (TRS)
-	color = hsv { 0.22 0.43 0.89 }
-	religion = catholic
-	traits = { north_asian_heritage hungarian_culture_group }
+romanian_north_asian = { # North Asian-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.12 0.32 0.94 }
+	religion = orthodox
+	traits = { north_asian_heritage romanian_culture_group }
 	male_common_first_names = {
-		Bayartsetseg Belek
-		Chudur
-		Emilia
-		Flora Fruzina
-		Judit
-		Khajidsuren Kornelia
-		Milena
-		Rozalia
-		Sardana Sonomyn
-		Tahkonanna Terez
-		Vilma
-		Wengjing
-		Zoya
+		Adela
+		Belek-maa
+		Choduraa
+		Daria Dora
+		Elisa
+		Glicheria
+		Haru
+		Imekanu Iulia Iuliana
+		Linggui
+		Maritica
+		Natalia
+		Osku-saar
+		Wanrong
 	}
 	female_common_first_names = {
-		Abahai Anna
-		Bayartsetseg Belek-maa Borbak-kis
-		Emilia
-		Kornelia
-		Linggui
-		Maria Milena
-		Natalia
-		Riza Rozalia
-		Terez
-		Umeko
-		Vilma
-		Wengjing
-		Zsuzsanna
+		Abahai
+		Constanta
+		Daria Dora
+		Elena Elisa Elisabeta
+		Glicheria
+		Imekanu
+		Lucretia
+		Oyuungerel
+		Sonomyn
+		Tuyaa
+		Wanrong Wengjing
+		Yaeko
 	}
 	common_last_names = {
-		Amar Anchimaa Aterui
-		Bacher Batthyany
-		Chaoke
-		Damdinbazar Dessewffy
-		Farkas
-		Harukor
-		Izso
-		Jaszai Joseffy
-		Katona Kaufman Keler Keutoranke Khovalyg Kiss Kuular
-		Mikszath Molnar
-		Nagy-Sandor Namtchylak
-		Okhlopkov
-		Perczel Pinigin Poeltenberg Potanin
-		Remenyi
-		Shakushine Shangzhi Shoygu Szechenyi Szemere Szlavic
-		Toka Tserendorj
-		Vecsey
-		Xiangying Xingde
-		Zhanshan
+		Angelescu Aurelian
+		Chagdarjav Chaoke Coanda Coman Cuza
+		Damdinbazar Dobrescu Dragalina
+		Froza
+		Gantz Gardescu Garoiu Genden Gheorghian
+		Harukor Hubert
+		Iancovescu Isonash
+		Kuvezin
+		LazA_r
+		Marinescu Munzuk
+		Nedelcovici Nulgynet
+		Okhlopkov Ondar
+		Panaitescu Plagino Potanin Prezan
+		Robescu
+		Sat Sevek Shangzhi Shashkov Shishigin Shoygu Sivtsev Socolescu Sterian Stinghe Stroescu
+		Tiemei Timcic Toka Tomorbaatar Tserendorj Turushno
+		Vanchinbalyn Voicu
+		Xiangying
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -20705,53 +19255,59 @@ trs_north_asian = { # North Asian-Transylvanian (TRS)
 	graphics = european
 }
 
-trs_middle_eastern = { # Middle Eastern-Transylvanian (TRS)
-	color = hsv { 0.73 0.37 0.18 }
-	religion = catholic
-	traits = { middle_eastern_heritage hungarian_culture_group }
+romanian_middle_eastern = { # Middle Eastern-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.32 0.12 0.53 }
+	religion = orthodox
+	traits = { middle_eastern_heritage romanian_culture_group }
 	male_common_first_names = {
-		Anoush Arram
-		Bertha Brigitta
-		Emina Emma
-		Fatima Fruzina
-		Ghazaleh
-		Khannah Kornelia
-		Marjane Milena
-		Riza
-		Saffet Salwa
-		Vilma
-		Zsuzsanna
+		Albina Ana
+		Batoul
+		Constanta
+		Daria Dora
+		Elena
+		Ghazaleh Glicheria
+		Iuliana
+		Maria Marjane
+		Nesrin Noura
+		Sakina Samiye
 	}
 	female_common_first_names = {
-		Amalia_2 Anna
-		Bibi_Khatoom Brigitta
-		Emilia Emina Emma
-		Ghaliyya
-		Insoph
-		Kap-Ipha
-		Lolwah
-		Maria Marjane Milena
-		Polixenia
-		Zainab Zina Zsuzsanna
+		Ana
+		Dora
+		Ecaterina Elena Elisabeta Emmita
+		Glicheria
+		Lucretia
+		Maria Mihrengiz
+		Nura
+		Raya
+		Shamura Shlama Suhaylah Sussan
 	}
 	common_last_names = {
-		Abu_Shadi Ahmadbek
-		Baross Batthyany Belkadi Beothy Bothmer
-		Davallu Dessewffy
-		Egressy
-		Ganjavi Goldziher Gorgi Gungl
-		Izso
-		Jaszai Joseffy
-		Kamil Karayilan Kaufman Kiss
-		Mehmandar Mikszath Mukrani Mulos
-		Ottinger
-		Rohr
-		Schweidel Soltani Szlavic
-		Tersztyansky Torok
-		Vecsey
-		Zahedi
-		al-Araishi al-Ghazzawi al-Jazuli al-Quwaysini al-Safaqisi al-Tahtawi al-Trablusi
-		ibn_Yusuf
+		#
+		Abu_Shadi Ahmadbek Airom Anastasiade Apostol Argetoianu Asmar Ayrum
+		Baiulescu Bajjah Barozzi Berechet Berindei Berlescu Bey Bin_Mesbah Bogdan Borlovan Bragadiru Buldan Buzarjomehri
+		Cakin Cariadgi Christecu Cihoski Ciuperca Clompe Coman CrA_ciun Crainiceanu Cratunescu Critescu Cuteanu
+		David Digna Dragalina
+		Ercman
+		Falcoianu Frimu Froza
+		Gantz Gardescu Garoiu GrofS_orean Guchev
+		Habachy
+		Iancovescu Iliasevici Iliescu Iliescu Ionascu Ionescu Ionitiu
+		Jahanbani Jamshidian
+		Kamil
+		Lahovary Latciu Luchide Lupu
+		Mardarescu Marian Marinescu Mehmandar Messaoudi Mulos Murgescu
+		Nafash Nagi Nedelcovici
+		Ocalan
+		PA_rvu Panaitescu Petrescu
+		Roman
+		Sabanci Samsonovici Scodrea Sharvit Shirazi Slaniceanu Stinghe Suciu
+		Talishkhan Tatarascu Tautu Timcic Tisbaa Tufail
+		Urabi
+		Vardala Vatamanu Vidrighin Voicu Volvoreanu
+		Zuhr
+		al-Askari al-Attar al-Bajuri al-Binzarti al-Faransawi al-Fasi al-Himsi al-Jaza_iri al-Jazuli al-Maraghi al-Qabisi al-Qalasadi al-Qayrawani al-Quwaysini al-Ribati al-Safaqisi al-Silawi al-Tatwani al-Taymuriyya al-Tilimsani al-Trablusi al-Wahrani al-Warqali al_Nahhas
+		ibm_Kamil ibn_Fuad ibn_Hasan ibn_Khalid ibn_Mustafa ibn_Uthman ibn_Yusuf
 	}
 	ethnicities = {
 		1 = arab
@@ -20759,60 +19315,57 @@ trs_middle_eastern = { # Middle Eastern-Transylvanian (TRS)
 	graphics = european
 }
 
-trs_central_asian = { # Central Asian-Transylvanian (TRS)
-	color = hsv { 0.83 0.54 0.78 }
-	religion = catholic
-	traits = { central_asian_heritage hungarian_culture_group }
+romanian_central_asian = { # Central Asian-Romanian (TRS MOL ROM WAL)
+	color = hsv { 0.56 0.62 0.47 }
+	religion = orthodox
+	traits = { central_asian_heritage romanian_culture_group }
 	male_common_first_names = {
-		Aksoltan Amalia_2
-		Bayartsetseg
-		Fatema
-		Gozel Gulimina Guljahon
-		Judit
-		Kornelia
-		Madina Maria
-		Nazokat Nina
-		Polixenia
-		Rozalia
-		Semsat
-		Terez
-		Zsuzsanna
+		Adela Aisha Ana
+		Balzhan
+		Dora
+		Glicheria Gulsat
+		Hazrat
+		Iulia
+		Lucretia
+		Maria Maritica
+		Nilufar
+		Sediqa Shahlyla
+		Zulfiya
 	}
 	female_common_first_names = {
-		Anna
-		Bertha Brigitta
-		Dilraba
-		Ghazala Gulimina
-		Judit
-		Khajidsuren
-		Maria Milena
-		Nargiz Nilufar
+		Adela Aksoltan Ana
+		Daria Dora
+		Elena Eugenia
+		Glicheria
+		Hazrat
+		Irina Iuliana
+		Kuluypa
+		Medeniyet
 		Oyuungerel
-		Polixenia
-		Riza
-		Sabira Sediqa
-		Zsuzsanna
+		Roza
+		Toktayum
 	}
 	common_last_names = {
-		Bahadur Baitursynov Batthyany Bayramov Borhan Bukhari
-		Choibalsan
-		Damjanich Dessewffy
-		Egressy
-		Farkas
-		Goldziher Gulkhani Gungl
-		Hamdan Heller
-		Javed
-		Keler Keshtmand Kogutowicz Konanbai_uli
-		Lazar
-		Masanchi Mikszath Molnar
-		Niyaz
-		Perczel Poeltenberg
-		Qasim
-		Remenyi
-		Schweidel Shoshak-ula Szlavic
-		Taunsvi Tersztyansky Tinchurin Tomorbaatar Tserendorj Tukay
-		Varga Vecsey
-		Yamasev
+		Amar Amirkhanov Angelescu Aytakov
+		Bahadur Baitursynov Balkhi Bayramov Berindei Boryak
+		Cazacu Cihoski Coman Covaci Crainiceanu Cratunescu
+		Damolla Dashtyari DoboS_an Dobrescu Dolecsko DomA_S_nean Dona Dragalina Dumitrescu
+		Falcoianu Flechtenmacher Florescu Froza
+		Gurmani
+		Harjeu Holban Hydyr
+		Ibragimov Ibrahim Iliescu Ionescu
+		Jan Javed
+		Kamal Khoja Khusainov Kondorossy
+		LazA_r Lupu
+		Maksum Masanchi Mazari Mirea Moga Muhammad_uli Murdorj
+		Naqshbandi Nurali
+		Plagino
+		Qurbani
+		Roman
+		Salajan Shinwari Shoshak-ula Sterian
+		Taunsvi Tenescu Tinchurin Tomorbaatar Tserendorj
+		Vanchinbalyn Vardala Volvoreanu
+		Waxitov
 	}
 	ethnicities = {
 		1 = central_asian
@@ -24370,530 +22923,6 @@ croat_central_asian = { # Central Asian-Croatian (CRO)
 		Sorkocevic
 		Taunsvi Tinchurin Tomasic Tomlejnovic Tore Tukay
 		Vanchinbalyn
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-romanian_indigenous_american = { # Indigenous American-Romanian (MOL ROM WAL)
-	color = hsv { 0.01 0.15 0.82 }
-	religion = orthodox
-	traits = { indigenous_american_heritage romanian_culture_group }
-	male_common_first_names = {
-		Adela Amalia Ana
-		Casiguaya Cindoche
-		Daria
-		Ecaterina Elisa Elizabeth Eugenia Evelina
-		Lina Lucretia
-		Maritica
-		Tinima
-		Wakanmaniwin
-	}
-	female_common_first_names = {
-		Adela
-		Blanca
-		Constanta
-		Dora
-		Ecaterina Erendira Eugenia
-		Heyoon_Yoyikt
-		Iuliana
-		Juana
-		Laura Laurencita Lucy
-		Maria Maritica
-		Nilda
-	}
-	common_last_names = {
-		Aguilar Alakannuark Anastasiade Anderson Argetoianu Arredondo Assiniwi Aurelian Averescu Ayllapan
-		Baldescu Baltazar Berechet Berindei Bernal Bogdan
-		Cajigas Cariadgi Carrillo Chambi Chino Choquehuanca Christecu Cihoski Clompe Coanda Coman CrA_ciun Cratunescu Culcer Curumilla Cuza
-		Diamandescu Dobrescu Dobrovici Dolecsko DomA_S_nean Dunbeans
-		Evaloarjuk
-		Falcoianu Filipescu Fixico Florescu
-		Gantz Garoiu Gilbreath Grigorescu Guayana
-		Hokolesqua Huanitzin Hubert Humetewa
-		Iliescu Ionascu Ionescu Ionitiu Ishii
-		Jopara
-		Ketahtoh Kondorossy Koslinski Kramarae Kretzulescu Kumlafken
-		Lahovary Lamar Lasley Latciu Longboat Lyons
-		Man Manzanero Mardarescu Matus Melifilu Mena Moga Montour Motsai Murgescu
-		Ocelotl Orozco
-		PA_rvu Panaitescu Pekowi Petrescu Pierce Pillancar Plagino Poenaru Popescu Potter Prezan
-		Redcloud Reed Ridge Rivarola Rivera Robescu Roman
-		Salterfield Schitiu Seneca Sfetescu Slaniceanu Socolescu Steflea Sterian Stinghe Suciu
-		Tautu Tenescu Teton Thankja Trudell Tuyuc
-		Ungallaq Unquen
-		Velasquez Verzea Voicu
-		WahaToya Warren Watt Wood
-		Yoholo
-		Zah Zendejas
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-romanian_southeast_asian = { # Southeast Asian-Romanian (MOL ROM WAL)
-	color = hsv { 0.63 0.27 0.82 }
-	religion = orthodox
-	traits = { southeast_asian_heritage romanian_culture_group }
-	male_common_first_names = {
-		Adela Amanah
-		Bahira
-		Constanta
-		Dora
-		Elena Elisabeta Eugenia
-		Hearn Hinh
-		Iulia
-		Maria
-		Nokiang
-		Sari
-		Tuu
-		Yaovabha
-	}
-	female_common_first_names = {
-		Bahira Bandhavanna
-		Constanta
-		Daria Di Dora
-		Elisa
-		Fatima
-		Glicheria
-		Iuliana
-		Lucretia
-		Maritica
-		Sunarti
-		Valaya Vara
-		Zeina
-	}
-	common_last_names = {
-		Alaeddin Ali Anastasiade Angelescu Angkat Antonescu Apostol Aurelian Averescu
-		Bago Baiulescu Barozzi Baw Bendahara Berasa Berindei Berlescu Berutu Bintang Bogdan Borlovan Bragadiru Buu_Lan
-		Cazacu Chan Che Chichalerm Christecu Coman Crainiceanu Cuong Cuteanu
-		Daukom David Dimaporo Djalaluddin DoboS_an Dobrescu Dobrovici Dolecsko
-		Em
-		Firea Flechtenmacher Fleva
-		Gajah Gantz Garoiu Gheorghiu GrofS_orean
-		Hkawt Holban Hubert
-		Iancovescu Iatropol Iliescu Inswang Ionascu Ionitiu
-		Jacinto Janjalani
-		Kaloko Khairuddin Kondorossy Kretzulescu Kye Kyi
-		Lahovary Langkau LazA_r Leiwakabessy Long Longga Lupescu
-		Mangudadatu Manolescu Manu Maran Mardarescu Marinescu Mien_Lam Mirea Murshidul
-		Nakpil Ngakan Nhkum Nocon
-		Padang Pak Panaitescu Pattinama Plagino Polphantin Praband Pyatin
-		Rabibadhana Reachea Riayat_Shah Riwut Rizal Roman
-		Salajan Saraan Schitiu Sepuh Sfetescu Sieng Sinn Socaciu Soe Steflea Sterian Stroescu Suka Sulau Sumontame
-		Tautu Teodorescu Tinendung Tuan Turutan
-		U
-		Vardala Vartolomeu Vatamanu Vidrighin Vinh_San Volvoreanu
-		al-Khairat
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-romanian_indigenous_oceanic = { # Indigenous Oceanic-Romanian (MOL ROM WAL)
-	color = hsv { 0.94 0.23 0.93 }
-	religion = orthodox
-	traits = { indigenous_oceanic_heritage romanian_culture_group }
-	male_common_first_names = {
-		Daria Dora
-		Elisa Eomien
-		Glicheria
-		Inaina Iulia Iuliana
-		Kaha Kahiliopua Kalitiang
-		Maria Maritica
-		Namahana Namokuelua
-		Ta_Puea
-	}
-	female_common_first_names = {
-		Abigail Ado Ahia Ana
-		Daria Dora
-		Ecaterina Eigamoiya
-		Gewas
-		Iulia Iuliana
-		Jiahui
-		Laura Lucretia
-		Maria
-		Ta_Puea
-	}
-	common_last_names = {
-		Aki Alapai Anastasiade Angelescu Angelescu Antonescu Apostol Ataarangikaahu Aurelian Averescu
-		Baldescu Banuve Berechet Binoka Bipikane Bragadiru Bunurong
-		Cakobau Cazacu Cernat Coanda Cokanauto Cratunescu Culcer Cuza
-		David Dobrovici Dumitrescu
-		Fleva Florescu Frimu
-		Gheorghian Gheorghiu GrofS_orean
-		Haili Hakuole Hayung Hohopa Holban
-		Iatropol Iaukea Iliasevici Iliescu Ionascu
-		Kaapana Kahanamoku Kahanawai Kahauolopua Kaluna Kamauoha Kanahele Kekuku Kondorossy Koslinski Kretzulescu
-		Lahilahi Lakeba Lanne LazA_r Loganimoce Lupu
-		Mahealani Maikai Makalua Malo Man Marian Marinescu Mensile Moengangongo Moga Momoa Mullagh Murgescu
-		Nahakuelua Nahinu Namoriki Napuaelua Nedelcovici Ngapora Noongar Nowlein Nungurray
-		PA_rvu Palalin Panaitescu Pavao Petrescu Piianaia Plagino Poenaru Popescu Prezan Punahoa
-		Qaljupayare Qaraniqio
-		Raouparah Ryuzo
-		Salajan Samsonovici Schitiu Scodrea Sfetescu Slaniceanu Socolescu
-		Tawaia Te_Fuli Teodorescu Tetabo Timcic Tokatake Tuabayi Tudoran Tupou Tuwana
-		Vaitoianu Vardala Vatamanu Volvoreanu
-		Waiamau Waipuilani Wangkatha Wonga
-		Yatauyungana
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-romanian_south_asian = { # South Asian-Romanian (MOL ROM WAL)
-	color = hsv { 0.98 0.41 0.6 }
-	religion = orthodox
-	traits = { south_asian_heritage romanian_culture_group }
-	male_common_first_names = {
-		Anjali
-		Degiri Dora
-		Elena Elisa Elisabeta Eugenia
-		Gopikabai
-		Iulia Iuliana
-		Lakshmi
-		Maritica
-		Pushpalata
-		Rajini Rani
-		Yumsangbi
-	}
-	female_common_first_names = {
-		Adela
-		Chaobiton
-		Dipali
-		Ecaterina Eugenia
-		Fateh
-		Giribala Gopikabai
-		Indira Iulia Iuliana
-		Lucretia
-		Malati Maria Maritica
-		Syeda
-	}
-	common_last_names = {
-		Acharya Aideo Ali Alwani Ambani Antonescu Apostol Argetoianu
-		Ballala Baro Bhatti Bhil Bjaeen Bogdan Bora Borlovan Bulfati
-		Cariadgi Cazacu Chandio Clompe Coanda Costache Covaci CrA_ciun Crainiceanu Culcer Cuza
-		Dalawa Damjee Daudpota David Devi Diamandescu Dobrovici Dogoi DomA_S_nean Dona
-		Falcoianu Flechtenmacher Fleva Florescu
-		Gheorghian Gheorghiu Gujar Gupta
-		Hanumathu Harjeu
-		Ionascu Ionescu Ionitiu
-		Janak Jarasandh
-		Kalash Kattabomman Kaur Kesavadas Kolhi Krishnamachari
-		Latciu LazA_r Luchide Lupu
-		Magsi Mal Man Marian Marinescu Mehta Mishra Modhvadia Mohaptra Mohite Mudaliar Murgescu
-		Naidu Najabut Nalwa Narendrasimha Nayudu Nedelcovici
-		Pansara Parvin Petrescu Popescu Prezan
-		Rajasimha Rajpar Ramgarhia Rao Raya Rayanna
-		Sarfaraz Sarki Scodrea Sfetescu Shekha Singh Sitaramaraju Slaniceanu Socolescu Solangi Steflea Sterian Stinghe Stroescu
-		Tatarascu Tautu Tenescu Teodorescu Timcic
-		Vaghela Vartolomeu Vatamanu Veeresalingam Volvoreanu
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-romanian_east_asian = { # East Asian-Romanian (MOL ROM WAL)
-	color = hsv { 0.02 0.02 0.73 }
-	religion = orthodox
-	traits = { east_asian_heritage romanian_culture_group }
-	male_common_first_names = {
-		Ana
-		Dora
-		Elisa Eugenia
-		Iulia Iuliana
-		Jin Junying
-		Kumehachi
-		Maria Maritica
-		Seonhui Sinjeong
-		Tsewang
-		Yu Yunjidang
-	}
-	female_common_first_names = {
-		Adela Ana
-		Chikako
-		Elena Elisa
-		Ginko Glicheria
-		Iulia Iuliana
-		Kaho
-		Lucretia
-		Nobu
-		Seonhui
-		Xiefen Xiugu
-		Yunjidang
-	}
-	common_last_names = {
-		Akiyama Anastasiade Angelescu Antonescu Apostol Arisugawa Aurelian
-		Baldescu Berechet Berlescu Bo Bogdan
-		Cao Cariadgi Cernat Cha Chophel Cihoski Clompe Coanda Congwen Crainiceanu Critescu Culcer Cuteanu Cuza
-		David Debang DoboS_an Dolecsko Dona Dragalina Dumitrescu Dzasa
-		Falcoianu Filipescu Firea Fleva Frimu Froza
-		Gantz Gheorghiu Guk
-		Harjeu Hau Her Holban Honjo Hubert Hwan
-		Iatropol Ichinohe Iliasevici Iliescu
-		Kabayama Kamimura Kanin Kataoka Kato Katsu Katsura Kawakami Kodama Koslinski
-		Lahovary Latciu LazA_r Liangyu Lo Luchide Lungshar Lupu Lyfoung
-		Ma Man Manolescu Manu Masaki Minami Mok Muto
-		Nai-siong Nakamuta Nire
-		Okada Oku Osumi Oyama
-		Pao Peng Petrovici Phach Phung Popescu
-		Rengan
-		Salajan Sao Sato Scodrea Sen Seon Sfetescu Shatra Shen Shinjong Shirakawa Si Socolescu Steflea Stinghe
-		Taek Tashi Tautu Teodorescu Tian
-		Ueda Ugaki
-		Vardala Vartolomeu Vatamanu Verzea Vidrighin Voicu Vue
-		Xiuqing
-		Yamagata Yamaya
-		Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-romanian_african = { # African-Romanian (MOL ROM WAL)
-	color = hsv { 0.82 0.93 0.42 }
-	religion = orthodox
-	traits = { african_heritage romanian_culture_group }
-	male_common_first_names = {
-		Adela Adella Ana Athenais
-		Constanta
-		Damali Danai Dora
-		Eugenia
-		Fatuma
-		Glicheria
-		Iulia
-		Maria
-		Nailantei Nalubowa
-		Sidibe
-	}
-	female_common_first_names = {
-		Adela Aicha
-		Bintou
-		Charwe Constanta
-		Elisa Elisabeta
-		Iulia Iuliana
-		Maria Maria Maritica
-		Najjuka
-		Oluremi
-		Salama
-		Tirunesh
-	}
-	common_last_names = {
-		Agu Akengbedo Anastasiade Anyieth Argetoianu Ayiec
-		Baiulescu Baki Banna Barbosa Barozzi Batlokwa Berechet Berindei Berlescu Bragadiru
-		Cariadgi Chandler Christecu Cihoski Ciuperca Coanda Coman Costache CrA_ciun Crainiceanu Critescu Culcer Cuteanu
-		Digna DoboS_an Dobrovici Dona Dorsey Dossen Dragalina
-		Entabeni
-		Farma Fields Filipescu Firea Frimu
-		Gaocho Gardescu Gemeda Gheorghiu Gomes Goodridge Gqunu Green GrofS_orean
-		Hagos Hano Harjeu Higgins Hill Holban Hubert
-		Iancovescu Iliasevici Iliescu Ionitiu
-		Jaabi Joplin Juak
-		Kabe Kanneh Keenadiid Kiplagat Kondorossy Kretzulescu Kwira
-		Latciu LazA_r Legitime Little Lupescu Lupu
-		Maceo Man Manolescu Mardarescu Marinescu Miller Mkasiwa Mosi Murgescu Mvemba
-		Ndiga Nimi Nkulenu Nyambe
-		Obote Onyeso
-		Pereira Petrovici Peya Plagino Poenaru
-		Rice Rutarindwa
-		Sachi Samsonovici Sanders Scodrea Seeku Senyamwisa Sfetescu Shixiri Socaciu Stanley Sterian Stinghe Stroescu
-		Tatarascu Tautu Tembo Tenescu Tiffany Timcic
-		Valdes Vardala Vatamanu
-		Wairia
-		Zamnagawa
-		as-Sarhir
-		bi_Sori
-		kaSihayo
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-romanian_north_asian = { # North Asian-Romanian (MOL ROM WAL)
-	color = hsv { 0.12 0.32 0.94 }
-	religion = orthodox
-	traits = { north_asian_heritage romanian_culture_group }
-	male_common_first_names = {
-		Adela
-		Belek-maa
-		Choduraa
-		Daria Dora
-		Elisa
-		Glicheria
-		Haru
-		Imekanu Iulia Iuliana
-		Linggui
-		Maritica
-		Natalia
-		Osku-saar
-		Wanrong
-	}
-	female_common_first_names = {
-		Abahai
-		Constanta
-		Daria Dora
-		Elena Elisa Elisabeta
-		Glicheria
-		Imekanu
-		Lucretia
-		Oyuungerel
-		Sonomyn
-		Tuyaa
-		Wanrong Wengjing
-		Yaeko
-	}
-	common_last_names = {
-		Angelescu Aurelian
-		Chagdarjav Chaoke Coanda Coman Cuza
-		Damdinbazar Dobrescu Dragalina
-		Froza
-		Gantz Gardescu Garoiu Genden Gheorghian
-		Harukor Hubert
-		Iancovescu Isonash
-		Kuvezin
-		LazA_r
-		Marinescu Munzuk
-		Nedelcovici Nulgynet
-		Okhlopkov Ondar
-		Panaitescu Plagino Potanin Prezan
-		Robescu
-		Sat Sevek Shangzhi Shashkov Shishigin Shoygu Sivtsev Socolescu Sterian Stinghe Stroescu
-		Tiemei Timcic Toka Tomorbaatar Tserendorj Turushno
-		Vanchinbalyn Voicu
-		Xiangying
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-romanian_middle_eastern = { # Middle Eastern-Romanian (MOL ROM WAL)
-	color = hsv { 0.32 0.12 0.53 }
-	religion = orthodox
-	traits = { middle_eastern_heritage romanian_culture_group }
-	male_common_first_names = {
-		Albina Ana
-		Batoul
-		Constanta
-		Daria Dora
-		Elena
-		Ghazaleh Glicheria
-		Iuliana
-		Maria Marjane
-		Nesrin Noura
-		Sakina Samiye
-	}
-	female_common_first_names = {
-		Ana
-		Dora
-		Ecaterina Elena Elisabeta Emmita
-		Glicheria
-		Lucretia
-		Maria Mihrengiz
-		Nura
-		Raya
-		Shamura Shlama Suhaylah Sussan
-	}
-	common_last_names = {
-		#
-		Abu_Shadi Ahmadbek Airom Anastasiade Apostol Argetoianu Asmar Ayrum
-		Baiulescu Bajjah Barozzi Berechet Berindei Berlescu Bey Bin_Mesbah Bogdan Borlovan Bragadiru Buldan Buzarjomehri
-		Cakin Cariadgi Christecu Cihoski Ciuperca Clompe Coman CrA_ciun Crainiceanu Cratunescu Critescu Cuteanu
-		David Digna Dragalina
-		Ercman
-		Falcoianu Frimu Froza
-		Gantz Gardescu Garoiu GrofS_orean Guchev
-		Habachy
-		Iancovescu Iliasevici Iliescu Iliescu Ionascu Ionescu Ionitiu
-		Jahanbani Jamshidian
-		Kamil
-		Lahovary Latciu Luchide Lupu
-		Mardarescu Marian Marinescu Mehmandar Messaoudi Mulos Murgescu
-		Nafash Nagi Nedelcovici
-		Ocalan
-		PA_rvu Panaitescu Petrescu
-		Roman
-		Sabanci Samsonovici Scodrea Sharvit Shirazi Slaniceanu Stinghe Suciu
-		Talishkhan Tatarascu Tautu Timcic Tisbaa Tufail
-		Urabi
-		Vardala Vatamanu Vidrighin Voicu Volvoreanu
-		Zuhr
-		al-Askari al-Attar al-Bajuri al-Binzarti al-Faransawi al-Fasi al-Himsi al-Jaza_iri al-Jazuli al-Maraghi al-Qabisi al-Qalasadi al-Qayrawani al-Quwaysini al-Ribati al-Safaqisi al-Silawi al-Tatwani al-Taymuriyya al-Tilimsani al-Trablusi al-Wahrani al-Warqali al_Nahhas
-		ibm_Kamil ibn_Fuad ibn_Hasan ibn_Khalid ibn_Mustafa ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-romanian_central_asian = { # Central Asian-Romanian (MOL ROM WAL)
-	color = hsv { 0.56 0.62 0.47 }
-	religion = orthodox
-	traits = { central_asian_heritage romanian_culture_group }
-	male_common_first_names = {
-		Adela Aisha Ana
-		Balzhan
-		Dora
-		Glicheria Gulsat
-		Hazrat
-		Iulia
-		Lucretia
-		Maria Maritica
-		Nilufar
-		Sediqa Shahlyla
-		Zulfiya
-	}
-	female_common_first_names = {
-		Adela Aksoltan Ana
-		Daria Dora
-		Elena Eugenia
-		Glicheria
-		Hazrat
-		Irina Iuliana
-		Kuluypa
-		Medeniyet
-		Oyuungerel
-		Roza
-		Toktayum
-	}
-	common_last_names = {
-		Amar Amirkhanov Angelescu Aytakov
-		Bahadur Baitursynov Balkhi Bayramov Berindei Boryak
-		Cazacu Cihoski Coman Covaci Crainiceanu Cratunescu
-		Damolla Dashtyari DoboS_an Dobrescu Dolecsko DomA_S_nean Dona Dragalina Dumitrescu
-		Falcoianu Flechtenmacher Florescu Froza
-		Gurmani
-		Harjeu Holban Hydyr
-		Ibragimov Ibrahim Iliescu Ionescu
-		Jan Javed
-		Kamal Khoja Khusainov Kondorossy
-		LazA_r Lupu
-		Maksum Masanchi Mazari Mirea Moga Muhammad_uli Murdorj
-		Naqshbandi Nurali
-		Plagino
-		Qurbani
-		Roman
-		Salajan Shinwari Shoshak-ula Sterian
-		Taunsvi Tenescu Tinchurin Tomorbaatar Tserendorj
-		Vanchinbalyn Vardala Volvoreanu
-		Waxitov
 	}
 	ethnicities = {
 		1 = central_asian
@@ -42281,7 +40310,7 @@ central_american_central_asian = { # Central Asian-Central American (COS ELS GUA
 	graphics = european
 }
 
-caribeno_indigenous_american = { # Indigenous American-Caribeno (CUB PCO)
+caribeno_indigenous_american = { # Indigenous American-Caribeno (CUB DOM PCO)
 	color = hsv { 0.28 0.58 0.78 }
 	religion = catholic
 	traits = { indigenous_american_heritage hispanophone }
@@ -42329,7 +40358,7 @@ caribeno_indigenous_american = { # Indigenous American-Caribeno (CUB PCO)
 	graphics = european
 }
 
-caribeno_southeast_asian = { # Southeast Asian-Caribeno (CUB PCO)
+caribeno_southeast_asian = { # Southeast Asian-Caribeno (CUB DOM PCO)
 	color = hsv { 0.12 0.95 0.3 }
 	religion = catholic
 	traits = { southeast_asian_heritage hispanophone }
@@ -42380,7 +40409,7 @@ caribeno_southeast_asian = { # Southeast Asian-Caribeno (CUB PCO)
 	graphics = european
 }
 
-caribeno_indigenous_oceanic = { # Indigenous Oceanic-Caribeno (CUB PCO)
+caribeno_indigenous_oceanic = { # Indigenous Oceanic-Caribeno (CUB DOM PCO)
 	color = hsv { 0.65 0.64 0.26 }
 	religion = catholic
 	traits = { indigenous_oceanic_heritage hispanophone }
@@ -42433,7 +40462,7 @@ caribeno_indigenous_oceanic = { # Indigenous Oceanic-Caribeno (CUB PCO)
 	graphics = european
 }
 
-caribeno_south_asian = { # South Asian-Caribeno (CUB PCO)
+caribeno_south_asian = { # South Asian-Caribeno (CUB DOM PCO)
 	color = hsv { 0.94 0.55 0.75 }
 	religion = catholic
 	traits = { south_asian_heritage hispanophone }
@@ -42488,7 +40517,7 @@ caribeno_south_asian = { # South Asian-Caribeno (CUB PCO)
 	graphics = european
 }
 
-caribeno_east_asian = { # East Asian-Caribeno (CUB PCO)
+caribeno_east_asian = { # East Asian-Caribeno (CUB DOM PCO)
 	color = hsv { 0.92 0.76 0.42 }
 	religion = catholic
 	traits = { east_asian_heritage hispanophone }
@@ -42542,59 +40571,7 @@ caribeno_east_asian = { # East Asian-Caribeno (CUB PCO)
 	graphics = european
 }
 
-caribeno_african = { # African-Caribeno (CUB PCO)
-	color = hsv { 0.58 0.24 0.42 }
-	religion = catholic
-	traits = { african_heritage hispanophone }
-	male_common_first_names = {
-		Ana Angelamaria Anna
-		Chima Christine
-		Emilia
-		Luz
-		Mantsebo Maria Marie-Rose Mercedes
-		Ramasindrazana
-		Trinidad
-		Victoria
-	}
-	female_common_first_names = {
-		Amarya Angelamaria
-		Callie
-		Isabel
-		Josefina Josephine
-		Luz
-		Maria
-		Nyirakabuga
-		Olive Olivia
-		Paula
-		Raketaka
-		Susan
-	}
-	common_last_names = {
-		Acosta Alfau
-		Baki Bakwna Bayo Brander
-		Carmona Castro Cisneros Coleman
-		Dadi Dalatumi Diawara Domingue
-		Espaillat
-		Fernandez
-		Garcia Gardiner Garnet Gathuru Gil Gonzalez Gooding Goodridge Grau
-		Hanamab Hanfadhe Henriquez Hevia Hungbo
-		Iregi
-		James
-		Luperon
-		Machado Marrs Mendez
-		N_Gombi Nambing
-		Pimentel
-		Shadd Sosa
-		Valverde Vasquez
-		Zayas
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-caribeno_north_asian = { # North Asian-Caribeno (CUB PCO)
+caribeno_north_asian = { # North Asian-Caribeno (CUB DOM PCO)
 	color = hsv { 0.79 0.68 0.95 }
 	religion = catholic
 	traits = { north_asian_heritage hispanophone }
@@ -42651,7 +40628,7 @@ caribeno_north_asian = { # North Asian-Caribeno (CUB PCO)
 	graphics = european
 }
 
-caribeno_middle_eastern = { # Middle Eastern-Caribeno (CUB PCO)
+caribeno_middle_eastern = { # Middle Eastern-Caribeno (CUB DOM PCO)
 	color = hsv { 0.65 0.53 0.01 }
 	religion = catholic
 	traits = { middle_eastern_heritage hispanophone }
@@ -42704,7 +40681,7 @@ caribeno_middle_eastern = { # Middle Eastern-Caribeno (CUB PCO)
 	graphics = european
 }
 
-caribeno_central_asian = { # Central Asian-Caribeno (CUB PCO)
+caribeno_central_asian = { # Central Asian-Caribeno (CUB DOM PCO)
 	color = hsv { 0.85 0.12 0.47 }
 	religion = catholic
 	traits = { central_asian_heritage hispanophone }
@@ -42757,559 +40734,62 @@ caribeno_central_asian = { # Central Asian-Caribeno (CUB PCO)
 	graphics = european
 }
 
-dom_indigenous_american = { # Indigenous American-Dominican (DOM)
-	color = hsv { 0.9 0.55 0.44 }
-	religion = catholic
-	traits = { indigenous_american_heritage hispanophone }
-	male_common_first_names = {
-		Ana
-		Felicita
-		Haayiitaapama
-		Isabel
-		Josefina
-		Maria Mercedes Milagros Mineru
-		Nonhelema
-		Olivia
-		Shirley
-		Ulpiana
-		Virginia
-	}
-	female_common_first_names = {
-		Angelamaria Ansnaq
-		Charlotte
-		Eliza
-		Gregoria
-		Isabel
-		Josefina Jovita
-		Luz
-		Margaret
-		Nanawu
-		Palmira
-		Trinidad
-		Ulpiana
-	}
-	common_last_names = {
-		Alfau
-		Baez
-		Cabral Camba Carmona Castro Cuautlaxahue Cullake
-		Dreadfulwater
-		Espaillat Estrada Estrella
-		Figuereo
-		Garcia Gonzales Gonzalez
-		Hevia Hoffmann
-		Isael
-		Keenainak Ketahtoh
-		Laredo Lazarte Le_Shaw Lomahaftewa Luduena
-		Maxakali Mella Mota Muskrat
-		Nappaaluk
-		Pimentel
-		Seneca Sosa
-		Tabajara Thankja Torres Trujillo
-		Valverde Vasquez Vazquez
-		Wolf
-		Xokieng
-		Zendejas
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-dom_southeast_asian = { # Southeast Asian-Dominican (DOM)
-	color = hsv { 0.52 0.03 0.08 }
-	religion = catholic
-	traits = { southeast_asian_heritage hispanophone }
-	male_common_first_names = {
-		Ana Angelamaria
-		Kadek
-		Luz
-		Milagros
-		Nang_Khin Nur_Maznah
-		Paula
-		Ros
-		Siti
-		Trinidad Trinidad
-		Ulpiana
-		Yen
-	}
-	female_common_first_names = {
-		Ana
-		Brijida
-		Chandra
-		Fatmawati Fayza
-		Isabel
-		Maria Milagros
-		Naw_Paw
-		Pun
-		Trinidad
-		Ulpiana
-		Vichitra Victoria
-	}
-	common_last_names = {
-		Aadzam Amin Angkat
-		Baez Baw Bayo Bouma
-		Castillo Castro Chan Che Cisneros
-		Estrella
-		Figuereo
-		Garcia Gomez Gonzales Gonzalez Guillermo
-		Herrera Hevia Hkawt
-		Intharavong
-		Kyi
-		Laredo Leng Luperon
-		Machado Mendieta Morales
-		Nge Nyaring
-		Pelmelay
-		Sabran Sahidulla Santana Saraan Sulayman
-		Tajul Than Thephatsadin Trujillo
-		Vong
-		Zayas
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-dom_indigenous_oceanic = { # Indigenous Oceanic-Dominican (DOM)
-	color = hsv { 0.06 0.38 0.47 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage hispanophone }
-	male_common_first_names = {
-		Abigail Ado Auli_i
-		Elizabeth
-		Isabel
-		Josefina
-		Kipa
-		Luz
-		Maria
-		Noelene
-		Palmira Parengaope Paula
-		Ulpiana
-	}
-	female_common_first_names = {
-		Hana
-		Iami Isabel
-		Josefina
-		Mareta Mercedes Mindup Miriama
-		Na_awa Noelene
-		Olivia
-		Palmira
-		Trinidad
-		Victoria
-	}
-	common_last_names = {
-		Acosta Akina Alapai Alfau
-		Baez Bayo
-		Cabral Carmona Cokanauto
-		Estrada Estrella
-		Feletoa Figuereo
-		Garcia Gil Gonzalez
-		Hanaike Henriquez Hevia
-		Kaai Kaapana Kahanawai Karotu Kaunamano
-		Lilikalani Luperon
-		Machado Mahealani Maikai Malo Mella Mendez Mendieta Moncada
-		Nainoa Nungurray
-		Raouparah
-		Shiqatafu SiNan
-		Tao
-		Ukeke
-		Valverde Vasquez
-		Waipuilani
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-dom_south_asian = { # South Asian-Dominican (DOM)
-	color = hsv { 0.95 0.27 0.93 }
-	religion = catholic
-	traits = { south_asian_heritage hispanophone }
-	male_common_first_names = {
-		Angelamaria Anjali
-		Dimple
-		Kuranganayani
-		Maji Malati Maria
-		Olivia
-		Palmira
-		Rupamanjari
-		Trinidad
-		Ulpiana
-		Victoria
-		Yogmaya
-	}
-	female_common_first_names = {
-		Degiri
-		Isabel
-		Josefina
-		Luz
-		Milagros
-		Nageswari
-		Olivia
-		Palmira
-		Rama Ranjana
-		Sada Sheitamala Syeda
-		Ulpiana
-	}
-	common_last_names = {
-		Ahluwalia Alfau Appa_Sahib
-		Ballala Bayo
-		Carmona Castillo Castro Cisneros
-		Daudpota Doraisami
-		Estrada Estrella
-		Fernandez
-		Gabol Gil Gonzalez
-		Henriquez
-		Kalpar Kolhi
-		Marquez Mella Mohaptra Moncada
-		Najabut Nalwa Nayudu
-		Pelletier
-		Qasim_Ali
-		Rani Rayanna
-		Santana Sarki Sharma Shekha Singh Sob
-		Taseer Trujillo
-		Valverde Vasquez Vazquez Veeresalingam
-		Zayas
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-dom_east_asian = { # East Asian-Dominican (DOM)
-	color = hsv { 0.32 0.7 0.57 }
-	religion = catholic
-	traits = { east_asian_heritage hispanophone }
-	male_common_first_names = {
-		Angelamaria
-		Isabel
-		Jinhong Josefina
-		Luz
-		Mercedes
-		Natsu
-		Olivia
-		Phuntsog
-		Sanniang
-		Toyoko
-		Victoria
-		Xiefen Xiugu
-	}
-	female_common_first_names = {
-		Angelamaria
-		Gyokuran
-		Isabel
-		Jin
-		Maria Milagros
-		Olivia
-		Paula Phuntsog
-		Rengetsu
-		Seonhui Sunghee
-		Teru Trinidad
-	}
-	common_last_names = {
-		Acosta Alfau Arisugawa
-		Baez
-		Castro Chophel Cisneros
-		Den
-		Espaillat Estrella
-		Figuereo
-		Garcia Gonzales Guillermo Guk Gyu
-		Hau Herrera
-		Ichinohe
-		Kataoka Kuroki
-		Laredo Lyfoung
-		Machado Mendieta Mok Moncada Mota
-		Oku Okubo
-		Pimentel
-		Santana Sato Sen Shinjong Shu
-		Taek
-		Valverde Vazquez
-		Xiuquan
-		Yamakawa Yui
-		Zayas Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-dom_african = { # African-Dominican (DOM)
-	color = hsv { 0.76 0.46 0.72 }
-	religion = catholic
-	traits = { african_heritage hispanophone }
-	male_common_first_names = {
-		Awkusaku
-		Chima
-		Josephine
-		Kameria
-		Luz
-		Maria Mercedes Mthethwa
-		Nwametu
-		Paula
-		Raketaka
-		Trinidad
-		Ulpiana
-		Victoria
-	}
-	female_common_first_names = {
-		Amethyste Anyango Argentine
-		Bukelwa
-		Cecile
-		Isabel
-		Josefina
-		Maria Mercedes Milagros
-		Ngqumbazi
-		Olivia
-		Paula
-		Veridiana
-	}
-	common_last_names = {
-		Acosta Alfau
-		Baez Bayo Bucknor
-		Cabral Chizimu
-		Dalatumi Dior
-		Estrella
-		Fields
-		Garcia Ginocho Gomez Grau
-		Haingura Henriquez Herrera Hevia Hood
-		Khawatu
-		Laredo Luperon
-		Maraire Mariam Marquez Matsaba Mayrumfa Mella Mendez Morales Muzinga
-		Ole_Koyati Oyo
-		Pimentel
-		Rabihi Ramanantsoa Rumfa
-		Sylvester
-		Tofa Torkula Trujillo
-		Valverde Vasquez
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-dom_north_asian = { # North Asian-Dominican (DOM)
-	color = hsv { 0.03 0.68 0.7 }
-	religion = catholic
-	traits = { north_asian_heritage hispanophone }
-	male_common_first_names = {
-		Ana Angelamaria Anna
-		Belek-maa Borbak-kis
-		Choduraa
-		Huixing
-		Ider Isabel
-		Kara-Kat
-		Luz
-		Milagros
-		Palmira
-		Ulpiana
-	}
-	female_common_first_names = {
-		Ana Angelamaria
-		Dondogdulam
-		Huixing
-		Isabel
-		Luz
-		Mercedes
-		Olivia
-		Palmira
-		Shizue Sonomyn
-		Tahkonanna
-		Umeko
-		Wengjing
-	}
-	common_last_names = {
-		Acosta Ando Aterui
-		Bayo Bilyaletdinov Bodoo
-		Cabral Carmona Chaoke Cisneros
-		Estrada Estrella
-		Figuereo
-		Garcia Gonzales Gonzalez Guillermo
-		Harukor Hevia
-		Isonash
-		Keutoranke Khovalyg Krakovetsky
-		Laredo Linge
-		Machado Mella Mendieta Morales Murdorj
-		Namtchylak Nemtushkin
-		Okhlopkov
-		Pinigin Puello
-		Shangzhi Shchapov Shoygu Sosa
-		Tomorbaatar Trujillo
-		Vanchinbalyn Vasquez
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-dom_middle_eastern = { # Middle Eastern-Dominican (DOM)
-	color = hsv { 0.82 0.61 0.33 }
-	religion = catholic
-	traits = { middle_eastern_heritage hispanophone }
-	male_common_first_names = {
-		Hamida
-		Iman
-		Luz
-		Maria Mercedes Milagros
-		Olivia
-		Palmira Paula
-		Salwa Sayyida Shamura
-		Talitha Tassadit
-	}
-	female_common_first_names = {
-		Angelamaria
-		Bahiya
-		Emmita
-		Isabel
-		Josefina
-		Khalida
-		Leyla
-		Maria
-		Nura
-		Paula
-		Shlama
-		Talitha
-		Ulpiana
-		Victoria
-	}
-	common_last_names = {
-		#
-		Acosta Alfau
-		Baez Bahgoury Bayo Buldan
-		Chemiakin
-		Engineri Estrada
-		Fernandez
-		Garcia Gonzales Gonzalez Guillermo
-		Henriquez Hevia
-		Iftaten
-		Jahanbani
-		Kamangar Kashani
-		Luperon
-		Machado Marquez Mendez Mendieta Morales Mota
-		Puello
-		Tahirzade Trujillo
-		Valverde
-		Yohannan
-		Ziyad
-		al-Annabi al-Attar al-Baghdadi al-Faransawi al-Himsi al-Tunusi al-Zarqali
-		ibm_Kamil ibn_Ahmad ibn_Uthman
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-dom_central_asian = { # Central Asian-Dominican (DOM)
-	color = hsv { 0.91 0.18 0.68 }
-	religion = catholic
-	traits = { central_asian_heritage hispanophone }
-	male_common_first_names = {
-		Guljahon
-		Isabel
-		Latofat
-		Maria
-		Nazia Nilofar
-		Olivia
-		Palmira
-		Samal Sonomyn
-		Trinidad
-		Ulpiana
-		Victoria
-		Zulfiya
-	}
-	female_common_first_names = {
-		Bayartsetseg
-		Demesh
-		Ider
-		Josefina
-		Luz
-		Mercedes Milagros
-		Nargiz Nilofar Nilufar
-		Olivia
-		Palmira
-		Trinidad Tursunoy
-	}
-	common_last_names = {
-		Ahmedani Alfau
-		Babajan Baez Bayo Bayramov Bugti
-		Carmona Chagdarjav
-		Estrada Estrella
-		Figuereo
-		Garcia Genden Gizzat Gonzales Gonzalez Grau Gulkhani Gurmani
-		Hevia
-		Ibragimov Ibraimov
-		Kamal Khoja Kutebar_uli
-		Laredo
-		Machado Marquez Masanchi Mella Moncada Morales Mota
-		Puello
-		Qambari Qasim Qasim_uli Qurbani
-		Santana Shoshak-ula Sosa
-		Taunsvi Tore
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-afro_antillean_indigenous_american = { # Indigenous American-Afro-Antillean (HAI)
-	color = hsv { 0.88 0.34 0.93 }
+haitian_indigenous_american = { # Indigenous American-Haitian (HAI)
+	color = hsv { 0.89 0.53 0.98 }
 	religion = catholic
 	traits = { indigenous_american_heritage francophone }
 	male_common_first_names = {
-		Amelia Amethyste Antonia Athenais
-		Bartolina
-		Claire Concepcion
-		Euphemie
-		Felicita Francoise
-		Jacqueline Jeanne
-		Laurencita
-		Marie Marie-Claire Marie-Madeleine Marie-Rose Mineru
-		Norma
-		Pi_tamaka
-		Rosario
-		Sharon Simone Suzanne
+		Adelina Amethyste Anne
+		Blance
+		Celestina Claire Claudeen
+		Dahteste
+		Eliza
+		Freda
+		Jeanne Juanita
+		Laura
+		Mahchettawookey Marie-Madeleine Marie-Rose Mercedes
+		Olive
+		Pamahas Paulette Pauline
+		Silvia
+		Timemenne
+		WelepiiwehS_i
 	}
 	female_common_first_names = {
-		Adelina Angelica Athenais
-		Beatrice
-		Claire Crucita
+		Amelia Amethyste
+		Catarina
 		Elizabeth Euphemie
-		Francoise
-		Gahonnoneh
-		Haya Hercilia
-		Isabel
-		Jeanne
-		Margarita Marie Marie-Claire Marie-Madeleine Mercedes
-		Naduah
-		Olive
-		Simone
-		Timemenne Tonarcy
+		Freda
+		Jeanne Josephine
+		Marie-Claire Marie-Louise Marie-Madeleine Marie-Rose
+		Norma
+		Pablita Paulette Pauline
+		Rigoberta
+		Simone Suzanne
+		Teresa Timemenne Topahhdewin Tuhbenahneequay
+		Wenega
 	}
 	common_last_names = {
-		Allstring Aukan Ayegua
-		Borno Brutus Burner
-		Cajigas Chiguay Chinas Christophe Coaguila Coc
-		Delagado Delorme Domingue
+		Aureoles
+		Boisrond-Canal Boyer
+		Cal Coyotero Curumilla Cusurichi
+		Delorme Diaz_2 Domingue
 		Espejo
-		Geeska Granville Grass Grimmett Guayasamin Guerrier
-		Hall
-		Iginac Ishii
+		Firmin
+		Geffrad Gomez Granville
+		Hewlett Huachua Hyppolite
+		Itzel
 		Janvier Jeune
-		Laleau Leconte Legouaze Lesperance Lherisson
-		Madiou Manzanero
-		Nahuel
-		Peralte Pierrot Planchet Price-Mars
-		Rivarola Rodas Roy
-		Saget Salomon Simon Smith Snail
+		Lafontant Laleau Leconte Levinanco Lherisson Lomahaftewa
+		Madiou Mes Millakoyam Morla
+		Neal Noguera
+		Peralte Planchet Prince
+		Riche Rigaud Riviere-Herard
+		Saget Salnave Sumac
+		Thompson
 		Vincent
+		WahaToya
+		Yahgulanaas Yllanes
+		Zamor
 	}
 	ethnicities = {
 		1 = native_american
@@ -43317,61 +40797,61 @@ afro_antillean_indigenous_american = { # Indigenous American-Afro-Antillean (HAI
 	graphics = african
 }
 
-afro_antillean_southeast_asian = { # Southeast Asian-Afro-Antillean (HAI)
-	color = hsv { 0.09 0.83 0.24 }
+haitian_southeast_asian = { # Southeast Asian-Haitian (HAI)
+	color = hsv { 0.25 0.59 0.41 }
 	religion = catholic
 	traits = { southeast_asian_heritage francophone }
 	male_common_first_names = {
-		Adelina Amethyste Argentine
-		Bandhavanna
-		Charm
-		Debsirindra
-		Elisabeth
+		Amethyste Anne Athenais
+		Bandhavanna Bawk_Ja Bunlei
+		Cecile Charm
+		Euphemie
 		Francoise
+		Ghalia
 		Hersilie
-		Khampeng
-		Made Marie Marie-Louise Marie-Madeleine
-		Nang_Khin Nyoman
-		Paulette
-		Simone Sirikit Siti Suzanne
-		Tuu
-		Wayan
+		Made Marie Marie-Madeleine
+		Olive
+		Pauline Prabai Prabha
+		Soepiah Suzanne
+		Teodora Tuu
 		Yaovabha
 	}
 	female_common_first_names = {
-		Adelina Amethyste Anne Argentine Aut
-		Bawk_Ja Bich
-		Carmen Celestina Chandra Claire
+		Abbhantripaja Amirah
+		Brijida
+		Celestina Claire
 		Elisabeth
-		Marie-Madeleine Marie-Rose
-		Olive
-		Pheng Prabha
-		Rafidah
+		Hersilie Hsinbyumashin
+		Jeanne
+		Koming
+		Marie Marie-Claire Marie-Rose
+		Nur_Maznah Nyoman
+		Paulette
+		Ros
 		Samathi Simone Suzanne
-		Tahira Thongsy
-		Yayuk
+		Timemenne Tuu
+		Vara
+		Wayan
 	}
 	common_last_names = {
-		Anuvong Asarul
-		Barieng Bintang Boisrond-Canal Bonnet Borno Bun
-		Dartiguenave Dimaporo Domingue
-		Em
-		Gajah Granville Guerrier
-		Hashim
-		Iginac
-		Janvier Jeune
-		Kye
-		Lahpai Lawi Leconte Legouaze Lherisson
-		Madiou Mangudadatu Maran Mong
-		Nan
-		Phonphayuhasena Planchet Price-Mars
-		Ratang Rigaud Riviere-Herard Roumain
-		Saget Salnave Sumontame
-		Than Theodore Tie Turutan
+		Alexis Anuvong Ardouin Asarul Auguste
+		Bandula Barieng Bonnet Borno Brutus
+		Che
+		Dartiguenave Diaz_2
+		Firmin
+		Guerrier
+		Hung Hutasingha Hyppolite
+		Janvier
+		Laleau Langkau Letya Lherisson
+		Mabini Madiou
+		Ne_Myo
+		Padang Peralte Price Price-Mars
+		Reachea Riayat_Shah Riche Riviere-Herard Roy
+		Saget Sali Sang Si Simon Sli Soe Som
+		Tajul Turutan
 		Vincent
-		Weisapy
-		Ya
 		Zamor
+		al-Khairat
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -43379,55 +40859,58 @@ afro_antillean_southeast_asian = { # Southeast Asian-Afro-Antillean (HAI)
 	graphics = african
 }
 
-afro_antillean_indigenous_oceanic = { # Indigenous Oceanic-Afro-Antillean (HAI)
-	color = hsv { 0.37 0.3 0.2 }
+haitian_indigenous_oceanic = { # Indigenous Oceanic-Haitian (HAI)
+	color = hsv { 0.82 0.91 0.35 }
 	religion = catholic
 	traits = { indigenous_oceanic_heritage francophone }
 	male_common_first_names = {
-		Adelina Analea Anne Athenais
-		Celestina Claire
-		Eigamoiya Elisabeth
-		Haleloke Hulijun
-		Kamamalu
-		Mareta Marie Marie-Claire Marie-Louise Marie-Madeleine Marie-Rose Mary Mavivo
-		Naomi
-		Papapaunauapu Peishan
-		Suzanne
-		Ta_Puea
+		Adelina Amethyste Analea Argentine Athenais Auli_i
+		Cecile Claire
+		Elisabeth Eomien
+		Hariata
+		Inaina
+		Kacaw Kahiliopua Kahupeka Kipa
+		Marie-Claire Marie-Madeleine
+		Olive
+		Papapaunauapu Parengaope
+		Sarojini Simone Suzanne
 	}
 	female_common_first_names = {
-		Adelina Amethyste Anne
-		Elisabeth Euphemie
+		Amethyste Argentine
+		Cecile
+		Eomien
 		Francoise
-		Hana Hariata Hersilie
-		Jeanne
-		Kamaikui Kina_u Kusui
-		Manjula Marie-Louise
-		Naata
-		Paulette Peishan
-		Simone Sumay
-		Ta_Puea Te_Marama Timemenne
-		Whakaawi
+		Gewas
+		Hersilie
+		Inaina
+		Kekahili Kina_u
+		Laura
+		Maile Manjula Marie Marie-Louise Marie-Rose Mona
+		Olive
+		Paulette Pauline
+		Sarojini Suzanne
+		Te_Kona Tiahuia
 	}
 	common_last_names = {
-		Ardouin Auguste
-		Bellegarde Bipikane Boisrond-Canal Borno Boyer Brutus
-		Christophe
-		Delorme
-		Feletoa
-		Geffrad
-		Janvier Jeune
-		Kamakahi Kamakau Kaunamano Kociang Kosang
-		Leconte Legitime
-		Maeakafa Mahealani Moengangongo Momoa Muolo
-		Napuaelua Nowlein
-		Pacidal Palalin Peralte Planchet Price Price-Mars
-		Qaraniqio
-		Riche
-		Saget Salomon Sam Sapwasap SiApenKotan Siqeya
-		Tawaia Tetabo Theodore
+		Akaka Alapai Alexis Apoliona Ardouin Ataarangikaahu
+		Bellegarde Bonnet Borno
+		Conze
+		Granville Guerrier
+		Hanaike Hiwauli Ho_opi_i Hyppolite
+		Kamakahi Kapena Kaunamano
+		Lafontant Lakeba Laleau Leconte Legitime Leon Lherisson
+		Ma_ufanga Mensile
+		Nahakuelua Nahinu
+		Peralte Planchet Price
+		Riche Roy
+		Saget Sam Sapwasap Siqeya
+		Tawaia Tetabo Tyuienon
+		Ukeke
 		Vincent
-		Waiamau Windich
+		Waiamau
+		Yatauyungana
+		Zamor
+		_I_i
 	}
 	ethnicities = {
 		1 = polynesian
@@ -43435,60 +40918,58 @@ afro_antillean_indigenous_oceanic = { # Indigenous Oceanic-Afro-Antillean (HAI)
 	graphics = african
 }
 
-afro_antillean_european = { # European-Afro-Antillean (HAI)
-	color = hsv { 0.6 0.56 0.7 }
+haitian_european = { # European-Haitian (HAI)
+	color = hsv { 0.86 0.15 0.72 }
 	religion = catholic
 	traits = { european_heritage francophone }
 	male_common_first_names = {
-		Alexandrine Amethyste Anastasia Anne Argentine Armgard
-		Celestina Charity Claire
-		Duminka
-		Elisabeth Euphemie
-		Gabriella
-		Hersilie
-		Ieva
-		Livia
-		Marie Marie-Claire
-		Olive OtI_lia
-		Severine Suzanne
-		Virginia
-		Zerelda
+		Adelina Amelia Anne Argentine Azubah
+		Celestina Claire Clara Cornelie
+		Dominika
+		Ernestine Euphemie
+		FiladE_lfa
+		Greta
+		Javiera Jeanne
+		Marie-Louise Marie-Rose Mathilde
+		Olive
+		Raymonde
+		Saartjie Simone Suzanne
 	}
 	female_common_first_names = {
-		Adelina Aikaterini Amethyste Angeliki Atanasia Athenais
-		Cecile
-		Ercilia Ewelina
-		Florastine
-		Galina Guillermina
-		Isabella
-		Luise
-		Marie Marie-Claire Marie-Madeleine Marie-Rose
-		Olive
-		Pauline
+		Argentine
+		Belle Benedita
+		Carulina Cecile Celestina Claire
+		Elisabeth Esma
+		GabriE_la
+		Henrietta Hermana Hersilie
+		Jeanne
+		Kerstin
+		Lepha
+		Marie-Louise Marie-Madeleine
+		Nicolasa Nicoline
+		Paulette Pauline
 		Simone
-		Theodosia Timemenne
-		Yekaterina
+		Viviana
 	}
 	common_last_names = {
-		Auguste
-		Bellegarde BjO_rk Borno Bruschetti Brutus
-		Carlsen Christophe Conze
-		Dartiguenave DeBardeleben Delorme Domingue
-		Elcho
-		Fescot
-		Goering Graham Guerrier
-		Hurban-Vajansky Hyppolite
-		Imlach
-		Leon Leygoute Lherisson Lindt Liszt
-		Mannoni Merritt
-		Nevill
-		Peleshyan Pierrot Price-Mars
+		Anfora Arciniegas Ardouin Auguste
+		Blacut Boisrond-Canal Bojovic Bonnet
+		Carne-Ross Christophe Corson Coutinho
+		Dartiguenave Daukantas Domingue Dragomirov Dragutinovic
+		Eguez
+		Iginac
+		Janvier Jeune
+		Kiddoo Krazeisen
+		Lagimja Ledesma Legitime Loyall
+		Marinko
+		Oudin
+		Peralte Petillon Pierrot Planchet Price-Mars
 		Riche Rigaud Riviere-Herard Roumain Roy
-		Salinas Salomon Sam Stanton Suciu
-		Theodore Tyndale
-		Vika
+		Salnave Sam Simon Stais Stolworthy
+		Taylor
+		Verduyn
 		Zamor
-		de_Constant_Rebecque de_Sauvage
+		de_Noronha
 	}
 	ethnicities = {
 		1 = caucasian
@@ -43496,57 +40977,60 @@ afro_antillean_european = { # European-Afro-Antillean (HAI)
 	graphics = african
 }
 
-afro_antillean_south_asian = { # South Asian-Afro-Antillean (HAI)
-	color = hsv { 0.38 0.51 0.27 }
+haitian_south_asian = { # South Asian-Haitian (HAI)
+	color = hsv { 0.9 0.91 0.29 }
 	religion = catholic
 	traits = { south_asian_heritage francophone }
 	male_common_first_names = {
-		Amethyste Argentine Athenais
-		Bhawana Bibhusita
-		Chindodi Claire
-		Degiri Dimple Divyeshwari Durga
-		Elisabeth Euphemie
-		Jeanne
-		Laxmi
-		Manjula Marie-Claire
-		Nageswari
+		Adelina Amethyste Anne
+		Cecile Celestina Claire
+		Dimple
+		Euphemie
+		Haripriya
+		Kishore
+		Laila Lakshmi
+		Maji Marie Maryam Moran
+		Olive
 		Paulette Pauline
-		Riffat
-		Sheitamala Simone Suzanne
+		Simone Sitara Soyarabai
+		Thangamma
+		Yakada
 	}
 	female_common_first_names = {
-		Adelina Amethyste Argentine Athenais
-		Cecile Chandrakanti Chaobiton
-		Degiri
-		Firoza Francoise
+		Ahilyabai Amethyste Anne Argentine
+		Cecile
+		Dipali
+		Fathima
+		Gayatri
 		Hersilie
-		Konusana
+		Jeanne
+		Kalsoom
 		Lakshmi
-		Maji Malati Marie-Claire Marie-Madeleine Marie-Rose Marudhar
-		Pauline
-		Rama
-		Suzanne
-		Usha
-		Yumsangbi
+		Marie Marie-Louise Marie-Rose
+		Paulette
+		Rupamanjari
+		Sanjukta Saraswati Sheitamala Simone Suzanne Syeda
+		Yakada
 	}
 	common_last_names = {
-		Ali Alwani Ardouin
-		Bamzai Bhandari Bibi Bjaeen Boisrond-Canal Bulfati
-		Chandio Christophe Conze
-		Dalawa Dartiguenave Daudpota Debi Delorme Devi Dogoi
-		Firmin
-		Gabol Guerrier Gupta
+		Akaba Alexis Ambani
+		Ban Baro Bjaeen Bonnet Borno Brutus
+		Christophe Conze
+		Dalawa Dartiguenave Delorme Domingue
+		Granville Guerrier Gujar Gupta
 		Hyppolite
-		Jarasandh Jeune
-		Kunwar
-		Laleau
-		Madiou
-		Najabut Nalwa Narayan
-		Peralte Planchet Price-Mars Purnananda
-		Rayanna Riche Rigaud Roumain Roy
-		Saget Salomon Sam Sharma Simon
-		Theodore
-		Vaghela
+		Iginac
+		Jafar Janak
+		Kalpar
+		Legitime Legouaze Lherisson
+		Madiou Magsi Mehta
+		Nalwa Nayudu
+		Pansara Phadnis Price-Mars
+		Rajapopalachari Ramgarhia Rayanna Rigaud Riviere-Herard Roumain
+		Sitaramaraju Sob Sriramulu
+		Taseer Theodore
+		Vincent
+		Zamor
 	}
 	ethnicities = {
 		1 = indian
@@ -43554,58 +41038,61 @@ afro_antillean_south_asian = { # South Asian-Afro-Antillean (HAI)
 	graphics = african
 }
 
-afro_antillean_east_asian = { # East Asian-Afro-Antillean (HAI)
-	color = hsv { 0.12 0.84 0.75 }
+haitian_east_asian = { # East Asian-Haitian (HAI)
+	color = hsv { 0.73 0.83 0.92 }
 	religion = catholic
 	traits = { east_asian_heritage francophone }
 	male_common_first_names = {
-		Anne Athenais
-		Cecile Chikako Claire
+		Adelina Anne Asako
+		Cecile Celestina Chikako
 		Elisabeth
-		Ginko Gyokuran
+		Ginko
 		Hersilie
-		Marie Marie-Louise Marie-Madeleine
-		Nobu
-		Oi
-		Paulette Pauline
-		Sanniang Sinjeong Sunghee
-		Taiqing Teru Timemenne Tsewang Tsuneko
+		Marie Marie-Louise
+		Natsu
+		Oi Olive
+		Paulette
+		Shih Suzanne
+		Timemenne Tsewang Tsuneko
+		Xiugu Xuanjiao
+		Yunjidang Yunmei
 	}
 	female_common_first_names = {
-		Argentine
-		Bingheogak
-		Cecile Celestina Claire
-		Elisabeth Euphemie
+		Anne Argentine Asako Athenais
+		Euphemie
+		Francoise
+		Ginko
 		Hersilie
-		Jamyang Jinhong
-		Kei
-		Marie-Claire
-		Nobu
-		Paulette Pauline
-		Shanziang Simone Sinjeong Suzanne
-		Teru Toyoko Tsewang
-		Xiugu
-		Yeongsuhap
+		Junying
+		Kei Kumehachi
+		Marie Miki
+		Oi Olive
+		Paulette
+		Seonhui Simone Sinjeong Sunghee Suzanne
+		Teru Timemenne
+		Xiefen
 	}
 	common_last_names = {
+		Alexis Araki
 		Baochen Bellegarde Boisrond-Canal Bonnet Boyer
-		Chophel Christophe
-		Dartiguenave Delorme Dewa
-		Firmin
-		Haung Hyppolite
-		Janvier Jeune Jip
-		Kamio Kawakami Khanh Kido Kodama
-		Lafontant Legitime Leon Lherisson Liangyu
-		Madiou Minami
-		Nogi Nozu
-		Oyama
-		Peralte Pierrot Planchet Price Price-Mars
-		Saget Salomon Seo Seon Shirakawa
-		Tachibana Tashi
-		Uryu
-		Vincent
-		Yongfu
-		Zexu Zicai
+		Den
+		Fang Firmin
+		Granville
+		Huiyin
+		Ichinohe Im Inoue
+		Jeune Jip
+		Kamio Kanin Kataoka Kato
+		Lafontant Laleau Leconte Legitime Lungshar
+		Madiou
+		Nogi
+		Oku
+		Pierrot Planchet Price
+		Riche Rigaud Roumain
+		Saget Sam Shatra Shu Simon
+		Takasugi Thao Theodore Trieu
+		Ugaki
+		Vincent Vue
+		Yucheng
 	}
 	ethnicities = {
 		1 = asian
@@ -43613,67 +41100,64 @@ afro_antillean_east_asian = { # East Asian-Afro-Antillean (HAI)
 	graphics = african
 }
 
-afro_antillean_north_asian = { # North Asian-Afro-Antillean (HAI)
-	color = hsv { 0.24 0.53 0.57 }
+haitian_north_asian = { # North Asian-Haitian (HAI)
+	color = hsv { 0.52 0.44 0.67 }
 	religion = catholic
 	traits = { north_asian_heritage francophone }
 	male_common_first_names = {
-		Adelina Amethyste
-		Celestina Choduraa Chudur
-		Euphemie
-		Haru
-		Ider
-		Jeanne
-		Kara-Kat
-		Marie Marie-Louise Marie-Madeleine
-		Natalia
-		Olive
-		Paulette Pauline
-		Sainkho Sardana Shizue Sonomyn
-		Timemenne
-		Xingzhen
-		Yaeko
-	}
-	female_common_first_names = {
 		Adelina
 		Belek
-		Celestina Chudur Claire
-		Dondogdulam
+		Celestina Claire
 		Euphemie
-		Galina
-		Huixing
-		Khajidsuren
+		Hersilie
+		Kara-Kat
 		Linggui
-		Marie Marie-Claire Marie-Louise
+		Marie Marie-Claire Marie-Rose
+		Natalia
 		Olive
-		Paulette Pauline
-		Shizue Simone Sonomyn
-		Timemenne
+		Pauline
+		Quejing
+		Sainkho Sardana Simone Sonomyn Suzanne
+		Tahkonanna
+		Umeko
 		Wanrong
-		Xingzhen
 		Zoya
 	}
+	female_common_first_names = {
+		Adelina Argentine
+		Belek-maa Borbak-kis
+		Choduraa Chudur
+		Elisabeth Euphemie
+		Francoise
+		Haru Hersilie
+		Kara-Kat
+		Marie Marie-Madeleine
+		Olive Oyuungerel
+		Paulette
+		Quejing
+		Shizue Suzanne
+		Tahkonanna Timemenne
+		Wanrong Wengjing
+	}
 	common_last_names = {
-		Anchimaa
-		Bilyaletdinov Bodoo Bonnet Borno
-		Choibalsan Christophe
-		Dartiguenave Domingue
-		Firmin
-		Genden Granville Guerrier
-		Harukor
-		Iginac Isonash
-		Jeune
-		Kuular
-		Lafontant Leconte Lherisson Linge
+		Ando Ardouin Aterui Auguste
+		Bellegarde Bicheldey Bodoo Bonnet Boyer
+		Chagdarjav
+		Damdinbazar Dartiguenave Domingue
+		Geffrad Granville Guerrier
+		Harukor Hyppolite
+		Janvier
+		Kang_an Keutoranke Krakovetsky Kuular
+		Laleau Legouaze Linge
 		Madiou Munzuk
-		Nulgynet
-		Okhlopkov Ondar
-		Pierrot Pinigin Planchet Potanin Price
-		Riche Rigaud Roy
-		Salnave Sam Sat Sevek Shakushine Simon Sivtsev Sukhbaatar
-		Theodore Tumat Turushno
+		Namtchylak
+		Planchet Price
+		Rigaud Riviere-Herard
+		Saget Salnave Salomon Sam Sat Shangzhi Shashkov Simon Sukhbaatar
+		Tiemei Turushno
 		Vanchinbalyn
-		Xingde
+		Xiangying Xingde
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -43681,60 +41165,59 @@ afro_antillean_north_asian = { # North Asian-Afro-Antillean (HAI)
 	graphics = african
 }
 
-afro_antillean_middle_eastern = { # Middle Eastern-Afro-Antillean (HAI)
-	color = hsv { 0.83 0.28 0.91 }
+haitian_middle_eastern = { # Middle Eastern-Haitian (HAI)
+	color = hsv { 0.6 0.99 0.87 }
 	religion = catholic
 	traits = { middle_eastern_heritage francophone }
 	male_common_first_names = {
-		Adelina Amethyste Anoush Athenais
-		Cecile
-		Diyana
-		Elisabeth
-		Ghalia
-		Hersilie Huda
+		Adelina Amethyste Argentine Athenais
+		Bethani Bibi_Khatoom
+		Claire
+		Euphemie
+		Fadhma Francoise
 		Irina
-		Malika Marie-Claire Marie-Louise Marie-Rose
-		Nuriyya
-		Olive
-		Sadika Salwa Samira Sedigheh Suhaylah Suzanne
-		Timemenne
+		Jeanne
+		Layla Leyla
+		Marie-Claire Marie-Louise Marie-Rose Munavvar
+		Nasiba Nour
+		Pauline
+		Raya
+		Samira
+		Wardiya
 	}
 	female_common_first_names = {
-		Adelina Aicha Amira Anne Argentine Athenais
-		Elisabeth Euphemie
-		Hatice Hersilie
-		Irina Izzet
-		Jeanne
+		Adelina Alaviyya Amethyste Anne Argentine Athenais Aziza
+		Bibi_Khatoom
+		Celestina Claire
+		Euphemie
+		Hassa Huda
 		Khannah
-		Layla Leyla
-		Maria Marie Marie-Madeleine
-		Nesrin
+		Marie-Claire Marjane
+		Nahrin
 		Olive
-		Sayyida Sefika Simone
+		Pauline
+		Shafira Simone
+		Tamara
+		Walita
+		Zehra
 	}
 	common_last_names = {
-		Bet_Abram Bey Boisrond-Canal Boyer Burhan
-		Christophe Conze
-		Dartiguenave Delorme
-		Elbaroudy
-		Firmin
-		Geffrad Guerrier
+		Ardouin Auguste
+		Bek Belkadi Bellegarde Bonnet Boyer Buldan Burhan
+		Dartiguenave Digna
+		Geffrad
 		Hyppolite
-		Ildyrym Imalayen
-		Jamshidian Janvier
-		Lafontant Laleau Leconte Legitime Leon Lherisson
-		Messaoudi Mikhail
-		Nakhchivani Natkho
-		Ocalan
-		Price Price-Mars
-		Rigaud Roumain
-		Shilak Simon
-		Taymur Theodore Tufail
-		Vincent
-		Wanly
-		Ziyad
-		al-Baghdadi al-Baitar al-Biblawi al-Binzarti al-Jazuli al-Nawawi
-		ibn_Hasan
+		Jeune
+		Laleau Legouaze Leon Lherisson
+		Madiou Mokarzel
+		Oezal
+		Peralte Price Price-Mars
+		Qasimzade
+		Rasulzade Rigaud Riviere-Herard Roumain Roy
+		Salomon Shafaei Simon
+		Zaghloul Zamor Zuhr
+		al-Askari al-Ghazzawi al-Miknasi al-Qudsi al-Ribati al-Safaqisi al-Shawiyyati al-Tahtawi al-Tanjawi al-Zanatawi
+		ibn_Ja_far ibn_Mustafa
 	}
 	ethnicities = {
 		1 = arab
@@ -43742,58 +41225,58 @@ afro_antillean_middle_eastern = { # Middle Eastern-Afro-Antillean (HAI)
 	graphics = african
 }
 
-afro_antillean_central_asian = { # Central Asian-Afro-Antillean (HAI)
-	color = hsv { 0.92 0.86 0.85 }
+haitian_central_asian = { # Central Asian-Haitian (HAI)
+	color = hsv { 0.64 0.95 0.59 }
 	religion = catholic
 	traits = { central_asian_heritage francophone }
 	male_common_first_names = {
-		Adelina Amethyste Anne Argentine Athenais
-		Cecile Celestina Claire
-		Ghazala Gulsat
-		Jeanne
-		Kuluypa
-		Marie
-		Nizoramo
-		Oyuungerel
-		Riza Robina
-		Sabira Shahlyla Sima Simone Suzanne
-		Zeyneb Zulfiya
+		Asylgul
+		Bayan
+		Cecile Claire
+		Elisabeth
+		Francoise
+		Gozel Guljahon Gulshat
+		Hazrat Hersilie
+		Khajidsuren Kuluypa
+		Marie-Claire Marie-Madeleine Marie-Rose Medeniyet
+		Nazokat Nilufar
+		Olive
+		Paulette
+		Simone
+		Timemenne
+		Yulduz
 	}
 	female_common_first_names = {
-		Anne Athenais
-		Celestina
-		Euphemie
-		Francoise
-		Gozel Gulimina Gulrukh
-		Hersilie
-		Jeanne
-		Kiran
-		Madina Marie-Madeleine Mavjuda Medeniyet
-		Nazokat Nilufar
-		Oyuungerel
-		Paulette Pauline
-		Suzanne
+		Adelina Aksoltan Amethyste Asylgul Athenais
+		Bayartsetseg
+		Cecile
+		Demesh Dondogdulam
+		Ghazala Gulnazar
+		Khursheda
+		Marie-Claire Marie-Madeleine Marie-Rose Masrura
+		Olive Oyuungerel
+		Pauline
+		Riza
+		Shaima Simone Suzanne
 		Timemenne
-		Zeyneb Zulfiya
 	}
 	common_last_names = {
-		Abdulbaqi Ahmedani Alexis Amar Arif Auguste
-		Babajan Baitursynov Balkhi Bayramov Bodoo Brutus
-		Chagdarjav Christophe Conze
-		Damdinbazar Damolla Dartiguenave Delorme Dulatuli
-		Guerrier
-		Hydyr
-		Iginac
-		Jamyan Jeune
-		Kamal Kasym Keshtmand Khusainov
-		Laleau Legitime Lherisson
-		Madiou Mazari
-		Nurali
-		Peralte Pierrot Price-Mars
-		Qasim_uli
-		Riche Rigaud Riviere-Herard Roy
-		Salnave
-		Theodore Tomorbaatar
+		Abdulbaqi Amirkhanov Auguste
+		Bodoo Borhan Boryak Boyer
+		Dartiguenave Dashtyari Delorme
+		Firmin
+		Genden Gizzat Granville
+		Hamdan Hyppolite
+		Ibragimov Iginac
+		Jamyan Janvier Jeune
+		Kasym Keshtmand Khusainov Konanbai_uli Kutebar
+		Lafontant Laleau Leconte Legitime Legouaze
+		Peralte
+		Qambari
+		Riche Riviere-Herard Roumain
+		Saget Salomon Shinwari Sukhbaatar Sultan-Galiev
+		Taunsvi Theodore Tukay
+		Vanchinbalyn Vincent
 		Yamasev
 		Zamor
 	}
@@ -50480,50 +47963,53 @@ polynesian_central_asian = { # Central Asian-Polynesian (TNG PLY)
 	graphics = decentralised_americas
 }
 
-afro_caribbean_indigenous_american = { # Indigenous American-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.9 0.02 0.68 }
+west_indian_indigenous_american = { # Indigenous American-West Indian (WIN JAM BAH)
+	color = hsv { 0.77 0.61 0.88 }
 	religion = protestant
 	traits = { indigenous_american_heritage anglophone }
 	male_common_first_names = {
-		Carolyn Christine Cleofas Cubah
-		Grace
-		Khapkhaponimi
-		Lilah Louisa
-		Margarita Mary
-		Obeah
-		Sadie Savina
-		Teresa
-		Vanessa Violet
+		Amy Ana Anacaona Ansnaq
+		Carolyn Cubah
+		Delores
+		Evelina
+		Hazel
+		Jacqueline
+		Louisa
+		Nanawu
+		Ramona
+		Vanessa Vera Violeta
 	}
 	female_common_first_names = {
-		Amy Antonia
-		Blance
-		Clara Cubah
-		Delores
-		Fanny
-		Grace
-		Louisa
-		Mary Michele
-		Patricia
-		Ramita
+		Alliquippa
+		Carola Carolyn Christine Claudia
+		Dahteste Delores
+		Eliza
+		Hazel
+		Lilah
+		Obeah
 		Tyonajanegen
-		Vanessa Vera
+		Vanessa Vera Violet
+		Wakanmaniwin
 	}
 	common_last_names = {
-		Abbott
-		Blaize
-		Cardenas Clarence Clark
-		Douglas Dymally
-		Gamboa Goddard
-		Hall Hardage Harjo Hill Huallpa
-		Julian
-		Lovelace
-		Melgarejo Muskrat
-		Palacio Perry Prince
-		Robinson
-		Saddleback Shadd Stollmeyer Sylvester
-		Tehee Thompson
-		Yanomamo Young
+		Abbott Abinanti
+		Bernardino
+		Chambers Choquehuanca Cuautlaxahue
+		Douglas
+		Esquivel
+		Findley
+		Holder
+		Israel
+		James Jones
+		Kilgour
+		Lassalle Lorenzano Lovelace Lyons
+		McIntosh
+		Perry Pimienta
+		Quelin
+		Robinson Robinson
+		Shadd Sinnes
+		Thompson Tucker
+		Williams Witko
 	}
 	ethnicities = {
 		1 = native_american
@@ -50531,50 +48017,57 @@ afro_caribbean_indigenous_american = { # Indigenous American-Afro-Caribbean (WIN
 	graphics = african
 }
 
-afro_caribbean_southeast_asian = { # Southeast Asian-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.78 0.83 0.91 }
+west_indian_southeast_asian = { # Southeast Asian-West Indian (WIN JAM BAH)
+	color = hsv { 0.62 0.93 0.54 }
 	religion = protestant
 	traits = { southeast_asian_heritage anglophone }
 	male_common_first_names = {
-		Bahira Barbara
-		Christine Cubah
-		Fanny Fatmawati Fayza
-		Ghalia
-		Kadek
-		Louisa
-		Mai
-		Sylvia
-		Teodora Thongsy
-		Vanessa Vera
+		Carolyn Christine
+		Faridah Fatin
+		Hazel Hinh
+		Joanna
+		Laisa Louisa
+		Mary
+		Nan_Moe_Moe
+		Obeah
+		Prabha
+		Trinidad
+		Vera
+		Zaharah
 	}
 	female_common_first_names = {
-		Barbara
-		Carolyn Christine Cubah
-		Delores
+		Aminah Amy
+		Christine
+		Debsirindra Di
+		Erna
 		Fanny
-		Joanna
-		Leona
-		Nan_Ni_Ni Nokiang
-		Prabai
-		Siti Soimah Sulafa
-		Thanh
-		Violet
+		Louisa
+		Nyoman
+		Obeah
+		Supayalat
+		Tahira
+		Vera Vichitra Violet
+		Yaovabha
 	}
 	common_last_names = {
-		Aadzam
-		Basa Brathwaite
-		Carmichael Clark
-		Daukom
+		Anuvong
+		Bendahara
+		Douglas
+		Findley
 		Goddard
-		Hall Henson Holder Hpu
+		Hall Holder Hutasingha
 		James Julian
-		Khai
-		Lassalle Letya Long
-		Mainaky McIntosh Meka Muadzam
-		Nitithada Nyaring
-		Perry
-		Robinson
-		Sabran Saovabha Som Stollmeyer Sylvester
+		Kilgour Koroh
+		Lovelace
+		McIntosh Mong
+		Natadiningrat Nurse
+		Pak Plata
+		Riayat_Shah Rinong Roberts
+		Saraan Shadd Sylvester
+		Thi Trong_Hiep
+		Young
+		al-Marhum
+		del_Pilar
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -50582,55 +48075,57 @@ afro_caribbean_southeast_asian = { # Southeast Asian-Afro-Caribbean (WIN JAM BAH
 	graphics = african
 }
 
-afro_caribbean_indigenous_oceanic = { # Indigenous Oceanic-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.27 0.34 0.54 }
+west_indian_indigenous_oceanic = { # Indigenous Oceanic-West Indian (WIN JAM BAH)
+	color = hsv { 0.05 0.78 0.57 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage anglophone }
 	male_common_first_names = {
-		Abigail Amy
-		Barbara
-		Christine
-		Erna
+		Amy
+		Carolyn
+		Eidukiri Elizabeth
 		Fanny
 		Hana
 		Igay
 		Joanna
-		Kahiliopua
-		Naata
-		Pacidal Papapaunauapu
+		Kahiliopua Kusui
+		Louisa
+		Miriama
+		Obeah
 		Sylvia
 		Te_Kona
 		Vanessa
 	}
 	female_common_first_names = {
-		Amy Analea
-		Carolyn Christine
+		Ado Ahia Analea
+		Barbara
+		Christine Cubah
+		Delores
+		Eidingab Erna
 		Fanny
-		Gewas
-		Haleloke Hazel
-		Kauwahine
-		Mayaw
-		Pauahi
-		Sarojini Sylvia
-		Te_Marama
-		Vera Violet
+		Kahiliopua
+		Lanihau
+		Noelene
+		Parengaope
+		Vanessa Vera
 	}
 	common_last_names = {
-		Aki
-		Best Brathwaite
-		Dymally
+		Aki Apoliona
+		Best Blaize Brathwaite
+		Carmichael Chambers Cokanauto
+		Douglas
 		Findley
-		Hall Holder
-		Ielemia
-		James Jones Julian
-		Kaapana Kahauolopua Kawelo Kaybaybaw Kekumano
-		Lahilahi Lovelace
-		Nahinu Noongar Nowlein Nurse
-		Piianaia
-		Raouparah
-		Shadd Stollmeyer Sylvester
-		Tao
-		Waipa Williams
+		Goddard
+		Henson Ho_opi_i
+		Iaukea
+		James Jones
+		Kahanamoku Kapaa Kapahu Kekumano Kenena Kosang
+		Lovelace
+		Namoriki
+		Pavao
+		Shiqatafu Sylvester
+		Te_Fuli
+		Williams
+		Young
 	}
 	ethnicities = {
 		1 = polynesian
@@ -50638,49 +48133,55 @@ afro_caribbean_indigenous_oceanic = { # Indigenous Oceanic-Afro-Caribbean (WIN J
 	graphics = african
 }
 
-afro_caribbean_european = { # European-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.02 0.49 0.01 }
+west_indian_european = { # European-West Indian (WIN JAM BAH)
+	color = hsv { 0.68 0.89 0.65 }
 	religion = protestant
 	traits = { european_heritage anglophone }
 	male_common_first_names = {
-		BA_rbara Barbara Burnelle
-		Carolyn Christine Cubah
-		Delfina Dorotea
-		Elvira Erna
-		Lepha
-		Margareta
+		Atanasia
+		Barbara
+		Delores
+		Erna
+		Fanny Florida
+		Graziella
+		Jeanette Joanna Josipina Justina
+		Louisa
+		Nasiha
 		Obeah
-		Sylvia
-		Victorine Violet
+		PropI_cia
+		Vera
 	}
 	female_common_first_names = {
-		Amida Amy
-		Christine Cubah
-		Diana Drusilla
-		Felipa
-		Joanna
-		Louisa
-		Mari
-		Nasti
+		Alcira Angharad
+		Barbara
+		Carolyn Christine Claudia Cubah
+		Delores
+		Elmarie EstE_la
+		Fanny
+		Heiletje
+		Marguerite
 		Obeah
-		Suzanna Sylvia
-		Viola Violet
+		Sylvia
+		Zoe
 	}
 	common_last_names = {
-		Baines Best Blagden Bougueret Bourke Burgers
-		Carmichael Clark Coppieters
-		Douglas
-		Findley
-		Hall Henson Holder Hopko
-		James
-		Laretei Lassalle Lightburn
-		Roberts Robinson
-		Sylvester
-		Veric Vlassis
-		Weaver Williams
-		Young
-		de_Beaufort de_Toro_Herrera
-		van_Brederode
+		Abbot Acclavio
+		Baugniet Best
+		Chambers Clark
+		Douglas Dymally
+		Ferrione
+		Hall Holder
+		James Jardinier Joos
+		Kelly Kilgour
+		Lassalle Lovelace
+		McIntosh
+		Nurse
+		Painchaud Piane
+		Robinson Roepke
+		Sisco Sketoe Stollmeyer
+		Toshian
+		Wippermann
+		van_Zyl
 	}
 	ethnicities = {
 		1 = caucasian
@@ -50688,52 +48189,47 @@ afro_caribbean_european = { # European-Afro-Caribbean (WIN JAM BAH SIL)
 	graphics = african
 }
 
-afro_caribbean_south_asian = { # South Asian-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.8 0.83 0.65 }
+west_indian_south_asian = { # South Asian-West Indian (WIN JAM BAH)
+	color = hsv { 0.92 0.21 0.18 }
 	religion = protestant
 	traits = { south_asian_heritage anglophone }
 	male_common_first_names = {
-		Bhawana
-		Chindodi Christine Cubah
-		Delores
-		Fanny
-		Ganga Gopikabai
-		Joanna
-		Laxmi Louisa
-		Obeah
-		Sheitamala Sunita
-		Thangamma
-		Violet
+		Carolyn Christine Cubah
+		Dipali
+		Hazel
+		Konusana
+		Laila Lakshmi
+		Mary
+		Rama Rani
+		Sangita Savita Sylvia
+		Vera Violet
 	}
 	female_common_first_names = {
-		Amy Asma
-		Barbara
-		Chandrakanti
-		Delores
-		Fanny
-		Kalsoom Konusana
-		Laila Louisa
-		Marudhar
-		Obeah
-		Rahima Rajini
-		Sylvia
-		Vera
+		Carolyn Chindodi Cubah
+		Delores Dipali
+		Erna
+		Fahmida
+		Hazel
+		Jind Joanna
+		Louisa
+		Malati Manjula
+		Rani
+		Sada
+		Violet
 	}
 	common_last_names = {
-		Abbott
-		Brathwaite
-		Carmichael Chambers Chaudhury Clark
-		Dharmasurya Dymally
+		Abbott Aideo Appa_Sahib
+		Ballal Bamzai Best Blaize Brathwaite
+		Carmichael
+		Devi Dharmasurya Doraisami Douglas
 		Findley
-		Gabol Gupta
-		Holder
-		James Janak Julian
-		Kilgour Kunwar
-		McIntosh Mohite Mulraj
-		Narendrasimha
-		Perry
-		Rajadhirajasimha Rani Rawat Robinson
-		Sai Shekha Sirki Sylvester
+		Hall Henson Holder
+		Jafar Jawansher Jones Julian
+		Khomba Krishnamachari
+		Robinson
+		Sai Singh Solanki Stollmeyer
+		Taseer
+		Williams
 	}
 	ethnicities = {
 		1 = indian
@@ -50741,55 +48237,54 @@ afro_caribbean_south_asian = { # South Asian-Afro-Caribbean (WIN JAM BAH SIL)
 	graphics = african
 }
 
-afro_caribbean_east_asian = { # East Asian-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.42 0.82 0.13 }
+west_indian_east_asian = { # East Asian-West Indian (WIN JAM BAH)
+	color = hsv { 0.85 0.96 0.6 }
 	religion = protestant
 	traits = { east_asian_heritage anglophone }
 	male_common_first_names = {
-		Amy
-		Bingheogak
+		Amy Asako
 		Cubah
 		Fanny
 		Hazel
-		Jeongildang
-		Kumehachi
-		Lhakpa Louisa
-		Oi
-		Shanziang Sylvia
-		Toyoko Tsewang
-		Vera Violet
+		Joanna
+		Kei
+		Mary Masako
+		Ngawang
+		Obeah
+		Sanniang Shanziang Sinjeong
+		Vanessa
+		Xiugu
 	}
 	female_common_first_names = {
-		Asako
-		Carolyn
-		Delores
+		Barbara
+		Cubah
 		Fanny
 		Hazel Hwahyeop
-		Joanna
-		Kaho Kin Kumehachi
-		Lhakpa
-		Miki
-		Shanziang Sylvia
-		Vera Violet
+		Jamyang Jin
+		Louisa
+		Nobu
+		Phuntsog
+		Seonhui
+		Taiqing Tsuneko
+		Vanessa Vera Violet
 	}
 	common_last_names = {
-		Araki
-		Best
-		Cao Carmichael Chambers Clark
+		Akiyama
+		Blaize Bo Brathwaite
+		Carmichael Ch_ok Clark
 		Dymally
-		Findley
-		Guk
-		Holder
-		Jiang Jones Julian
-		Kataoka Kawakami Kilgour
-		Lo Lu
-		Nakamuta Nire
+		Fu
+		Hasegawa Henson Her
+		Jones Julian
+		Khanh Kilgour
+		Lassalle
+		McIntosh
+		Omura
 		Perry
-		Robinson
-		Seon Shen Shirakawa Stollmeyer Sylvester
-		Tamon
-		Ueda
-		Young
+		Roberts Robinson
+		Saigo Seo Sylvester
+		Thu
+		Yamashita Yashiro Yucheng Yunshan
 	}
 	ethnicities = {
 		1 = asian
@@ -50797,59 +48292,58 @@ afro_caribbean_east_asian = { # East Asian-Afro-Caribbean (WIN JAM BAH SIL)
 	graphics = african
 }
 
-afro_caribbean_north_asian = { # North Asian-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.83 0.35 0.67 }
+west_indian_north_asian = { # North Asian-West Indian (WIN JAM BAH)
+	color = hsv { 0.78 0.34 0.21 }
 	religion = protestant
 	traits = { north_asian_heritage anglophone }
 	male_common_first_names = {
-		Anna
-		Barbara Belek-maa
-		Carolyn Cubah
-		Delores
-		Fanny
-		Hazel Huixing
-		Ider Imekanu
-		Obeah
-		Quejing
-		Sainkho Sylvia
-		Tahkonanna
-	}
-	female_common_first_names = {
-		Anna
-		Barbara
-		Carolyn Christine
+		Amy
+		Barbara Belek Belek-maa
+		Choduraa Cubah
 		Delores
 		Erna
 		Hazel
-		Imekanu
 		Kara-Kat
-		Obeah
-		Shizue
-		Tahkonanna
-		Vanessa
-		Xingzhen
+		Linggui
+		Obeah Oyuungerel
+		Sonomyn
+		Vera
 		Yaeko
-		Zoya
+	}
+	female_common_first_names = {
+		Abahai Amy
+		Belek
+		Carolyn Chudur
+		Delores
+		Erna
+		Galina
+		Kara-Kat
+		Mary
+		Obeah
+		Quejing
+		Tuyaa
+		Vanessa Vera
+		Wengjing
 	}
 	common_last_names = {
-		Abbott
-		Blaize
-		Carmichael
-		Douglas
+		Best Bicheldey Blaize
+		Clark
+		Dymally
 		Findley
-		Genden
-		Hall Harukor Holder
-		Jones
+		Hall Henson Holder
+		James Jamyan Jones
 		Krakovetsky Kuvezin
-		Lassalle Linge Lovelace
+		Lovelace
 		McIntosh
-		Nurse
+		Namtchylak
+		Okhlopkov
+		Potanin
 		Roberts
-		Shakushine Shangzhi Shashkov Shishigin Shtyrov Stollmeyer
+		Sevek Shchapov Shishigin Sylvester
+		Turushno
 		Vanchinbalyn
 		Xiangying Xingde
 		Yadrintsev Young
-		Zhanshan
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -50857,52 +48351,56 @@ afro_caribbean_north_asian = { # North Asian-Afro-Caribbean (WIN JAM BAH SIL)
 	graphics = african
 }
 
-afro_caribbean_middle_eastern = { # Middle Eastern-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.9 0.21 0.93 }
+west_indian_middle_eastern = { # Middle Eastern-West Indian (WIN JAM BAH)
+	color = hsv { 0.04 0.74 0.75 }
 	religion = protestant
 	traits = { middle_eastern_heritage anglophone }
 	male_common_first_names = {
-		Amy Anoush
-		Barbara
-		Erna
+		Bayan
+		Carolyn Christine
+		Delores
 		Fanny
-		Hagigat Hazel
+		Hazel
 		Iman
-		Lolwah Louisa
-		Saffet Samiye Sedigheh Svetlana
+		Khannah
+		Louisa
+		Maria Marsha
+		Rebqah
+		Sakina
 		Vanessa Vera
+		Zohra
 	}
 	female_common_first_names = {
-		Carolyn Christine
-		Delores Dunya
-		Fahda
-		Ghaliyya
-		Heyran
-		Joanna
-		Louisa
-		Mariam Mary
-		Nuriyya
+		Carolyn Cubah
+		Erna
+		Fatma
+		Hazel
+		Leyla Louisa
+		Marbita
+		Nasiba Nura
 		Obeah
-		Shafri
-		Talitha
-		Vanessa
+		Raya
+		Shlama Sulafa
+		Vanessa Violet
 	}
 	common_last_names = {
-		Blaize Brathwaite Burhan
-		Clark
-		Davallu Douglas Dymally
-		Firnas
-		Ganjavi Goddard
-		Henson Holder
-		Jahanbani Julian
-		Karayilan
-		Lassalle Lovelace
-		McIntosh Mokarzel
-		Robinson
+		Akbas
+		Brathwaite
+		Carmichael Chambers Chemiakin
+		Dymally
+		Holder
+		James Jamshidian Julian
+		Kilgour
+		Lassalle
+		Nafash Nurse
+		Roberts
 		Shadd Stollmeyer
-		Tanut
-		al-Asfawi al-Attar al-Binzarti al-Idrisi al-Shawiyyati al-Zarqali
-		ibn_Abu_Bakr
+		Tisbaa
+		Urabi
+		Williams
+		Young
+		Zuhr
+		al-Annabi al-Arusi al-Ghazzawi al-Nadeem al-Sirti al-Tahtawi al-Tilimsani al-Wahrani
 	}
 	ethnicities = {
 		1 = arab
@@ -50910,52 +48408,58 @@ afro_caribbean_middle_eastern = { # Middle Eastern-Afro-Caribbean (WIN JAM BAH S
 	graphics = african
 }
 
-afro_caribbean_central_asian = { # Central Asian-Afro-Caribbean (WIN JAM BAH SIL)
-	color = hsv { 0.24 0.82 0.55 }
+west_indian_central_asian = { # Central Asian-West Indian (WIN JAM BAH)
+	color = hsv { 0.59 0.69 0.38 }
 	religion = protestant
 	traits = { central_asian_heritage anglophone }
 	male_common_first_names = {
-		Amy
-		Cubah
-		Gulrukh
-		Joanna
-		Khajidsuren Khursheda Kuluypa
-		Latofat Louisa
-		Nargiz
-		Sabira Sylvia
-		Tuyaa
-		Vanessa Vera Violet
+		Aksoltan
+		Barbara Bayan
+		Fanny
+		Hazel
+		Kuluypa
+		Louisa
+		Masrura
+		Nilofar Nilufar
+		Obeah
+		Samal Sylvia
+		Tursunoy
+		Vanessa Vera
 	}
 	female_common_first_names = {
-		Carolyn
-		Demesh
-		Fanny
-		Gozel
-		Hazel Hazrat
+		Amy
+		Carolyn Christine
+		Erna
+		Fatema
+		Guljahon
+		Hazrat
+		Irina
 		Joanna
-		Mary
-		Sabira Shakardokht Sonomyn Sylvia
-		Vera Violet
-		Yulduz
-		Zulfiya
+		Louisa
+		Mavjuda
+		Nilufar
+		Robina
+		Samal Sylvia
+		Vera
 	}
 	common_last_names = {
-		Abdulbaqi
-		Babajan Baitursynov Bayramov Blaize Boryak Brathwaite
-		Carmichael Chambers Clark
-		Dashtyari
+		Babajan Baitursynov Bayramov Blaize
+		Chagdarjav Chambers
+		Douglas Dymally
 		Findley
-		Goddard
-		Holder
-		Jones
-		Kasym Keshtmand Khusainov Kilgour Kutebar_uli
-		Nurali
-		Perry
-		Qambari
-		Robinson
-		Shadd Shinwari Stollmeyer Sylvester
-		Taunsvi
-		Yazdani
+		Gulkhani
+		Hall Hamdan Hydyr
+		Ibragimov
+		Jones Julian
+		Kamal Kutebar
+		Lassalle
+		Maksum Masanchi McIntosh
+		Naqshbandi Nurali
+		Qasim_uli
+		Roberts
+		Stollmeyer Sylvester
+		Williams
+		Young
 	}
 	ethnicities = {
 		1 = central_asian
@@ -54502,43 +52006,6 @@ mkt_east_asian = { # East Asian-Miskito (MKT)
 	}
 	ethnicities = {
 		1 = asian
-	}
-	graphics = decentralised_americas
-}
-
-mkt_african = { # African-Miskito (MKT)
-	color = hsv { 0.48 0.03 0.65 }
-	religion = animist
-	traits = { african_heritage native_mesoamerican_culture_group }
-	male_common_first_names = {
-		Ida Inez
-		Lyndia
-		Neshani Nolitha
-		Rosalyn
-	}
-	female_common_first_names = {
-		Argentine
-		Hazel
-		Mary
-		Ngina Njembot
-		Rosalyn
-	}
-	common_last_names = {
-		Chizimu
-		Dilson
-		Goodridge
-		Haymond Hewlett
-		Johnson
-		Kandie
-		Pym
-		Robinson Rodriguez
-		Sehul
-		Warren Wattara Weaver Wood
-		Yaago
-		al-Tasashi al-Walid
-	}
-	ethnicities = {
-		1 = african
 	}
 	graphics = decentralised_americas
 }
@@ -75495,49 +72962,6 @@ maghrebi_east_asian = { # East Asian-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA M
 	graphics = arabic
 }
 
-maghrebi_african = { # African-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
-	color = hsv { 0.42 0.96 0.86 }
-	religion = sunni
-	traits = { african_heritage arab_speaking }
-	male_common_first_names = {
-		Aicha Amina
-		Fatoumata
-		Nadia Nalubowa Nandi
-		Souhila
-		Touty
-	}
-	female_common_first_names = {
-		Ajok Amina
-		Cubah
-		Laakeeri
-		Souhila
-		Touria Tsakana
-		Zina
-	}
-	common_last_names = {
-		Akook Aluor Aranha Aydahis Ayuel
-		Balete Bolia
-		Deneche Dyara
-		Edmonson Ermanala
-		Forten
-		Guillen
-		Khoza
-		Lerotholi
-		Ngonge
-		Overall
-		Pecanha
-		Ramanantsoa Rhadebe
-		Sengele
-		Talbert Tonmansa
-		al-Annabi al-Araishi al-Asfawi al-Binzarti al-Fasi al-Miknasi al-Murrakushi al-Warqali
-		ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Mustafa ibn_Salim ibn_Uthman
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
 maghrebi_north_asian = { # North Asian-Maghrebi (ALD CON MAS MOR TRI TUN TRZ OUA MGB)
 	color = hsv { 0.26 0.66 0.47 }
 	religion = sunni
@@ -76143,6 +73567,705 @@ malagasy_central_asian = { # Central Asian-Malagasy (MAD)
 		1 = central_asian
 	}
 	graphics = decentralised_americas
+}
+
+liberian_indigenous_american = { # Indigenous American-Liberian (LIB)
+	color = hsv { 0.44 0.13 0.57 }
+	religion = protestant
+	traits = { indigenous_american_heritage anglophone }
+	male_common_first_names = {
+		Adeline Adella Alacie Anna Araminta
+		Bartira Bettiola
+		Caroline Celia Clara Cleofas Cristina Crucita
+		Daisy
+		Elizabeth Erendira
+		Felicita
+		Guilly
+		Haya Helen Helene_2
+		Ida Irene
+		Jane Juno
+		K-woiyang Kaniehtiio Kateri Kawisenhawe Khapkhaponimi
+		Lena Lina Louise
+		Margaret Margaretta Maritcha Martha Mary Michele Myra
+		Octavia
+		Pi_tamaka Polikissut
+		Rigoberta Rosario Ruth
+		Sadie Sarah Shirley Susan
+		Tyonajanegen
+		Vera
+		Ximena
+		Yuisa
+	}
+	female_common_first_names = {
+		Adella Alacie Alice Amelia Ana Anna Araminta
+		Barbara Bartira Bertha Bettiola
+		Celsa Coralie Cristina Crucita
+		Daisy
+		Ermelina
+		Geraldine Guilly
+		Haya Hester
+		Ida Irene
+		Jane Jenny Juanita
+		Katherine Kwiigeliones
+		Lena Lucy
+		Melnea Mitiarjuk Musette
+		Nampeyo Naomi Nonhelema Norma
+		Oceanna
+		Pamahas Pi_tamaka
+		Ramita Rebecca Rose Rowena
+		Sadie Sadie Sofia Susan
+		Topsannah
+		Verina Victoria Virginia Virginia
+		Winney
+	}
+	common_last_names = {
+		Abjaisu Ak_ab_al Alvarez Amuylifko Arredondo Arriaga Ashoona Ayllapan
+		Badiano Bagby Banks Banyacya Barnett Baumfree Beaty Berryhill Blackstone Bowlegs Brander Brown Bruce Bushead
+		Cajigas Calisaya Canchata Carr Cass Catto Chandler Cheeseman Chester Cibecue Coaguila Coc Cook Craft Cromwell Cuney Cunningham Curruchic
+		Dagardo Dale Davis Derrick Desdunes Dillard Dorsey Downing Driver Du_Bois Duta
+		Estep Euker
+		Factor Fairbanks Fields Fields Fleetwood Flores Forten Franklin
+		Galloway Gardner Gibson Gloucester Glover Goodridge Grahamn Grimmett Guayasamin Guerrero
+		Hak Harrison Hass Hawkins Heredia Hill Hill Hilton Holland Hood Horton Houston Huste
+		Israel
+		Jacobs Jeffrey Joplin
+		Ketahtoh Kiskiyew Kohkophapi
+		Lawton Lazarte Little Loloma Longboat Lopez Luduena Lyons
+		Mahammitt Manning Marrs Martinez Matus McCrea McCurtain McIntosh McQueen Meachum Minkins Mongelos More Moxley Moxo Muskrat
+		Noguera
+		Orr
+		Paillacar Pausayuu Payne Penaranda Pierce Pinchback Pinn Plessy Postlewaite Price Purnell
+		Quispe Quissa
+		Robinson Ruiz_2
+		Saddleback Sanders Sandoval Saxon Scottron Singleton Smith Snowden Spearing
+		Teyoc Thankja Thompson Tiffany Tlaxca To_tso_nii Toryo Tuyuc
+		Vanderpool Vann Velazquez
+		Wahkoh Wallparrimachi Waring Warner Washington Weeks Wescott White Wiggins
+		Yaguarete Yancy
+		Zachai
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = african
+}
+
+liberian_southeast_asian = { # Southeast Asian-Liberian (LIB)
+	color = hsv { 0.3 0.74 0.22 }
+	religion = protestant
+	traits = { southeast_asian_heritage anglophone }
+	male_common_first_names = {
+		Adella Adorndibyanibha Alice Anna Aut
+		Bertha Bunlei
+		Chandra Charlotte Clara
+		Daisy
+		Fatmawati Florida
+		Henrietta Hester
+		Ida
+		Jane Janie Javalit Josephine Juno
+		Kadek Koming
+		Leona Lien Loan
+		Mabel Mai Maimunah Maritcha Mary Mey Musette
+		Nadia Noura
+		Oceanna
+		Rafidah Redoshi Rose
+		Sadie Sarah Sirikit Siti Sunarti
+		Thaung Thongsy
+		Vara Verina Victoria Virginia
+		Wayan
+		Yaovabha Yayuk
+		Zaharah
+	}
+	female_common_first_names = {
+		Adeline Adella Adorndibyanibha Aminah Anna Atiqah
+		Bandhavanna Bertha
+		Callie Carmen Caroline Catalina Celia Chandra Charm Clara Coralie
+		Florence Florida
+		Harriet Helen Henrietta Hsinbyumashin
+		Irene
+		Janie Javalit Josephine
+		Katherine Kham-Oun Khampinh Khamune
+		Lena Librada
+		Made Megawati Musette
+		Nan_Ni_Ni Nokiang
+		Oceanna Octavia
+		Redoshi Rose
+		Samira Sarah Sharena Sirabhorn Soimah Supayalat Susan
+		Tahira Thongsy
+		Vichitra
+		Winney
+		Zuhur
+	}
+	common_last_names = {
+		Akbaruddin Alaeddin Anuvong Arellano
+		Bako Barclay Barieng Baumfree Baw Bintang Black Blackstone Bouma Bowlegs Bowman Burns Bye
+		Cass Catto Cebolt Chandler Cheeseman Cheng Chichalerm Cook Cuong
+		Dabayin Dale Dalton Daukom Delaney Demas Derrick Desdunes Devahastin Dillard Dimaporo Downing Driver Du_Bois
+		Eato Elkins
+		Factor Fields Fox
+		Gajah Gardiner Gardner Garnet Gayles Gloucester Gooch Goodridge Griffin
+		Harmon Harrison Hawkins Hill Hmu Holland Horse Hpu Hung Hutasingha
+		Intharavong
+		Jacobs Jasper Jeffrey Jikiri Johnson Joplin
+		Kaloko Kaw Kesogihen Kompyang Koroh Kridakorn
+		Lahpai Lahtaw Law_Paw Lawton Leiwakabessy Lek Loguen
+		Mabini Mahammitt Mainaky Maran Marip Marrs McCarroll Mien_Trinh Min Minkins Moorman Mufakhir Murray Muttakin Myo
+		Nakpil Nan Ne_Myo Nell Newby Nge Ningkan Non Nurus Nyaring
+		Oeray
+		Padang Pak Phahonyothin Phonphayuhasena Pinchback Pinn Plessy Pun Purvis Pyatin
+		Quang
+		Riayat_Shah Rinong Riwut Roberts Ross Roxborough Roye Russell
+		Salihin Sanders Saovabha Saraan Scottron Silpikul Sims Sin Smith Spriggs Stanley Suka Summerville Sumontame Suriyawongse Sweet
+		Thephatsadin Thura Tie Tiffany Tinendung Tong Trong_Hiep Tuan Tubman Turutan
+		Vong
+		Warner Washington Weisapy Wells Wescott Wilkinson Williams
+		Yuktanandana
+	}
+	ethnicities = {
+		1 = south_east_asian
+	}
+	graphics = african
+}
+
+liberian_indigenous_oceanic = { # Indigenous Oceanic-Liberian (LIB)
+	color = hsv { 0.35 0.57 0.64 }
+	religion = protestant
+	traits = { indigenous_oceanic_heritage anglophone }
+	male_common_first_names = {
+		Alanieta Alice Anna Araminta
+		Bettiola
+		Celia
+		Daisy
+		Eigamoiya
+		Florence
+		Guilly
+		Haleloke Hana Henrietta Hester Hulijun
+		Ida
+		Jane Josephine Juno
+		Kaha Kamamalu Kauwahine Kekelaokalani
+		Laura Lena Lucy
+		Mabel Maile Mareta Maritcha Mary Melnea Mindup Myra
+		Na_awa Naomi Naomi
+		Octavia
+		Pacidal Parengaope Pomare
+		Redoshi Ruth
+		Sarah Sarojini Susan
+		Ta_Puea Tain Tarore Te_Kona Te_Marama Te_Tahuna Tuhikura
+		Victoria
+	}
+	female_common_first_names = {
+		Alanieta Araminta
+		Bertha
+		Celia Charlotte Christine Clara
+		Daisy
+		Elizabeth Eomien
+		Florence Florida
+		Guilly
+		Hana Hester Hulijun
+		Igay Inaina Irene
+		Jane Janie
+		Kacaw Kala Kalitiang Kekahili Kusui
+		Lanihau Lena Lucy Lucy
+		Margaretta Maritcha Mary Mayaw Melnea
+		Na_awa Namahana Naomi
+		Pacidal Pomare
+		Rahela Redoshi Rose
+		Sadie Sarah Sorong Sumay Susan
+		Tarore Tauta Te_Kona Te_Marama
+		Virginia
+		Whakaawi
+	}
+	common_last_names = {
+		Aki Alapai Apaka
+		Bagby Baiteke Banuve Barclay Baumfree Bauro Bell Benson Binoka Bipikane Blackstone Bowman Brander Brown
+		Cakobau Cass Catto Chandler Chester Ciro Cook Craft Cromwell
+		Derrick Desdunes Dorsey
+		Eato Elkins
+		Fields Fossett
+		Goodridge
+		Haili Harlan Harrison Hilton Hiwauli Ho_opi_i Hohopa Holland Horton
+		Iaukea
+		Jacobs Jasper Johnson
+		Kahanamoku Kamakau Kamauoha Kapena Kauhi Kaunamano Kawelo Kaybaybaw Kekuku Koahou Kociang Kosang
+		Lakeba Latimer Lilikalani Little
+		Maeakafa Maikai Malo Meachum Minkins Moorman Moxley
+		Nahinu Nainoa Napuaelua Nell Ngapora
+		Overall
+		Pacidal Palalin Panena Parsons Pavao Payne Piianaia Pinchback Pinn Postlewaite Pukui Punahoa Purnell Putnam
+		Qaraniqio
+		Raouparah Roxborough Rudao Ryuzo
+		Sapwasap Sasala Saxon SiAman SiApenKotan Simpson Singleton Siqeya Skivring Smith Stanley
+		Talbert Teasman Thao Tiffany Tokatake Tubman Tuwana Tyuienon
+		Ukeke
+		Vendegou
+		Waipuilani Wangkatha Weeks Wells Wesley Whitehurst Windich
+		Yatauyungana
+	}
+	ethnicities = {
+		1 = polynesian
+	}
+	graphics = african
+}
+
+liberian_european = { # European-Liberian (LIB)
+	color = hsv { 0.06 0.37 0.5 }
+	religion = protestant
+	traits = { european_heritage anglophone }
+	male_common_first_names = {
+		Adelaida Adeline Anna Araminta
+		Beatrici Bertha Bettiola Birgitta Bithia
+		Camille Caroline Catherine Celia Charlotte Clara Coralie
+		Dietlinde
+		Ella Eluned Emily Eudora Eurydice
+		Felipa Florena Florence
+		Giuseppina
+		Harriet Helen Hester
+		Isabel
+		Jane Jaroslava Josephine Julka
+		Kari Katherine
+		Lena Leonora Louise-Victorine Lucy
+		Mabel Margaretta Marie-Amable Musette
+		Naomi
+		Octavia Olha
+		Sarah SofI_a Sophia Susan
+		Ursuline
+		Victorine
+		Zahret
+	}
+	female_common_first_names = {
+		Alix Ana_Maria Anna Anna Annabelle Antoinette
+		Celia Charlotte Clemence
+		Dorothea_Sophia
+		Elisabetta Elizabeth Emilija Esperanza EstefanI_a
+		Florida
+		Georgette
+		Helene Henrietta Hester
+		Ida Inguna Irene
+		Janie Josephine Juno
+		Katherine
+		Lashyn Lena
+		Mabel Maddalena Magdalene Maja Maritcha Martha Mary Melnea Monimia
+		Petrona
+		Redoshi Rhoda Rosaline Rose Ruth
+		Sadie Sarah Scarlett Sophie_Albertine Susan
+		Varina Verina Victoria
+		Zeruviah Zora
+	}
+	common_last_names = {
+		Abbot Anderson ArO_stegui Armendariz Astaburuaga
+		Banai Barclay BascuN_A_n Baumfree Baxter Benefield Blackstone Blodgett Boggs Bowman Burns
+		Carmona Casparsson Cass Coldstream Coleman Cook Craft Cromwell Cuadra
+		Deeks Demas Derrick Dieth Dillard Dossen Downing Driver
+		Elkins Enderlin Ensley Esguerra Europe
+		Factor Fara Fields Figeys Forten Fossett
+		Gardiner Gardner Gayles Gloucester Gooch Gooding Goodridge Grahamn Grifeo
+		Halilovic Harlan Harrison Higgins Hill Hilton Hoff Holmgren Hood Horton House
+		Ignazolu Imbriani
+		Jasper Joplin Jouveau Justiniani
+		Labatut Lannelongue Larrea Lazar Little Loguen Louaraz Lovenbalk
+		Macewen Mahammitt Marrs Mattsson McCarroll McCorrie McIlwraith McPherson Meachum Mink Mispoulet Moorman Morham MourA_o Moxley Mozzoni Munoz Muzquiz
+		Nell Nussbaumer
+		Omessa Orengo Oudney Overall
+		Palma Paoli Payne Pendleton Pershing Pesenecker Peters Pickett Pierce Pigeon Pinchback Postlewaite Preston Price Priest Purnell
+		Queipo_de_Llano
+		Reisterer Rice Riesco Robinson Ross Roxborough Russell
+		Sala Sanders Schexnayder Silva Skivring Spearing Spradley Spriggs Summerville
+		Tavares Teasman Terlinden Thompson Topete Trampe Trcka Trujillo Tubman Tyl
+		Valderrama Valledor Vance Vanderpool Vedoya Vidigal
+		Walchner Waring Warner Washington Weeks Wescott Wheatley Whitcomb Wiggins
+		Zanos
+		de_Alvarado de_Beer de_Grez
+	}
+	ethnicities = {
+		1 = caucasian
+	}
+	graphics = african
+}
+
+liberian_south_asian = { # South Asian-Liberian (LIB)
+	color = hsv { 0.97 0.92 0.8 }
+	religion = protestant
+	traits = { south_asian_heritage anglophone }
+	male_common_first_names = {
+		Adeline Ahilyabai Anna Anna Aparna
+		Bettiola Bhawana Bibhusita
+		Caroline Chandrakanti Clara
+		Dipali Divyeshwari Durga
+		Fathima Florida
+		Giribala Guilly
+		Helen Henrietta
+		Ida Indira Irene
+		Janie
+		Kalsoom Kamlesh Kuranganayani
+		Laila Lata Lena Lucy
+		Mabel Maji Manjula Maritcha Mary Melnea Musette
+		Oceanna Octavia
+		Rama Rani Rose Ruth
+		Sadie Selima Sitara Sudhamani Susan
+		Thangamma
+		Usha
+		Victoria
+		Yakada
+		Zohra
+	}
+	female_common_first_names = {
+		Ahilyabai Anuradha Araminta Asha
+		Bertha
+		Caroline Chindodi Christine Clara Coralie
+		Daisy Degiri
+		Ganga Guilly
+		Harriet Helen Hester
+		Ida Iffat Irene
+		Jane Janie Josephine
+		Katherine Konusana Kuranganayani
+		Laila Lakshmi Laxmi Lucy
+		Mabel Maji Manjula Margaretta Marudhar Melnea Moran
+		Naomi
+		Oceanna
+		Parbati Pushpalata
+		Rahima Rajini Rani Razia Ruth
+		Sangita Sanjukta Sunita Susan
+		Tarana Thangamma
+		Victoria Virginia
+	}
+	common_last_names = {
+		Acharya Ali Alokzai
+		Ballal Ballala Banks Baumfree Bell Bhil Bhurgari Bjaeen Bora Bowa_Sahib Bulfati
+		Chandler Chaudhury Coleman Craft Cromwell
+		Daudpota Derrick Devi Dillard Dossen Downing
+		Fairbanks Fields
+		Gardiner Gibson Gooch Gooding Grahamn Green Gujar
+		Harlan Hawkins Hill Hilton Horton House Houston
+		Jacobs Janak Jarasandh Jasper Jawansher Johnson Joplin
+		Kalpar Kapoor Kaur Kolhi Kunwar
+		Latimer Little
+		Magsi Mal Mallaah Marrs McCarroll Meachum Miller Mink Mishra Mosby Mudaliar Muhammad
+		Naidu Narayan Narendrasimha Neupane Newby
+		Pansara Parsons Parvin Phadnis Purnananda Purnell
+		Qasim_Ali
+		Rajapopalachari Rajasimha Rajpar Ram Ramgarhia Rao Robinson Roye Russell
+		Sai Sanders Sarki Saxon Sharma Shekha Simpson Sims Singh Singleton Sirki Sitaramaraju Solangi Solanki Spriggs Stanley Summerville
+		Tajuddin Tiwana Tubman
+		Vaghela
+		Warner Washington Weeks Wells Wodeyar
+		Yancy
+		ur_Rahman
+	}
+	ethnicities = {
+		1 = indian
+	}
+	graphics = african
+}
+
+liberian_east_asian = { # East Asian-Liberian (LIB)
+	color = hsv { 0.77 0.16 0.27 }
+	religion = protestant
+	traits = { east_asian_heritage anglophone }
+	male_common_first_names = {
+		Adeline Akew Alice Asako
+		Bertha
+		Callie Celia
+		Florida
+		Ginko Guilly
+		Harriet Helen Hwahyeop
+		Irene
+		Jamyang Jane Jeongildang Jinhong Juno
+		Katherine Kei Kin
+		Margaretta Miki Myra
+		Naomi Ngawang
+		Octavia
+		Qingtang
+		Redoshi Rose
+		Sadie Sanniang Shanziang Shih Sinjeong
+		Taiqing Teru
+		Verina Virginia
+		Xiefen
+		Yeongsuhap Yu Yunjidang
+	}
+	female_common_first_names = {
+		Adeline Akew Alice Anna Araminta
+		Bingheogak
+		Callie Caroline Celia Charlotte Chikako Coralie
+		Daisy
+		Harriet Helen Henrietta
+		Irene
+		Jinhong
+		Katherine Kei
+		Mabel Margaretta Masako Melnea Musette
+		Ngawang Nobu
+		Oceanna Oi
+		Phuntsog
+		Qingtang
+		Sanniang Sayoko Seonhui Shanziang Sinjeong Sunghee Susan
+		Toyoko
+		Virginia
+		Xiugu Xuanjiao
+		Yunjidang Yunmei
+	}
+	common_last_names = {
+		Akiyama Anderson Arichi Arisugawa
+		Baochen Beaty Bell Benson Blackstone Bowman Brown Burns
+		Cass Catto Cheeseman Chester Coleman Cromwell Cuney
+		Dakai Demas Den Desdunes Dillard Dong Downing
+		Edmonson Ensley
+		Fairbanks Fang Fleetwood Forten Fossett Fox Franklin Fu
+		Gardiner Gooding Green Griffin Grimshaw
+		Harlan Hau Hawkins Higgins Hill Hilton Hood Horse Horton Hu Huiyin Hyong
+		Ichinohe Inoue Itagaki
+		Jasper Jin Jip Jones Joplin
+		Kabayama Kamimura Kato Katsu Kawamura Kodama Kuroki
+		Lawton Liangyu Little Lu Lyfoung
+		Marrs Masaki Mink Mok Moua Moxley
+		Nai-siong Newby
+		Oku Osumi Overton
+		Payne Pendleton Peng Phung Pierce Pinchback Price Purvis
+		Qiu
+		Rinpoche Roxborough Roye
+		Saigo Sakura Sato Sen Seo Seon Shatra Shu Simpson Smith Snowden Spearing Spriggs Stanley Sun Sweet
+		Takashima Takasugi Tamon Tashi Tian Tiffany Trieu Tsuboi Tubman
+		Ugaki Uryu
+		Vanderpool Vue
+		Wangyal Ward Waring Weems Wei Wells Wesley Whitehurst Wu
+		Xiuquan
+		Yamagata Yamakawa Yamamoto Yamashita Yamaya Yang Yatsen Ye Yongfu Yucheng Yui
+		Zexu Zicai
+	}
+	ethnicities = {
+		1 = asian
+	}
+	graphics = african
+}
+
+liberian_north_asian = { # North Asian-Liberian (LIB)
+	color = hsv { 0.74 0.61 0.09 }
+	religion = protestant
+	traits = { north_asian_heritage anglophone }
+	male_common_first_names = {
+		Abahai
+		Bayartsetseg Belek Bettiola
+		Caroline Celia Christine Clara
+		Daisy Dondogdulam
+		Ella
+		Florence Florida
+		Galina
+		Haru Hester
+		Janie Juno
+		Kara-Kat Katherine Khertek
+		Lucy
+		Maritcha
+		Oyuungerel
+		Quejing
+		Sardana Shizue Sonomyn
+		Tuyaa
+		Verina
+		Wengjing Winney
+		Yaeko
+		Zoya
+	}
+	female_common_first_names = {
+		Adella Anay-kis Araminta
+		Bayartsetseg Belek-maa Borbak-kis
+		Callie Charlotte Choduraa Chudur
+		Dondogdulam
+		Florida
+		Galina
+		Helen Henrietta Hester Huixing
+		Irene
+		Jane Juno
+		Kara-Kat Khajidsuren
+		Melnea
+		Naomi Natalia
+		Octavia Oyuungerel
+		Quejing
+		Rose
+		Sainkho Sarah Sonomyn
+		Wengjing Winney
+	}
+	common_last_names = {
+		Amar Anchimaa Aterui
+		Bell Black Brown
+		Chagdarjav Choibalsan
+		Damdinbazar Dorsey Dossen Downing
+		Houston
+		Krakovetsky
+		Lawton
+		Mahammitt
+		Namtchylak Newby Nulgynet
+		Okhlopkov
+		Pendleton Pinigin Potanin Preston Purnell
+		Robinson Ross Roxborough
+		Scottron Sevek Shaimiev Shakushine Shangzhi Shashkov Shishigin Shoygu Skivring Smith Stanley Sukhbaatar Sweet
+		Talbert Thompson Tiemei Tiffany Toka Tubman
+		Vanchinbalyn
+		Wiggins
+		Xiangying Xingde
+		Yadrintsev Yancy
+		Zhanshan
+	}
+	ethnicities = {
+		1 = circumpolar
+	}
+	graphics = african
+}
+
+liberian_middle_eastern = { # Middle Eastern-Liberian (LIB)
+	color = hsv { 0.31 0.51 0.58 }
+	religion = protestant
+	traits = { middle_eastern_heritage anglophone }
+	male_common_first_names = {
+		Adeline Adella Anna Asieh Aziza
+		Batoul Bertha Bibi_Khatoom
+		Callie Christine Coralie
+		Daisy
+		Elizabeth
+		Fahda Florence Florida
+		Ghaliyya Guilly
+		Haifa Harriet Hassa Hawah
+		Iffat Istir
+		Jamila Janie Josephine
+		Khalida
+		Lena Lucy
+		Maha Marbita Margaretta Maritcha Maryam Melek Melnea Munavvar Myra
+		Naomi Nazli Nurefsun
+		Oceanna
+		Rebqah Redoshi Rose
+		Sakina Sayyida Shirin Svetlana
+		Talitha
+		Victoria
+		Winney
+		Zainab
+	}
+	female_common_first_names = {
+		Adeline Aicha Alaviyya Amaliya Amina Araminta Arram Ayse Aziza
+		Bagiyeh Bettiola Brula
+		Callie Clara Coralie
+		Daisy Dwura
+		Elizabeth
+		Fatma Florida
+		Guilly
+		Harriet Hawah Henrietta
+		Ida Irene Izzet
+		Janie
+		Katherine Khannah
+		Lena Lucy
+		Maha Margaretta Maria Mariam Maritcha Marsha Melek Musette
+		Naomi Nawal
+		Oceanna
+		Redoshi Rose Ruth
+		Sakina Samiye Sedigheh Shamura Shirin Svetlana
+		Tamara
+		Verina
+	}
+	common_last_names = {
+		#
+		Ahmadzade Airom Akbarzade Anderson Ansari Asmar Ayrum
+		Badirkhan Bahgoury Bajjah Banks Baumfree Bek Bey Black Blackstone Bowlegs Bowman Buldan Buzarjomehri
+		Cakin Catto Cebolt Cheeseman Chester Craft Cuney
+		Demas Deneche Derrick Desdunes Dillard Dorsey Dossen Downing Driver Du_Bois
+		Eato El_Saadawi Engineri Ensley
+		Factor Fairbanks Farhani Fehmy Fields Fields Firnas Forten
+		Galloway Garnet Gayles Gloucester Glover Gooch Grahamn Green Grimshaw
+		Harmon Harrison Hasagasi Hill Hood Horse Horton
+		Iftaten
+		Jacobs Jamshidian Jasper Jeffrey Jones
+		Kamil Khaldon Khan
+		Little Loguen
+		Mahammitt McCarroll Mehmandar Messaoudi Mollah Moxley Murray
+		Nafash Natkho Nell
+		Overall Overton
+		Parsons Pasha Payne Pierce Plessy Postlewaite Price Priest Purnell Putnam
+		Rasulzade Rokni
+		Sabanci Sabiri Sanders Saxon Scottron Sims Snowden Soltani Spearing Stephenson Summerville
+		Tahmasebi Talishkhan Tanut Thompson
+		Urabi
+		Wanly Ward Waring Weeks Wells Wilkinson Williams
+		Yalaz Yancy
+		Zahedi Ziyad
+		al-Araishi al-Asfawi al-Askari al-Baghdadi al-Bajuri al-Binzarti al-Bishri al-Fasi al-Halabi al-Hasi al-Jaza_iri al-Mawsili al-Nablusi al-Nadeem al-Qalasadi al-Qudsi al-Quwaysini al-Rifi al-Sahrawi al-Shawiyyati al-Shiluhi al-Susawi al-Tatwani al-Taymuriyya al-Zarqali
+		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Halil ibn_Hasan ibn_Ishaq ibn_Khalid ibn_Mustafa ibn_Umar ibn_Yusuf
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = african
+}
+
+liberian_central_asian = { # Central Asian-Liberian (LIB)
+	color = hsv { 0.89 0.19 0.28 }
+	religion = protestant
+	traits = { central_asian_heritage anglophone }
+	male_common_first_names = {
+		Adeline Adella Aksoltan Anna Asylgul
+		Bettiola
+		Caroline Celia Charlotte
+		Demesh Dilraba
+		Elizabeth
+		Florence
+		Guljahon Gulnazar Gulshat
+		Hazrat Helen
+		Ida
+		Jane Josephine
+		Khursheda Kiran
+		Latofat Lena Lucy
+		Madina Margaretta Mary Melnea Mohlaroyim Musette Muza Myra
+		Naomi Nazokat Nilofar Nilufar
+		Octavia
+		Riza
+		Sabira Sadie Samal Sarah Shakardokht Sima
+		Toktayum Tursunoy
+		Verina Victoria Virginia
+		Yulduz
+		Zeyneb Zilola
+	}
+	female_common_first_names = {
+		Adeline Alice
+		Bayan Bayartsetseg
+		Callie Caroline Christine Clara
+		Dondogdulam
+		Elizabeth Ella
+		Florence Florida
+		Gozel Gulimina Guljahon Gulshat
+		Harriet Helen Hester
+		Ider
+		Jane Juno
+		Khajidsuren Kuluypa
+		Latofat
+		Margaretta Maritcha Mary Medeniyet Melnea Mohlaroyim Muza
+		Nilofar Nilufar
+		Redoshi Riza Robina Rose Ruth
+		Sarah Sediqa Shahlyla Shaima Sima Sonomyn
+		Tursunoy Tuyaa
+		Verina Victoria Virginia
+		Winney
+		Yulduz
+		Zulfiya
+	}
+	common_last_names = {
+		Agumov Amar Anderson Arif Aytakov
+		Bahadur Baitursynov Balkhi Banks Boryak
+		Chandler Choibalsan Coleman
+		Dale Desdunes Downing Dulatuli
+		Eato Edmonson Elkins Ensley Europe
+		Fields Fleetwood Fox
+		Galloway Genden Gizzat Green Gulkhani
+		Harmon Hood Horse
+		Javed Jones
+		Kamal Kasym Keshtmand Khusainov Konanbai_uli Kutebar Kutebar_uli
+		Mahammitt Masanchi Mink Mosby Muhammad_uli Murdorj
+		Naqshbandi Nell
+		Payne Putnam
+		Qambari
+		Russell
+		Shinwari Shoshak-ula Simpson Singleton Skivring Sukhbaatar
+		Thompson Tinchurin Tore Tukay
+		Vanderpool
+		Waxitov Weeks Wilkinson
+		Yanbayev Yazdani
+	}
+	ethnicities = {
+		1 = central_asian
+	}
+	graphics = african
 }
 
 boer_indigenous_american = { # Indigenous American-Boer (NAL ORA TRN)
@@ -77670,6 +75793,510 @@ zulu_central_asian = { # Central Asian-Zulu (ZUL)
 		Taunsvi
 		kaMpande kaMvundlana kaSihayo kaZikhala
 		waMswati
+	}
+	ethnicities = {
+		1 = central_asian
+	}
+	graphics = african
+}
+
+sierra_leonean_indigenous_american = { # Indigenous American-Sierra Leonean (SIL)
+	color = hsv { 0.03 0.9 0.84 }
+	religion = protestant
+	traits = { indigenous_american_heritage anglophone }
+	male_common_first_names = {
+		Amaranta
+		Barbara
+		Carolyn
+		Eufrosina
+		Frances
+		Joanna Josephte
+		Lyndia
+		Margaret Mary
+		Naduah
+		Obeah
+		Patricia
+		Sylvia
+		Vanessa Vera
+	}
+	female_common_first_names = {
+		Amalia Amy
+		Christine Claudia
+		Erna
+		Hazel
+		Joanna
+		Mary Mineru
+		Nonhelema
+		Rosario
+		Sylvia
+		Thelma Tishynah
+		Vanessa Verna
+	}
+	common_last_names = {
+		Ashtola
+		Cajigas Carmichael Coyotl Curumilla
+		Douglas Dymally
+		Evaloarjuk
+		Goddard
+		Holder Hubbard
+		Israel
+		James Jones
+		Kilgour
+		Lassalle Lovelace
+		Marifil Martinez Mays Melgarejo
+		Perry
+		Roberts
+		Sho Stollmeyer
+		Tanima Timbira
+		Williams
+		Young
+		Zapata
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = african
+}
+
+sierra_leonean_southeast_asian = { # Southeast Asian-Sierra Leonean (SIL)
+	color = hsv { 0.13 0.83 0.28 }
+	religion = protestant
+	traits = { southeast_asian_heritage anglophone }
+	male_common_first_names = {
+		Adibah Aishah Amy
+		Bawk_Ja
+		Cubah
+		Fanny Fatmawati
+		Hazel Hsinbyumashin
+		Joanna
+		Leona Lien
+		Mary
+		Obeah
+		Vanessa Vanthy
+	}
+	female_common_first_names = {
+		Amy
+		Bunlei
+		Carolyn
+		Delores
+		Fatin
+		Hazel
+		Joanna
+		Louisa
+		Mai_Loan Mey
+		Sirabhorn Siti Sylvia
+		Teodora
+		Violet
+		Zaleha
+	}
+	common_last_names = {
+		Abbott Angkat
+		Bako Brathwaite
+		Dymally
+		Findley
+		Hall Henson Holder Hung
+		James Jones Julian
+		Kilgour Kuman
+		Langkau
+		McIntosh Mien_Trinh Mong Myo
+		Nocon
+		Riayat_Shah Roberts
+		Salihin Sinn Stollmeyer Suriyawongse Sylvester
+		Usman
+		Vinh_San
+	}
+	ethnicities = {
+		1 = south_east_asian
+	}
+	graphics = african
+}
+
+sierra_leonean_indigenous_oceanic = { # Indigenous Oceanic-Sierra Leonean (SIL)
+	color = hsv { 0.87 0.04 0.85 }
+	religion = protestant
+	traits = { indigenous_oceanic_heritage anglophone }
+	male_common_first_names = {
+		Amy Analea
+		Carolyn Christine Cubah
+		Elizabeth
+		Fanny
+		Hazel
+		Louisa
+		Maile Mele
+		Obeah
+		Pacidal
+		Sorong
+		Te_Tahuna Tuhikura
+	}
+	female_common_first_names = {
+		Amy
+		Carolyn
+		Delores
+		Haleloke Hazel
+		Inaina
+		Maria Mary Mele
+		Naata
+		Obeah
+		Pomare
+		Tain
+		Vanessa Vera
+		Yamup
+	}
+	common_last_names = {
+		Abbott
+		Bauro
+		Carmichael
+		Danapan Douglas
+		Goddard
+		Haili Hakuole Hiwauli
+		James Jones Julian
+		Kahauolopua Kaunamano Kawelo Kilgour Kosang
+		Lassalle
+		Malo McIntosh Momoa
+		Nannup Nawahi Nurse
+		Robinson
+		Shadd Stollmeyer
+		Te_Fuli
+		Waiamau
+		Young
+	}
+	ethnicities = {
+		1 = polynesian
+	}
+	graphics = african
+}
+
+sierra_leonean_european = { # European-Sierra Leonean (SIL)
+	color = hsv { 0.93 0.78 0.73 }
+	religion = protestant
+	traits = { european_heritage anglophone }
+	male_common_first_names = {
+		Amy Amy Andrea
+		Berta
+		Catharina
+		Delores
+		Fanny
+		Greta
+		Henrietta
+		Joanna
+		Louisa
+		Mary
+		Obeah Oline
+		Sakinat
+		Vanessa
+	}
+	female_common_first_names = {
+		Amy
+		Carolyn
+		Delima
+		Erna Ethelinda
+		Hazel Helga
+		Irene
+		Javiera Joanna
+		Louisa
+		Mary Mildred
+		Obeah
+		Paule
+		Violante
+	}
+	common_last_names = {
+		Aynard
+		Best Bilic Blaize
+		Chambers Clark Clementis
+		Douglas Dyer Dymally
+		Falsen
+		Goddard
+		Hall
+		Jones
+		Kilgour
+		Larrosa Lovelace
+		Marcadet McIntosh
+		Perry Pirie Pringle
+		Selimovic Shadd Stollmeyer
+		Teran
+		Williams
+		Xydras
+		de_Lacerda de_SanjinE_s
+	}
+	ethnicities = {
+		1 = caucasian
+	}
+	graphics = african
+}
+
+sierra_leonean_south_asian = { # South Asian-Sierra Leonean (SIL)
+	color = hsv { 0.24 0.99 0.33 }
+	religion = protestant
+	traits = { south_asian_heritage anglophone }
+	male_common_first_names = {
+		Amy
+		Christine
+		Erna
+		Fathima
+		Hazel
+		Joanna
+		Kamlesh
+		Lata
+		Mary Meena
+		Rama
+		Sampat Saraswati Sunita Sylvia
+		Violet
+	}
+	female_common_first_names = {
+		Amy Asma
+		Barbara
+		Christine
+		Degiri Delores
+		Erna
+		Joanna
+		Kamlesh
+		Mary
+		Nidhi
+		Rajini
+		Sampat
+		Thangamma
+		Usha
+		Violet
+	}
+	common_last_names = {
+		Abbott
+		Blaize Bora
+		Deva Dhillon Dymally
+		Findley
+		Gowda
+		Hall Henson Holder
+		Janak Jones
+		Kattabomman Kesavadas Krishnamachari
+		Mal Mallaah McIntosh
+		Najabut Nurse
+		Roberts
+		Shadd Sitaramaraju Solanki Stollmeyer
+		Taseer
+		Williams Wodeyar
+		Young
+	}
+	ethnicities = {
+		1 = indian
+	}
+	graphics = african
+}
+
+sierra_leonean_east_asian = { # East Asian-Sierra Leonean (SIL)
+	color = hsv { 0.09 0.28 0.36 }
+	religion = protestant
+	traits = { east_asian_heritage anglophone }
+	male_common_first_names = {
+		Barbara
+		Cubah
+		Delores
+		Erna
+		Fanny
+		Gyokuran
+		Mary Miki
+		Qingtang
+		Rengetsu
+		Sylvia
+		Teru Tsuneko
+		Vera
+		Yeongsuhap Yu
+	}
+	female_common_first_names = {
+		Asako
+		Barbara Bingheogak
+		Christine
+		Delores
+		Erna
+		Fanny
+		Hazel
+		Kaho Kumehachi
+		Louisa
+		Oi
+		Sunghee
+		Violet
+		Xiugu Xuanjiao
+	}
+	common_last_names = {
+		Carmichael Clark Congwen
+		Douglas Dymally
+		Fu
+		Goddard
+		Holder Hwan
+		James Julian
+		Kabayama Katsu Kilgour
+		Lovelace
+		Makino
+		Perry Phach
+		Roberts
+		Shakabpa Stollmeyer Sylvester
+		Takashima Terauchi Tian
+		Uryu
+		Yamashita Yamaya Young
+		Zexu
+	}
+	ethnicities = {
+		1 = asian
+	}
+	graphics = african
+}
+
+sierra_leonean_north_asian = { # North Asian-Sierra Leonean (SIL)
+	color = hsv { 0.26 0.78 0.71 }
+	religion = protestant
+	traits = { north_asian_heritage anglophone }
+	male_common_first_names = {
+		Amy
+		Barbara Belek
+		Carolyn Cubah
+		Delores Dondogdulam
+		Hazel
+		Imekanu
+		Joanna
+		Khajidsuren
+		Linggui Louisa
+		Oyuungerel
+		Sardana
+		Wengjing
+	}
+	female_common_first_names = {
+		Abahai Amy
+		Belek-maa
+		Cubah
+		Delores
+		Hazel
+		Joanna
+		Kara-Kat
+		Louisa
+		Mary
+		Oyuungerel
+		Sainkho Sardana Sylvia
+		Tahkonanna
+		Umeko
+	}
+	common_last_names = {
+		Abbott
+		Brathwaite
+		Chagdarjav
+		Douglas
+		Findley
+		Genden Goddard
+		Hall Henson Holder
+		Isonash
+		James Jones Julian
+		Khovalyg Kilgour Kuvezin
+		Lovelace
+		McIntosh Murdorj
+		Nemtushkin Nulgynet
+		Potanin
+		Sat Sevek Shadd Shashkov Shoygu
+		Toka Turushno
+	}
+	ethnicities = {
+		1 = circumpolar
+	}
+	graphics = african
+}
+
+sierra_leonean_middle_eastern = { # Middle Eastern-Sierra Leonean (SIL)
+	color = hsv { 0.97 0.82 0.56 }
+	religion = protestant
+	traits = { middle_eastern_heritage anglophone }
+	male_common_first_names = {
+		Albina Amira Amy
+		Carolyn Christine Cubah
+		Fatma
+		Hazel
+		Louisa
+		Nahrin Nour
+		Suhaylah Sylvia
+		Vera
+		Zeliha Zina
+	}
+	female_common_first_names = {
+		Amira
+		Bahira Barbara
+		Christine Cubah
+		Delores
+		Erna
+		Hagigat Hazel
+		Joanna
+		Nazli Noura
+		Obeah
+		Sadika Shafira Shargiyya
+	}
+	common_last_names = {
+		Abu_Shadi Ahmadbek Asmar
+		Blaize
+		Chambers
+		Douglas Dymally
+		Findley
+		Hall Henson
+		James
+		Kamangar Kilgour
+		Lassalle
+		Natkho
+		Robinson
+		Shadd Shahbakhti Shilak Stollmeyer Sylvester
+		Tufail
+		Young
+		al-Attar al-Binzarti al-Hijazi al-Jaza_iri al-Nadeem
+		ibn_Fuad ibn_Salim
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = african
+}
+
+sierra_leonean_central_asian = { # Central Asian-Sierra Leonean (SIL)
+	color = hsv { 0.3 0.35 0.46 }
+	religion = protestant
+	traits = { central_asian_heritage anglophone }
+	male_common_first_names = {
+		Amy
+		Carolyn Cubah
+		Erna
+		Fanny
+		Gulnazar
+		Hazel
+		Ider
+		Mary Masrura
+		Nazia
+		Sediqa
+		Tattybubu Tuyaa
+		Violet
+		Zamira
+	}
+	female_common_first_names = {
+		Aksoltan Amy
+		Bayartsetseg
+		Cubah
+		Delores
+		Erna
+		Gulnazar
+		Ider
+		Joanna
+		Khajidsuren
+		Louisa
+		Nizoramo
+		Sediqa Sylvia
+		Tuyaa
+		Vanessa
+	}
+	common_last_names = {
+		Abdulbaqi Agumov Amirkhanov
+		Babajan Brathwaite Bukhari
+		Carmichael Chambers
+		Damolla Dymally
+		Goddard
+		Hall Henson Holder Hydyr
+		Jamyan Javed
+		Konanbai_uli Kutebar
+		Mazari
+		Niyaz Nurse
+		Roberts Robinson
+		Stollmeyer Sultan-Galiev Sylvester
+		Williams
+		Yamasev Young
 	}
 	ethnicities = {
 		1 = central_asian
