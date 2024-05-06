@@ -2185,7 +2185,7 @@ scandinavian_central_asian = { # Central Asian-Scandinavian (SCA DEN NOR SWE SCN
 	graphics = european
 }
 
-russian_indigenous_american = { # Indigenous American-Russian (RUS)
+russian_indigenous_american = { # Indigenous American-Russian (RUS DON)
 	color = hsv { 0.66 0.98 0.43 }
 	religion = orthodox
 	traits = { indigenous_american_heritage east_slavic }
@@ -2253,7 +2253,7 @@ russian_indigenous_american = { # Indigenous American-Russian (RUS)
 	graphics = european
 }
 
-russian_southeast_asian = { # Southeast Asian-Russian (RUS)
+russian_southeast_asian = { # Southeast Asian-Russian (RUS DON)
 	color = hsv { 0.17 0.85 0.29 }
 	religion = orthodox
 	traits = { southeast_asian_heritage east_slavic }
@@ -2322,7 +2322,7 @@ russian_southeast_asian = { # Southeast Asian-Russian (RUS)
 	graphics = european
 }
 
-russian_indigenous_oceanic = { # Indigenous Oceanic-Russian (RUS)
+russian_indigenous_oceanic = { # Indigenous Oceanic-Russian (RUS DON)
 	color = hsv { 0.09 0.57 0.01 }
 	religion = orthodox
 	traits = { indigenous_oceanic_heritage east_slavic }
@@ -2384,7 +2384,7 @@ russian_indigenous_oceanic = { # Indigenous Oceanic-Russian (RUS)
 	graphics = european
 }
 
-russian_south_asian = { # South Asian-Russian (RUS)
+russian_south_asian = { # South Asian-Russian (RUS DON)
 	color = hsv { 0.95 0.52 0.32 }
 	religion = orthodox
 	traits = { south_asian_heritage east_slavic }
@@ -2447,7 +2447,7 @@ russian_south_asian = { # South Asian-Russian (RUS)
 	graphics = european
 }
 
-russian_east_asian = { # East Asian-Russian (RUS)
+russian_east_asian = { # East Asian-Russian (RUS DON)
 	color = hsv { 0.32 0.43 0.91 }
 	religion = orthodox
 	traits = { east_asian_heritage east_slavic }
@@ -2510,7 +2510,7 @@ russian_east_asian = { # East Asian-Russian (RUS)
 	graphics = european
 }
 
-russian_african = { # African-Russian (RUS)
+russian_african = { # African-Russian (RUS DON)
 	color = hsv { 0.66 0.69 0.2 }
 	religion = orthodox
 	traits = { african_heritage east_slavic }
@@ -2576,7 +2576,7 @@ russian_african = { # African-Russian (RUS)
 	graphics = european
 }
 
-russian_north_asian = { # North Asian-Russian (RUS)
+russian_north_asian = { # North Asian-Russian (RUS DON)
 	color = hsv { 0.72 0.83 0.02 }
 	religion = orthodox
 	traits = { north_asian_heritage east_slavic }
@@ -2641,7 +2641,7 @@ russian_north_asian = { # North Asian-Russian (RUS)
 	graphics = european
 }
 
-russian_middle_eastern = { # Middle Eastern-Russian (RUS)
+russian_middle_eastern = { # Middle Eastern-Russian (RUS DON)
 	color = hsv { 0.16 0.48 0.14 }
 	religion = orthodox
 	traits = { middle_eastern_heritage east_slavic }
@@ -2708,7 +2708,7 @@ russian_middle_eastern = { # Middle Eastern-Russian (RUS)
 	graphics = european
 }
 
-russian_central_asian = { # Central Asian-Russian (RUS)
+russian_central_asian = { # Central Asian-Russian (RUS DON)
 	color = hsv { 0.44 0.76 0.8 }
 	religion = orthodox
 	traits = { central_asian_heritage east_slavic }
@@ -10587,7 +10587,7 @@ irish_central_asian = { # Central Asian-Irish (IRE)
 	graphics = european
 }
 
-dutch_indigenous_american = { # Indigenous American-Dutch (NET DEI)
+dutch_indigenous_american = { # Indigenous American-Dutch (NET UNL DEI)
 	color = hsv { 0.02 0.14 0.82 }
 	religion = protestant
 	traits = { indigenous_american_heritage beneluxian_culture_group }
@@ -10661,7 +10661,7 @@ dutch_indigenous_american = { # Indigenous American-Dutch (NET DEI)
 	graphics = european
 }
 
-dutch_southeast_asian = { # Southeast Asian-Dutch (NET DEI)
+dutch_southeast_asian = { # Southeast Asian-Dutch (NET UNL DEI)
 	color = hsv { 0.91 0.42 0.85 }
 	religion = protestant
 	traits = { southeast_asian_heritage beneluxian_culture_group }
@@ -10738,7 +10738,7 @@ dutch_southeast_asian = { # Southeast Asian-Dutch (NET DEI)
 	graphics = european
 }
 
-dutch_indigenous_oceanic = { # Indigenous Oceanic-Dutch (NET DEI)
+dutch_indigenous_oceanic = { # Indigenous Oceanic-Dutch (NET UNL DEI)
 	color = hsv { 0.48 0.51 0.88 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage beneluxian_culture_group }
@@ -10812,7 +10812,7 @@ dutch_indigenous_oceanic = { # Indigenous Oceanic-Dutch (NET DEI)
 	graphics = european
 }
 
-dutch_south_asian = { # South Asian-Dutch (NET DEI)
+dutch_south_asian = { # South Asian-Dutch (NET UNL DEI)
 	color = hsv { 0.41 0.9 0.87 }
 	religion = protestant
 	traits = { south_asian_heritage beneluxian_culture_group }
@@ -10887,7 +10887,7 @@ dutch_south_asian = { # South Asian-Dutch (NET DEI)
 	graphics = european
 }
 
-dutch_east_asian = { # East Asian-Dutch (NET DEI)
+dutch_east_asian = { # East Asian-Dutch (NET UNL DEI)
 	color = hsv { 0.7 0.83 0.27 }
 	religion = protestant
 	traits = { east_asian_heritage beneluxian_culture_group }
@@ -10972,7 +10972,7 @@ dutch_east_asian = { # East Asian-Dutch (NET DEI)
 	graphics = european
 }
 
-dutch_african = { # African-Dutch (NET DEI)
+dutch_african = { # African-Dutch (NET UNL DEI)
 	color = hsv { 0.16 0.57 0.37 }
 	religion = protestant
 	traits = { african_heritage beneluxian_culture_group }
@@ -11048,7 +11048,7 @@ dutch_african = { # African-Dutch (NET DEI)
 	graphics = european
 }
 
-dutch_north_asian = { # North Asian-Dutch (NET DEI)
+dutch_north_asian = { # North Asian-Dutch (NET UNL DEI)
 	color = hsv { 0.01 0.29 0.25 }
 	religion = protestant
 	traits = { north_asian_heritage beneluxian_culture_group }
@@ -11123,7 +11123,7 @@ dutch_north_asian = { # North Asian-Dutch (NET DEI)
 	graphics = european
 }
 
-dutch_middle_eastern = { # Middle Eastern-Dutch (NET DEI)
+dutch_middle_eastern = { # Middle Eastern-Dutch (NET UNL DEI)
 	color = hsv { 0.36 0.77 0.5 }
 	religion = protestant
 	traits = { middle_eastern_heritage beneluxian_culture_group }
@@ -11205,7 +11205,7 @@ dutch_middle_eastern = { # Middle Eastern-Dutch (NET DEI)
 	graphics = european
 }
 
-dutch_central_asian = { # Central Asian-Dutch (NET DEI)
+dutch_central_asian = { # Central Asian-Dutch (NET UNL DEI)
 	color = hsv { 0.59 0.28 0.1 }
 	religion = protestant
 	traits = { central_asian_heritage beneluxian_culture_group }
@@ -15532,7 +15532,7 @@ brazilian_central_asian = { # Central Asian-Brazilian (PRA BRZ PNI PAU EQT CTR M
 	graphics = european
 }
 
-czech_indigenous_american = { # Indigenous American-Czech (BOH)
+czech_indigenous_american = { # Indigenous American-Czech (BOH CZH)
 	color = hsv { 0.42 0.37 0.71 }
 	religion = protestant
 	traits = { indigenous_american_heritage west_slavic }
@@ -15596,7 +15596,7 @@ czech_indigenous_american = { # Indigenous American-Czech (BOH)
 	graphics = european
 }
 
-czech_southeast_asian = { # Southeast Asian-Czech (BOH)
+czech_southeast_asian = { # Southeast Asian-Czech (BOH CZH)
 	color = hsv { 0.47 0.1 0.75 }
 	religion = protestant
 	traits = { southeast_asian_heritage west_slavic }
@@ -15664,7 +15664,7 @@ czech_southeast_asian = { # Southeast Asian-Czech (BOH)
 	graphics = european
 }
 
-czech_indigenous_oceanic = { # Indigenous Oceanic-Czech (BOH)
+czech_indigenous_oceanic = { # Indigenous Oceanic-Czech (BOH CZH)
 	color = hsv { 0.38 0.95 0.28 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage west_slavic }
@@ -15730,7 +15730,7 @@ czech_indigenous_oceanic = { # Indigenous Oceanic-Czech (BOH)
 	graphics = european
 }
 
-czech_south_asian = { # South Asian-Czech (BOH)
+czech_south_asian = { # South Asian-Czech (BOH CZH)
 	color = hsv { 0.66 0.6 0.67 }
 	religion = protestant
 	traits = { south_asian_heritage west_slavic }
@@ -15790,7 +15790,7 @@ czech_south_asian = { # South Asian-Czech (BOH)
 	graphics = european
 }
 
-czech_east_asian = { # East Asian-Czech (BOH)
+czech_east_asian = { # East Asian-Czech (BOH CZH)
 	color = hsv { 0.58 0.57 0.33 }
 	religion = protestant
 	traits = { east_asian_heritage west_slavic }
@@ -15854,7 +15854,7 @@ czech_east_asian = { # East Asian-Czech (BOH)
 	graphics = european
 }
 
-czech_african = { # African-Czech (BOH)
+czech_african = { # African-Czech (BOH CZH)
 	color = hsv { 0.22 0.86 0.26 }
 	religion = protestant
 	traits = { african_heritage west_slavic }
@@ -15924,7 +15924,7 @@ czech_african = { # African-Czech (BOH)
 	graphics = european
 }
 
-czech_north_asian = { # North Asian-Czech (BOH)
+czech_north_asian = { # North Asian-Czech (BOH CZH)
 	color = hsv { 0.14 0.89 0.8 }
 	religion = protestant
 	traits = { north_asian_heritage west_slavic }
@@ -15989,7 +15989,7 @@ czech_north_asian = { # North Asian-Czech (BOH)
 	graphics = european
 }
 
-czech_middle_eastern = { # Middle Eastern-Czech (BOH)
+czech_middle_eastern = { # Middle Eastern-Czech (BOH CZH)
 	color = hsv { 0.91 0.55 0.48 }
 	religion = protestant
 	traits = { middle_eastern_heritage west_slavic }
@@ -16048,7 +16048,7 @@ czech_middle_eastern = { # Middle Eastern-Czech (BOH)
 	graphics = european
 }
 
-czech_central_asian = { # Central Asian-Czech (BOH)
+czech_central_asian = { # Central Asian-Czech (BOH CZH)
 	color = hsv { 0.7 0.52 0.55 }
 	religion = protestant
 	traits = { central_asian_heritage west_slavic }
@@ -16118,7 +16118,7 @@ czech_central_asian = { # Central Asian-Czech (BOH)
 	graphics = european
 }
 
-polish_indigenous_american = { # Indigenous American-Polish (KRA POL)
+polish_indigenous_american = { # Indigenous American-Polish (KRA POL PLC)
 	color = hsv { 0.31 0.94 0.47 }
 	religion = catholic
 	traits = { indigenous_american_heritage west_slavic }
@@ -16188,7 +16188,7 @@ polish_indigenous_american = { # Indigenous American-Polish (KRA POL)
 	graphics = european
 }
 
-polish_southeast_asian = { # Southeast Asian-Polish (KRA POL)
+polish_southeast_asian = { # Southeast Asian-Polish (KRA POL PLC)
 	color = hsv { 0.84 0.35 0.05 }
 	religion = catholic
 	traits = { southeast_asian_heritage west_slavic }
@@ -16249,7 +16249,7 @@ polish_southeast_asian = { # Southeast Asian-Polish (KRA POL)
 	graphics = european
 }
 
-polish_indigenous_oceanic = { # Indigenous Oceanic-Polish (KRA POL)
+polish_indigenous_oceanic = { # Indigenous Oceanic-Polish (KRA POL PLC)
 	color = hsv { 0.71 0.17 0.9 }
 	religion = catholic
 	traits = { indigenous_oceanic_heritage west_slavic }
@@ -16314,7 +16314,7 @@ polish_indigenous_oceanic = { # Indigenous Oceanic-Polish (KRA POL)
 	graphics = european
 }
 
-polish_south_asian = { # South Asian-Polish (KRA POL)
+polish_south_asian = { # South Asian-Polish (KRA POL PLC)
 	color = hsv { 0.72 0.1 0.33 }
 	religion = catholic
 	traits = { south_asian_heritage west_slavic }
@@ -16378,7 +16378,7 @@ polish_south_asian = { # South Asian-Polish (KRA POL)
 	graphics = european
 }
 
-polish_east_asian = { # East Asian-Polish (KRA POL)
+polish_east_asian = { # East Asian-Polish (KRA POL PLC)
 	color = hsv { 0.04 0.27 0.56 }
 	religion = catholic
 	traits = { east_asian_heritage west_slavic }
@@ -16446,7 +16446,7 @@ polish_east_asian = { # East Asian-Polish (KRA POL)
 	graphics = european
 }
 
-polish_african = { # African-Polish (KRA POL)
+polish_african = { # African-Polish (KRA POL PLC)
 	color = hsv { 0.42 0.38 0.65 }
 	religion = catholic
 	traits = { african_heritage west_slavic }
@@ -16510,7 +16510,7 @@ polish_african = { # African-Polish (KRA POL)
 	graphics = european
 }
 
-polish_north_asian = { # North Asian-Polish (KRA POL)
+polish_north_asian = { # North Asian-Polish (KRA POL PLC)
 	color = hsv { 0.03 0.96 0.67 }
 	religion = catholic
 	traits = { north_asian_heritage west_slavic }
@@ -16582,7 +16582,7 @@ polish_north_asian = { # North Asian-Polish (KRA POL)
 	graphics = european
 }
 
-polish_middle_eastern = { # Middle Eastern-Polish (KRA POL)
+polish_middle_eastern = { # Middle Eastern-Polish (KRA POL PLC)
 	color = hsv { 0.61 0.37 0.35 }
 	religion = catholic
 	traits = { middle_eastern_heritage west_slavic }
@@ -16646,7 +16646,7 @@ polish_middle_eastern = { # Middle Eastern-Polish (KRA POL)
 	graphics = european
 }
 
-polish_central_asian = { # Central Asian-Polish (KRA POL)
+polish_central_asian = { # Central Asian-Polish (KRA POL PLC)
 	color = hsv { 0.84 0.07 0.21 }
 	religion = catholic
 	traits = { central_asian_heritage west_slavic }
@@ -19350,59 +19350,59 @@ latvian_central_asian = { # Central Asian-Latvian (LAT)
 	graphics = european
 }
 
-gal_indigenous_american = { # Indigenous American-Galician-Lodomerian (GAL)
-	color = hsv { 0.48 0.75 0.09 }
+ukrainian_indigenous_american = { # Indigenous American-Ukrainian (GAL UKR)
+	color = hsv { 0.74 0.92 0.98 }
 	religion = orthodox
 	traits = { indigenous_american_heritage east_slavic }
 	male_common_first_names = {
-		Alexei Andrei Anton Antonio
-		Charles
-		Gabriel
-		Hugo
+		Alexei Alexis Andrei Aurelio
+		Borys
+		Cuautehmoc
+		Dmitro Domingo
+		Fabio_2 Fyodor
+		Gerardo
+		Hluugitgaa
 		Ivan
-		Jaime
-		Lev Louis Lucio
-		Manuel Mateo Mikhail Muscquaconocah
-		Nikita
-		Panteleimon Petro Pocatello
-		Roman
-		Sergiy
-		Tabby-nocca Trelawney
-		Valeriy Vladislav Volodimir
-		Wanata
+		Lavr Leonid Lev
+		MihS_ihkinaahkwa Mikhail
+		Oleksandr Ouray
+		Salvador Sanpitch Sergiy Stephen
+		Tau-Gu Tenaya
+		Valeriy Viktor
 	}
 	female_common_first_names = {
-		Blanca
-		Cayetana Crucita
-		Dniprova
-		Eva
+		Amelia
+		Bartira
+		Charlotte
+		Darya
+		Gowongo
 		Hrytsko
-		Laureana Lyndia
-		Nadazhda
+		Irene
+		Kolomba
+		Laureana Lyubov
+		Margarita Maria
 		Olha
-		Polina
-		Ramita
-		Shawsheen Slava
+		Pi_tamaka
+		Skil_Kew_Wat Slava
 		Ulyana
-		Xenia
-		Yevheniya Yulaka
+		Valeriya
 	}
 	common_last_names = {
-		Arthur
-		Bezruchko
+		Alonso
+		Carr Cunningham
 		Dyachenko
-		Fish
-		Gamula Grigoriev
-		Justice
+		Grigoriev
+		Ivanenko
 		Kapustiansky
-		Leshchenko Leshchinskiy
-		Paniloo Paskevich Pico
+		Leshchenko
+		McCray McIntosh
+		Opessa
+		Paskevich Petliura
+		Quelin
 		Radchenko
-		Smith
-		Tletla Tonto
-		Vitovsky
-		Walapuana
-		Yaguarete
+		Shevchenko Skoropadskyi Swimmer
+		Uraliyyu
+		Witko
 	}
 	ethnicities = {
 		1 = native_american
@@ -19410,58 +19410,56 @@ gal_indigenous_american = { # Indigenous American-Galician-Lodomerian (GAL)
 	graphics = european
 }
 
-gal_southeast_asian = { # Southeast Asian-Galician-Lodomerian (GAL)
-	color = hsv { 0.67 0.48 0.29 }
+ukrainian_southeast_asian = { # Southeast Asian-Ukrainian (GAL UKR)
+	color = hsv { 0.08 0.49 0.22 }
 	religion = orthodox
 	traits = { southeast_asian_heritage east_slavic }
 	male_common_first_names = {
-		Al-Mukammal Andrei Anom Anton
-		Haji Hryhoriy
-		Ivan
-		Lavr
-		Mikhail Mohammad
-		Nikita Norodom
+		Arkadiy Aziz
+		Bantilan_Muizzud_Din Borys
+		Chantha
+		Fyodor
+		Hmu Hryhoriy Hta
+		Iskandar_Qudraullah
+		Leonid Lev
+		Manuel Mikhail Minkyaw Mohammad_Israel Mykola
+		Nangklao
 		Oleksandr
-		Panteleimon
-		Roman
-		Sama Santiago Semyon Soegija Solikin
-		Tifatul Traidos Tuam
-		Viktor Volodimir
-		Wasit
+		Panteleimon Pavel
+		Sama Semyon Slamet
+		Than Tifatul
+		Volodimir
 		Yevhen
-		Zan
 	}
 	female_common_first_names = {
-		Atiqah
-		Brijida Bunlei
-		Darya
+		Darya Debsirindra Dniprova
+		Fatima Fayza
 		Hrytsko
-		Javalit
-		Kolomba
-		Lyudmila
-		Mai
-		Nyoman
-		Polina Prabai
-		Slava Sunarti
-		Tahira
+		Lyubov Lyudmila
+		Maria
+		Nan_Moe_Moe Noura
+		Polina Putu
+		Sirikit
 		Ulyana
 		Valeriya
-		Xenia
+		Wayan_Balik
+		Zuhur
 	}
 	common_last_names = {
-		Anuvong
-		Bangun
-		Chernyakhovsky
+		Bunnag
+		Chan Chernyakhovsky
 		Dyachenko
-		Grigoriev
-		Han Hrekov
-		Ivanenko Ivanov
-		Kapustiansky
-		Leshchinskiy Letya
-		Ne_Myo
-		Pyatin
-		Shevchenko Sinhaseni Sli Stefaniv
-		Tong Turutan
+		Hrekov Hutasingha
+		Ivanov
+		Kapustiansky Kaw
+		Leshchenko
+		Mufakhir
+		Nawng Ngakan
+		Paskevich
+		Radchenko
+		Sinhaseni Stefaniv
+		Tinendung Tymoshenko
+		al-Marhum
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -19469,53 +19467,56 @@ gal_southeast_asian = { # Southeast Asian-Galician-Lodomerian (GAL)
 	graphics = european
 }
 
-gal_indigenous_oceanic = { # Indigenous Oceanic-Galician-Lodomerian (GAL)
-	color = hsv { 0.4 0.06 0.34 }
+ukrainian_indigenous_oceanic = { # Indigenous Oceanic-Ukrainian (GAL UKR)
+	color = hsv { 0.72 0.39 0.62 }
 	religion = orthodox
 	traits = { indigenous_oceanic_heritage east_slavic }
 	male_common_first_names = {
-		Aghurubw Alexei
-		Bokeh Borys
+		Anton Arkadiy
+		Bokeh Borys Botel
 		Dmitro
-		Ehu
-		Fyodor
-		Io_ela Isaac Ivan
-		Jandamarra
-		Longotahi Luka
-		Mikhail Mose
+		Finau Fyodor
+		Iosepa Ivan
+		Kepano
+		Longotahi
+		Mataio Mikhail Mykola
 		Nikita
-		Paulo Pavel Petro Pokaia
-		Sergiy Sorong
-		Taufa_ahau
-		Valeriy Viktor Volodimir
-		Yuriy
-		Zakaria
+		Petro
+		Raivalita Rapongan Roman
+		Sergiy
+		Tem Ti-Quatchium
+		Vaopuka Vladislav
+		Yevhen YuKan
+		_Anederea
 	}
 	female_common_first_names = {
-		Darya Dniprova
-		Eidukiri
-		Kahupeka Kamamalu Kauwa
-		Lyudmila
-		Maria Mavivo Mevevo
-		Nataliya
-		Olha
-		Pauahi Polina
-		Ruawehea Ruslana
-		Slava
-		Tain
+		Eidukiri Eigamoiya
+		Iami
+		Kalukuna
+		Lanihau Lyudmila
+		Mavivo
+		Nadazhda Naomi
+		Olena Olha
+		Polina
+		Ruslana
+		Tauta Te_Tahuna
+		Ulyana
+		Xenia
+		Yevheniya
 	}
 	common_last_names = {
-		Aki
-		Bezruchko Binoka
-		Gamula Grigoriev
-		Isqaqavut Ivanenko
-		Kalama Kaluna Kapustiansky Kenena Kosang
-		Leshchenko
-		Mullagh
-		Nahinu Ngapora
+		Binoka Bipikane
+		Dyachenko
+		Grigoriev
+		Hanaike
+		Kapustiansky Kenena Kondratenko
+		Mahealani
+		Nowlein
+		Palalin Paskevich Petliura
 		Radchenko
 		Shevchenko Skoropadskyi
-		Tymoshenko
+		Tawaia Tetabo Tymoshenko
+		Wangkatha
 	}
 	ethnicities = {
 		1 = polynesian
@@ -19523,53 +19524,56 @@ gal_indigenous_oceanic = { # Indigenous Oceanic-Galician-Lodomerian (GAL)
 	graphics = european
 }
 
-gal_south_asian = { # South Asian-Galician-Lodomerian (GAL)
-	color = hsv { 0.98 0.87 0.22 }
+ukrainian_south_asian = { # South Asian-Ukrainian (GAL UKR)
+	color = hsv { 0.87 0.08 0.74 }
 	religion = orthodox
 	traits = { south_asian_heritage east_slavic }
 	male_common_first_names = {
-		Andrei Anton Arkadiy Ayilyam
-		Baba Basaveshwara Bijjala
-		Chennamma
-		Dmitro
+		Alexei Anton Arkadiy
+		Balwantry Bhim_Shamsher Borys
+		Chanakya
+		Durgabai
+		Fakirbhai
+		Harekrushnadeva Hari Hayat
 		Ivan
-		Karimdad Krishnadeva
-		Lavr Lev
-		Mikhail
-		Nawab
-		Panteleimon Parbhu Pulakesi
-		Ramayyan Ruchinath
-		Samudragupta Semyon
-		Valeriy Vikramaditya Viktor Vladislav
-		Yevhen
+		Keneganti
+		Lavr Leonid Lev
+		Nikita Nur_Mohammad
+		Oleksandr
+		Pavel Potti
+		Renaudip
+		Sergiy Shivshankar
+		Udit
+		Volodimir
+		Yuriy
 	}
 	female_common_first_names = {
-		Dipali Dniprova Durga
+		Darya
+		Firoza
 		Gayatri
-		Kishore Kolomba
-		Lakshmi
-		Manjula Maria Maryam
-		Nadazhda
-		Olena
-		Polina
-		Rupamanjari Ruslana
-		Sampat Slava
+		Jind
+		Lata Lyubov
+		Maria
+		Nadazhda Nataliya
+		Olha
+		Rohini Rupamanjari Ruslana
+		Sheorajvati Sitara
+		Tarana
 		Valeriya
+		Xenia
 	}
 	common_last_names = {
-		Bhandari Bhil
-		Chandio
-		Devi Doraisami
-		Gamula Grigoriev
-		Hanumathu
-		Ivanov
-		Janak
-		Kapustiansky
-		Leshchenko
-		Paskevich
-		Radchenko
-		Sai Shekha Shevchenko Sitaramaraju
-		Tymoshenko
+		Bora
+		Debi Dyachenko
+		Gabol Gamula
+		Hrekov
+		Kondratenko
+		Leshchinskiy
+		Modhvadia Mohaptra
+		Narendrasimha Nayaka
+		Parvin Petliura
+		Ram
+		Sastri Shevchenko Skoropadskyi Stefaniv
 		Vitovsky
 	}
 	ethnicities = {
@@ -19578,57 +19582,58 @@ gal_south_asian = { # South Asian-Galician-Lodomerian (GAL)
 	graphics = european
 }
 
-gal_east_asian = { # East Asian-Galician-Lodomerian (GAL)
-	color = hsv { 0.14 0.57 0.15 }
+ukrainian_east_asian = { # East Asian-Ukrainian (GAL UKR)
+	color = hsv { 0.39 0.19 0.1 }
 	religion = orthodox
 	traits = { east_asian_heritage east_slavic }
 	male_common_first_names = {
-		Anton
-		Chamba
+		Alexei Andrei
+		Be
+		Dia Dmitro
 		Fyodor
-		Hayao Hikonojo Hryhoriy
+		Goro
+		Hayao Heong-gyo Hikonojo Hryhoriy
 		Ivan
-		Kong Kotohito Kuranosuke
-		Lev
-		Michisura Mikhail
-		Oleksandr
+		Kantaro Kong
+		Leonid
+		Mai Mitsuomi Mykola
 		Pavel Petro
-		Shichiro Sotokichi
-		Tadakuni Tomonosuke
-		Valeriy Vladislav Volodimir
-		Xue
-		Ye Yevhen Yuriy
-		Zoua
+		Semyon Shigeto Shinsaku Sumiyoshi
+		Takamori
+		Vladislav Volodimir
+		Yevhen
 	}
 	female_common_first_names = {
-		Akew
 		Bingheogak
-		Chikako
-		Jeongildang
-		Kolomba
-		Lyubov Lyudmila
-		Natsu
+		Ginko
+		Hrytsko
+		Kin Kolomba
+		Lyudmila
+		Maria
+		Nataliya
 		Olena Olha
-		Polina
+		Phuntsog
+		Qingtang
 		Ruslana
-		Sayoko Sinjeong Slava
-		Teru Tsewang
-		Valeriya
+		Sayoko Shih Sinjeong Slava
+		Yunjidang
 	}
 	common_last_names = {
 		Bezruchko
-		Chernyakhovsky
+		Dakai
+		Fu
 		Grigoriev
 		Hau Hu
-		Ivanenko
-		Kondratenko
-		Leshchinskiy Liangyu Lo Lungshar
-		Oku
+		Ivanov
+		Kawakami Kondratenko
+		Liangyu
+		Nakamuta
+		Oyama
 		Paskevich Petliura
+		Radchenko
 		Shevchenko Stefaniv
-		Thao Tsuboi
-		Xiuquan
-		Yunshan
+		Tachibana Ting
+		Vitovsky
 	}
 	ethnicities = {
 		1 = asian
@@ -19636,56 +19641,57 @@ gal_east_asian = { # East Asian-Galician-Lodomerian (GAL)
 	graphics = european
 }
 
-gal_african = { # African-Galician-Lodomerian (GAL)
-	color = hsv { 0.65 0.31 0.33 }
+ukrainian_african = { # African-Ukrainian (GAL UKR)
+	color = hsv { 0.29 0.39 0.88 }
 	religion = orthodox
 	traits = { african_heritage east_slavic }
 	male_common_first_names = {
-		Alexei
-		Borys
-		Caesar
-		Dan Dmitro
-		Gawozi Geoffrey
-		Hryhoriy
-		Ignacio Ivan
-		Khaub
-		Leonid
-		M_voumbe Makua Muthengi Mwanga
-		Nikita Nounga
+		Abdul Alexei Arkadiy
+		Behanzin Borys
+		Daniel Dingiswayo Dmitro
+		Ife Ivan
+		Kelile Koyze Kur
+		Lev
+		Michael Mwanyisa
+		Nijam Nikita
 		Oleksandr
-		Panteleimon Petro Pio
-		Sergiy Somopho
-		Tyeba
-		Volodimir
-		Yevhen Yuriy
+		Panteleimon Petiri
+		Roman
+		Scott Semyon Sentambandu Sergiy
+		Valeriy
+		Yuriy
 	}
 	female_common_first_names = {
-		Awkusaku
+		Ahebi Akousua Aluat
+		Claire
 		Darya
-		Hrytsko
-		Jane
-		Kanuni Kolomba
-		Lyubov Lyudmila
-		Mantsebo
-		Nawaguma Neema Nwaozichi
-		Olena Olha
-		Slava
-		Timemenne Tshiambuaya
-		Ulyana
+		Josefina
+		Kolomba
+		Maria
+		Nadazhda Ndate_Yalla Nolusapho Nondwe
+		Olena
+		Ruslana
+		Sylvia
+		Valeriya
+		Xenia
+		Yevheniya
 	}
 	common_last_names = {
+		Agidi
+		Chernyakhovsky Cimininyambo
 		Dyachenko
-		Ewuare
-		Grigoriev
-		Hurtado
-		Ivanenko Ivanov
-		Keita Kondratenko
-		Meachum
-		Ngabi Nogbaisi
-		Paskevich
-		Radchenko Roumain Roy
-		Shevchenko Skoropadskyi Songomeno Stefaniv
-		Wossen
+		Fomumbod
+		Gamula
+		Ivanenko
+		Kapustiansky Keenadiid
+		Leshchenko
+		Mbewe Mukaz
+		Petliura
+		Roye
+		Sibale Skoropadskyi Stefaniv
+		Vitovsky
+		Whitehurst
+		p_Bitek
 	}
 	ethnicities = {
 		1 = african
@@ -19693,50 +19699,56 @@ gal_african = { # African-Galician-Lodomerian (GAL)
 	graphics = european
 }
 
-gal_north_asian = { # North Asian-Galician-Lodomerian (GAL)
-	color = hsv { 0.8 0.77 0.17 }
+ukrainian_north_asian = { # North Asian-Ukrainian (GAL UKR)
+	color = hsv { 0.43 0.05 0.92 }
 	religion = orthodox
 	traits = { north_asian_heritage east_slavic }
 	male_common_first_names = {
-		Aldyn-ool Alexei Andrei Anton Arkadiy Ay-demir
-		Borys
-		Dambyan Damdin
-		Elley
+		Akihi Arkadiy Ay-demir
+		Baterdene Borys
+		Dmitro
 		Fyodor
-		Gennadi Grigory Guan
-		Lavr Leonid Lev
-		Maksim Mikhail Mykola
-		Nalan
-		Oyun-ool
-		Salchak Semyon Sergiy Shinriki Sihabetdin
-		Yuriy
+		Gabdull
+		Injinash
+		Lev
+		Ma Manchaary Menkakush Mikhail Mykola
+		Nikita
+		Otgonbayar
+		Panteleimon
+		Resaak Roman
+		Salchak Semyon Sergey Shinriki Shiratekka
+		Vladislav
+		Yevhen Yuriy
 	}
 	female_common_first_names = {
-		Anna
+		Anay-kis
 		Borbak-kis
-		Hrytsko
-		Kara-Kat Khajidsuren Kolomba
-		Lyubov
-		Nadazhda
-		Olha Oyuungerel
-		Polina
-		Shizue Slava
-		Tuyaa
-		Ulyana Umeko
+		Hrytsko Huixing
+		Kara-Kat Khajidsuren
+		Linggui Lyubov Lyudmila
+		Nadazhda Nataliya
+		Olha
+		Ruslana
+		Sainkho Sardana Slava
 		Wengjing
-		Yevheniya
+		Xenia
 	}
 	common_last_names = {
+		Anchimaa
 		Bezruchko Bodoo
-		Gamula Grigoriev
-		Ivanenko
-		Kang_an Kapustiansky Keutoranke Kuvezin
-		Namtchylak
-		Okhlopkov Ondar
-		Paskevich Petliura
-		Shchapov Stefaniv
-		Toka Turushno Tymoshenko
+		Chernyakhovsky
+		Dyachenko
+		Grigoriev
+		Harukor Hrekov
+		Ivanov
+		Kondratenko
+		Leshchenko
+		Munzuk
+		Potanin
+		Shashkov Shevchenko Shishigin Shoygu
+		Tumat
 		Vitovsky
+		Zhanshan
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -19744,54 +19756,58 @@ gal_north_asian = { # North Asian-Galician-Lodomerian (GAL)
 	graphics = european
 }
 
-gal_middle_eastern = { # Middle Eastern-Galician-Lodomerian (GAL)
-	color = hsv { 0.78 0.87 0.74 }
+ukrainian_middle_eastern = { # Middle Eastern-Ukrainian (GAL UKR)
+	color = hsv { 0.64 0.21 0.07 }
 	religion = orthodox
 	traits = { middle_eastern_heritage east_slavic }
 	male_common_first_names = {
-		Abdal Ahmed Alexei Amira Arkadiy
-		Cevad
-		Fawzi Fevzi Fuad Fyodor
-		Hayyan
-		Ihsan Ivan
-		Leonid
-		Mahmoud Mehdi Mykola
-		Ninos
+		Alexei Ali Andrei
+		Dmitro
+		Elios
+		Fyodor
+		Halim Hryhoriy
+		Ibrahim
+		Karim Kazim
+		Lev
+		Mahmut Massoud Messaoud Muhsin Mykola
+		Nikita
+		Oleksandr
 		Pavel Petro
-		Reshad Reza
-		Semyon
-		Valeriy Viktor Volodimir
-		Yevhen Yuriy
+		Sa_d_al-Din Semyon Shalimoon
+		Urabi
+		Vladislav
+		Yevhen
+		Zafir
 	}
 	female_common_first_names = {
-		Amina
-		Bibi_Khatoom
-		Hrytsko
+		Dniprova Dwura
+		Istir
+		Kolomba
 		Lyubov
-		Maha Maria Marsha
-		Noura
-		Olena Olha
-		Polina
+		Maria
+		Nadazhda Nadia Nataliya
+		Olena
 		Ruslana
-		Sakina
-		Tamara
-		Valeriya
-		Xenia
+		Safinaz Sulafa Sultana
+		Touria
 		Yevheniya
-		Zeina
+		Zarah Zina
 	}
 	common_last_names = {
-		Akbarzade
-		Bin_Mesbah
+		Buzarjomehri
 		Dyachenko
-		Hrekov
-		Ivanenko
-		Leshchenko Leshchinskiy
-		Mollah
+		Gamula Grigoriev
+		Ishaq Ivanov
+		Kondratenko
+		Leshchinskiy
+		Ocalan
 		Paskevich Petliura
-		Rokni
-		Sharvit Shevchenko Skoropadskyi Stefaniv
-		al-Arusi al-Biblawi al-Qalasadi al-Tanjawi al-Taymuriyya
+		Shahbakhti
+		Tymoshenko
+		Vitovsky
+		Zaghloul Zahedi
+		al-Askari al-Bishri al-Himsi
+		ibn_Ahmad
 	}
 	ethnicities = {
 		1 = arab
@@ -19799,53 +19815,57 @@ gal_middle_eastern = { # Middle Eastern-Galician-Lodomerian (GAL)
 	graphics = european
 }
 
-gal_central_asian = { # Central Asian-Galician-Lodomerian (GAL)
-	color = hsv { 0.52 0.89 0.59 }
+ukrainian_central_asian = { # Central Asian-Ukrainian (GAL UKR)
+	color = hsv { 0.37 0.47 0.88 }
 	religion = orthodox
 	traits = { central_asian_heritage east_slavic }
 	male_common_first_names = {
-		Abdullah Alexei Andrei Anton Arkadiy Ayyub
-		Baqi Borys
+		Andrei Arkadiy Azam
+		Borys
 		Dmitro
-		Fyodor
-		Haydar Hryhoriy Husayn
-		Ibirai
-		Khudadad
-		Leonid
-		Moin_ed-Din Muhabbat Murat
-		Panteleimon Peljidiin Petro
-		Qilich
-		Rashidin Roman
-		Sarzhan Sergiy
-		Valeriy
+		Gonchigjalzangiin
+		Hossein Hryhoriy Husayin
+		Inayat_Allah
+		Lavr
+		Mashur Mikhail Mirza Murad Mykola
+		Nosret Nurali
+		Oleksandr
+		Peljidiin Petro
+		Qaysar Qutlugh
+		Sadyk Sergiy
+		Viktor Vladislav
+		Yevhen
 	}
 	female_common_first_names = {
-		Darya Dondogdulam
-		Hrytsko
-		Ider
-		Khajidsuren
-		Lyudmila
-		Masrura Mohlaroyim
-		Nadazhda Nataliya Nilufar
-		Olena
-		Roza
-		Sediqa Shahlyla Slava
-		Ulyana
+		Dilraba
+		Ghazala Gulimina Guljahon
+		Kolomba
+		Lyubov
+		Maria Mavjuda Medeniyet
+		Nataliya
+		Olha
+		Polina
+		Riza Ruslana
+		Shahlyla
+		Tursunoy
 		Xenia
+		Yevheniya
 	}
 	common_last_names = {
-		Baitursynov Bezruchko
-		Dashtyari
-		Faysi
-		Gamula Grigoriev
-		Hrekov Hydyr
-		Ibraimov Ivanov
-		Keshtmand Kondratenko Kutebar_uli
+		Bahadur Bayramov Borhan
+		Chernyakhovsky
+		Dyachenko
+		Gamula
+		Ibragimov Ivanov
+		Konanbai_uli Kondratenko
+		Leshchenko
 		Murdorj
-		Paskevich Petliura
-		Tserendorj Tymoshenko
-		Vitovsky
-		Yanbayev
+		Qurbani
+		Radchenko
+		Shevchenko Skoropadskyi
+		Tukay Tymoshenko
+		Vanchinbalyn
+		Yamasev
 	}
 	ethnicities = {
 		1 = central_asian
@@ -21655,1113 +21675,6 @@ romanian_central_asian = { # Central Asian-Romanian (TRS MOL ROM WAL)
 		Taunsvi Tore Tserendorj Tukay
 		Vaitoianu Vanchinbalyn Vatamanu Verzea
 		Yanbayev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-ukrainian_indigenous_american = { # Indigenous American-Ukrainian (UKR)
-	color = hsv { 0.74 0.92 0.98 }
-	religion = orthodox
-	traits = { indigenous_american_heritage east_slavic }
-	male_common_first_names = {
-		Alexei Alexis Andrei Aurelio
-		Borys
-		Cuautehmoc
-		Dmitro Domingo
-		Fabio_2 Fyodor
-		Gerardo
-		Hluugitgaa
-		Ivan
-		Lavr Leonid Lev
-		MihS_ihkinaahkwa Mikhail
-		Oleksandr Ouray
-		Salvador Sanpitch Sergiy Stephen
-		Tau-Gu Tenaya
-		Valeriy Viktor
-	}
-	female_common_first_names = {
-		Amelia
-		Bartira
-		Charlotte
-		Darya
-		Gowongo
-		Hrytsko
-		Irene
-		Kolomba
-		Laureana Lyubov
-		Margarita Maria
-		Olha
-		Pi_tamaka
-		Skil_Kew_Wat Slava
-		Ulyana
-		Valeriya
-	}
-	common_last_names = {
-		Alonso
-		Carr Cunningham
-		Dyachenko
-		Grigoriev
-		Ivanenko
-		Kapustiansky
-		Leshchenko
-		McCray McIntosh
-		Opessa
-		Paskevich Petliura
-		Quelin
-		Radchenko
-		Shevchenko Skoropadskyi Swimmer
-		Uraliyyu
-		Witko
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-ukrainian_southeast_asian = { # Southeast Asian-Ukrainian (UKR)
-	color = hsv { 0.08 0.49 0.22 }
-	religion = orthodox
-	traits = { southeast_asian_heritage east_slavic }
-	male_common_first_names = {
-		Arkadiy Aziz
-		Bantilan_Muizzud_Din Borys
-		Chantha
-		Fyodor
-		Hmu Hryhoriy Hta
-		Iskandar_Qudraullah
-		Leonid Lev
-		Manuel Mikhail Minkyaw Mohammad_Israel Mykola
-		Nangklao
-		Oleksandr
-		Panteleimon Pavel
-		Sama Semyon Slamet
-		Than Tifatul
-		Volodimir
-		Yevhen
-	}
-	female_common_first_names = {
-		Darya Debsirindra Dniprova
-		Fatima Fayza
-		Hrytsko
-		Lyubov Lyudmila
-		Maria
-		Nan_Moe_Moe Noura
-		Polina Putu
-		Sirikit
-		Ulyana
-		Valeriya
-		Wayan_Balik
-		Zuhur
-	}
-	common_last_names = {
-		Bunnag
-		Chan Chernyakhovsky
-		Dyachenko
-		Hrekov Hutasingha
-		Ivanov
-		Kapustiansky Kaw
-		Leshchenko
-		Mufakhir
-		Nawng Ngakan
-		Paskevich
-		Radchenko
-		Sinhaseni Stefaniv
-		Tinendung Tymoshenko
-		al-Marhum
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-ukrainian_indigenous_oceanic = { # Indigenous Oceanic-Ukrainian (UKR)
-	color = hsv { 0.72 0.39 0.62 }
-	religion = orthodox
-	traits = { indigenous_oceanic_heritage east_slavic }
-	male_common_first_names = {
-		Anton Arkadiy
-		Bokeh Borys Botel
-		Dmitro
-		Finau Fyodor
-		Iosepa Ivan
-		Kepano
-		Longotahi
-		Mataio Mikhail Mykola
-		Nikita
-		Petro
-		Raivalita Rapongan Roman
-		Sergiy
-		Tem Ti-Quatchium
-		Vaopuka Vladislav
-		Yevhen YuKan
-		_Anederea
-	}
-	female_common_first_names = {
-		Eidukiri Eigamoiya
-		Iami
-		Kalukuna
-		Lanihau Lyudmila
-		Mavivo
-		Nadazhda Naomi
-		Olena Olha
-		Polina
-		Ruslana
-		Tauta Te_Tahuna
-		Ulyana
-		Xenia
-		Yevheniya
-	}
-	common_last_names = {
-		Binoka Bipikane
-		Dyachenko
-		Grigoriev
-		Hanaike
-		Kapustiansky Kenena Kondratenko
-		Mahealani
-		Nowlein
-		Palalin Paskevich Petliura
-		Radchenko
-		Shevchenko Skoropadskyi
-		Tawaia Tetabo Tymoshenko
-		Wangkatha
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-ukrainian_south_asian = { # South Asian-Ukrainian (UKR)
-	color = hsv { 0.87 0.08 0.74 }
-	religion = orthodox
-	traits = { south_asian_heritage east_slavic }
-	male_common_first_names = {
-		Alexei Anton Arkadiy
-		Balwantry Bhim_Shamsher Borys
-		Chanakya
-		Durgabai
-		Fakirbhai
-		Harekrushnadeva Hari Hayat
-		Ivan
-		Keneganti
-		Lavr Leonid Lev
-		Nikita Nur_Mohammad
-		Oleksandr
-		Pavel Potti
-		Renaudip
-		Sergiy Shivshankar
-		Udit
-		Volodimir
-		Yuriy
-	}
-	female_common_first_names = {
-		Darya
-		Firoza
-		Gayatri
-		Jind
-		Lata Lyubov
-		Maria
-		Nadazhda Nataliya
-		Olha
-		Rohini Rupamanjari Ruslana
-		Sheorajvati Sitara
-		Tarana
-		Valeriya
-		Xenia
-	}
-	common_last_names = {
-		Bora
-		Debi Dyachenko
-		Gabol Gamula
-		Hrekov
-		Kondratenko
-		Leshchinskiy
-		Modhvadia Mohaptra
-		Narendrasimha Nayaka
-		Parvin Petliura
-		Ram
-		Sastri Shevchenko Skoropadskyi Stefaniv
-		Vitovsky
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-ukrainian_east_asian = { # East Asian-Ukrainian (UKR)
-	color = hsv { 0.39 0.19 0.1 }
-	religion = orthodox
-	traits = { east_asian_heritage east_slavic }
-	male_common_first_names = {
-		Alexei Andrei
-		Be
-		Dia Dmitro
-		Fyodor
-		Goro
-		Hayao Heong-gyo Hikonojo Hryhoriy
-		Ivan
-		Kantaro Kong
-		Leonid
-		Mai Mitsuomi Mykola
-		Pavel Petro
-		Semyon Shigeto Shinsaku Sumiyoshi
-		Takamori
-		Vladislav Volodimir
-		Yevhen
-	}
-	female_common_first_names = {
-		Bingheogak
-		Ginko
-		Hrytsko
-		Kin Kolomba
-		Lyudmila
-		Maria
-		Nataliya
-		Olena Olha
-		Phuntsog
-		Qingtang
-		Ruslana
-		Sayoko Shih Sinjeong Slava
-		Yunjidang
-	}
-	common_last_names = {
-		Bezruchko
-		Dakai
-		Fu
-		Grigoriev
-		Hau Hu
-		Ivanov
-		Kawakami Kondratenko
-		Liangyu
-		Nakamuta
-		Oyama
-		Paskevich Petliura
-		Radchenko
-		Shevchenko Stefaniv
-		Tachibana Ting
-		Vitovsky
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-ukrainian_african = { # African-Ukrainian (UKR)
-	color = hsv { 0.29 0.39 0.88 }
-	religion = orthodox
-	traits = { african_heritage east_slavic }
-	male_common_first_names = {
-		Abdul Alexei Arkadiy
-		Behanzin Borys
-		Daniel Dingiswayo Dmitro
-		Ife Ivan
-		Kelile Koyze Kur
-		Lev
-		Michael Mwanyisa
-		Nijam Nikita
-		Oleksandr
-		Panteleimon Petiri
-		Roman
-		Scott Semyon Sentambandu Sergiy
-		Valeriy
-		Yuriy
-	}
-	female_common_first_names = {
-		Ahebi Akousua Aluat
-		Claire
-		Darya
-		Josefina
-		Kolomba
-		Maria
-		Nadazhda Ndate_Yalla Nolusapho Nondwe
-		Olena
-		Ruslana
-		Sylvia
-		Valeriya
-		Xenia
-		Yevheniya
-	}
-	common_last_names = {
-		Agidi
-		Chernyakhovsky Cimininyambo
-		Dyachenko
-		Fomumbod
-		Gamula
-		Ivanenko
-		Kapustiansky Keenadiid
-		Leshchenko
-		Mbewe Mukaz
-		Petliura
-		Roye
-		Sibale Skoropadskyi Stefaniv
-		Vitovsky
-		Whitehurst
-		p_Bitek
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-ukrainian_north_asian = { # North Asian-Ukrainian (UKR)
-	color = hsv { 0.43 0.05 0.92 }
-	religion = orthodox
-	traits = { north_asian_heritage east_slavic }
-	male_common_first_names = {
-		Akihi Arkadiy Ay-demir
-		Baterdene Borys
-		Dmitro
-		Fyodor
-		Gabdull
-		Injinash
-		Lev
-		Ma Manchaary Menkakush Mikhail Mykola
-		Nikita
-		Otgonbayar
-		Panteleimon
-		Resaak Roman
-		Salchak Semyon Sergey Shinriki Shiratekka
-		Vladislav
-		Yevhen Yuriy
-	}
-	female_common_first_names = {
-		Anay-kis
-		Borbak-kis
-		Hrytsko Huixing
-		Kara-Kat Khajidsuren
-		Linggui Lyubov Lyudmila
-		Nadazhda Nataliya
-		Olha
-		Ruslana
-		Sainkho Sardana Slava
-		Wengjing
-		Xenia
-	}
-	common_last_names = {
-		Anchimaa
-		Bezruchko Bodoo
-		Chernyakhovsky
-		Dyachenko
-		Grigoriev
-		Harukor Hrekov
-		Ivanov
-		Kondratenko
-		Leshchenko
-		Munzuk
-		Potanin
-		Shashkov Shevchenko Shishigin Shoygu
-		Tumat
-		Vitovsky
-		Zhanshan
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-ukrainian_middle_eastern = { # Middle Eastern-Ukrainian (UKR)
-	color = hsv { 0.64 0.21 0.07 }
-	religion = orthodox
-	traits = { middle_eastern_heritage east_slavic }
-	male_common_first_names = {
-		Alexei Ali Andrei
-		Dmitro
-		Elios
-		Fyodor
-		Halim Hryhoriy
-		Ibrahim
-		Karim Kazim
-		Lev
-		Mahmut Massoud Messaoud Muhsin Mykola
-		Nikita
-		Oleksandr
-		Pavel Petro
-		Sa_d_al-Din Semyon Shalimoon
-		Urabi
-		Vladislav
-		Yevhen
-		Zafir
-	}
-	female_common_first_names = {
-		Dniprova Dwura
-		Istir
-		Kolomba
-		Lyubov
-		Maria
-		Nadazhda Nadia Nataliya
-		Olena
-		Ruslana
-		Safinaz Sulafa Sultana
-		Touria
-		Yevheniya
-		Zarah Zina
-	}
-	common_last_names = {
-		Buzarjomehri
-		Dyachenko
-		Gamula Grigoriev
-		Ishaq Ivanov
-		Kondratenko
-		Leshchinskiy
-		Ocalan
-		Paskevich Petliura
-		Shahbakhti
-		Tymoshenko
-		Vitovsky
-		Zaghloul Zahedi
-		al-Askari al-Bishri al-Himsi
-		ibn_Ahmad
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-ukrainian_central_asian = { # Central Asian-Ukrainian (UKR)
-	color = hsv { 0.37 0.47 0.88 }
-	religion = orthodox
-	traits = { central_asian_heritage east_slavic }
-	male_common_first_names = {
-		Andrei Arkadiy Azam
-		Borys
-		Dmitro
-		Gonchigjalzangiin
-		Hossein Hryhoriy Husayin
-		Inayat_Allah
-		Lavr
-		Mashur Mikhail Mirza Murad Mykola
-		Nosret Nurali
-		Oleksandr
-		Peljidiin Petro
-		Qaysar Qutlugh
-		Sadyk Sergiy
-		Viktor Vladislav
-		Yevhen
-	}
-	female_common_first_names = {
-		Dilraba
-		Ghazala Gulimina Guljahon
-		Kolomba
-		Lyubov
-		Maria Mavjuda Medeniyet
-		Nataliya
-		Olha
-		Polina
-		Riza Ruslana
-		Shahlyla
-		Tursunoy
-		Xenia
-		Yevheniya
-	}
-	common_last_names = {
-		Bahadur Bayramov Borhan
-		Chernyakhovsky
-		Dyachenko
-		Gamula
-		Ibragimov Ivanov
-		Konanbai_uli Kondratenko
-		Leshchenko
-		Murdorj
-		Qurbani
-		Radchenko
-		Shevchenko Skoropadskyi
-		Tukay Tymoshenko
-		Vanchinbalyn
-		Yamasev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-czh_indigenous_american = { # Indigenous American-Czechoslovakian (CZH)
-	color = hsv { 0.21 0.39 0.14 }
-	religion = protestant
-	traits = { indigenous_american_heritage west_slavic }
-	male_common_first_names = {
-		Abraham Alexis Alfred Amroise-Dydime Anibal August
-		Bedrich Borivoj
-		Crescencio
-		Daniel Diogo
-		Edvard Ellis Emanuel
-		Fabio_2 Frantisek Frantisek_Xaver
-		Guujaaw
-		Hermenegild Herrero Hluugitgaa Hokoleskwa
-		Inca Istahba
-		Jan_2 Jan_Krtitel Jiri
-		Kajetan
-		Ladislav Luvik
-		Macario Mikulas
-		Natalio
-		Pantaleon Pavel Petr
-		Rafael_2 Ricardo
-		Takatoka Tenaya Tuekakas Tuskaloosa
-		Vaclav Virgil Vitezslav Vojtech
-		Waakakwasi
-		Zdenek
-	}
-	female_common_first_names = {
-		Amelia
-		Barbara Barbe
-		Eleonora
-		Gladys
-		Hazel
-		Ines
-		Jenovefa
-		Martha Martina Mineru
-		Patricia Pi_tamaka
-		Renata Rosalyn
-		Stanislava
-		Zdena Zuzana
-	}
-	common_last_names = {
-		Alonso Arawa Armstrong
-		Basch Breisky
-		Cabrera Callahan Canul Celovsky
-		Dimas Dvorak
-		Estep Evehema
-		Fibich Frog
-		Gajda Garcia Gellner
-		Hrdlicka Hubbard
-		Kafka KaskE_
-		Larico Lederer
-		Makosky Martinez Mik
-		Ni-isyuus Novacek
-		Opessa
-		Parker Pausayuu Popper
-		Schack Sivuarapik Skoda Smetana Smith Still Suk Svoboda Syrovy
-		Telles Timpson
-		Wankel Weber
-		Zibrt Zivr
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-czh_southeast_asian = { # Southeast Asian-Czechoslovakian (CZH)
-	color = hsv { 0.69 0.75 0.27 }
-	religion = protestant
-	traits = { southeast_asian_heritage west_slavic }
-	male_common_first_names = {
-		Abraham Abul Alexander Alois Andres Antonin
-		Benedikt
-		David_2 Drahoslav
-		Edvard Emanuel Evzen
-		Frantisek_Josef
-		Hsinbyushin
-		Iskandar
-		Jan_Krtitel Jaroslav Jos
-		Kadek Komang Konstantin
-		Ladislao Laik-Gi Luvik
-		Manuel Mindon Mohammad Mohammad_Pulalun_Kiram Muhammad_Makakwa Muhieddin
-		Nangklao Ngabdurohman Norodom Nyoman
-		Olbram
-		Papw Pavel Pe Phraya Putu
-		Radola Rafael_2
-		Shwe
-		Vincenc Vlastimil Vojtech Vratislav
-		Zdenek
-	}
-	female_common_first_names = {
-		Aminah Anna
-		Bich Blank
-		Ivana
-		Klara
-		Martha Martina
-		Naw_Paw
-		Renata
-		Sirikit Soimah
-		Tereza Thao Thin
-		Wayan_Balik
-		Zdena Zeina
-	}
-	common_last_names = {
-		Amin
-		Bako Balaban Basch Breisky
-		Celovsky
-		Dvorak
-		Fibich
-		Hrdlicka
-		Janjalani
-		Kadlec Koroh Kucera Kuchar
-		Law_Paw Lederer Lek
-		Mangali Maran Marip Mufakhir
-		Natadiningrat Ne_Myo Neruda Nge Novacek Novotny Nurus Nyaring
-		Oeray
-		Plata Pyatin
-		Rabibadhana Radecky Rizal Rokytansky
-		Sabran Sahidulla Schack Sepuh Skuhersky Smetana Snejdarek Suk Syrovy
-		Tajul Tyl
-		Wankel
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-czh_indigenous_oceanic = { # Indigenous Oceanic-Czechoslovakian (CZH)
-	color = hsv { 0.43 0.37 1.0 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage west_slavic }
-	male_common_first_names = {
-		Abraham Alexander Alois Antonin
-		Baqah Benedikt
-		David_2 Derrimut Drahoslav
-		Edvard Ellemarra Evzen
-		Frantisek_Xaver
-		Havaiki Hekekia Hermenegild Hugo
-		Jan_2 Jaroslav
-		Kajetan Karel Kawika
-		Ladislav Lakalo Lika Longotahi
-		Maehua Mareko Matyas Mose
-		Olbram
-		Paulo Pilipo Potatau
-		Radola Rangi-Kahu
-		Tamavunisa Tawhiao Te_Ata-i Tomas Tukaroto Tupou
-		Vitezslav Vlastimil Vojtech Vratislav
-		WaLiSsu Wylie
-	}
-	female_common_first_names = {
-		Blank
-		Giwas
-		Hariata
-		Ivana
-		Jenovefa Jiahui
-		Kacaw Karolina Kina_u Klara
-		Martha Martina Mavivo Mindup
-		Olga
-		Ruawehea
-		Sumay
-		Tereza
-	}
-	common_last_names = {
-		Ataarangikaahu
-		Basch
-		Ciro
-		Feletoa
-		Gellner
-		Halek Hohopa Hortense
-		Iaukea
-		Jirecek
-		Kadlec Kanahele Kaybaybaw Kekumano Kenena Koller Krizkovsky
-		Lahilahi Lederer
-		Maeakafa Moravec Mullagh
-		Nahinu Napuaelua Nemecek Neruda Noongar
-		Pacidal Popper
-		Rudao
-		Safarik Safranek Schack SiAman SiNan Skoda Skuhersky Smetana Svoboda Syrovy
-		Tyl
-		Ukeke
-		Vendegou Vorisek
-		Weber Wherowhero
-		Zoubek
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-czh_south_asian = { # South Asian-Czechoslovakian (CZH)
-	color = hsv { 0.11 0.6 0.33 }
-	religion = protestant
-	traits = { south_asian_heritage west_slavic }
-	male_common_first_names = {
-		Abraham Aliya Alluri Alois Anagarika Ashoka Atta
-		Borivoj
-		David_2
-		Emanuel Emil
-		Frantisek_Xaver
-		Genavira
-		Hasan Hosayn
-		Jan_2 Jan_Krtitel Jaroslav Jindrich Jiri Josef
-		Karel Konstantin
-		Ladislav Luvik
-		Moolam Mukundadeva
-		Narasimha
-		Pavel Pheran Pingali Pitambara Prasan
-		Radola Ramachandradeva
-		Samudragupta Shir Shivshankar Surachandra
-		Tomas
-		Vasireddy Veera Vincenc Vishnuvardhana Vitezslav Vojtech Vratislav
-		Waris
-	}
-	female_common_first_names = {
-		Ahilyabai Anna Asha Asma
-		Blank
-		Chandrakanti Chindodi
-		Dimple
-		Eleonora
-		Ivana
-		Jenovefa
-		Martha
-		Olga
-		Sangita Syeda
-		Tehmina
-		Zdena Zuzana
-	}
-	common_last_names = {
-		Acharya Alokzai Alwani
-		Bachittar_Singh Ballala Ban Baro Bjaeen Bora Breisky
-		Chaudhury
-		Dvorak
-		Fibich
-		Halek
-		Kafka Kalpar Kaur Koller
-		Lederer
-		Makosky Mal Mik Moravec Mudaliar Muhammad
-		Nemecek Neruda Novacek
-		Parmar Phadnis Popper
-		Rajapopalachari Ram Rani
-		Safarik Shekha Skoda Skuhersky Smetana Solangi Suk
-		Tiwana Tomasek Tyl
-		Vaghela Vitasek
-		Weber
-		Zivr
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-czh_east_asian = { # East Asian-Czechoslovakian (CZH)
-	color = hsv { 0.05 0.47 0.89 }
-	religion = protestant
-	traits = { east_asian_heritage west_slavic }
-	male_common_first_names = {
-		Abraham Andruk Antonin
-		Bedrich Benedikt
-		Cenek Chen
-		David_2 Dia
-		Emil
-		Frantisek_Josef Frantisek_Xaver
-		Hermenegild Hoang Hu
-		Iwao
-		Jan_Krtitel Jindrich Josef
-		Kenkichi Kwon
-		Ladislav Luo
-		Mai Mao Matyas Maxmilian Mee Mikulas Mineo Mitsue
-		Nobuyoshi Nong
-		Olbram
-		Petr
-		Rafael_2
-		Sa
-		Takamori Tamemoto Tetsutaro Tomas Tomonosuke
-		Vitezslav Vlastimil Vratislav
-		Wu
-		Yoshinori
-		Zhen
-	}
-	female_common_first_names = {
-		Akew Anna
-		Chikako
-		Eleonora
-		Hwahyeop
-		Jaroslava Jinhong
-		Karolina Katerina Kin Klara
-		Phuntsog
-		Stanislava
-		Taiqing Tereza Tsuneko
-		Xuanjiao
-		Zdena
-	}
-	common_last_names = {
-		Akiyama Arisugawa
-		Chan
-		Dakai
-		Gajda Gellner
-		Halek Hrdlicka Hwan
-		Inoue
-		Jin Jirecek
-		Kanin Kodama Koller Krizkovsky Kuchar
-		Lederer Lyfoung
-		Makosky Muto
-		Nakamuta Nee Neruda Novacek Novotny
-		Okada Okubo Osumi
-		Popper
-		Qiu
-		Rengan Rokytansky
-		Safarik Shen Skoda Snejdarek Suk Svoboda
-		Tomasek
-		Ueda Uryu
-		Vitasek
-		Wankel Weber Wu
-		Xiuquan
-		Yongfu
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-czh_african = { # African-Czechoslovakian (CZH)
-	color = hsv { 0.37 0.75 0.95 }
-	religion = protestant
-	traits = { african_heritage west_slavic }
-	male_common_first_names = {
-		Abraham Abu-Sekkin Alemayehu Alfred Antonin August
-		Baba Babemba Balobo Bedrich Benedikt Bigo
-		Cenek Chinouyazue
-		Daniel Djalma
-		Emanuel Emil
-		Fabre Famaghan Fodi Frantisek_Josef Frantisek_Xaver
-		Galasa
-		Jan_Krtitel Jiri Jonathas JosE_
-		Kajetan Konstantin Koyati
-		Ladislav Luol Luvik
-		Matyas Mawwolawde Maxmilian Milton
-		Olbram Orchivirigh Otakar
-		Radola Rafael_2
-		Samuel Sekethwayo
-		Ulanga
-		Vitezslav
-		Yenseloh
-	}
-	female_common_first_names = {
-		Aluat
-		Carlota
-		Eleonora
-		Hangbe
-		Ivana
-		Kankazi Karolina Katerina
-		Martha Martina Menen_Asfaw
-		Ndate_Yalla Nontathu
-		Olga
-		Renata
-		Samali Silass Stanislava
-	}
-	common_last_names = {
-		Akperan
-		Bahia Breisky Buqul Butama
-		Celovsky Chambers Cook
-		Drame Dvorak
-		Eyamba
-		Faraji Fibich Foryoh
-		Gajda Gellner Gqunu Guerrier
-		Halek Hamaria Heri Hrdlicka
-		Jirecek
-		Kafka Krizkovsky
-		Lieth Little
-		Moravec Mudimbe
-		Nechocho Nemecek Novotny
-		Onyeso Opobo
-		Pierrot Popper
-		Rokytansky
-		Schack Skoda Suk Syrovy
-		Umkubu_Muntu
-		Vitasek
-		Wankel
-		Zibrt Zivr
-		kaMvundlana
-		wad_Akwot
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-czh_north_asian = { # North Asian-Czechoslovakian (CZH)
-	color = hsv { 0.82 0.24 0.46 }
-	religion = protestant
-	traits = { north_asian_heritage west_slavic }
-	male_common_first_names = {
-		Abraham Akihi Aleksandr Alitet Antonin Aytal
-		Borivoj
-		Chingis
-		Dambyan Damdin Dogsomyn
-		Edvard Evzen
-		Frantisek Frantisek_Xaver Fu
-		Gonchigjalzangiin
-		Jan_2 Jan_Krtitel Jan_Nepomuk Jaroslav
-		Kongar-ool Konstantin
-		Maxmilian Menkakush Mikulas Mongush Munkeke
-		Oboi Olbram
-		Pavel Petr
-		Radola Rafael_2 Resaak
-		Sergey Shiratekka Shitekka Sihabetdin Sodnomyn Sonin
-		Vaclav Viktor Vincenc Vitezslav Vojtech
-		Zdenek Zhao
-	}
-	female_common_first_names = {
-		Anna
-		Bayartsetseg Belek Blank
-		Chudur
-		Imekanu Ivana
-		Jaroslava Jenovefa
-		Kara-Kat Katerina Khajidsuren Klara
-		Natalia
-		Olga
-		Quejing
-		Sonomyn
-		Zdena
-	}
-	common_last_names = {
-		Anchimaa Ando Aterui
-		Bicheldey Breisky
-		Celovsky Chaoke
-		Dvorak
-		Fibich
-		Gellner
-		Halek Hrdlicka
-		Jamyan
-		Kadlec Kafka Kang_an Keutoranke Koller Krakovetsky Kucera Kuchar
-		Lederer Linge
-		Namtchylak Nemecek Nemtushkin
-		Okhlopkov
-		Popper
-		Safarik Shakushine Shashkov Shishigin Shoygu Shtyrov Skoda Skuhersky Snejdarek Sukhbaatar Svoboda
-		Tiemei Tomorbaatar Tserendorj
-		Vitasek Vorisek
-		Wankel
-		Xiangying
-		Zhanshan Zibrt
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-czh_middle_eastern = { # Middle Eastern-Czechoslovakian (CZH)
-	color = hsv { 0.19 0.83 0.21 }
-	religion = protestant
-	traits = { middle_eastern_heritage west_slavic }
-	male_common_first_names = {
-		Abdulkarim Abraham Akif Alexander Alfred Antonin August Ayoub
-		Bedrich
-		David_2 Drahoslav
-		Edvard Esmail
-		Fahri Frantisek_Xaver
-		Hafid Hajib Hermenegild Hisham
-		Ismayil
-		Jan_Nepomuk Jaroslav Jindrich Jiri
-		Kajetan
-		Luvik
-		Mikal Mikulas Muhsin
-		Nasr Naum Nosret Nur_al-Din
-		Olbram
-		Pavel
-		Rifat
-		Sa_ud Sadegh Said Sohdo
-		Tabit
-		Uthman
-		Vaclav Vitezslav Vratislav
-		Yaghoub
-		Zamudin Zdenek
-	}
-	female_common_first_names = {
-		Blank
-		Dunya
-		Fayza
-		Ivana
-		Jaroslava
-		Kap-Ipha Karolina Katerina Khalida
-		Martina Melek Munavvar
-		Nurefsun
-		Sedigheh Stanislava
-		Tereza
-		Zdena Zohra
-	}
-	common_last_names = {
-		Badirkhan Balaban Basch Butrus Buzarjomehri
-		Cakin
-		Edigar
-		Fibich
-		Gellner
-		Hrdlicka
-		Kafka Kamil Kashani Koller Krizkovsky Kucera Kuchar
-		Moravec
-		Nagi Nakhchivani Nemecek Novacek Novotny
-		Radecky Rushd
-		Safranek Schack Schubert Skoda Snejdarek Suk
-		Tahirzade Tyl
-		Vitasek Vorisek
-		al-Faransawi al-Himsi al-Idrisi al-Najdi al-Nawawi al-Qayrawani al-Rahman al-Tilimsani al-Warqali al-Zarqali al_Nahhas
-		ibn_Mustafa ibn_Uthman
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-czh_central_asian = { # Central Asian-Czechoslovakian (CZH)
-	color = hsv { 0.83 0.51 0.65 }
-	religion = protestant
-	traits = { central_asian_heritage west_slavic }
-	male_common_first_names = {
-		Abdolsamad Abraham Abulfayz Akram Antonin Arshad Askar
-		Balingiin Bedrich Benedikt
-		Drahoslav
-		Edvard Emil Evzen
-		Firuz_al-Din
-		Hasan Hermenegild Husayin
-		Jan_Krtitel Jan_Nepomuk Jaroslav Jiri
-		Karel Konstantin Kurman
-		Mashur Matyas Maxmilian Mehrab Musa
-		Otakar Otgonbayar
-		Pavel Pulad
-		Radola Rafael_2 Reza Rustam
-		Sadyk Satuq Sirim
-		Umar
-		Vincenc Vlastimil Vratislav
-		Xosayen
-		Yadigar
-		Zaman
-	}
-	female_common_first_names = {
-		Anna
-		Barbara Blank
-		Dilraba
-		Eleonora
-		Guljahon
-		Hazrat
-		Jenovefa
-		Katerina Kiran Klara
-		Madina
-		Nilofar
-		Olga
-		Riza Roza
-		Sabira
-		Tereza
-	}
-	common_last_names = {
-		Amar Amirkhanov Arif
-		Bahadur Balaban Bayramov Boryak
-		Celovsky
-		Damolla
-		Gajda Gizzat Gulkhani
-		Halek Hamdan
-		Jirecek
-		Kadlec Kafka Kasym Khusainov Konanbai_uli Krizkovsky Kuchar Kutebar_uli
-		Maksum Mazari
-		Novacek Novotny
-		Qasim_uli
-		Rokytansky
-		Schack Schubert Shoshak-ula Sukhbaatar Svoboda Syrovy
-		Tomasek Tomorbaatar Tore Tukay Tyl
-		Vitasek Vorisek
-		Wankel Weber
-		Yamasev Yazdani
-		Zibrt Zivr
 	}
 	ethnicities = {
 		1 = central_asian
@@ -32476,27 +31389,34 @@ per_central_asian = { # Central Asian-Persian (PER)
 	graphics = arabic
 }
 
-hnd_indigenous_american = { # Indigenous American-Indian (HND)
-	color = hsv { 0.52 0.89 0.65 }
+indian_indigenous_american = { # Indigenous American-Indian (HND BHT)
+	color = hsv { 0.08 0.23 0.16 }
 	religion = hindu
 	traits = { indigenous_american_heritage hindustani }
 	male_common_first_names = {
-		Lokendra
-		Mahip
-		Parbhu Pheran
-		Raoni
-		Salvador Sam
-		Tanacharison
-		Vijay Vishvanath
-		Waakakwasi Wiliwi
+		Antonga
+		Balaji
+		Gregorio Gumersindo
+		John
+		Narayan
+		Sakokwenionkwas Sawai Seme_n Shahuji Shivaji
+		Venkatji
 	}
 	female_common_first_names = {
-		Dimple
-		Lisa
+		Ahilyabai Anandibai
+		Beatrice
+		Maxima Methoataske
+		Rani
+		Soyarabai
+		Teresa
 	}
 	common_last_names = {
-		Kapoor
-		Manzanero
+		Appa_Sahib
+		Ballal Bhandari Bowa_Sahib
+		Davis Delagado
+		Kalash
+		McCamin Merida
+		Rivero
 	}
 	ethnicities = {
 		1 = native_american
@@ -32504,29 +31424,37 @@ hnd_indigenous_american = { # Indigenous American-Indian (HND)
 	graphics = south_asian
 }
 
-hnd_southeast_asian = { # Southeast Asian-Indian (HND)
-	color = hsv { 0.38 0.56 0.11 }
+indian_southeast_asian = { # Southeast Asian-Indian (HND BHT)
+	color = hsv { 0.1 0.13 0.15 }
 	religion = hindu
 	traits = { southeast_asian_heritage hindustani }
 	male_common_first_names = {
-		Hsinbyushin
-		Ishvari
-		Ketut
-		Mahip
-		Narayan Norodom
-		Papw
-		Raghuraj
-		Santiago
-		Tuanku
-		Udit
-		Vishvanath
+		Bajirao Balaji
+		Haimie Hta
+		Jaafar
+		Narayan
+		Phya Piyararangsit
+		Raghunath Rajaram
+		Shivaji
+		Ton_That
 	}
 	female_common_first_names = {
-		Kamlesh
-		Naw_Paw
+		Ahilyabai Anandibai
+		Gangabai
+		Lien
+		Made
+		Noura
+		Ros
+		Umabai
 	}
 	common_last_names = {
-		Rawat Rizal
+		Appa_Sahib
+		Bowa_Sahib
+		Hafiedz
+		Kalash Kaw Kye
+		Mohite
+		Rao
+		Sali Salihin
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -32534,28 +31462,37 @@ hnd_southeast_asian = { # Southeast Asian-Indian (HND)
 	graphics = south_asian
 }
 
-hnd_indigenous_oceanic = { # Indigenous Oceanic-Indian (HND)
-	color = hsv { 0.01 0.19 0.88 }
+indian_indigenous_oceanic = { # Indigenous Oceanic-Indian (HND BHT)
+	color = hsv { 0.67 0.32 0.07 }
 	religion = hindu
 	traits = { indigenous_oceanic_heritage hindustani }
 	male_common_first_names = {
-		Aberahama
-		Kawika
-		Lokendra
-		Maehua
+		Alizu
+		Balaji
+		Ieremia
+		Lewi
 		Narayan
-		Parbhu Pheran Prasan
-		Taufa_ahau Te_Ata-i
-		Udit
-		_Alika
+		Raghunath
+		Sawai Shambhaji
+		Tahas Tawhiao Ti-Toorou
+		Venkatji
 	}
 	female_common_first_names = {
-		Abigail
-		Kamlesh
+		Ahia Ahilyabai
+		Gopikabai
+		Kahiliopua Kipa
+		Maria
+		Rani
+		Umabai
 	}
 	common_last_names = {
-		Rawat
-		SiNan
+		Appa_Sahib
+		Ballal Bhandari Bowa_Sahib
+		Ielemia
+		Kalash Kekuku
+		Punahoa
+		SiAman
+		Thao
 	}
 	ethnicities = {
 		1 = polynesian
@@ -32563,27 +31500,41 @@ hnd_indigenous_oceanic = { # Indigenous Oceanic-Indian (HND)
 	graphics = south_asian
 }
 
-hnd_european = { # European-Indian (HND)
-	color = hsv { 0.66 0.66 0.14 }
+indian_european = { # European-Indian (HND BHT)
+	color = hsv { 0.55 0.08 0.34 }
 	religion = hindu
 	traits = { european_heritage hindustani }
 	male_common_first_names = {
-		Imrich Ishvari
-		Jean-Louis JosE__Joaquin
-		Lokendra
-		Mahip Mikhael
+		ElesbA_o
+		Filippo
+		Janka
+		Liborio
+		Mauricio
 		Narayan
-		Pheran
-		Rodrigue
-		Vishvanath Vladimir_2
+		Pratapsinha
+		Raghunath
+		Sawai Shivaji
+		Tage
+		Venkatji
 	}
 	female_common_first_names = {
-		Angeliki
-		Kamlesh
+		Ahilyabai Anandibai
+		Eulogia
+		Gangabai
+		Lastenia Lovisa
+		Nura
+		Rani
 	}
 	common_last_names = {
-		Kapoor
-		Rogenmoser
+		Appa_Sahib
+		Bhandari Bromhead
+		Cohen
+		Drumev
+		Gujar
+		Kalash
+		Rao
+		Sidor
+		Vandage
 	}
 	ethnicities = {
 		1 = caucasian
@@ -32591,28 +31542,36 @@ hnd_european = { # European-Indian (HND)
 	graphics = south_asian
 }
 
-hnd_east_asian = { # East Asian-Indian (HND)
-	color = hsv { 0.76 0.55 0.14 }
+indian_east_asian = { # East Asian-Indian (HND BHT)
+	color = hsv { 0.27 0.46 0.19 }
 	religion = hindu
 	traits = { east_asian_heritage hindustani }
 	male_common_first_names = {
-		He
-		Ishvari
-		Jugal
-		Mahip Mitsue
-		Nariaki
-		Parbhu Prasan
-		Shigeto Shinsaku
-		Udit
-		Zong
+		Bajirao
+		Kantaro
+		Madhava Masujiro
+		Norbhu
+		Raghunath Rajaram
+		Sawai Shahuji Shoin
+		Van
+		Yu
 	}
 	female_common_first_names = {
-		Dimple
-		Seonhui
+		Gangabai Ginko Gopikabai
+		Phuntsog
+		Rani
+		Soyarabai
+		Teru
+		Yeongsuhap
 	}
 	common_last_names = {
-		Haung
-		Kapoor
+		Ballal Bowa_Sahib
+		Kawakami
+		Mohite
+		Narayan Nozu
+		Rao Rinpoche
+		Takashima
+		Yatsen
 	}
 	ethnicities = {
 		1 = asian
@@ -32620,28 +31579,38 @@ hnd_east_asian = { # East Asian-Indian (HND)
 	graphics = south_asian
 }
 
-hnd_african = { # African-Indian (HND)
-	color = hsv { 0.38 0.96 0.14 }
+indian_african = { # African-Indian (HND BHT)
+	color = hsv { 0.94 0.12 0.21 }
 	religion = hindu
 	traits = { african_heritage hindustani }
 	male_common_first_names = {
-		Bassaru
-		Fadaka
-		Kapola
-		Lokendra
-		Mahip
-		Obeth
-		Parbhu Perry Pheran Prasan
-		Raghuraj
-		Umar_Lel
+		Balaji
+		Gaone
+		Mkhosana
+		Narayan
+		PedrA_o Philip Pratapsinha
+		Raghunath Rajaram
+		Sigujana
+		Venkatji
+		Yusufu
 	}
 	female_common_first_names = {
-		Dimple
-		Safia
+		Adelina Anandibai
+		Gopikabai
+		Joanna
+		Radhabai Rani
+		Serwaa_Nyarko
+		Temwa
 	}
 	common_last_names = {
-		Granville
-		Kapoor
+		Ballal Bhandari
+		Cilemo
+		Gujar
+		Hirsi
+		Mohite
+		Narayan
+		Pinn
+		Wek Wilkinson
 	}
 	ethnicities = {
 		1 = african
@@ -32649,28 +31618,37 @@ hnd_african = { # African-Indian (HND)
 	graphics = south_asian
 }
 
-hnd_north_asian = { # North Asian-Indian (HND)
-	color = hsv { 0.66 0.38 0.21 }
+indian_north_asian = { # North Asian-Indian (HND BHT)
+	color = hsv { 0.71 0.1 0.84 }
 	religion = hindu
 	traits = { north_asian_heritage hindustani }
 	male_common_first_names = {
-		Aleksandr
-		Dambyan
-		Jugal
-		Lokendra
-		Petennouk Prasan
-		Raghuraj
-		Shinriki Shiratekka Shitekka
-		Udit
-		Vishvanath
+		Badamdorj Bajirao Balaji
+		Damdin
+		Grigory
+		Mingzhu
+		Pratapsinha
+		Sawai Shahuji Shambhaji Sodnomyn
+		Viktor
 	}
 	female_common_first_names = {
-		Bayartsetseg
-		Kamlesh
+		Dondogdulam
+		Gangabai Gopikabai
+		Khajidsuren
+		Rani
+		Sardana Soyarabai
+		Tuyaa
 	}
 	common_last_names = {
-		Aterui
-		Kapoor
+		Appa_Sahib
+		Bowa_Sahib
+		Choibalsan
+		Kalash Keutoranke
+		Murdorj
+		Okhlopkov
+		Phadnis
+		Rao
+		Shtyrov
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -32678,27 +31656,40 @@ hnd_north_asian = { # North Asian-Indian (HND)
 	graphics = south_asian
 }
 
-hnd_middle_eastern = { # Middle Eastern-Indian (HND)
-	color = hsv { 0.23 0.45 0.17 }
+indian_middle_eastern = { # Middle Eastern-Indian (HND BHT)
+	color = hsv { 0.24 0.98 0.63 }
 	religion = hindu
 	traits = { middle_eastern_heritage hindustani }
 	male_common_first_names = {
-		Freydun
-		Ishaq Ishvari
-		Ja_far
-		Lokendra
-		Mahip Mehdi Moushe
-		Qazi
-		Udit
-		Vijay Vishvanath
+		Asim
+		Bajirao
+		Kamil
+		Malamah
+		Raghunath Rajaram
+		Sawai Shivaji
+		Toma
+		Ubaydallah
+		Venkatji
+		Yahya
 	}
 	female_common_first_names = {
-		Dimple
-		Salwa
+		Ahilyabai
+		Fatima
+		Gopikabai
+		Souhila Soyarabai Sultana
+		Umabai
+		Walita
 	}
 	common_last_names = {
-		Kapoor
-		Shilak
+		Bhandari
+		Digna
+		Kalash Koc
+		Mohite
+		Phadnis
+		Rao
+		Yalaz
+		Zahedi
+		al-Attar
 	}
 	ethnicities = {
 		1 = arab
@@ -32706,31 +31697,38 @@ hnd_middle_eastern = { # Middle Eastern-Indian (HND)
 	graphics = south_asian
 }
 
-hnd_central_asian = { # Central Asian-Indian (HND)
-	color = hsv { 0.83 0.49 0.98 }
+indian_central_asian = { # Central Asian-Indian (HND BHT)
+	color = hsv { 0.46 0.62 0.48 }
 	religion = hindu
 	traits = { central_asian_heritage hindustani }
 	male_common_first_names = {
-		Abdolsamad
-		Baterdene
-		Fatxelbayan
-		Ishvari
-		Jugal
-		Kasim
-		Mahip
-		Narayan
-		Salman
-		Udit
-		Vishvanath
-		Yusuf
+		Allah_Quli
+		Bajirao
+		Kohandil Kurman
+		Mehmed Mihrdil Mohammad
+		Pratapsinha
+		Rajaram
+		Shahuji Shambhaji Shivaji
 	}
 	female_common_first_names = {
-		Dilraba
-		Kamlesh
+		Gangabai
+		Khajidsuren
+		Nazia Nilufar
+		Radhabai Rani
+		Umabai
+		Zamira
 	}
 	common_last_names = {
-		Bahadur
-		Rawat
+		Appa_Sahib
+		Bowa_Sahib
+		Faysi
+		Ibraimov
+		Javed
+		Keshtmand
+		Mohite
+		Narayan
+		Rao
+		Sukhbaatar
 	}
 	ethnicities = {
 		1 = central_asian
@@ -52105,592 +51103,6 @@ byelorussian_central_asian = { # Central Asian-Byelorussian (BYE)
 	graphics = european
 }
 
-plc_indigenous_american = { # Indigenous American-Polish-Lithuanian (PLC)
-	color = hsv { 0.41 0.9 0.28 }
-	religion = catholic
-	traits = { indigenous_american_heritage west_slavic }
-	male_common_first_names = {
-		Albert Aleksander Aquiles
-		Bronislaw
-		Clarence
-		David Dezydery Diego
-		Ellis Emil Esihabit Eustachy
-		Felicjan Franciszek
-		Gakiiwegwanebi
-		Henryk Herandez Husishusis_Kute
-		Ignacy
-		Joe John Jozef_2 Juliusz
-		Loco Lucjan Ludwik
-		Maciej Marco Mariusz Matthew Melchior Michal Mieczyslaw
-		Quanah
-		Rodryg Romuald Roque
-		Salvador Samuel Sean Stanislaw Stefan
-		Thaonawyuthe Tuekakas
-		Vicente Victorio
-		Waakakwasi Wladyslaw
-		Xhuuyaa
-		Zygmunt
-	}
-	female_common_first_names = {
-		Alfonsita
-		Carola
-		Eleonora Elzbieta Ewelina
-		Felicita Franciszka
-		Gertruda
-		Joana Jozefa
-		K-woiyang
-		Madeline Maria Marianna
-		Pablita
-		Rebecca
-		Tekakwitha Teresa Teresa
-		Zofia
-	}
-	common_last_names = {
-		Assiniwi
-		Bukowicz
-		Chalahgawtha Chalasinski Chino Chlopicki Chrzanowski Cuevas
-		Fabrycy Flores
-		Grasshopper
-		Irgittuq
-		Jasinski Jayaliyuu
-		Kozlowski
-		McCray Melifilu Mikolajczyk
-		Niepokolczycki
-		Osorio
-		Perryman Piche Poniatowski Potiguara Pym
-		Rael Rokossowski Rozicky Rybinski
-		Salloee Salterfield Sanguszko Skrzynecki Soltyk Suarez
-		Taczaneowski Tecu Traugutt
-		Uliana
-		Wawrzecki
-		Zajaczek Zaluski Zamoyski Zapata
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-plc_southeast_asian = { # Southeast Asian-Polish-Lithuanian (PLC)
-	color = hsv { 0.4 0.06 0.58 }
-	religion = catholic
-	traits = { southeast_asian_heritage west_slavic }
-	male_common_first_names = {
-		Abdullah Abul Alaungphaya Aleksander Antoni
-		Bambang Boleslaw Bonawentura
-		Chantha Chulalongkorn
-		Dezydery
-		Eustachy
-		Henryk Hsinbyushin
-		Ignacio Ignacy Isandar Iskandar_Qudraullah
-		Jakub Jedrzej Juliusz
-		Karijosoedarmo Konstanty
-		Leopold Levi Lucjan
-		Marceli Melchior Mohammad_Israel Muabidin
-		Natsu Naw Nguyen_Phuoc
-		Rodryg Roman Romuald
-		Samuel Santiago Saw Shahabuddin Shakirul_Lah Singu Sirivongse
-		Tomasz
-		U
-		Wayan Wilhelm Witold Wojciech
-		Zygmunt
-	}
-	female_common_first_names = {
-		Adibah Aut
-		Barbara
-		Elzbieta Ewelina
-		Faridah Fayza Franciszka
-		Hinh
-		Izabela
-		Jozefa
-		Maria
-		Naw_Paw
-		Paula Pheng Putu
-		Stefania Sunarti
-		Trinidad
-		Ursula
-	}
-	common_last_names = {
-		Akbar Amin Arellano
-		Bem Bukowicz Bun
-		Chan Chichalerm Chrzanowski
-		Fabrycy
-		Idzikowski
-		Janjalani Jasinski
-		Khairuddin Kitingan Kridakorn Krukowiecki Kruszewski
-		Letya
-		Madalinski Meka Mokronowski
-		Ngakan Nitithada Nowak
-		Ostrowski
-		Pac Palyama Pattinama Poniatowski Praband
-		Rokossowski
-		Skrzynecki Sowinski Suka Sumontame Supho
-		Than Thi Traugutt
-		Wawrzecki Wybicki
-		Zajaczek Zaluski
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-plc_indigenous_oceanic = { # Indigenous Oceanic-Polish-Lithuanian (PLC)
-	color = hsv { 0.78 0.7 0.6 }
-	religion = catholic
-	traits = { indigenous_oceanic_heritage west_slavic }
-	male_common_first_names = {
-		Adam Auha
-		Bronislaw
-		Dani_ela Derrimut Dezydery
-		Edward Ellemarra Emil Epenisa Eroni Eustachy
-		Franciszek
-		Gustaw
-		Hairama Henryk Hugo
-		Ignacy Io_ela
-		Jandamarra Juliusz
-		Keoki Kepano Klemens Koroki
-		Lech Leopold Lewi Lubati Lucjan Ludwik
-		Malietoa Melchior Michal
-		Pelin Pokaia
-		Rasolo Rodryg Roman
-		Taufa_ahau Ti-Quatchium Toril
-		Umbarra
-		Wekeia Wilhelm Witold Wladyslaw Wojciech Wylie
-		Zygmunt
-	}
-	female_common_first_names = {
-		Barbara
-		Ewelina
-		Haupa Hulijun
-		Igay
-		Jozefa
-		Kahupeka Karolina Kauwa Kipa Konstancja
-		Manjula Maria Maria
-		Naata
-		Paula
-		Regina
-		Stefania
-		Tain Teresa
-	}
-	common_last_names = {
-		Apaka
-		Chrzanowski Ciro
-		Dabrowski
-		Fabrycy Feletoa
-		Haili Hakuole Hayung
-		Isqaqavut
-		Kaluna Kapaa Kapena Kawelo Kekuku Kociang Krukowiecki Kruszewski
-		Langiewicz Loganimoce
-		Madalinski Mieroslawski Mokronowski
-		Nainoa Ngapora Niepokolczycki Nowak
-		Ostrowski
-		Panena Poniatowski
-		Rokossowski Ryuzo
-		Sanguszko Skrzynecki Soltyk Sowinski
-		Traugutt Tyuienon
-		Waipa Wawrzecki Wonga Wybicki
-		Zeligowski
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-plc_south_asian = { # South Asian-Polish-Lithuanian (PLC)
-	color = hsv { 0.43 0.68 0.04 }
-	religion = catholic
-	traits = { south_asian_heritage west_slavic }
-	male_common_first_names = {
-		Adam Ahmad Alivardi Alluri Amar Anand Antoni Asvaghosa
-		Bir_Shamsher Boleslaw Bonawentura Bronislaw
-		Chandraka
-		Dezydery Dibvyasimhadeva
-		Edmund Edward
-		Hasan
-		Ignacy
-		Jakub Jedrzej Jivraj Jozef_2
-		Klemens
-		Lech Leon_2 Leopold
-		Malik Marian Mariusz Michal Mir_Muhammad Mirza_Raja Muhammad Murshid
-		Nur_Mohammad
-		Rahmatullah Rajaram Roman Romuald Ruchinath
-		Samudragupta Shanmukham Sirajuddaula
-		Tadeusz Tomasz
-		Veera Vijaya
-		Wilhelm
-		Zygmunt
-	}
-	female_common_first_names = {
-		Anjali Anna Aparna Asma
-		Barbara Bhawana
-		Chaobiton
-		Degiri
-		Eleonora Elzbieta Emilia Ewelina
-		Gertruda
-		Konstancja Konusana
-		Malati Marianna
-		Rasamanohari
-		Ursula
-		Yumsangbi
-	}
-	common_last_names = {
-		Aideo Ali Alokzai Alwani Ambani
-		Ballal Bamzai Ban
-		Chlaposwski Chrzanowski
-		Dabrowski Dalawa Dembinski Devi Dharmasurya Doraisami Drzymala
-		Gupta
-		Jasinski
-		Klicki Kolhi Kruszewski
-		Langiewicz
-		Madalinski Mal Mallaah Mieroslawski
-		Niepokolczycki
-		Ostrowski
-		Pac Parmar Poniatowski Preadzynski
-		Rajasimha Rani Rozicky
-		Soltyk
-		Taczaneowski Tiwana
-		Valmiki Veeresalingam
-		Wawrzecki
-		Zajaczek Zamoyski
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-plc_east_asian = { # East Asian-Polish-Lithuanian (PLC)
-	color = hsv { 0.2 0.49 0.82 }
-	religion = catholic
-	traits = { east_asian_heritage west_slavic }
-	male_common_first_names = {
-		Adam
-		Blong Bronislaw
-		Chamba
-		Du
-		Edmund Emil
-		Feng
-		Gustaw
-		Han Heihachiro Hou Hu
-		Ignacy
-		Jan Jozef_2 Juliusz
-		Kao Kazimierz Kenkichi Konstanty
-		Leopold Lucjan Ludwik Luo
-		Maciej Marceli Marian Melchior Mieczyslaw
-		Namgang Nobuyoshi Nong
-		Samuel Shichiro Sukeyuki Sun
-		Takeaki Tamemoto Tomasz Trimon
-		Waclaw Wilhelm Wladyslaw
-		Yan Yoshinori
-		Zhu Zong Zoua Zygmunt
-	}
-	female_common_first_names = {
-		Barbara
-		Franciszka
-		Helena Hwahyeop
-		Izabela
-		Jeongildang
-		Kaho Konstancja
-		Lhakpa
-		Maria Marianna Miki
-		Regina Rengetsu
-		Shanziang Stefania
-		Toyoko Tsewang Tsuneko
-		Ursula
-	}
-	common_last_names = {
-		Bo
-		Ch_ok Chrzanowski Chung
-		Dabrowski Dembinski Den Dong
-		Gyu
-		Her
-		Ichinohe Idzikowski Inoue
-		Kawamura Klicki Kodama Konopczynski Kozlowski Krukowiecki Kruszewski
-		Langiewicz
-		Mokronowski Muto
-		Niepokolczycki
-		Ostrowski
-		Peng Poniatowski
-		Qiu
-		Rengan Rozicky
-		Sanguszko Skrzynecki Sowinski Sun
-		Tian Traugutt Trieu
-		Ugaki Uryu
-		Wawrzecki Wysocki
-		Yamamoto
-		Zaluski Zhao
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-plc_african = { # African-Polish-Lithuanian (PLC)
-	color = hsv { 0.76 0.08 0.71 }
-	religion = catholic
-	traits = { african_heritage west_slavic }
-	male_common_first_names = {
-		Adam Aleksander Antoni Aoua
-		Boleslaw Bonawentura Bronislaw
-		Coutoucou
-		Demissie Dezydery Dramani
-		Edward Emmanuel Esau
-		Fadaka
-		Gbwe Glele Gustaw
-		Hungulu
-		Jakub Jedrzej
-		Karol Kiwanga Klemens Konstanty
-		Lansana Lech Leopold Lucjan
-		Mabi Mariusz Mba Melchior
-		Nanseb Nelson Ngigi Nilo
-		Oasib
-		Samuel Segi Sekawonyi Sekhukhune
-		Tadeusz Tale Tomasz
-		Umpafu
-		Waclaw Wilhelm Wladyslaw
-		Zeresenay
-	}
-	female_common_first_names = {
-		Anna
-		Basuuta
-		Eleonora Emilia Esiteri
-		Gertruda
-		Helena
-		Maria Mwanakitata
-		Nizpah Nozamile
-		Opondo
-		Paula Penehupifo
-		Regina
-		Safia
-		Teresa Trinidad
-		Violet
-		Zofia
-	}
-	common_last_names = {
-		Bezon Brzoska
-		Chalasinski Chlaposwski Chlopicki
-		Drzymala
-		Ekpe
-		Fabrycy Findley Fotso
-		Gemeda Gitau Granville
-		Horton
-		Imara
-		Karanja Kozlowski
-		Langiewicz
-		Mikolajczyk Moorman Muyila
-		Nganga Nowak
-		Orshi
-		Pac Poniatowski Preadzynski
-		Rybinski
-		Sa_id_Tall Santos Sekyere Sidibe Skrzynecki Soltyk
-		Teklehaymanot Traugutt
-		Wawrzecki Wysocki
-		Zajaczek Zamoyski Zeligowski
-		waMswati wad_Ajang wad_Kudit
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-plc_north_asian = { # North Asian-Polish-Lithuanian (PLC)
-	color = hsv { 0.62 0.11 0.07 }
-	religion = catholic
-	traits = { north_asian_heritage west_slavic }
-	male_common_first_names = {
-		Akihi Aldyn-ool Apniainu Ay-demir
-		Balingiin Bonawentura Bronislaw
-		Changlin Chingis
-		Dezydery
-		Edmund Elley
-		Gonchigjalzangiin Gustaw
-		Henryk
-		Ignacy Injinash
-		Jozef_2
-		Kaadyr-ool Kaigal-ool Karol Klemens Konstanty
-		Leon_2 Ludwik
-		Maciej Manchaary Mariusz Melchior Michal Mieczyslaw Mingzhu
-		Nalan
-		Peljidiin Petennouk
-		Rodryg Roman
-		Salchak Seimei Sherig-ool Shinriki Shiratekka Shiromainu Sonin Stanislaw Stefan
-		Tomasz Tong
-		Waclaw Wojciech
-	}
-	female_common_first_names = {
-		Anay-kis Anna Anna
-		Borbak-kis
-		Elzbieta Emilia
-		Franciszka
-		Galina
-		Ider Imekanu
-		Jozefa
-		Oyuungerel
-		Paula
-		Regina
-		Sonomyn Stefania
-		Teresa
-		Wengjing
-		Yaeko
-		Zofia
-	}
-	common_last_names = {
-		Anchimaa Ando
-		Bem Bilyaletdinov Bodoo Brzoska
-		Chalasinski Chaoke Chlaposwski Chlopicki Chrzanowski
-		Damdinbazar Dembinski
-		Idzikowski Isonash
-		Jamyan
-		Kang_an Klicki Kruszewski Kuular Kuvezin
-		Mikolajczyk Mokronowski
-		Nemtushkin Niepokolczycki Nowak Nulgynet
-		Potanin
-		Rozicky Rybinski
-		Sanguszko Sat Sevek Shchapov Shishigin Shtyrov
-		Toka Traugutt
-		Wawrzecki Wysocki
-		Xiangying Xingde
-		Zajaczek Zamoyski
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-plc_middle_eastern = { # Middle Eastern-Polish-Lithuanian (PLC)
-	color = hsv { 0.3 0.8 0.19 }
-	religion = catholic
-	traits = { middle_eastern_heritage west_slavic }
-	male_common_first_names = {
-		Abdulhamid Ahmad Aram
-		Bartel Bonawentura Butrus
-		Daniyel
-		Elbay Emil Eustachy
-		Farhad Felicjan Franciszek
-		Gustaw
-		Iskhaq
-		Jalil Jozef_2 Juliusz
-		Karol
-		Leopold Lotf_Ali Lucjan Ludwik
-		Maciej Marian Mariusz Mieczyslaw Mithat Moin_ed-Din Murat Musa
-		Naum Nazim Nurettin
-		Receb Reza Rodryg Roman Romuald
-		Sa_d_al-Din Shalimoon Shukru Stefan
-		Tamim Tomasz
-		Waclaw Wilhelm Wladyslaw Wojciech
-		Yaghoub
-	}
-	female_common_first_names = {
-		Anna
-		Bethani
-		Eleonora Ewelina
-		Fadhma
-		Gertruda Ghazaleh
-		Heyran
-		Irina Izabela
-		Khannah Konstancja
-		Maria Marianna
-		Sayyida Shargiyya Stefania
-		Tabitha
-		Zofia Zuhur
-	}
-	common_last_names = {
-		Bem Bey Brzoska
-		Chlopicki
-		Davallu
-		Engineri
-		Farhani
-		Guchev
-		Imalayen
-		Jasinski
-		Khaldon Klicki Konopczynski Kozlowski Krukowiecki Kruszewski
-		Mieroslawski Mokronowski
-		Nowak
-		Ostrowski
-		Rokossowski
-		Sanguszko Skrzynecki Soltyk
-		Tabrizi Tufail
-		Wybicki Wysocki
-		Zajaczek Zaluski Zamoyski Zuhr
-		al-Fasi al-Habashiya al-Maraghi al-Mawsili al-Nawawi al-Qabisi al-Ribati al-Susawi al-Taymuriyya al-Wahrani
-		ibn_Ahmad ibn_Khalid
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-plc_central_asian = { # Central Asian-Polish-Lithuanian (PLC)
-	color = hsv { 0.52 0.47 0.87 }
-	religion = catholic
-	traits = { central_asian_heritage west_slavic }
-	male_common_first_names = {
-		Afaq Akbar Antoni Aryn
-		Bayymbet Bekbulat Bonawentura Bronislaw
-		Edward Emil Eustachy
-		Fath_Ali Felicjan
-		Gonchigtseren
-		Hakim Henryk
-		Jan Jedrzej Juliusz
-		Karol Konstanty
-		Leopold
-		Marceli Mehrab Michal Mirza Musa
-		Nadir Nasir Nasr_Allah Nurberdi
-		Qilich
-		Rahim Reza Rizaeddin Rustam
-		Samuel Sarzhan Sher_Ali Stefan
-		Tadeusz Toktogul Tomasz
-		Waclaw Witold Wladyslaw Wojciech
-		Yadigar
-		Zhurahon Zygmunt
-	}
-	female_common_first_names = {
-		Elzbieta Emilia Ewelina
-		Franciszka
-		Gulnazar
-		Halima Helena
-		Ider
-		Karolina Khursheda Kuluypa
-		Mavjuda
-		Regina Riza Robina Roza
-		Stefania
-		Teresa
-		Zilola Zofia
-	}
-	common_last_names = {
-		Arif
-		Baitursynov Bugti Bukowicz
-		Choibalsan
-		Dabrowski Damdinbazar Dashtyari Dembinski
-		Genden Gulkhani
-		Ibragimov
-		Jan Jasinski Javed
-		Keshtmand Konanbai_uli Konopczynski Krukowiecki Kutebar Kutebar_uli
-		Masanchi Mikolajczyk
-		Niepokolczycki Nurali
-		Pac Preadzynski
-		Qasim_uli
-		Rokossowski Rozicky
-		Sanguszko Soltyk Sowinski
-		Taczaneowski Taunsvi
-		Vanchinbalyn
-		Wawrzecki Wysocki
-		Yamasev Yazdani
-		Zajaczek Zaluski Zamoyski Zeligowski
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 breton_indigenous_american = { # Indigenous American-Breton (BRI)
 	color = hsv { 0.28 0.28 0.27 }
 	religion = catholic
@@ -60580,29 +58992,32 @@ turkmen_middle_eastern = { # Middle Eastern-Turkmen (TRC)
 	graphics = east_asian
 }
 
-sib_indigenous_american = { # Indigenous American-Siberian (SIB)
-	color = hsv { 0.23 0.16 0.6 }
+siberian_indigenous_american = { # Indigenous American-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.92 0.28 0.21 }
 	religion = animist
 	traits = { indigenous_american_heritage siberian_culture_group }
 	male_common_first_names = {
-		Aysen
-		Esihabit
-		Greenwood
-		Nyurgun
+		Augusto
+		Brigido
+		Diniyar Donduk
+		Gabdull Grigory Guero
+		Ipeelee
+		Mirsayet
+		Tejonihokarawa
 	}
 	female_common_first_names = {
-		Anna
-		K-woiyang
-		Matilde
-		Natalia
+		Celsa
+		Galina
 	}
 	common_last_names = {
-		Chino
-		Daggett
-		Ondar
-		Pinigin
-		Quissa
-		Shtyrov
+		Ayegua
+		Beaver Bilyaletdinov
+		Deerhead
+		Khovalyg Krakovetsky
+		Oklahombi
+		Roncaglia
+		Shchapov
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = native_american
@@ -60610,28 +59025,30 @@ sib_indigenous_american = { # Indigenous American-Siberian (SIB)
 	graphics = east_asian
 }
 
-sib_southeast_asian = { # Southeast Asian-Siberian (SIB)
-	color = hsv { 0.9 0.08 0.67 }
+siberian_southeast_asian = { # Southeast Asian-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.19 0.55 0.62 }
 	religion = animist
 	traits = { southeast_asian_heritage siberian_culture_group }
 	male_common_first_names = {
-		Aziz
-		Manchaary
-		Nyurgun
-		Setthathirath
+		Abdulmunir Afanasiy Aleksandr Alitet
+		Donduk
+		Gabdull
+		Michael
+		Prajadhipok Pyi
+		Tifatul
 	}
 	female_common_first_names = {
-		Debsirindra
-		Lien
-		Sardana
-		Zoya
+		Aishah
+		Sainkho
 	}
 	common_last_names = {
-		Bintang
-		Eng
-		Ondar
-		Pinigin
-		Sivtsev Sulau
+		Alaeddin
+		Chaoke
+		Khovalyg Krakovetsky
+		Nan
+		Padang
+		Saw Shashkov Si
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -60639,28 +59056,33 @@ sib_southeast_asian = { # Southeast Asian-Siberian (SIB)
 	graphics = east_asian
 }
 
-sib_indigenous_oceanic = { # Indigenous Oceanic-Siberian (SIB)
-	color = hsv { 0.43 0.47 0.48 }
+siberian_indigenous_oceanic = { # Indigenous Oceanic-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.56 0.17 0.18 }
 	religion = animist
 	traits = { indigenous_oceanic_heritage siberian_culture_group }
 	male_common_first_names = {
-		Aytal
-		Havaiki
-		Manchaary
-		Tamavunisa
+		Afanasiy Aleksandr Attun
+		Keoki
+		Mirsayet
+		Nemarluk
+		Pemulwy
+		Sihabetdin
+		Tawhiao
+		Viktor
 	}
 	female_common_first_names = {
-		Anna
-		Jiahui
-		Natalia
-		Pauahi
+		Alanieta
+		Sainkho
 	}
 	common_last_names = {
-		Hohopa
-		Mullagh
-		Okhlopkov
-		Rudao
-		Shishigin Shtyrov
+		Alapai
+		Bilyaletdinov
+		Kapaa Khovalyg
+		Muolo
+		Namoriki
+		Potanin
+		Shchapov SiAman
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = polynesian
@@ -60668,27 +59090,34 @@ sib_indigenous_oceanic = { # Indigenous Oceanic-Siberian (SIB)
 	graphics = east_asian
 }
 
-sib_european = { # European-Siberian (SIB)
-	color = hsv { 0.54 0.24 0.77 }
+siberian_european = { # European-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.31 0.84 0.29 }
 	religion = animist
 	traits = { european_heritage siberian_culture_group }
 	male_common_first_names = {
-		Elley
-		Manchaary
-		OtacI_lio
-		Visvaldas
+		Alitet Anastasio
+		Donduk
+		Grigory
+		Jansung
+		Moises
+		Nereu
+		Perry
+		Sihabetdin
+		Viktor
 	}
 	female_common_first_names = {
-		Anna Antoinette
-		Francisca
-		Natalia
+		Barbarina
+		Sainkho
 	}
 	common_last_names = {
-		Fajardo
-		Murchison
-		Pinigin
-		Shishigin Shtyrov
-		Yancey
+		Bilyaletdinov
+		Coldstream
+		Ellis
+		Field
+		Khovalyg Krakovetsky
+		Marindin McIsaac
+		Potanin
+		Shashkov
 	}
 	ethnicities = {
 		1 = caucasian
@@ -60696,28 +59125,32 @@ sib_european = { # European-Siberian (SIB)
 	graphics = east_asian
 }
 
-sib_south_asian = { # South Asian-Siberian (SIB)
-	color = hsv { 0.2 0.7 0.23 }
+siberian_south_asian = { # South Asian-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.52 0.35 0.74 }
 	religion = animist
 	traits = { south_asian_heritage siberian_culture_group }
 	male_common_first_names = {
-		Aytal
-		Diwan
-		Juma
-		Manchaary
+		Afanasiy Alitet
+		Bhim_Shamsher Bijjala
+		Gabdull Grigory
+		Mirsayet
+		Udayanacharaya
+		Venkatadri
+		Waris
 	}
 	female_common_first_names = {
-		Degiri
-		Natalia
-		Razia
-		Zoya
+		Jind
+		Sainkho
 	}
 	common_last_names = {
-		Mehta
-		Ondar
-		Pinigin
-		Ramgarhia
-		Shishigin Solanki
+		Chaoke
+		Debi Devi
+		Jafar
+		Khovalyg
+		Magsi
+		Phukan Potanin
+		Shashkov
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = indian
@@ -60725,26 +59158,31 @@ sib_south_asian = { # South Asian-Siberian (SIB)
 	graphics = east_asian
 }
 
-sib_east_asian = { # East Asian-Siberian (SIB)
-	color = hsv { 0.55 0.4 0.41 }
+siberian_east_asian = { # East Asian-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.76 0.89 0.44 }
 	religion = animist
 	traits = { east_asian_heritage siberian_culture_group }
 	male_common_first_names = {
-		Du
-		Manchaary Mipham
-		Nyurgun
+		Afanasiy Alitet
+		Diniyar
+		Gabdull Grigory
+		Jiro
+		Keisuke
+		Taruhito The
+		Wang
 	}
 	female_common_first_names = {
-		Lhakpa
-		Natalia
-		Yunjidang
-		Zoya
+		Galina
+		Yunmei
 	}
 	common_last_names = {
-		Den
-		Kamimura
-		Omura Ondar
-		Shtyrov Sivtsev
+		Chaoke
+		Kamio Kido
+		Nemtushkin Nulgynet
+		Shaimiev Shashkov
+		Wei
+		Xin
+		Ye
 	}
 	ethnicities = {
 		1 = asian
@@ -60752,28 +59190,34 @@ sib_east_asian = { # East Asian-Siberian (SIB)
 	graphics = east_asian
 }
 
-sib_african = { # African-Siberian (SIB)
-	color = hsv { 0.78 0.84 0.56 }
+siberian_african = { # African-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.92 0.51 0.18 }
 	religion = animist
 	traits = { african_heritage siberian_culture_group }
 	male_common_first_names = {
-		Aytal
-		Elley Enrique
-		Kakenya
+		Aleksandr
+		Gabdull
+		Jaguan
+		Kuikon
+		Mbilini Mirsayet
+		Rodolphe
+		Sihabetdin
+		Viktor
+		Xirsi_Amaan
 	}
 	female_common_first_names = {
-		Adelina
-		Orrorro
-		Sardana
-		Zoya
+		Lena
+		Sainkho
 	}
 	common_last_names = {
-		Gessesse
-		Magaya
-		Okhlopkov
-		Pinigin
-		Sivtsev
-		wad_Akwot
+		Dekiye
+		Kpengla
+		Muhigirwa
+		Nemtushkin
+		Oyo
+		Shaimiev Shashkov Shchapov
+		Yadrintsev
+		as-Sarhir
 	}
 	ethnicities = {
 		1 = african
@@ -60781,27 +59225,32 @@ sib_african = { # African-Siberian (SIB)
 	graphics = east_asian
 }
 
-sib_middle_eastern = { # Middle Eastern-Siberian (SIB)
-	color = hsv { 0.11 0.17 0.2 }
+siberian_middle_eastern = { # Middle Eastern-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.95 0.89 0.47 }
 	religion = animist
 	traits = { middle_eastern_heritage siberian_culture_group }
 	male_common_first_names = {
-		Aysen
-		Ihsan
-		Manchaary
-		Younan
+		Afanasiy Ali Alitet Ayoub
+		Donduk
+		Elios
+		Ferid
+		Grigory
+		Mirsayet Mustafa
 	}
 	female_common_first_names = {
-		Anna
-		Khadija
-		Sakina
-		Zoya
+		Marbita
+		Sainkho
 	}
 	common_last_names = {
-		Okhlopkov Ondar
-		Sharvit Sivtsev
-		al-Susawi
-		ibn_Umar
+		Buzarjomehri
+		Edigar
+		Ishaq
+		Khovalyg
+		Meshhedi
+		Potanin
+		Shaimiev Shashkov
+		Yadrintsev
+		al-Miknasi
 	}
 	ethnicities = {
 		1 = arab
@@ -60809,280 +59258,35 @@ sib_middle_eastern = { # Middle Eastern-Siberian (SIB)
 	graphics = east_asian
 }
 
-sib_central_asian = { # Central Asian-Siberian (SIB)
-	color = hsv { 0.51 0.18 0.52 }
+siberian_central_asian = { # Central Asian-Siberian (SIB YAK TNS FER)
+	color = hsv { 0.07 0.51 0.9 }
 	religion = animist
 	traits = { central_asian_heritage siberian_culture_group }
 	male_common_first_names = {
-		Aytal
-		Bahram
-		Muhammad
-		Nyurgun
+		Alitet Asaf
+		Donduk
+		Fatxelbayan
+		Gabdull
+		Injinash
+		Kubilai
+		Shir Sihabetdin
+		Viktor
 	}
 	female_common_first_names = {
-		Nargiz
-		Sardana
-		Zilola Zoya
+		Latofat
+		Sainkho
 	}
 	common_last_names = {
-		Jan
-		Mazari
-		Okhlopkov
-		Pinigin
-		Shishigin
-		Taunsvi
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-yakut_indigenous_american = { # Indigenous American-Yakut (YAK)
-	color = hsv { 0.06 0.58 0.72 }
-	religion = animist
-	traits = { indigenous_american_heritage siberian_culture_group }
-	male_common_first_names = {
-		Manchaary Melchor MihS_ihkinaahkwa
-		Nyurgun
-	}
-	female_common_first_names = {
-		Mary
-		Natalia
-		Shawsheen
-		Zoya
-	}
-	common_last_names = {
-		Jemison Johnson
-		Pinigin
-		Shishigin Shtyrov Suarez
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-yakut_southeast_asian = { # Southeast Asian-Yakut (YAK)
-	color = hsv { 0.22 0.67 0.98 }
-	religion = animist
-	traits = { southeast_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Aysen
-		Elley
-		Jordao
-		Tun
-	}
-	female_common_first_names = {
-		Anna
-		Faridah
-		Natalia
-		Sirabhorn
-	}
-	common_last_names = {
-		Bun
-		Lasa
-		Nyaring
-		Ondar
-		Pinigin
-		Shishigin
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-yakut_indigenous_oceanic = { # Indigenous Oceanic-Yakut (YAK)
-	color = hsv { 0.9 0.7 0.95 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage siberian_culture_group }
-	male_common_first_names = {
-		Aytal
-		Calyute
-		Hekekia
-		Nyurgun
-	}
-	female_common_first_names = {
-		Elizabeth
-		Kacaw
-		Natalia
-		Sardana
-	}
-	common_last_names = {
-		Boyd
-		Ho_opi_i Hortense
-		Okhlopkov Ondar
-		Sivtsev
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-yakut_european = { # European-Yakut (YAK)
-	color = hsv { 0.83 0.04 0.33 }
-	religion = animist
-	traits = { european_heritage siberian_culture_group }
-	male_common_first_names = {
-		Chiswell
-		Elley
-		Manchaary
-		Nemesio
-	}
-	female_common_first_names = {
-		Anna
-		Graceanna
-		Janet
-		Sardana
-	}
-	common_last_names = {
-		Elizondo
-		Loverdos
-		Okhlopkov
-		Pinigin
-		Salajan Shtyrov
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-yakut_south_asian = { # South Asian-Yakut (YAK)
-	color = hsv { 0.34 0.28 0.77 }
-	religion = animist
-	traits = { south_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Aytal
-		Elley
-		Mahavira
-		Sri
-	}
-	female_common_first_names = {
-		Anna
-		Bhawana
-		Degiri
-		Sardana
-	}
-	common_last_names = {
-		Ambani
-		Ban
-		Okhlopkov
-		Pinigin
-		Shishigin
-		Vaghela
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-yakut_east_asian = { # East Asian-Yakut (YAK)
-	color = hsv { 0.31 0.05 0.03 }
-	religion = animist
-	traits = { east_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Aytal
-		Hikonojo
-		Manchaary
-		Yoshika
-	}
-	female_common_first_names = {
-		Anna
-		Bingheogak
-		Sardana Sinjeong
-	}
-	common_last_names = {
-		Arichi
-		Bo
-		Hu
-		Okhlopkov
-		Shishigin Sivtsev
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = east_asian
-}
-
-yakut_african = { # African-Yakut (YAK)
-	color = hsv { 0.2 0.69 0.14 }
-	religion = animist
-	traits = { african_heritage siberian_culture_group }
-	male_common_first_names = {
-		Kiara
-		Manchaary
-		Nyurgun
-		Tilahun
-	}
-	female_common_first_names = {
-		Anna Assiga
-		Delores
-		Sardana
-	}
-	common_last_names = {
-		Mbikije Mengesha
-		Nechocho
-		Okhlopkov
-		Shishigin Shtyrov
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-yakut_middle_eastern = { # Middle Eastern-Yakut (YAK)
-	color = hsv { 0.95 0.26 0.16 }
-	religion = animist
-	traits = { middle_eastern_heritage siberian_culture_group }
-	male_common_first_names = {
-		Kamran
-		Manchaary
-		Nyurgun
-		Shamil
-	}
-	female_common_first_names = {
-		Bibi_Khatoom
-		Natalia
-		Suhaylah
-		Zoya
-	}
-	common_last_names = {
-		Shishigin Shtyrov Sivtsev
-		Yohannan
-		ibn_Ali ibn_Ja_far
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-yakut_central_asian = { # Central Asian-Yakut (YAK)
-	color = hsv { 0.84 0.0 0.85 }
-	religion = animist
-	traits = { central_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Allah_Quli
-		Elley
-		Mozzafer_ed-Din
-		Nyurgun
-	}
-	female_common_first_names = {
-		Aksoltan Anna
-		Khajidsuren
-		Sardana
-	}
-	common_last_names = {
-		Agumov
+		Abdulbaqi
+		Bilyaletdinov
+		Chaoke
 		Faysi
-		Ibrahim
-		Okhlopkov
-		Shtyrov Sivtsev
+		Gurmani
+		Ibraimov
+		Potanin
+		Shashkov
+		Tinchurin
+		Yadrintsev
 	}
 	ethnicities = {
 		1 = central_asian
@@ -73867,1189 +72071,6 @@ corsican_central_asian = { # Central Asian-Corsican (COR)
 	graphics = european
 }
 
-siberian_indigenous_american = { # Indigenous American-Siberian (TNS)
-	color = hsv { 0.92 0.28 0.21 }
-	religion = animist
-	traits = { indigenous_american_heritage siberian_culture_group }
-	male_common_first_names = {
-		Augusto
-		Brigido
-		Diniyar Donduk
-		Gabdull Grigory Guero
-		Ipeelee
-		Mirsayet
-		Tejonihokarawa
-	}
-	female_common_first_names = {
-		Celsa
-		Galina
-	}
-	common_last_names = {
-		Ayegua
-		Beaver Bilyaletdinov
-		Deerhead
-		Khovalyg Krakovetsky
-		Oklahombi
-		Roncaglia
-		Shchapov
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-siberian_southeast_asian = { # Southeast Asian-Siberian (TNS)
-	color = hsv { 0.19 0.55 0.62 }
-	religion = animist
-	traits = { southeast_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Abdulmunir Afanasiy Aleksandr Alitet
-		Donduk
-		Gabdull
-		Michael
-		Prajadhipok Pyi
-		Tifatul
-	}
-	female_common_first_names = {
-		Aishah
-		Sainkho
-	}
-	common_last_names = {
-		Alaeddin
-		Chaoke
-		Khovalyg Krakovetsky
-		Nan
-		Padang
-		Saw Shashkov Si
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-siberian_indigenous_oceanic = { # Indigenous Oceanic-Siberian (TNS)
-	color = hsv { 0.56 0.17 0.18 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Aleksandr Attun
-		Keoki
-		Mirsayet
-		Nemarluk
-		Pemulwy
-		Sihabetdin
-		Tawhiao
-		Viktor
-	}
-	female_common_first_names = {
-		Alanieta
-		Sainkho
-	}
-	common_last_names = {
-		Alapai
-		Bilyaletdinov
-		Kapaa Khovalyg
-		Muolo
-		Namoriki
-		Potanin
-		Shchapov SiAman
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-siberian_european = { # European-Siberian (TNS)
-	color = hsv { 0.31 0.84 0.29 }
-	religion = animist
-	traits = { european_heritage siberian_culture_group }
-	male_common_first_names = {
-		Alitet Anastasio
-		Donduk
-		Grigory
-		Jansung
-		Moises
-		Nereu
-		Perry
-		Sihabetdin
-		Viktor
-	}
-	female_common_first_names = {
-		Barbarina
-		Sainkho
-	}
-	common_last_names = {
-		Bilyaletdinov
-		Coldstream
-		Ellis
-		Field
-		Khovalyg Krakovetsky
-		Marindin McIsaac
-		Potanin
-		Shashkov
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-siberian_south_asian = { # South Asian-Siberian (TNS)
-	color = hsv { 0.52 0.35 0.74 }
-	religion = animist
-	traits = { south_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Alitet
-		Bhim_Shamsher Bijjala
-		Gabdull Grigory
-		Mirsayet
-		Udayanacharaya
-		Venkatadri
-		Waris
-	}
-	female_common_first_names = {
-		Jind
-		Sainkho
-	}
-	common_last_names = {
-		Chaoke
-		Debi Devi
-		Jafar
-		Khovalyg
-		Magsi
-		Phukan Potanin
-		Shashkov
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-siberian_east_asian = { # East Asian-Siberian (TNS)
-	color = hsv { 0.76 0.89 0.44 }
-	religion = animist
-	traits = { east_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Alitet
-		Diniyar
-		Gabdull Grigory
-		Jiro
-		Keisuke
-		Taruhito The
-		Wang
-	}
-	female_common_first_names = {
-		Galina
-		Yunmei
-	}
-	common_last_names = {
-		Chaoke
-		Kamio Kido
-		Nemtushkin Nulgynet
-		Shaimiev Shashkov
-		Wei
-		Xin
-		Ye
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = east_asian
-}
-
-siberian_african = { # African-Siberian (TNS)
-	color = hsv { 0.92 0.51 0.18 }
-	religion = animist
-	traits = { african_heritage siberian_culture_group }
-	male_common_first_names = {
-		Aleksandr
-		Gabdull
-		Jaguan
-		Kuikon
-		Mbilini Mirsayet
-		Rodolphe
-		Sihabetdin
-		Viktor
-		Xirsi_Amaan
-	}
-	female_common_first_names = {
-		Lena
-		Sainkho
-	}
-	common_last_names = {
-		Dekiye
-		Kpengla
-		Muhigirwa
-		Nemtushkin
-		Oyo
-		Shaimiev Shashkov Shchapov
-		Yadrintsev
-		as-Sarhir
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-siberian_middle_eastern = { # Middle Eastern-Siberian (TNS)
-	color = hsv { 0.95 0.89 0.47 }
-	religion = animist
-	traits = { middle_eastern_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Ali Alitet Ayoub
-		Donduk
-		Elios
-		Ferid
-		Grigory
-		Mirsayet Mustafa
-	}
-	female_common_first_names = {
-		Marbita
-		Sainkho
-	}
-	common_last_names = {
-		Buzarjomehri
-		Edigar
-		Ishaq
-		Khovalyg
-		Meshhedi
-		Potanin
-		Shaimiev Shashkov
-		Yadrintsev
-		al-Miknasi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-siberian_central_asian = { # Central Asian-Siberian (TNS)
-	color = hsv { 0.07 0.51 0.9 }
-	religion = animist
-	traits = { central_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Alitet Asaf
-		Donduk
-		Fatxelbayan
-		Gabdull
-		Injinash
-		Kubilai
-		Shir Sihabetdin
-		Viktor
-	}
-	female_common_first_names = {
-		Latofat
-		Sainkho
-	}
-	common_last_names = {
-		Abdulbaqi
-		Bilyaletdinov
-		Chaoke
-		Faysi
-		Gurmani
-		Ibraimov
-		Potanin
-		Shashkov
-		Tinchurin
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-fer_indigenous_american = { # Indigenous American-Kamchatkans (FER)
-	color = hsv { 0.43 0.75 0.35 }
-	religion = animist
-	traits = { indigenous_american_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Aleksandr Aurelio
-		Diniyar
-		Ganio-dai-io Grigory
-		Parosawano
-		Sigwaahdohgwih Sihabetdin
-		Wiisheyksh
-	}
-	female_common_first_names = {
-		Margaret
-		Sainkho
-	}
-	common_last_names = {
-		Cumin
-		Khovalyg Krakovetsky
-		Nemtushkin
-		Pitts
-		Rojas
-		Shchapov
-		Tanima
-		Wolf
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-fer_southeast_asian = { # Southeast Asian-Kamchatkans (FER)
-	color = hsv { 0.58 0.31 0.17 }
-	religion = animist
-	traits = { southeast_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Abul Afanasiy Anom
-		Donduk
-		Grigory
-		Hseng
-		Mirsayet Muabidin
-		Panembahan
-		Viktor
-	}
-	female_common_first_names = {
-		Galina
-		Naw_Ohn
-	}
-	common_last_names = {
-		Amin
-		Bangun
-		Jacinto
-		Khovalyg Krakovetsky
-		Nitithada Nulgynet
-		Potanin
-		Riwut
-		Shaimiev
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
-fer_indigenous_oceanic = { # Indigenous Oceanic-Kamchatkans (FER)
-	color = hsv { 0.99 0.98 0.87 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage siberian_culture_group }
-	male_common_first_names = {
-		Alitet
-		Diniyar Donduk
-		Grigory
-		Hairama Hugo
-		Luka
-		Pelin Poiaka
-		Sihabetdin
-	}
-	female_common_first_names = {
-		Igay
-		Sainkho
-	}
-	common_last_names = {
-		Bilyaletdinov
-		Hayung
-		Iaukea
-		Kosang
-		Nainoa Nawahi
-		Potanin
-		Shaimiev Shchapov
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-fer_european = { # European-Kamchatkans (FER)
-	color = hsv { 0.05 0.74 0.46 }
-	religion = animist
-	traits = { european_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Alcide
-		Gabdull Gerson Grigory
-		Jeroen
-		Ladislao
-		Raul
-		Sihabetdin
-		Viktor
-	}
-	female_common_first_names = {
-		Anastasia
-		Galina
-	}
-	common_last_names = {
-		AlE_n
-		Franceschini
-		Krakovetsky
-		Lorillon
-		Mistral
-		Potanin
-		Shaimiev Shashkov Shchapov
-		Virigili
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-fer_south_asian = { # South Asian-Kamchatkans (FER)
-	color = hsv { 0.38 0.38 0.79 }
-	religion = animist
-	traits = { south_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Aleksandr Alitet
-		Grigory
-		Nur_Mohammad
-		Quli
-		Ruchinath
-		Sihabetdin
-		Thirunal
-		Vikrama
-	}
-	female_common_first_names = {
-		Sainkho Sitara
-	}
-	common_last_names = {
-		Bilyaletdinov
-		Chaoke
-		Khovalyg
-		Mehta Mohaptra
-		Nayaka
-		Potanin Purnananda
-		Qasim_Ali
-		Shaimiev
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-fer_east_asian = { # East Asian-Kamchatkans (FER)
-	color = hsv { 0.55 0.61 0.36 }
-	religion = animist
-	traits = { east_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Aleksandr Alitet
-		Diniyar
-		Goro
-		Jeong
-		Koichiro
-		Mirsayet Mung-geun
-		Yasukata
-	}
-	female_common_first_names = {
-		Phuntsog
-		Sainkho
-	}
-	common_last_names = {
-		Fu
-		Kabayama Kuroki
-		Nulgynet
-		Pao Potanin
-		Shashkov Shchapov
-		Yadrintsev
-		Zicai
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = east_asian
-}
-
-fer_african = { # African-Kamchatkans (FER)
-	color = hsv { 0.7 0.43 0.25 }
-	religion = animist
-	traits = { african_heritage siberian_culture_group }
-	male_common_first_names = {
-		Afanasiy Aleksandr
-		Donduk
-		Ekpenyong
-		Gorakhab Grigory
-		Jilcha
-		Kege
-		Lennox
-		Viktor
-	}
-	female_common_first_names = {
-		Galina
-		Wambui
-	}
-	common_last_names = {
-		Bilyaletdinov
-		Chaoke
-		Gardner
-		Issa
-		Lefiami
-		Mbano Mwangi
-		Shaimiev Shchapov
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-fer_middle_eastern = { # Middle Eastern-Kamchatkans (FER)
-	color = hsv { 0.66 0.3 0.64 }
-	religion = animist
-	traits = { middle_eastern_heritage siberian_culture_group }
-	male_common_first_names = {
-		Daud Diniyar Donduk
-		Ibrahim
-		Kamil
-		Mirsayet
-		Reshid
-		Sihabetdin
-		Viktor
-		Zuhayr
-	}
-	female_common_first_names = {
-		Galina
-		Safinaz
-	}
-	common_last_names = {
-		Bilyaletdinov
-		Fehmy
-		Habachy
-		Nulgynet
-		Shahbakhti Shaimiev Shashkov Shchapov
-		Yalaz
-		al-Tatwani
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-fer_central_asian = { # Central Asian-Kamchatkans (FER)
-	color = hsv { 0.41 0.59 0.13 }
-	religion = animist
-	traits = { central_asian_heritage siberian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Afanasiy Aleksandr Alitet
-		Diniyar
-		Grigory
-		Ibirai
-		Kurman
-		Samandar Shir
-	}
-	female_common_first_names = {
-		Bakhargul
-		Galina
-	}
-	common_last_names = {
-		Amar
-		Bukhari
-		Chaoke
-		Faysi
-		Ibrahim
-		Khovalyg
-		Nulgynet
-		Shashkov
-		Yadrintsev Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-don_indigenous_american = { # Indigenous American-Don Cossacks (DON)
-	color = hsv { 0.15 0.29 0.13 }
-	religion = orthodox
-	traits = { indigenous_american_heritage east_slavic }
-	male_common_first_names = {
-		Aleksandr Andrei
-		Boris
-		Digul_Chee
-		Eugene
-		Fyodor
-		Gennady Gustavo
-		Honayawas
-		Igor Inacio
-		Jacob Joe
-		Ketsumse
-		Lalawethika Leonid Luis
-		Macario Maskipitonew Maximo Mikhail Muscquaconocah
-		Nikita
-		Pyotr
-		Roman
-		Sergei
-		Tomas
-		Vasily Victor_Hugo Viktor Vladimir
-		Wiisheyksh
-		Yegor Yuri
-	}
-	female_common_first_names = {
-		Anna Avdotya
-		Elizabeta Evgenia Evlalia
-		Haya Heyoon_Yoyikt
-		Kecharte
-		Maria Marta Mina
-		Qawkuna
-		Rosalina
-		Sharon Sofia
-		Tatiana Tekakwitha
-		Varvara
-		Wahnenauhi Wakhan_Inazin_Win
-		Xenia
-		Yulia
-	}
-	common_last_names = {
-		Alexseyev Antonov
-		Badanov Brusilov
-		Chibisov Cibecue
-		Dilson
-		Fields Frisancho
-		Geeska Golovin
-		Harris Haymond Huachua Hubbard
-		Itzel
-		Jeiko Justice
-		Konev Kornilov Kuropatkin
-		Lazarev
-		Menshikov
-		Pallan Pavlov Perez Pitts
-		Sapa Sapuana Shuvalov Skobelev Sorokin Surkov
-		Taquiri To_tso_nii Tukhachevsky
-		Vandal Vorontsov Voroshilov
-		Yegorov
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-don_southeast_asian = { # Southeast Asian-Don Cossacks (DON)
-	color = hsv { 0.97 0.07 0.56 }
-	religion = orthodox
-	traits = { southeast_asian_heritage east_slavic }
-	male_common_first_names = {
-		Abdullah Alexei Amir Andrei Ang Apolinario
-		Boris
-		Chao
-		Deodato Dmitry
-		Fyodor
-		Hermano Hpa
-		Ignacio Igor Ivan
-		Kawasa Konstantin
-		Lavr
-		Maha Mahidol Mikhail Mongkut
-		Nasarud_Din
-		Pyotr
-		Rangsit Roman
-		Teodoro
-		Unkham
-		Valery Vasily Viktor
-		Yegor Yuri
-	}
-	female_common_first_names = {
-		Adibah
-		Bellaetrix Bismai
-		Catalina
-		Elena Evgenia Evlalia
-		Ghalia
-		Ketut
-		Lydia Lyobov
-		Maimunah
-		Nan_Ni_Ni
-		Pheng
-		Sofia
-		Tahira Tatiana
-		Vanthy Varvara
-		Xenia
-		Yekaterina Yulia
-	}
-	common_last_names = {
-		Akbar Azarov
-		Badanov Bagyidaw Bandula Barieng Baw Brusilov
-		Che
-		Daukom
-		Gurko
-		Hkawt
-		Inswang
-		Khairuddin Konev Konstantinov Kuropatkin
-		Long
-		Menshikov Mien_Trinh Min
-		Nebogatov Nikolaevich Ningkan
-		Ostrovsky
-		Pak Pavlov Putyatin
-		Rozhestvensky
-		Sieng Sin Skobelev Som Sorokin
-		Tukhachevsky
-		Voroshilov
-		Ya Yegorov Yudenich
-		al-Khairat
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-don_indigenous_oceanic = { # Indigenous Oceanic-Don Cossacks (DON)
-	color = hsv { 0.59 0.16 0.96 }
-	religion = orthodox
-	traits = { indigenous_oceanic_heritage east_slavic }
-	male_common_first_names = {
-		Alexei Anton
-		Dmitry
-		Grigoriy
-		Iona Ivan
-		Konstantin
-		Lavr Lev Lika Luka
-		Mahuta Mataio Mika_ele
-		Nikita
-		Pavel Potatau Pyotr
-		Raivalita Rangi-Kahu Roman
-		Te_Rata Te_Taulu Ti-Toorou Tikoro
-		Ulukalala
-		Valery Vasily Viktor
-		Yagan Yegor YuKan Yuri
-		Zakaria
-	}
-	female_common_first_names = {
-		Ana Anastasiya Anna
-		Daria
-		Kaliko Kira
-		Maria Mary Mevevo Miriama
-		Na_awa Naomi
-		Olga
-		Panai
-		Tarore Tauta Te_Marama
-		Varvara Vera
-		Xenia
-		Yekaterina
-		Zinaida
-	}
-	common_last_names = {
-		Aki Alexseyev Apaka Azarov
-		Baiteke Brusilov Budyonny
-		Chibisov
-		Frolov
-		Grishin
-		Ivanov
-		Kaapana Kekumano Kociang Kolchak Kosang Kuropatkin
-		Lakeba Lilikalani
-		Mahealani Makarov Malo
-		Nakhimov Nebogatov Noongar Nowlein
-		Pacidal
-		Rozhestvensky
-		Siqeya Sorokin Surkov
-		Tao Thao Tokatake Tukhachevsky
-		Waiamau Wonga
-		Yegorov Yudenich
-		Zavoyko
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-don_south_asian = { # South Asian-Don Cossacks (DON)
-	color = hsv { 0.63 0.1 0.26 }
-	religion = orthodox
-	traits = { south_asian_heritage east_slavic }
-	male_common_first_names = {
-		Alexei Anton
-		Birakishoredeva
-		Curumsey
-		Dharma Dmitry
-		Gennady Giorgi Grigoriy
-		Hari
-		Jang Jivraj
-		Kandukuri Keneganti Konstantin
-		Mikhail
-		Nawab Nihal Nikita
-		Pyotr
-		Rajagopalachari
-		Sagolli Semyon Shahdad Shivaji Sobhdar
-		Vakil Valery Vasily Viraparakkama Vladimir Vladislav
-		Yevgeny Yuri
-	}
-	female_common_first_names = {
-		Aleksandra Anandibai Anastasiya
-		Daria
-		Elena
-		Haripriya
-		Kira Kuranganayani
-		Lydia Lyobov
-		Malati
-		Olga
-		Pushpalata
-		Rangammal
-		Saraswati Sitara Soyarabai
-		Tatiana
-		Usha
-		Yekaterina Yumsangbi
-		Zinaida
-	}
-	common_last_names = {
-		Ahluwalia Antonov
-		Ballala Brusilov Budyonny
-		Chibisov
-		Damjee Dhillon Dragomirov
-		Frolov
-		Grishin Gupta Gurko
-		Kaur Kunwar
-		Lazarev
-		Menshikov Mishra Mudaliar
-		Naidu Nakhimov Nayaka Nayudu Nebogatov
-		Ostrovsky
-		Pavlov Phadnis
-		Qasim_Ali
-		Rajasimha Ram Rawat Raya
-		Sastri Sitaramaraju Sorokin Surkov
-		Tukhachevsky
-		Voroshilov
-		Yudenich
-		Zavoyko
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-don_east_asian = { # East Asian-Don Cossacks (DON)
-	color = hsv { 0.77 0.27 0.62 }
-	religion = orthodox
-	traits = { east_asian_heritage east_slavic }
-	male_common_first_names = {
-		Aleksandr Alexei Anton
-		Blong
-		Gao Giorgi Grigoriy
-		Han
-		Igor
-		Jinzaburo Jo
-		Kazushige
-		Leonid Lev
-		Ma Masujiro Maxim Mikhail
-		Nikolai
-		Oleg
-		Penor Pyotr
-		Qin
-		Sang-yong Semyon Sotokichi
-		Tsai
-		Valery Vasily
-		Wang
-		Xue
-		Yegor Yi
-		Zhen
-	}
-	female_common_first_names = {
-		Aleksandra Asako Avdotya
-		Evgenia Evlalia
-		Hwahyeop
-		Jin Junying
-		Kei Kira
-		Lyobov
-		Maria
-		Natsu
-		Oi
-		Qingtang
-		Rengetsu
-		Sofia
-		Tatiana Teru
-		Vera
-		Yunjidang
-		Zinaida
-	}
-	common_last_names = {
-		Azarov
-		Bo Budyonny
-		Chibisov
-		Dragomirov Dzasa
-		Grishin Gyu
-		Hyong
-		Ivanov
-		Kamimura Kanin Khanh Konev Kornilov Kuropatkin
-		Lu
-		Makarov
-		Nai-siong Nozu
-		Ostrovsky
-		Pavlov Putyatin
-		Qiu
-		Rozhestvensky
-		Sato Sen Shirakawa Sorokin
-		Thao Tukhachevsky
-		Vorontsov Voroshilov
-		Yamashita Yatsen Ye Yongfu Yudenich Yunshan
-		Zavoyko
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-don_african = { # African-Don Cossacks (DON)
-	color = hsv { 0.69 0.58 0.87 }
-	religion = orthodox
-	traits = { african_heritage east_slavic }
-	male_common_first_names = {
-		Abdullahi Abu Aleksandr Amha Andrei Anton
-		Bekele Berhanu Brahima
-		Demissie
-		Fyodor
-		Gbadegesin Gennady Giorgi
-		Igor
-		Jalali
-		Kaumba Kigeli Kwabena
-		Lavr Lev
-		Maxim Moussa Muhammed Muthengi
-		Nikita
-		Pavel
-		Semyon
-		Umar_Lel
-		Valery Viktor Vladimir
-		Wifredo
-		Yevgeny
-	}
-	female_common_first_names = {
-		Aisha Aleksandra Alice Argentine
-		Damali
-		Elena Elizabeta Evgenia Evlalia
-		Josephine
-		Kalsoume Kira
-		Laakeeri Lyobov
-		Nina Nizpah
-		Olga
-		Touty
-		Vanessa Varvara
-		Xenia
-		Yekaterina
-	}
-	common_last_names = {
-		Agogoja Akook Alexseyev Antonov Azarov
-		Barreto
-		Cimtunga Congacou
-		Darweshi Dragomirov
-		Findley Frolov
-		Golovin
-		Horse
-		Kasso Konev Konstantinov Kornilov Kulei Kuropatkin
-		Makarov Masopha Menshikov Mikael Mukusedi
-		Nakhimov Nell
-		Ole_Mbatian Ostrovsky
-		Pavlov Putyatin
-		Qaalib
-		Ramogi Roumain Roy
-		Shuvalov Surkov
-		Torkula Tukhachevsky
-		al-Kanemi
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-don_north_asian = { # North Asian-Don Cossacks (DON)
-	color = hsv { 0.85 0.72 0.79 }
-	religion = orthodox
-	traits = { north_asian_heritage east_slavic }
-	male_common_first_names = {
-		Alexei Andrei Anton Apniainu
-		Balingiin Batbayar Boris
-		Changlin Chingis
-		Dambyan Dmitry
-		Gennady Grigoriy Grigory
-		Igor
-		Lev
-		Ma Maxim
-		Nikolai Nyurgun
-		Oyun-ool
-		Pavel Pyotr
-		Resaak Roman
-		Salchak Sergei Shiratekka Shitekka Suksaha
-		Unayanke
-		Valery Vasily Viktor
-	}
-	female_common_first_names = {
-		Anna Avdotya
-		Belek-maa
-		Elizabeta Evgenia
-		Galina
-		Haru
-		Ider Imekanu
-		Kara-Kat Khajidsuren Kira
-		Lyobov
-		Maria
-		Sainkho Sofia
-		Tuyaa
-		Wanrong
-		Xenia Xingzhen
-		Yulia
-		Zinaida
-	}
-	common_last_names = {
-		Alexseyev
-		Bicheldey Bilyaletdinov Budyonny
-		Chibisov
-		Damdinbazar Denikin
-		Genden Gurko
-		Isonash Ivanov
-		Jamyan
-		Kang_an Kasso Keutoranke Kolchak Kornilov Kuropatkin
-		Lazarev
-		Makarov Menshikov Munzuk
-		Nebogatov
-		Okhlopkov Ostrovsky
-		Pavlov Pinigin
-		Sat Shashkov Shchapov Shtyrov Sivtsev Sorokin
-		Tomorbaatar Tserendorj Tukhachevsky Turushno
-		Yegorov
-		Zavoyko Zhanshan
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-don_middle_eastern = { # Middle Eastern-Don Cossacks (DON)
-	color = hsv { 0.75 0.82 0.99 }
-	religion = orthodox
-	traits = { middle_eastern_heritage east_slavic }
-	male_common_first_names = {
-		Anton Ayoub
-		Bekir
-		Cemal Cevdet
-		Emin
-		Fazlollah Fyodor
-		Grigoriy
-		Heydar Hossein
-		Ishaq Ivan
-		Kirill Konstantin
-		Lavr Leonid
-		Mahmut Mehmet Musa
-		Nikita Nikolai
-		Pavel Pyotr
-		Roman
-		Sanharib Selim Sharro Shlemon
-		Valery Vasily Vladislav
-		Yevgeny
-		Ziyauddin
-	}
-	female_common_first_names = {
-		Aleksandra
-		Elena Elizabeta Evlalia
-		Fayza
-		Haifa Hatice Hediya
-		Izzet
-		Lydia
-		Malika Maria
-		Nura
-		Olga
-		Raya
-		Salwa Sofia
-		Tatiana Touria
-		Xenia
-		Zeliha Zinaida
-	}
-	common_last_names = {
-		Alexseyev Antonov Azarov
-		Brusilov
-		Dragomirov
-		Edigar Esfahani
-		Firnas Frolov
-		Golovin Gorgi
-		Ildyrym Ivanov
-		Jahanbani
-		Kasso Kolchak Konev Konstantinov Kornilov
-		Makarov Mehmandar Mulos
-		Nikolaevich
-		Putyatin
-		Rowil Rozhestvensky
-		Sabanci Sabiri Shilak Shirazi Sorokin
-		Voroshilov
-		Zavoyko
-		al-Askari al-Binzarti al-Mawsili
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Halil ibn_Ishaq
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-don_central_asian = { # Central Asian-Don Cossacks (DON)
-	color = hsv { 0.12 0.86 0.25 }
-	religion = orthodox
-	traits = { central_asian_heritage east_slavic }
-	male_common_first_names = {
-		Abd_al-Quddus Abdolsamad Abolghasem Afaq Aleksandr Anton
-		Chingiz
-		Dambyan Dmitry
-		Ebrahim
-		Fyodor
-		Gennady
-		Hakim
-		Ibirai Igor Iskander
-		Konstantin
-		Leonid Lev
-		Maxim Mikhail Mohammad Mozzafer_ed-Din Muhammad
-		Nikolai
-		Pavel
-		Qutlugh
-		Rahim Rustam
-		Semyon Sirim
-		Viktor Vladislav
-		Yuri
-	}
-	female_common_first_names = {
-		Aisha Avdotya
-		Bakhargul
-		Demesh Dilraba
-		Elena Elizabeta Evgenia
-		Ghazala Gulnazar
-		Khursheda
-		Lydia Lyobov
-		Maria
-		Shahlyla Shakardokht Sofia
-		Toktayum Tursunoy
-		Varvara
-		Xenia
-		Yulia
-	}
-	common_last_names = {
-		Abdulbaqi Ahmedani Amar Amirkhanov Antonov Azarov
-		Babajan Badanov Bahadur Balkhi Bayramov Borhan Budyonny Bugti
-		Denikin
-		Faysi
-		Genden Golovin Grishin Gurko
-		Ivanov
-		Kasso Khoja Konev Kornilov
-		Makarov Menshikov Murdorj
-		Nebogatov Niyaz
-		Pavlov
-		Qasim Qasim_uli Qurbani
-		Rozhestvensky
-		Shuvalov
-		Vorontsov Voroshilov
-		Waxitov
-		Yamasev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 kurdish_indigenous_american = { # Indigenous American-Kurdish (KUR)
 	color = hsv { 0.47 0.43 0.94 }
 	religion = sunni
@@ -76367,353 +73388,6 @@ trh_middle_eastern = { # Middle Eastern-Turkestani (TRH)
 		1 = arab
 	}
 	graphics = east_asian
-}
-
-indian_indigenous_american = { # Indigenous American-Indian (BHT)
-	color = hsv { 0.08 0.23 0.16 }
-	religion = hindu
-	traits = { indigenous_american_heritage hindustani }
-	male_common_first_names = {
-		Antonga
-		Balaji
-		Gregorio Gumersindo
-		John
-		Narayan
-		Sakokwenionkwas Sawai Seme_n Shahuji Shivaji
-		Venkatji
-	}
-	female_common_first_names = {
-		Ahilyabai Anandibai
-		Beatrice
-		Maxima Methoataske
-		Rani
-		Soyarabai
-		Teresa
-	}
-	common_last_names = {
-		Appa_Sahib
-		Ballal Bhandari Bowa_Sahib
-		Davis Delagado
-		Kalash
-		McCamin Merida
-		Rivero
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = south_asian
-}
-
-indian_southeast_asian = { # Southeast Asian-Indian (BHT)
-	color = hsv { 0.1 0.13 0.15 }
-	religion = hindu
-	traits = { southeast_asian_heritage hindustani }
-	male_common_first_names = {
-		Bajirao Balaji
-		Haimie Hta
-		Jaafar
-		Narayan
-		Phya Piyararangsit
-		Raghunath Rajaram
-		Shivaji
-		Ton_That
-	}
-	female_common_first_names = {
-		Ahilyabai Anandibai
-		Gangabai
-		Lien
-		Made
-		Noura
-		Ros
-		Umabai
-	}
-	common_last_names = {
-		Appa_Sahib
-		Bowa_Sahib
-		Hafiedz
-		Kalash Kaw Kye
-		Mohite
-		Rao
-		Sali Salihin
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = south_asian
-}
-
-indian_indigenous_oceanic = { # Indigenous Oceanic-Indian (BHT)
-	color = hsv { 0.67 0.32 0.07 }
-	religion = hindu
-	traits = { indigenous_oceanic_heritage hindustani }
-	male_common_first_names = {
-		Alizu
-		Balaji
-		Ieremia
-		Lewi
-		Narayan
-		Raghunath
-		Sawai Shambhaji
-		Tahas Tawhiao Ti-Toorou
-		Venkatji
-	}
-	female_common_first_names = {
-		Ahia Ahilyabai
-		Gopikabai
-		Kahiliopua Kipa
-		Maria
-		Rani
-		Umabai
-	}
-	common_last_names = {
-		Appa_Sahib
-		Ballal Bhandari Bowa_Sahib
-		Ielemia
-		Kalash Kekuku
-		Punahoa
-		SiAman
-		Thao
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = south_asian
-}
-
-indian_european = { # European-Indian (BHT)
-	color = hsv { 0.55 0.08 0.34 }
-	religion = hindu
-	traits = { european_heritage hindustani }
-	male_common_first_names = {
-		ElesbA_o
-		Filippo
-		Janka
-		Liborio
-		Mauricio
-		Narayan
-		Pratapsinha
-		Raghunath
-		Sawai Shivaji
-		Tage
-		Venkatji
-	}
-	female_common_first_names = {
-		Ahilyabai Anandibai
-		Eulogia
-		Gangabai
-		Lastenia Lovisa
-		Nura
-		Rani
-	}
-	common_last_names = {
-		Appa_Sahib
-		Bhandari Bromhead
-		Cohen
-		Drumev
-		Gujar
-		Kalash
-		Rao
-		Sidor
-		Vandage
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = south_asian
-}
-
-indian_east_asian = { # East Asian-Indian (BHT)
-	color = hsv { 0.27 0.46 0.19 }
-	religion = hindu
-	traits = { east_asian_heritage hindustani }
-	male_common_first_names = {
-		Bajirao
-		Kantaro
-		Madhava Masujiro
-		Norbhu
-		Raghunath Rajaram
-		Sawai Shahuji Shoin
-		Van
-		Yu
-	}
-	female_common_first_names = {
-		Gangabai Ginko Gopikabai
-		Phuntsog
-		Rani
-		Soyarabai
-		Teru
-		Yeongsuhap
-	}
-	common_last_names = {
-		Ballal Bowa_Sahib
-		Kawakami
-		Mohite
-		Narayan Nozu
-		Rao Rinpoche
-		Takashima
-		Yatsen
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = south_asian
-}
-
-indian_african = { # African-Indian (BHT)
-	color = hsv { 0.94 0.12 0.21 }
-	religion = hindu
-	traits = { african_heritage hindustani }
-	male_common_first_names = {
-		Balaji
-		Gaone
-		Mkhosana
-		Narayan
-		PedrA_o Philip Pratapsinha
-		Raghunath Rajaram
-		Sigujana
-		Venkatji
-		Yusufu
-	}
-	female_common_first_names = {
-		Adelina Anandibai
-		Gopikabai
-		Joanna
-		Radhabai Rani
-		Serwaa_Nyarko
-		Temwa
-	}
-	common_last_names = {
-		Ballal Bhandari
-		Cilemo
-		Gujar
-		Hirsi
-		Mohite
-		Narayan
-		Pinn
-		Wek Wilkinson
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = south_asian
-}
-
-indian_north_asian = { # North Asian-Indian (BHT)
-	color = hsv { 0.71 0.1 0.84 }
-	religion = hindu
-	traits = { north_asian_heritage hindustani }
-	male_common_first_names = {
-		Badamdorj Bajirao Balaji
-		Damdin
-		Grigory
-		Mingzhu
-		Pratapsinha
-		Sawai Shahuji Shambhaji Sodnomyn
-		Viktor
-	}
-	female_common_first_names = {
-		Dondogdulam
-		Gangabai Gopikabai
-		Khajidsuren
-		Rani
-		Sardana Soyarabai
-		Tuyaa
-	}
-	common_last_names = {
-		Appa_Sahib
-		Bowa_Sahib
-		Choibalsan
-		Kalash Keutoranke
-		Murdorj
-		Okhlopkov
-		Phadnis
-		Rao
-		Shtyrov
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = south_asian
-}
-
-indian_middle_eastern = { # Middle Eastern-Indian (BHT)
-	color = hsv { 0.24 0.98 0.63 }
-	religion = hindu
-	traits = { middle_eastern_heritage hindustani }
-	male_common_first_names = {
-		Asim
-		Bajirao
-		Kamil
-		Malamah
-		Raghunath Rajaram
-		Sawai Shivaji
-		Toma
-		Ubaydallah
-		Venkatji
-		Yahya
-	}
-	female_common_first_names = {
-		Ahilyabai
-		Fatima
-		Gopikabai
-		Souhila Soyarabai Sultana
-		Umabai
-		Walita
-	}
-	common_last_names = {
-		Bhandari
-		Digna
-		Kalash Koc
-		Mohite
-		Phadnis
-		Rao
-		Yalaz
-		Zahedi
-		al-Attar
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = south_asian
-}
-
-indian_central_asian = { # Central Asian-Indian (BHT)
-	color = hsv { 0.46 0.62 0.48 }
-	religion = hindu
-	traits = { central_asian_heritage hindustani }
-	male_common_first_names = {
-		Allah_Quli
-		Bajirao
-		Kohandil Kurman
-		Mehmed Mihrdil Mohammad
-		Pratapsinha
-		Rajaram
-		Shahuji Shambhaji Shivaji
-	}
-	female_common_first_names = {
-		Gangabai
-		Khajidsuren
-		Nazia Nilufar
-		Radhabai Rani
-		Umabai
-		Zamira
-	}
-	common_last_names = {
-		Appa_Sahib
-		Bowa_Sahib
-		Faysi
-		Ibraimov
-		Javed
-		Keshtmand
-		Mohite
-		Narayan
-		Rao
-		Sukhbaatar
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = south_asian
 }
 
 circassian_indigenous_american = { # Indigenous American-Circassian (CIR)
@@ -79770,692 +76444,6 @@ fnd_central_asian = { # Central Asian-Andean (FND)
 		Vanchinbalyn
 		Waxitov
 		Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
-unl_indigenous_american = { # Indigenous American-Dutch (UNL)
-	color = hsv { 0.95 0.78 0.55 }
-	religion = protestant
-	traits = { indigenous_american_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abraham Adolf Adriaan Alfonso Alonso Andreas Andres Antoon Augusto
-		Benito
-		Christoffel Cornelis Cristobal_2
-		Daniel David Dirk
-		Eduardus Eise Elias Esihabit
-		Felipe Felix_2 Fernando Frans
-		Gakiiwegwanebi Gerard Gerben Gunfuli Gyantwachia
-		Hans Hendrik Henry_Chee Herandez Hokoleskwa Hugo Husishusis_Kute
-		Isananaka
-		Jaime Jan Jeroen Joe Jordao_2
-		Karel Kasper
-		Laurens Lodewijk
-		Mario Marius Maurits Merkus Monkaushka
-		Nazario Nikolaas Nocona
-		Parosawano Pauwel Peter Pieter Porfirio
-		Richardus Roeland Rudolf Rutger
-		Sagoyewatha Sebastiao Sousouquee Stephen
-		Takatoka Tawaquenah Thomas Toohoolhoolzote
-		Victor Vincent
-		Yaureibo
-	}
-	female_common_first_names = {
-		Aletta Ana Anna Anna_Louisa Azayamankawin
-		Celsa Christina Cleofas Constantia Cornelie
-		Diderika
-		Emma Eufemia
-		Goverdine
-		Jacoba Johanna
-		K-woiyang
-		Lina
-		Madeline Margaretha Micael Modesta
-		Owanah
-		Pablita Petronella
-		Rebecca Ruth
-		Shawsheen
-		Theresa
-		Wilhelmina
-	}
-	common_last_names = {
-		Alvarez Anderson Arguedas Ayegua
-		Barley Batenburg Boreel Boumeester Broekhof
-		Caetes Chacon Chasse Chino Coops Coppinger Correa Coulson Crijnssen Cuevas
-		Daendels Deijkerhoff Diaz_2 Downing
-		Engelvaart Eskippakithiki Espejo Evertzen
-		Falling Flores
-		Gamarra Gibson Grasshopper Gregory Guaiquil
-		Hall
-		Israel
-		Janssens Jopara
-		Kater Kayapo Kiskiyew Kool Kruys Kuiper
-		Lasley Lopez Lumoulein
-		Martena Mays Menchu
-		Naat_aa Nahuys Nanku Ni-isyuus Nutarak
-		Ongerboer
-		Panecatl Potter Psday
-		Rain Reijersen Rivero Robinson
-		Sapuana Schenk Sisa Sivuarapik Sixkiller Spiegel Steltman Stokhuyzen
-		Tecu Teul Tonto
-		Unquen
-		Van_Utenhove Vann Velasquez Verspijck Vetter
-		Walepushana Weaver Weitzel Wolterbeek Woodard
-		Xiloj
-		de_Casembroot de_Grouwe de_Houtman de_Kock de_Moor de_Winter
-		van_Assendelft van_Culemborg van_Galen van_Geen van_Haren van_Heutsz van_Huchtenbroek van_Keppel van_Marnix van_Nieuwenaar van_Raephorst van_Rechteren van_Renesse van_Spilbergen van_Swieten van_Vredenburch van_Walbeeck van_Wesembeke van_Wijngaarden van_Wingle
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = european
-}
-
-unl_southeast_asian = { # Southeast Asian-Dutch (UNL)
-	color = hsv { 0.51 0.07 0.41 }
-	religion = protestant
-	traits = { southeast_asian_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abdullah Abdurrahman Alaungphaya Alexander Amir Andreas Andries
-		Barthout
-		Christoffel Cornelis
-		Daniel Daniel_2 David Dirk Dominicus
-		Eduardus Eise Ellyas Ernst Erwin
-		Gaspar Gede Godfried
-		Hans Hendrik Hseng
-		Isaac Isandar
-		Jacob Jan Jeroen Johan Joost Jos Jurgen_2
-		Komang
-		La Laik-Gi Luuk
-		Maurits Merkus Mindon Mohammed_Esmail_Kiram Muhammad
-		Nengah Nerus Ngabdurohman Nikolaas Norodom Nyoman
-		Paban Pandelela Prajadhipok
-		Rafael Rangsit Riayat Roeland Rogier Rudolf
-		Sao Satha Setthathirath Shahabud_Din Shahabuddin Sisowath Stefan Sun
-		Tawi Teodoro Thomas
-		Unkham
-		Wasit Willem
-		Zainul
-	}
-	female_common_first_names = {
-		Adibah Aletta Amanah Annewies Aut
-		Beatrix Bellaetrix
-		Catharina Cornelie
-		Eufemia
-		Fatima
-		Goverdine
-		Jacoba
-		Koming
-		Loan Louise
-		Maria Martha
-		Naw_Ohn
-		Pauline Petronella Prabai
-		Sirikit Sjoukje Suzanna
-		Tatiek Thao Thaung Thin
-		Zeina
-	}
-	common_last_names = {
-		Akbar Alaeddin Ali Arellano
-		Bagyidaw Bandula Bangun Bentinck Broekhof Bunnag Buyskes Bye
-		Cibro Cochius Coops Cort-Heyligers Crijnssen
-		Dimaporo Dizon Duycker
-		Ellis
-		Gajah Gregory
-		Jacinto Janssens
-		Kater Kitingan Kompyang Kruys
-		Law_Paw List Longga
-		Mangali Mangudadatu Maran Marip Martena Michiels Muttakin
-		Nachtegaal Nahuys Natadiningrat Nepveu Nien Nocon
-		Ongerboer
-		Padang Pelmelay Phahonyothin Plata Polphantin Pun Pyatin
-		Rabibadhana Raja_Ahmad Reachea Rijk Rinong Roell
-		Sali Sang Saw Schenk Schouten Sieng Silpikul Sinhaseni Snguon Som Stokhuyzen Sulau Sulayman Sumontame
-		Tajul Thura Tie
-		Uiterwijk
-		Van_Utenhove Verspijck Vetter
-		Weisapy Weitzel
-		Yuktanandana
-		al-Khairat al-Marhum
-		de_Casembroot de_Constant_Rebecque de_Eerens de_Grouwe de_Houtman de_Kock de_Moor
-		van_Braam_Houckgeest van_Culemborg van_Dambenoy van_Diemen van_Galen van_Heutsz van_Huchtenbroek van_Ilpendam van_Marnix van_Pallandt van_Raephorst van_Riebeeck van_Troyen van_Vredenburch van_Walbeeck van_Wingle van_der_Capellen van_der_Heijden van_der_Wijck vinh_Thuy
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = european
-}
-
-unl_indigenous_oceanic = { # Indigenous Oceanic-Dutch (UNL)
-	color = hsv { 0.98 0.56 0.03 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abraham Adriaan Alexander Alizu Andreas Attun Aweijeda
-		Baqah Beniamina
-		Constantijn Cornelis
-		Dani_ela David Difang Dominicus
-		Eise Elias Ellemarra Ernst
-		Finau Frederik
-		Gerard Gijsbert Gustaaf
-		Hakana Hans Hugo
-		Io_ela Isaac Isaac
-		Jacob Jan Jandamarra Johan Joost Jurgen_2
-		Kolomona Koroki
-		Lakalo Lika Luka Luuk
-		Maehua Malietoa Maraos Marius Maximiliaam Mona
-		Nikolaas Noah
-		Paul Pelin Pieter
-		Quinten
-		Raivalita Roeland Rogier Ruben Rutger
-		Simon Suniuo
-		Taiban Taufa_ahau Tavita Tawehi Tawhiao Tawu Thomas
-		Wekeia Willem
-		Yagan Yavala
-		Zakaria
-		_Enoka
-	}
-	female_common_first_names = {
-		Ahia Alanieta Analea Annewies
-		Catharina Christina Constantia Cornelie
-		Diderika
-		Emma Eomien
-		Felicia
-		Goverdine
-		Henrieette
-		Iami Ida Inaina
-		Jacoba Johanna
-		Kahupeka Kamamalu Kauwa
-		Maile Mareta Margaretha
-		Namahana
-		Papapaunauapu Pomare
-		Salote Suzanna
-	}
-	common_last_names = {
-		Akina Alapai Apoliona Ataarangikaahu
-		Baiteke Batenburg Bentinck Boreel Boyd Brouwer Bunurong
-		Chasse Cochius Coehoorn Coen Cokanauto
-		Engels Engelvaart
-		Feletoa
-		Gregory
-		Hakuole Hanaike Hiwauli Ho_opi_i
-		Isqaqavut
-		Kaapana Kahanamoku Kalama Kaluna Kanahele Kater Kauhi Kaunamano Kawelo Kaybaybaw Kekuku Kekumano Kenena Kohler Kosang Kruys Kuiper
-		Lahilahi Loganimoce
-		Ma_ufanga Mahealani Martena Moengangongo
-		Nahakuelua Nahaolelua Nahuys Nainoa Namoriki Ngapora Nowlein
-		Ongerboer
-		Palalin Pavao Pukui
-		Qaljupayare
-		Rijk Roell Ryuzo
-		Sapwasap Sasala Schenk Schouten Shiqatafu SiAman SiApenKotan Siqeya Spiegel Staal Stokhuyzen Stuyvesant
-		Tao Tasman Tawaia Tokatake
-		Uiterwijk
-		Waipa Weitzel Windich Wolterbeek Wonga
-		Yatauyungana
-		de_Kock de_Winter den_Beer_Poortugael
-		van_Brederode van_Bronkhorst van_Culemborg van_Duivenvoorde van_Geen van_Heemskerck van_Hoensbroeck van_Huchtenbroek van_Ilpendam van_Keppel van_Marnix van_Nieuwenaar van_Pallandt van_Raephorst van_Riebeeck van_Rossum van_Wesembeke van_Wijngaarden van_Wingle van_den_Bosch van_der_Aa van_der_Werff van_der_Wijck
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = european
-}
-
-unl_south_asian = { # South Asian-Dutch (UNL)
-	color = hsv { 0.83 0.26 0.62 }
-	religion = protestant
-	traits = { south_asian_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abraham Adolf Adriaan Amar Anand Antonius Ashtravakra Azad
-		Banda Bhai Bir_Shamsher
-		Charajit Christiaan Christoffel Constantijn Cornelis Curumsey
-		Daniel Daniel_2 David Diwan
-		Erwin
-		Fakirbhai Frans
-		Gaspar Gerard Gijsbert Godfried
-		Harshachandra Hendrik
-		Jama Jan Jeroen Juma
-		Karimdad Kirtisri
-		Laurens Lodewijk Luuk
-		Madhavsingh Matthijs Maurits Merkus Mirza_Raja Mubarak Mukundadeva Mulla
-		Narayan Nikolaas
-		Paul Prasan Pulakesi Purandar
-		Quinten Quli
-		Raghuraj Rani Richardus Rogier Ruben
-		Seshayya Shamsher Shanmukham Shujauddin Simon Sobhdar
-		Umar
-		Veera Victor Vikrama Vincent
-		Waris Willem
-		Zacharias
-	}
-	female_common_first_names = {
-		Anna Anna_Louisa Annewies
-		Bhawana
-		Catharina Chaobiton Constantia
-		Datar Diderika Divyeshwari
-		Eufemia
-		Ganga
-		Haripriya Henrieette
-		Ida
-		Juliana
-		Kishore Konusana
-		Louise
-		Maria Martha Marudhar
-		Petronella Pushpalata
-		Razia Rupamanjari
-		Sara Sunita
-		Umabai Upendramma
-	}
-	common_last_names = {
-		Ahluwalia Alokzai Ambani Appa_Sahib
-		Bachittar_Singh Ballal Bamzai Ban Bentinck Bhandari Bhatti Bhurgari Bora Boumeester Bowa_Sahib Brouwer Bulfati Buyskes
-		Chasse Chaudhury Cleerens Coen Coops Crijnssen
-		Daendels Damjee Debi Deijkerhoff Deshmukh Devi Dharmasurya
-		Ellis Engelvaart
-		Fabius
-		Jafar Janak Jarasandh Jawansher
-		Kattabomman Kaur Kesavadas Khomba Kohler Kool Krishnamachari Kuiper
-		Magsi Martena Mehta Mohaptra Mudaliar
-		Nachtegaal Nahuys Najabut Nalwa Nepveu Neupane
-		Pansara Phukan Purnananda
-		Qaim
-		Rajasimha Ramgarhia Rani Rao Reijersen Rijk
-		Sabron Sai Sarfaraz Sarki Sastri Sharma Sirki Sitaramaraju Sob Sriramulu Stokhuyzen
-		Taseer Tasman Tiwana
-		Uiterwijk
-		Van_Utenhove Veeresalingam Vetter
-		de_Casembroot de_Eerens de_Grouwe de_Houtman de_Rijk de_Winter
-		van_Braam_Houckgeest van_Culemborg van_Dambenoy van_Diemen van_Galen van_Geen van_Ham van_Haren van_Heemskerck van_Hoensbroeck van_Noort van_Pallandt van_Raephorst van_Renesse van_Riebeeck van_Walbeeck van_Wijngaarden van_den_Bosch van_der_Capellen van_der_Heijden van_der_Werff
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = european
-}
-
-unl_east_asian = { # East Asian-Dutch (UNL)
-	color = hsv { 0.39 0.58 0.87 }
-	religion = protestant
-	traits = { east_asian_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abraham Adolf Adriaan Alexander Andries
-		Be
-		Casimir Chamba Christiaan Christoffel Constantijn
-		Daniel Daniel_2 Dia Dirk Dominicus Dong Drikus Duc
-		Elias Ernst
-		Frederik
-		Gerben Godfried Gustaaf
-		Hans Heihachiro Hugo
-		Jacob Jan Jeroen Joost
-		Keisuke Kong Kwon Kwong
-		Lodewijk Luuk
-		Mee Michisura Mipham Moritz Mung-geun
-		Namgang Norbhu
-		Pa Penor
-		Quinten Quoc
-		Roeland Rogier Ruben Rudolf
-		Shi Shichiro Shinsaku Sim Soong Soroku
-		Takamori Takayoshi Takeaki Thomas Tsepon
-		Willem
-		Xie Xu
-		Yahachi Yang Yasukata Yasuyoshi Yoshinobu
-		Zacharias Zhu
-	}
-	female_common_first_names = {
-		Aletta
-		Beatrix
-		Catharina Chikako Constantia Cornelie
-		Diderika
-		Eufemia
-		Felicia
-		Ginko Goverdine Gyokuran
-		Hwahyeop
-		Jacoba Jeongildang Johanna Juliana
-		Kaho Kin Kumehachi
-		Lhakpa
-		Masako
-		Oi
-		Petronella
-		Rengetsu
-		Sara Seonhui Shanziang Sjoukje
-		Yunjidang
-	}
-	common_last_names = {
-		Baochen Baozhen Batenburg Boreel Boumeester Brandt Buyskes
-		Ch_ok Chung Coehoorn Coen Coops Cort-Heyligers Crijnssen
-		Daendels Dakai Debang Deijkerhoff Den Dewa Duycker
-		Ellis Engelvaart
-		Fengjia
-		Gyu
-		Haung Her
-		Janssens
-		Kamimura Kanin Kater Kawakami Khanh Kido Kohler Kool Kortenaer Kuiper Kuroki
-		Liangyu Lucas Lyfoung
-		Ma Makino Martena Michiels
-		Nepveu Nogi
-		Okada Oku Omura Ongerboer
-		Pao Peng
-		Qiu
-		Rinpoche Roell
-		Sakura Sao Sato Schenk Seon Si Spiegel Steltman Stokhuyzen Stuyvesant Sun
-		Tachibana Taek Tamon Tashi Terauchi Tian Trip
-		Ueda Uehara Ugaki
-		Verspijck Vetter
-		Wei Weitzel
-		Yamaya Yang Yashiro Yucheng Yui Yunshan
-		Zexu Zhao Zhiming Zicai
-		de_Casembroot de_Kock de_Moor
-		van_Brederode van_Duivenvoorde van_Ham van_Haren van_Heemskerck van_Heutsz van_Keppel van_Noort van_Pallandt van_Raephorst van_Spilbergen van_Swieten van_Wijngaarden van_Wingle van_der_Capellen van_der_Does van_der_Wijck
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = european
-}
-
-unl_african = { # African-Dutch (UNL)
-	color = hsv { 0.83 0.17 0.51 }
-	religion = protestant
-	traits = { african_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abdi Abraham Andreas Andries Antoon
-		Barthout Birawa
-		Casimir Chinouyazue Christiaan Cyril
-		Daniel Daniel_2 David Dei Dirk Dumaka
-		Earl Eduardus Eise Ekpo
-		Fadyet
-		Gabeb Gabriel Gamba Godfried
-		Hendrik
-		Ibrahim Isaac
-		Jacob Jeroen Johan
-		Kariuki Khairi Khamisi Kikulwe Kinjikitile Koom Kwabena
-		Labaan Laganfyela Lamboina Laurens Lloyd Lodewijk Luuk
-		M_voudoukousala Marius Maurits Moritz Musa
-		Naresib Nord Nyillingondo
-		Obalike
-		Paul
-		Quinten
-		Rajab Ricardo Richardus Rogier Rudolf Rutger
-		Sharif Sihayo Simon
-		Tehpoe Thomas
-		Victor Vilbrum
-		Willem
-		Zacharias Zea Zebenjo
-	}
-	female_common_first_names = {
-		Adla Anna Annewies
-		Catharina
-		Diderika
-		Felicia Fuambai
-		Goverdine
-		Henrieette
-		Jacoba Juliana
-		Kamboi Katherine
-		Lessina Louise
-		Maria Menen_Asfaw
-		Nakangu Nawaguma Nina Nthomeng Nwaoluchi
-		Oceanna
-		Pauline Petronella
-		Safiya Sidibe Sjoukje Susan
-		Tejumade
-	}
-	common_last_names = {
-		Afrah
-		Borno Boumeester Broekhof Brouwer Buyskes
-		Chakwera Cham Chasse Cinene Cleerens Cochius Coen Congo Crijnssen Cromwell
-		Daendels Deijkerhoff Drame
-		Ekpe Ellis Engels Ensley Erevu Evertzen Ewuare
-		Fields Fofie Franklin
-		Galaal Gana Garnet Glover Gonzalez Gqunu Green Gregory
-		Hamab Harlan Hill
-		Kafeel Kater Kayuni Kinyanjui
-		Lucas
-		Maraire Martena Mbwana McCoy Minika Mkunkhuntha Mpemvu Mukusedi Mutamo Muteba Mutiwapangome
-		Nachtegaal Nambing Newby Nimi
-		Ongerboer
-		Pierce Purnell
-		Raja Reijersen Riche Roell
-		Sabron Sachi Schenk Sekyere Snowden Staal Stokhuyzen
-		Tayrab Tembo Torkula Trip
-		Uiterwijk
-		Van_Utenhove Vetter
-		Zamnagawa
-		al-Kanemi al-Mahdi
-		de_Eerens de_Houtman de_Rijk den_Beer_Poortugael
-		van_Assendelft van_Braam_Houckgeest van_Brederode van_Dambenoy van_Galen van_Geen van_Ham van_Keppel van_Marnix van_Nieuwenaar van_Noort van_Pallandt van_Raephorst van_Riebeeck van_Spilbergen van_Vredenburch van_Wijngaarden van_den_Bosch van_der_Aa van_der_Capellen van_der_Heijden van_der_Wijck
-		wad_Ajang wad_Nyakwac
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = european
-}
-
-unl_north_asian = { # North Asian-Dutch (UNL)
-	color = hsv { 0.56 0.11 0.37 }
-	religion = protestant
-	traits = { north_asian_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abraham Akihi Aldyn-ool Antonius Apniainu Ay-demir
-		Balingiin Barthout
-		Casimir Changlin Christiaan Christoffel Cornelis
-		Damdin Daniel_2 Donduk Drikus
-		Eduardus Eise Elley
-		Frederik Fu
-		Gabdull Galsan Gaspar Gennadi Gerard Godfried Grigory Gustaaf
-		Hugo
-		Injinash
-		Jeroen Johan Jurgen_2
-		Kaadyr-ool Kaigal-ool Karel Kasper Kubilai
-		Luuk
-		Manchaary Marius Maurits Merkus Mingzhu
-		Oboi Otgonbayar
-		Pasekur Paul Pauwel Peljidiin Petennouk Pieter
-		Qolxoz-Bay Quinten
-		Resaak Richardus Rogier Rudolf
-		Seimei Sergey Shinriki Shiratekka Shitekka Sihabetdin Simon
-		Tong
-		Unayanke
-		Viktor Vincent
-		Willem
-	}
-	female_common_first_names = {
-		Anay-kis
-		Beatrix Belek-maa Borbak-kis
-		Christina
-		Felicia
-		Galina Goverdine
-		Ida Ider
-		Jacoba Johanna Juliana
-		Khajidsuren
-		Louise
-		Maria Martha
-		Osku-saar Oyuungerel
-		Pauline Petronella
-		Quejing
-		Sainkho Sardana Shizue Sjoukje Suzanna
-		Tuyaa
-		Xingzhen
-		Yaeko
-	}
-	common_last_names = {
-		Anchimaa Ando
-		Bentinck Bilyaletdinov Bodoo Boumeester Brandt Broekhof Buyskes
-		Coen
-		Damdinbazar
-		Engelvaart
-		Gregory
-		Isonash
-		Kater Keutoranke Kortenaer Kuular Kuvezin
-		Linge
-		Munzuk Murdorj
-		Namtchylak
-		Okhlopkov
-		Potanin
-		Sat Schenk Sevek Shangzhi Shishigin Shtyrov Steltman
-		Tasman Tserendorj Tumat
-		Vanchinbalyn Vetter
-		Xiangying Xingde
-		Yadrintsev
-		Zhanshan
-		de_Constant_Rebecque de_Eerens de_Winter
-		van_Dambenoy van_Diemen van_Heemskerck van_Nieuwenaar van_Rechteren van_Swieten van_Vredenburch van_der_Capellen van_der_Werff van_der_Wijck
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = european
-}
-
-unl_middle_eastern = { # Middle Eastern-Dutch (UNL)
-	color = hsv { 0.91 0.05 0.01 }
-	religion = protestant
-	traits = { middle_eastern_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abd_Allah Abd_al-Karim Abdal Abdulkerim Abraham Abu Adolf Ahmet Akif Andreas Antoon
-		Casimir Celaleddin Cevdet Christoffel Constantijn
-		Daniyel Daud David Dawid Dirk Dominicus
-		Ebrahim Emin Emmanuel
-		Farhad Frederik
-		Gabriel Gaspar Gerard Gerben Gustaaf
-		Hafiz Halil Halim Hans Hendrik
-		Isaac
-		Jacob Jalaf Jan Jeroen Johan Joost Jurgen_2
-		Kasper Khalid
-		Lutfi Luuk
-		Mahmut Marius Maymun Moritz Moshe Moushe Mozzafer_ed-Din
-		Pauwel Pieter
-		Receb Reshid Reza Richardus Roeland Rutger
-		Sadegh Said Sanharib Stefan
-		Thomas
-		Ubaydallah Ufayr
-		Willem
-		Yazid Younan
-	}
-	female_common_first_names = {
-		Aicha Aisha Anna_Louisa Aziza
-		Beatrix Brula
-		Catharina Christina Constantia Cornelie
-		Diderika Dunya
-		Huda
-		Iffat Iman Izzet
-		Jamila Johanna
-		Khannah
-		Louise
-		Margaretha Maria
-		Nada Nadia
-		Pauline
-		Roosje
-		Sara Shamura Suzanna
-		Talitha
-	}
-	common_last_names = {
-		Abraham Abu_Shadi Akbarzade Ayrum
-		Bahgoury Batenburg Belkadi Bey Boetge Boreel Broekhof Brouwer Buldan Butrus Buyskes
-		Cleerens Crijnssen
-		Daendels Deijkerhoff
-		Engels Engelvaart Ercman Evertzen
-		Fehmy Firnas
-		Gorgi Gregory Guchev
-		Habachy Hasagasi
-		Iftaten
-		Jahanbani Jamshidian
-		Kater Khaldon Kortenaer Kruys
-		List
-		Meshhedi Michiels Mokarzel Mulos
-		Nagi Nahuys Nakhchevani Natkho
-		Ocalan Ongerboer
-		Pesyan
-		Reijersen
-		Sabanci Schenk Schouten Soltani Spiegel
-		Tisbaa
-		Uiterwijk
-		Verspijck Vetter
-		Weitzel Wolterbeek
-		Ziyad
-		al-Araishi al-Askari al-Basri al-Biblawi al-Halabi al-Hamawi al-Hasi al-Hijazi al-Himsi al-Qabisi al-Qudsi al-Ribati al-Shawiyyati al-Shiluhi al-Susawi al-Tatwani al-Taymuriyya al-Tunusi al-Warqali al-Zarqali al_Nahhas
-		de_Casembroot de_Grouwe de_Houtman de_Kock de_Rijk de_Winter den_Beer_Poortugael
-		ibn_Abd_al-Qadir ibn_Hisham ibn_Salim
-		van_Braam_Houckgeest van_Brederode van_Bronkhorst van_Dambenoy van_Galen van_Geen van_Hoensbroeck van_Keppel van_Marnix van_Pallandt van_Rossum van_Swieten van_Troyen van_Wesembeke van_Wingle van_den_Bosch van_der_Aa van_der_Does van_der_Werff
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = european
-}
-
-unl_central_asian = { # Central Asian-Dutch (UNL)
-	color = hsv { 0.5 0.68 0.42 }
-	religion = protestant
-	traits = { central_asian_heritage beneluxian_culture_group }
-	male_common_first_names = {
-		Abd_al-Rahman Abdallah Abdolhossein Abraham Adolf Afzal Ahmad Andreas Andries Antoon Aqim Aryn
-		Bahram Barthout Bekbulat Burhan
-		Chingiz Christiaan Constantijn
-		Daud David Dominicus
-		Ehmetjan Elias Ernst
-		Fath Frederik
-		Gustaaf
-		Habib_Alllah Hans Hendrik Hossein Hugo
-		Injinash Isaac Isatai Isfandiyar Ishim
-		Jacob Jan
-		Karel Karim Khorloogiin Khudadad Kurman
-		Laurens Lotf_Ali Luuk
-		Makhmut Matthijs Mehmed Merkus Mohammad Moritz Muhammad Murat
-		Otgonbayar
-		Peljidiin Pieter
-		Qayip
-		Rafael Richardus Roeland Ruben Rutger
-		Sadyk Samandar Sarzhan Simon Stefan
-		Victor
-		Willem
-		Yadegar
-		Zacharias
-	}
-	female_common_first_names = {
-		Aletta Anna_Louisa
-		Balzhan Bayan
-		Cornelie
-		Demesh
-		Emma Eufemia
-		Ghazala Gulrukh Gulsat
-		Jacoba Johanna
-		Khursheda Kuluypa
-		Louise
-		Maria Martha
-		Nargiz
-		Petronella
-		Robina Roosje
-		Samal Sara Shahlyla Sjoukje Sonomyn
-		Tuyaa
-		Wilhelmina
-		Zeyneb
-	}
-	common_last_names = {
-		Ahmedani Amar Amirkhanov Arif
-		Babajan Baitursynov Bayramov Bentinck Boetge Borhan Broekhof Bukhari
-		Chagdarjav Chasse Cochius Cort-Heyligers Crijnssen
-		Deijkerhoff Duycker
-		Ellis Evertzen
-		Fabius
-		Genden Gregory Gulkhani
-		Ibragimov
-		Jan Javed
-		Kamal Keshtmand Khusainov Kortenaer Kruys Kutebar Kutebar_uli
-		Maksum Martena Masanchi Muhammad_uli Murdorj
-		Nahuys Naqshbandi
-		Ongerboer
-		Qambari Qasim Qurbani
-		Rijk
-		Schouten Shinwari Shoshak-ula Stokhuyzen Sultan-Galiev
-		Tinchurin Tomorbaatar Tukay
-		Uiterwijk
-		Vetter
-		Waxitov Weitzel
-		de_Rijk de_Winter
-		van_Assendelft van_Brederode van_Dambenoy van_Ham van_Heemskerck van_Heutsz van_Troyen van_Wesembeke van_der_Werff
 	}
 	ethnicities = {
 		1 = central_asian

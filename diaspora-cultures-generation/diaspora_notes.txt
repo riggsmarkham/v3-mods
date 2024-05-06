@@ -23,6 +23,7 @@ Some cultures/tags are united with others:
     amhara, oromo, tigray -> ethiopian
     maghrebi, bidan, berber (some) -> maghrebi
     mashriqi, misri, yemenite, bedouin -> arab (sunni)
+    siberian, yakut -> siberian
 
 Renamed cultures:
     anglo_canadian -> canadian

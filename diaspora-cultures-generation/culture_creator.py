@@ -299,7 +299,7 @@ class UnitedCultures:
         self.tags = tags
 
 special_culture_list = [
-    UnitedCultures("Indian", "marathi", ['BHT']),
+    UnitedCultures("Indian", "marathi", ['BHT', 'HND']),
     UnitedCultures("Indonesian", "javan", ['IDN']),
     UnitedCultures("Chinese", "han",
                    ['CHI', 'HNA', 'AHU', 'ZHI', 'SHN', 'GUI', 'GNG', 'SIH', 'SHA', 'XIB', 'TPG', 'LAN',
@@ -336,7 +336,14 @@ special_culture_list = [
     UnitedCultures("Sierra Leonean", "afro_caribbean", ['SIL']),
     UnitedCultures("Liberian", "afro_american", ['LIB']),
     UnitedCultures("Haitian", "afro_antillean", ['HAI']),
-    UnitedCultures("Romanian", "romanian", ['TRS'])
+    UnitedCultures("Romanian", "romanian", ['TRS']),
+    UnitedCultures("Russian", "russian", ["DON"]),
+    UnitedCultures("Czech", "czech", ["CZH"]),
+    UnitedCultures("Dutch", "dutch", ["UNL"]),
+    UnitedCultures("Polish", "polish", ["PLC"]),
+    UnitedCultures("Ukrainian", "ukrainian", ["GAL"]),
+    UnitedCultures("Siberian", "siberian",
+                   ['SIB', 'FER', 'TNS', 'YAK'])
 ]
 
 def special_cultures_to_dict(special_culture_list):
