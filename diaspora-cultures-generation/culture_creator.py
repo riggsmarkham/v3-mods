@@ -123,7 +123,7 @@ class Culture:
         return '\n'.join(lines)
 
 def check_for_list(input, key):
-    pattern = '.*' + key + '\s*=\s*{([^}]*)}.*'
+    pattern = '.*\s' + key + '\s*=\s*{([^}]*)}.*'
     match = re.search(pattern, input, re.DOTALL)
     if match != None:
         return match.group(1).strip().split()
