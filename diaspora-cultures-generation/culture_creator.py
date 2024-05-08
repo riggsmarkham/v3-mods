@@ -457,7 +457,6 @@ existing_culture_dict = {
     "lou_african": "afro_antillean",
     "haratin_middle_eastern": "bidan",
     "afro_american_european": "dixie",
-    "afro_american_indigenous_american": "american_indigenous_american",
     "afro_american_southeast_asian": "american_southeast_asian",
     "afro_american_indigenous_oceanic": "american_indigenous_oceanic",
     "afro_american_south_asian": "american_south_asian",
@@ -466,7 +465,6 @@ existing_culture_dict = {
     "afro_american_middle_eastern": "american_middle_eastern",
     "afro_american_central_asian": "american_central_asian",
     "afro_brazilian_european": "brazilian",
-    "afro_brazilian_indigenous_american": "brazilian_indigenous_american",
     "afro_brazilian_southeast_asian": "brazilian_southeast_asian",
     "afro_brazilian_indigenous_oceanic": "brazilian_indigenous_oceanic",
     "afro_brazilian_south_asian": "brazilian_south_asian",
@@ -477,7 +475,6 @@ existing_culture_dict = {
 }
 
 additional_tag_assignments = {
-    "american_indigenous_american": ["ASA"],
     "american_southeast_asian": ["ASA"],
     "american_indigenous_oceanic": ["ASA"],
     "american_south_asian": ["ASA"],
@@ -485,7 +482,6 @@ additional_tag_assignments = {
     "american_north_asian": ["ASA"],
     "american_middle_eastern": ["ASA"],
     "american_central_asian": ["ASA"],
-    "brazilian_indigenous_american": ["AGJ"],
     "brazilian_southeast_asian": ["AGJ"],
     "brazilian_indigenous_oceanic": ["AGJ"],
     "brazilian_south_asian": ["AGJ"],
@@ -520,9 +516,9 @@ fully_defined_tags = {
 
 blocked_heritages = {
     "african_heritage": ['NAL', 'ORA', 'SAF', 'TRN'],
-    "southeast_asian_heritage": ['LAN', 'PPU', 'DEI'],
-    "east_asian_heritage": ['YUZ', 'MGL', 'SKH', 'AIN'],
-    "indigenous_oceania_heritage": ['NSW', 'NZL', 'TAS', 'WAS', 'SAS', 'AST'],
+    "central_asian_heritage": ['RUS', 'PER'],
+    "east_asian_heritage": ['YUZ'],
+    "european_heritage": ['CRI'],
     "indigenous_american_heritage":
         ['ONT', 'CAN', 'NEW', 'QUE', 'HBC', 'NBS', 'NVS', 'FSA', 'NEN', 'COL', 'ORG', 'CAL',
          'DES', 'UOM', 'TEX', 'LOU', 'GRG', 'CSA', 'SCR', 'USA', 'FLR', 'NCR', 'CLI', 'ASA',
@@ -530,11 +526,11 @@ blocked_heritages = {
          'PCO', 'DOM', 'CUB', 'BAH', 'WIN', 'HAI', 'JAM', 'AGJ', 'MNG', 'PAU', 'URU', 'BHI',
          'EQT', 'BRZ', 'PRA', 'PNI', 'CTR', 'NPU', 'PBC', 'ECU', 'BOL', 'SPU', 'PEU', 'ARG',
          'CHL', 'PLT', 'PRG', 'GCO', 'VNZ', 'CLM'],
-    "middle_eastern_heritage": ['CYP', 'BYZ', 'ISR', 'GEO', 'CIR', 'DON', 'ARM', 'KLM'],
-    "south_asian_heritage": ['BIC', 'LAD', 'SIK', 'TIB', 'BHU'],
-    "north_asian_heritage": ['KOR', 'PRM'],
-    "european_heritage": ['IUS', 'NCA', 'CRI'],
-    "central_asian_heritage": ['PER']
+    "indigenous_oceania_heritage": ['NSW', 'NZL', 'TAS', 'WAS', 'SAS', 'AST'],
+    "middle_eastern_heritage": ['ISR'],
+    "north_asian_heritage": ['RUS', 'CHI'],
+    "south_asian_heritage": ['BIC'],
+    "southeast_asian_heritage": ['LAN', 'DEI']
 }
 
 def create_diaspora_cultures(countries, cultures, heritages, special_cultures, existing_culture_dict) -> list:
