@@ -531,6 +531,7 @@ def write_assignment_effect(cultures, existing_culture_dict, fully_defined_tags,
         first_line = True
         file.write("set_diaspora_cultures = {\n")
         for code, tags in code_country_dict.items():
+            # print(code)
             if first_line:
                 file.write("\tif = { limit = {")
                 first_line = False

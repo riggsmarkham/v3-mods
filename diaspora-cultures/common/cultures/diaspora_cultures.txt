@@ -81167,7 +81167,7 @@ tswana_central_asian = { # Central Asian-Tswana (TSW)
 	graphics = african
 }
 
-lunda_indigenous_american = { # Indigenous American-Lunda (KZM)
+lunda_indigenous_american = { # Indigenous American-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.5 0.1 0.56 }
 	religion = animist
 	traits = { indigenous_american_heritage central_african_culture_group bantu }
@@ -81199,7 +81199,7 @@ lunda_indigenous_american = { # Indigenous American-Lunda (KZM)
 	graphics = african
 }
 
-lunda_southeast_asian = { # Southeast Asian-Lunda (KZM)
+lunda_southeast_asian = { # Southeast Asian-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.93 0.51 0.55 }
 	religion = animist
 	traits = { southeast_asian_heritage central_african_culture_group bantu }
@@ -81234,7 +81234,7 @@ lunda_southeast_asian = { # Southeast Asian-Lunda (KZM)
 	graphics = african
 }
 
-lunda_indigenous_oceanic = { # Indigenous Oceanic-Lunda (KZM)
+lunda_indigenous_oceanic = { # Indigenous Oceanic-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.17 0.67 0.49 }
 	religion = animist
 	traits = { indigenous_oceanic_heritage central_african_culture_group bantu }
@@ -81266,7 +81266,7 @@ lunda_indigenous_oceanic = { # Indigenous Oceanic-Lunda (KZM)
 	graphics = african
 }
 
-lunda_european = { # European-Lunda (KZM)
+lunda_european = { # European-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.85 0.54 0.01 }
 	religion = animist
 	traits = { european_heritage central_african_culture_group bantu }
@@ -81299,7 +81299,7 @@ lunda_european = { # European-Lunda (KZM)
 	graphics = african
 }
 
-lunda_south_asian = { # South Asian-Lunda (KZM)
+lunda_south_asian = { # South Asian-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.43 0.31 0.55 }
 	religion = animist
 	traits = { south_asian_heritage central_african_culture_group bantu }
@@ -81336,7 +81336,7 @@ lunda_south_asian = { # South Asian-Lunda (KZM)
 	graphics = african
 }
 
-lunda_east_asian = { # East Asian-Lunda (KZM)
+lunda_east_asian = { # East Asian-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.43 0.85 0.89 }
 	religion = animist
 	traits = { east_asian_heritage central_african_culture_group bantu }
@@ -81371,7 +81371,7 @@ lunda_east_asian = { # East Asian-Lunda (KZM)
 	graphics = african
 }
 
-lunda_north_asian = { # North Asian-Lunda (KZM)
+lunda_north_asian = { # North Asian-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.89 0.23 0.54 }
 	religion = animist
 	traits = { north_asian_heritage central_african_culture_group bantu }
@@ -81406,7 +81406,7 @@ lunda_north_asian = { # North Asian-Lunda (KZM)
 	graphics = african
 }
 
-lunda_middle_eastern = { # Middle Eastern-Lunda (KZM)
+lunda_middle_eastern = { # Middle Eastern-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.8 0.22 0.3 }
 	religion = animist
 	traits = { middle_eastern_heritage central_african_culture_group bantu }
@@ -81442,7 +81442,7 @@ lunda_middle_eastern = { # Middle Eastern-Lunda (KZM)
 	graphics = african
 }
 
-lunda_central_asian = { # Central Asian-Lunda (KZM)
+lunda_central_asian = { # Central Asian-Lunda (KZM KSN CHK LND)
 	color = hsv { 0.15 0.74 0.63 }
 	religion = animist
 	traits = { central_asian_heritage central_african_culture_group bantu }
@@ -81477,7 +81477,7 @@ lunda_central_asian = { # Central Asian-Lunda (KZM)
 	graphics = african
 }
 
-lacustrine_bantu_indigenous_american = { # Indigenous American-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_indigenous_american = { # Indigenous American-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.92 0.7 0.44 }
 	religion = animist
 	traits = { indigenous_american_heritage east_african_culture_group bantu }
@@ -81519,7 +81519,7 @@ lacustrine_bantu_indigenous_american = { # Indigenous American-Lacustrine Bantu 
 	graphics = african
 }
 
-lacustrine_bantu_southeast_asian = { # Southeast Asian-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_southeast_asian = { # Southeast Asian-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.15 0.03 0.47 }
 	religion = animist
 	traits = { southeast_asian_heritage east_african_culture_group bantu }
@@ -81560,7 +81560,7 @@ lacustrine_bantu_southeast_asian = { # Southeast Asian-Lacustrine Bantu (BMB HHE
 	graphics = african
 }
 
-lacustrine_bantu_indigenous_oceanic = { # Indigenous Oceanic-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_indigenous_oceanic = { # Indigenous Oceanic-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.66 0.39 0.45 }
 	religion = animist
 	traits = { indigenous_oceanic_heritage east_african_culture_group bantu }
@@ -81602,7 +81602,7 @@ lacustrine_bantu_indigenous_oceanic = { # Indigenous Oceanic-Lacustrine Bantu (B
 	graphics = african
 }
 
-lacustrine_bantu_european = { # European-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_european = { # European-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.58 0.38 0.64 }
 	religion = animist
 	traits = { european_heritage east_african_culture_group bantu }
@@ -81640,7 +81640,7 @@ lacustrine_bantu_european = { # European-Lacustrine Bantu (BMB HHE GGO SNG)
 	graphics = african
 }
 
-lacustrine_bantu_south_asian = { # South Asian-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_south_asian = { # South Asian-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.87 0.89 0.54 }
 	religion = animist
 	traits = { south_asian_heritage east_african_culture_group bantu }
@@ -81675,7 +81675,7 @@ lacustrine_bantu_south_asian = { # South Asian-Lacustrine Bantu (BMB HHE GGO SNG
 	graphics = african
 }
 
-lacustrine_bantu_east_asian = { # East Asian-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_east_asian = { # East Asian-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.84 0.26 0.89 }
 	religion = animist
 	traits = { east_asian_heritage east_african_culture_group bantu }
@@ -81715,7 +81715,7 @@ lacustrine_bantu_east_asian = { # East Asian-Lacustrine Bantu (BMB HHE GGO SNG)
 	graphics = african
 }
 
-lacustrine_bantu_north_asian = { # North Asian-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_north_asian = { # North Asian-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.57 0.84 0.84 }
 	religion = animist
 	traits = { north_asian_heritage east_african_culture_group bantu }
@@ -81755,7 +81755,7 @@ lacustrine_bantu_north_asian = { # North Asian-Lacustrine Bantu (BMB HHE GGO SNG
 	graphics = african
 }
 
-lacustrine_bantu_middle_eastern = { # Middle Eastern-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_middle_eastern = { # Middle Eastern-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.45 0.47 0.6 }
 	religion = animist
 	traits = { middle_eastern_heritage east_african_culture_group bantu }
@@ -81796,7 +81796,7 @@ lacustrine_bantu_middle_eastern = { # Middle Eastern-Lacustrine Bantu (BMB HHE G
 	graphics = african
 }
 
-lacustrine_bantu_central_asian = { # Central Asian-Lacustrine Bantu (BMB HHE GGO SNG)
+lacustrine_bantu_central_asian = { # Central Asian-Lacustrine Bantu (BMB HHE KRG GGO SNG)
 	color = hsv { 0.65 0.28 0.01 }
 	religion = animist
 	traits = { central_asian_heritage east_african_culture_group bantu }
@@ -81829,312 +81829,6 @@ lacustrine_bantu_central_asian = { # Central Asian-Lacustrine Bantu (BMB HHE GGO
 		Damdinbazar
 		Mkasiwa Msemwa Mudimbe
 		Nurali
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-ksn_indigenous_american = { # Indigenous American-Kasanje (KSN)
-	color = hsv { 0.97 0.84 0.58 }
-	religion = animist
-	traits = { indigenous_american_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Albert Aquiles
-		Cakasekene Cikombe Cottawamago
-		Jeremy
-		Mbala Mudib Muteba
-		Naiche Nawej
-		Victor_Hugo
-		Wanbdisapa Waranankong
-	}
-	female_common_first_names = {
-		Alfonsita
-		Tshiambuaya
-	}
-	common_last_names = {
-		Ak_ab_al Assiniwi
-		Kalong Kamong Kat
-		Mukaz Muteba
-		Perez Psday
-		Timbira
-		Yaava
-		Zicotencatl
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-ksn_southeast_asian = { # Southeast Asian-Kasanje (KSN)
-	color = hsv { 0.47 0.67 0.68 }
-	religion = animist
-	traits = { southeast_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Aziz
-		Bantilan_Muizzud_Din
-		Cakasekene Cikombe
-		Jaafar JosE_
-		Kangapu Kashemsri Kaumba
-		Mbala Minkyaw Mudib Muteba
-		Sisowath
-	}
-	female_common_first_names = {
-		Supayalat
-		Tshiambuaya
-	}
-	common_last_names = {
-		Bunnag
-		Ditend
-		Kasang Kye
-		Lawi Lilipaly
-		Mukaz
-		Nambing Namwan Naweej Nawng
-		Tie
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-ksn_indigenous_oceanic = { # Indigenous Oceanic-Kasanje (KSN)
-	color = hsv { 0.49 0.6 0.92 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Bokeh
-		Cakasekene
-		Kangapu Kaumba
-		Malietoa Mbala Mushidi Muteba
-		Poiaka
-		Te_Ata-i Ti-Quatchium
-		Waranankong
-		Yungai
-		_Enoka
-	}
-	female_common_first_names = {
-		Ta_Puea Tshiambuaya
-	}
-	common_last_names = {
-		Binoka
-		Cokanauto
-		Ditend
-		Kalong Kamong Kat
-		Loganimoce
-		Namwan Nawahi Naweej
-		SiNan
-		Tetabo
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-ksn_european = { # European-Kasanje (KSN)
-	color = hsv { 0.97 0.49 0.28 }
-	religion = animist
-	traits = { european_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Blagoje
-		Cakasekene
-		Efstathios
-		FlamI_nio
-		Georgi
-		Lorentz
-		Mbala Mudib Mulay Mushidi Mutand
-		Safvet
-		Urcinu
-		Waranankong
-	}
-	female_common_first_names = {
-		Bulanda
-		Lillian
-	}
-	common_last_names = {
-		Blaznacac Brugha
-		Galdi
-		Kamong Kasang Kat
-		Muteba
-		Nambing Naweej
-		Pember
-		Samoens
-		de_Noronha
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-ksn_south_asian = { # South Asian-Kasanje (KSN)
-	color = hsv { 0.45 0.45 0.04 }
-	religion = animist
-	traits = { south_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Ahmad
-		Cakasekene
-		Dharma
-		Gopinathdeva
-		Kangapu
-		Mbala Mbumb Mutand Muteba
-		Sawai
-		Vakil Veer Vijay
-		Waranankong
-	}
-	female_common_first_names = {
-		Mabela
-		Saraswati
-	}
-	common_last_names = {
-		Aideo
-		Ditend
-		Isot
-		Kalong Kunwar
-		Mukaz Mulraj
-		Naidu Nambing Naweej
-		Purnananda
-		Ramgarhia
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-ksn_east_asian = { # East Asian-Kasanje (KSN)
-	color = hsv { 0.23 0.35 0.55 }
-	religion = animist
-	traits = { east_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Cikombe
-		Deng Duc
-		Ka Kageaki Kenkichi Kwon
-		Mudib Mulay Mushidi Mutand Muteba
-		Nawej
-		Van
-	}
-	female_common_first_names = {
-		Kei
-		Mabela
-	}
-	common_last_names = {
-		Congwen
-		Isot
-		Kalong Kataoka Kato Kodama
-		Lyfoung
-		Mukaz Muteba
-		Naweej
-		Yaava Yatsen
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-ksn_north_asian = { # North Asian-Kasanje (KSN)
-	color = hsv { 0.02 0.2 0.66 }
-	religion = animist
-	traits = { north_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Afanasiy
-		Batbayar
-		Cikombe Cimbindu
-		Hesehn
-		Injinash
-		Kangapu Kaumba
-		Mbumb Muteba
-		Nalan Nawej
-		Shiromainu
-		Viktor
-	}
-	female_common_first_names = {
-		Tshiambuaya
-		Wengjing
-	}
-	common_last_names = {
-		Amar
-		Ditend
-		Genden
-		Kamong Kat Koshamine
-		Mukaz Muteba
-		Namwan
-		Pinigin Potanin
-		Toka
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-ksn_middle_eastern = { # Middle Eastern-Kasanje (KSN)
-	color = hsv { 0.78 0.4 0.63 }
-	religion = animist
-	traits = { middle_eastern_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Aram
-		Cimbindu
-		Emmanuel Esmail
-		Gewargis
-		Ismayil
-		Ja_far
-		Kamil Kangapu Kaumba
-		Mbala Mbumb Mushidi
-		Waranankong
-	}
-	female_common_first_names = {
-		Mabela
-		Souhila
-	}
-	common_last_names = {
-		Davallu Ditend
-		Isot
-		Jamshidian
-		Kamil Kasang
-		Muteba
-		Nafash Nambing Namwan
-		Tahirzade
-		Yalaz
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-ksn_central_asian = { # Central Asian-Kasanje (KSN)
-	color = hsv { 0.91 0.48 0.43 }
-	religion = animist
-	traits = { central_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Abu_al-Khayr Askar
-		Cikombe Cimbindu
-		Hossein
-		Ishaq Izzat
-		Mahsud Mbala Mbumb Mudib Mulay
-		Nawej
-		Vali
-	}
-	female_common_first_names = {
-		Gulimina
-		Tshiambuaya
-	}
-	common_last_names = {
-		Borhan
-		Chagdarjav
-		Dashtyari
-		Hamdan
-		Isot
-		Javed
-		Kalong Kamal Kasang
-		Muteba
-		Nambing
-		Yaava
 	}
 	ethnicities = {
 		1 = central_asian
@@ -82456,621 +82150,6 @@ ovimbundu_central_asian = { # Central Asian-Ovimbundu (OVM)
 		Njambayamina
 		Tukay
 		Yale
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-chk_indigenous_american = { # Indigenous American-Chokwe (CHK)
-	color = hsv { 0.77 0.13 0.48 }
-	religion = animist
-	traits = { indigenous_american_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Aniceto
-		Bernardo
-		Cakasekene Cimbindu Claudio
-		Hluugitgaa Honayawas
-		Kangapu Kaumba
-		Lucio
-		Mushidi Mutand
-		Skenandoa
-		Waranankong
-	}
-	female_common_first_names = {
-		Felipa
-		Tshiambuaya
-	}
-	common_last_names = {
-		Bruce
-		Evehema
-		Honyestewa
-		Isot
-		Kalong Kamong Kat
-		Motso
-		Nambing Namwan
-		Toledo
-		Velasquez
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-chk_southeast_asian = { # Southeast Asian-Chokwe (CHK)
-	color = hsv { 0.07 0.96 0.91 }
-	religion = animist
-	traits = { southeast_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Cikombe Cimbindu
-		Isariyalongkorn
-		Kangapu Kaumba
-		Ladislao
-		Mbumb Mohammed_Esmail_Kiram
-		Nawej
-		Oevaang
-		Paban Papw
-		Sukha
-		Waranankong
-	}
-	female_common_first_names = {
-		Bulanda
-		Thiha
-	}
-	common_last_names = {
-		Kamong Kasang Kompyang
-		Maran Muteba
-		Nambing Namwan Nien
-		Raja_Ahmad Reachea
-		Vong
-		Yaava
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-chk_indigenous_oceanic = { # Indigenous Oceanic-Chokwe (CHK)
-	color = hsv { 0.59 0.55 0.66 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Auha
-		Cakasekene
-		Kaumba Kawika
-		Luka
-		Maehua Mbumb Mulay Mushidi
-		Nawej Nemarluk
-		Waranankong Wylie
-		_Alika
-	}
-	female_common_first_names = {
-		Ana
-		Mabela
-	}
-	common_last_names = {
-		Apaka
-		Ditend
-		Kamong Kanahele Kosang
-		Lahilahi
-		Mukaz Muolo Muteba
-		Namwan Naweej
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-chk_european = { # European-Chokwe (CHK)
-	color = hsv { 0.88 0.93 0.76 }
-	religion = animist
-	traits = { european_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Alois
-		Cakasekene Cimbindu
-		Facundo Franciszek
-		Giulio
-		HA_kan
-		Mbumb Mulay Mutand Muteba
-		Safet Sandis
-		Waranankong
-	}
-	female_common_first_names = {
-		Petronella
-		Tshiambuaya
-	}
-	common_last_names = {
-		Bugallal
-		Jevelli
-		KA_lin Kasang
-		Mukaz Muteba
-		Nambing Namwan
-		Riou
-		Talbert
-		Yaava
-		Zugliatu
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-chk_south_asian = { # South Asian-Chokwe (CHK)
-	color = hsv { 0.17 0.41 0.5 }
-	religion = animist
-	traits = { south_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Bhakti
-		Cakasekene Chingthang Cimbindu
-		Guvida
-		Jogeshwar
-		Kangapu
-		Mbala Mulay Mushidi Mutand
-		Rani
-		Shahdad
-		Thirunal
-	}
-	female_common_first_names = {
-		Iffat
-		Mabela
-	}
-	common_last_names = {
-		Das
-		Isot
-		Kalong Kalpar Kasang
-		Mishra
-		Najabut Nambing Naweej
-		Pansara
-		Rajpar
-		Yaava
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-chk_east_asian = { # East Asian-Chokwe (CHK)
-	color = hsv { 0.93 0.86 0.81 }
-	religion = animist
-	traits = { east_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Chwa-chin
-		Jamphel
-		Kaumba Kiyotaka Koichiro Kozo Kwon
-		Mbala Mbumb Mulay Muteba
-		Nawej
-		Toshimichi
-		Waranankong
-	}
-	female_common_first_names = {
-		Tshiambuaya
-		Yeongsuhap
-	}
-	common_last_names = {
-		Chung
-		Jip
-		Kalong Kamong Kuroda Kuroki
-		Lu Lyfoung
-		Mukaz Muteba
-		Naweej
-		Yaava
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-chk_north_asian = { # North Asian-Chokwe (CHK)
-	color = hsv { 0.61 0.7 0.76 }
-	religion = animist
-	traits = { north_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Cikombe
-		Kangapu
-		Mbala Menkakush Mushidi Muteba
-		Nawej
-		Qolxoz-Bay
-		Resaak
-		Shinriki Shiromainu Sihabetdin Songgotu
-		Waranankong
-	}
-	female_common_first_names = {
-		Galina
-		Tshiambuaya
-	}
-	common_last_names = {
-		Damdinbazar
-		Kasang Kat Khovalyg
-		Mukaz
-		Nambing Namwan Naweej
-		Shchapov Shoygu
-		Yadrintsev
-		Zhanshan
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-chk_middle_eastern = { # Middle Eastern-Chokwe (CHK)
-	color = hsv { 0.17 0.1 0.56 }
-	religion = animist
-	traits = { middle_eastern_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Abd_al-Malik
-		Cemal Cikombe Cimbindu
-		Esmail
-		Fadi
-		Mbumb Mudib Mulay Mushidi
-		Nawej
-		Sadegh Samad
-		Zafir
-	}
-	female_common_first_names = {
-		Hatice
-		Tshiambuaya
-	}
-	common_last_names = {
-		Ahmadbek
-		Firnas
-		Kalong Kamil Kamong Karayilan
-		Nambing Namwan Naweej
-		Yaava
-		al-Zarqali
-		ibn_Abd_Allah
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-chk_central_asian = { # Central Asian-Chokwe (CHK)
-	color = hsv { 0.9 0.06 0.51 }
-	religion = animist
-	traits = { central_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Abu_al-Khayr
-		Bakhytzhan Baqi
-		Cikombe Cimbindu
-		Dogsomyn
-		Kangapu Kaumba
-		Mehmed Mulay Musa Mutand
-		Nawej
-		Orazgeldi
-	}
-	female_common_first_names = {
-		Nazokat
-		Tshiambuaya
-	}
-	common_last_names = {
-		Borhan
-		Damolla
-		Kamal Kamong Kat Keshtmand Khoja
-		Mukaz
-		Namwan Naweej
-		Qasim
-		Yaava
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-lnd_indigenous_american = { # Indigenous American-Lunda (LND)
-	color = hsv { 0.12 0.49 0.03 }
-	religion = animist
-	traits = { indigenous_american_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Alexis
-		Cakasekene Cikombe Cimbindu
-		David
-		JoA_o
-		Mbala Mbumb Mulay Muscquaconocah
-		Nawej
-		Quenah-evah
-		Tawaquenah Thahca
-	}
-	female_common_first_names = {
-		Amelia
-		Mabela
-	}
-	common_last_names = {
-		Alonso
-		Ditend
-		Justice
-		Kamong Kat
-		Maksagak Muteba
-		Nambing Namwan Nutarak
-		Tanima Thankja
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-lnd_southeast_asian = { # Southeast Asian-Lunda (LND)
-	color = hsv { 0.11 0.02 0.72 }
-	religion = animist
-	traits = { southeast_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Abdullah
-		Cakasekene Cikombe
-		Edinho
-		Kangapu Kaumba
-		Mudib Mushidi
-		Omar
-		Pagan Pyi
-		Taksin Thommo
-		Waranankong
-	}
-	female_common_first_names = {
-		Khamune
-		Tshiambuaya
-	}
-	common_last_names = {
-		Akbar
-		Ditend Diwa
-		Kalong Kamong Kat
-		Naweej
-		Raja_Inu Riayat_Shah
-		Si
-		Ya Yaava
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-lnd_indigenous_oceanic = { # Indigenous Oceanic-Lunda (LND)
-	color = hsv { 0.93 0.47 0.45 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Cakasekene Calyute
-		Deireragea
-		Iona
-		Jandamarra
-		Kaumba
-		Mudib Mulay Mushidi Mutand Muteba
-		Pemulwy
-		Taiban
-		Yellagonga
-	}
-	female_common_first_names = {
-		Kauwa
-		Mabela
-	}
-	common_last_names = {
-		Boyd
-		Cakobau
-		Ditend
-		Kaapana Kalong Kaluna Kamong
-		Muteba
-		Namoriki Naweej
-		Qaljupayare
-		Yaava
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-lnd_european = { # European-Lunda (LND)
-	color = hsv { 0.19 0.19 0.87 }
-	religion = animist
-	traits = { european_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Cakasekene Conrad
-		Hollis
-		Jedediah
-		Kaarlo Kangapu
-		Mano Mbala Mulay Mushidi Muteba
-		Vaino
-		Waranankong
-		Zlatan
-	}
-	female_common_first_names = {
-		Helmtrude
-		Mabela
-	}
-	common_last_names = {
-		Dilke Ditend
-		Iancovescu
-		Kamong Kat
-		Muteba
-		Nambing Nurmivaara
-		SchO_ller
-		Yaava
-		Zhauryd
-		de_Kock
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-lnd_south_asian = { # South Asian-Lunda (LND)
-	color = hsv { 0.96 0.53 0.88 }
-	religion = animist
-	traits = { south_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Anand
-		Cikombe Cimbindu
-		Kaumba Kifayat Krishnadeva
-		Moduchanrda Mulay Mutand Muteba
-		Nur_Mohammad
-		Purandar
-		Shamsher
-		Waranankong
-	}
-	female_common_first_names = {
-		Bulanda
-		Chaobiton
-	}
-	common_last_names = {
-		Ballal
-		Ditend
-		Jafar
-		Kasang Kat
-		Mishra
-		Nambing Naweej
-		Parmar
-		Singh Sitaramaraju
-		Yaava
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-lnd_east_asian = { # East Asian-Lunda (LND)
-	color = hsv { 0.55 0.9 0.94 }
-	religion = animist
-	traits = { east_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Cikombe
-		Kak
-		Le
-		Mbala Mipham Mushidi Mutand Muteba
-		Nawej
-		Tsai
-		Waranankong
-		Yoshifuru
-		Zhen Zong
-	}
-	female_common_first_names = {
-		Bulanda
-		Teru
-	}
-	common_last_names = {
-		Ditend
-		Hyong
-		Isot
-		Kanin Kasang Katsura
-		Makino Mukaz
-		Nambing Naweej
-		Omura
-		Yamashita
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-lnd_north_asian = { # North Asian-Lunda (LND)
-	color = hsv { 0.3 0.98 0.91 }
-	religion = animist
-	traits = { north_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Cakasekene Cikombe Cimbindu
-		Guan
-		Hesehn
-		Kangapu Kongar-ool
-		Mongush Mulay Mutand
-		Nalan Nawej
-		Peljidiin
-		Seimei
-	}
-	female_common_first_names = {
-		Bulanda
-		Umeko
-	}
-	common_last_names = {
-		Isot
-		Kamong Kasang
-		Mukaz Muteba
-		Nambing
-		Ondar
-		Pinigin
-		Shakushine Sukhbaatar
-		Toka
-		Xiangying
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-lnd_middle_eastern = { # Middle Eastern-Lunda (LND)
-	color = hsv { 0.95 0.44 0.46 }
-	religion = animist
-	traits = { middle_eastern_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Abdullah Aliagha
-		Cikombe
-		Hisham
-		Kaumba
-		Mansur Mbala Moushe Mudib Mulay Muteba
-		Narsai Nawej
-		Tahir
-	}
-	female_common_first_names = {
-		Nurefsun
-		Tshiambuaya
-	}
-	common_last_names = {
-		Bajjah
-		Cakin
-		Ditend
-		Isot
-		Kamong Kat
-		Mukaz
-		Namwan
-		Rushd
-		al-Hamawi al-Nablusi
-		ibn_Yusuf
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-lnd_central_asian = { # Central Asian-Lunda (LND)
-	color = hsv { 0.81 0.7 0.01 }
-	religion = animist
-	traits = { central_asian_heritage central_african_culture_group bantu }
-	male_common_first_names = {
-		Abd_al-Karim Abd_al-Quddus
-		Cimbindu
-		Kangapu Kaumba
-		Mahmoud Mbumb Mozzafer_ed-Din Murat Mutand
-		Nawej Nurali
-		Tenek
-		Waranankong
-	}
-	female_common_first_names = {
-		Asylgul
-		Bulanda
-	}
-	common_last_names = {
-		Ahmedani Amar
-		Dulatuli
-		Gulkhani
-		Hamdan
-		Isot
-		Kat Kutebar_uli
-		Mukaz Muteba
-		Naweej
-		Yaava
 	}
 	ethnicities = {
 		1 = central_asian
@@ -84041,7 +83120,7 @@ fulbe_central_asian = { # Central Asian-Fulbe (FTJ MSN FTR BND)
 	graphics = african
 }
 
-baganda_indigenous_american = { # Indigenous American-Baganda (BUG)
+baganda_indigenous_american = { # Indigenous American-Baganda (BUG BNY ANK)
 	color = hsv { 0.74 0.06 0.25 }
 	religion = animist
 	traits = { indigenous_american_heritage east_african_culture_group bantu }
@@ -84078,7 +83157,7 @@ baganda_indigenous_american = { # Indigenous American-Baganda (BUG)
 	graphics = african
 }
 
-baganda_southeast_asian = { # Southeast Asian-Baganda (BUG)
+baganda_southeast_asian = { # Southeast Asian-Baganda (BUG BNY ANK)
 	color = hsv { 0.31 0.79 0.08 }
 	religion = animist
 	traits = { southeast_asian_heritage east_african_culture_group bantu }
@@ -84116,7 +83195,7 @@ baganda_southeast_asian = { # Southeast Asian-Baganda (BUG)
 	graphics = african
 }
 
-baganda_indigenous_oceanic = { # Indigenous Oceanic-Baganda (BUG)
+baganda_indigenous_oceanic = { # Indigenous Oceanic-Baganda (BUG BNY ANK)
 	color = hsv { 0.23 0.07 0.46 }
 	religion = animist
 	traits = { indigenous_oceanic_heritage east_african_culture_group bantu }
@@ -84150,7 +83229,7 @@ baganda_indigenous_oceanic = { # Indigenous Oceanic-Baganda (BUG)
 	graphics = african
 }
 
-baganda_european = { # European-Baganda (BUG)
+baganda_european = { # European-Baganda (BUG BNY ANK)
 	color = hsv { 0.5 0.78 0.05 }
 	religion = animist
 	traits = { european_heritage east_african_culture_group bantu }
@@ -84186,7 +83265,7 @@ baganda_european = { # European-Baganda (BUG)
 	graphics = african
 }
 
-baganda_south_asian = { # South Asian-Baganda (BUG)
+baganda_south_asian = { # South Asian-Baganda (BUG BNY ANK)
 	color = hsv { 0.45 0.22 0.95 }
 	religion = animist
 	traits = { south_asian_heritage east_african_culture_group bantu }
@@ -84219,7 +83298,7 @@ baganda_south_asian = { # South Asian-Baganda (BUG)
 	graphics = african
 }
 
-baganda_east_asian = { # East Asian-Baganda (BUG)
+baganda_east_asian = { # East Asian-Baganda (BUG BNY ANK)
 	color = hsv { 0.16 0.54 0.94 }
 	religion = animist
 	traits = { east_asian_heritage east_african_culture_group bantu }
@@ -84257,7 +83336,7 @@ baganda_east_asian = { # East Asian-Baganda (BUG)
 	graphics = african
 }
 
-baganda_north_asian = { # North Asian-Baganda (BUG)
+baganda_north_asian = { # North Asian-Baganda (BUG BNY ANK)
 	color = hsv { 0.18 0.77 0.85 }
 	religion = animist
 	traits = { north_asian_heritage east_african_culture_group bantu }
@@ -84293,7 +83372,7 @@ baganda_north_asian = { # North Asian-Baganda (BUG)
 	graphics = african
 }
 
-baganda_middle_eastern = { # Middle Eastern-Baganda (BUG)
+baganda_middle_eastern = { # Middle Eastern-Baganda (BUG BNY ANK)
 	color = hsv { 0.69 0.72 0.55 }
 	religion = animist
 	traits = { middle_eastern_heritage east_african_culture_group bantu }
@@ -84330,7 +83409,7 @@ baganda_middle_eastern = { # Middle Eastern-Baganda (BUG)
 	graphics = african
 }
 
-baganda_central_asian = { # Central Asian-Baganda (BUG)
+baganda_central_asian = { # Central Asian-Baganda (BUG BNY ANK)
 	color = hsv { 0.97 0.98 0.04 }
 	religion = animist
 	traits = { central_asian_heritage east_african_culture_group bantu }
@@ -86345,675 +85424,6 @@ luba_central_asian = { # Central Asian-Luba (LBA)
 	graphics = african
 }
 
-bny_indigenous_american = { # Indigenous American-Bunyoro (BNY)
-	color = hsv { 0.58 0.84 0.2 }
-	religion = animist
-	traits = { indigenous_american_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Anibal
-		Jjunju
-		Kalema Ketsumse Kikulwe
-		Mahthela Mutesa Mwanga
-		Nasio
-		Sapiah Semakookiro Silvano
-	}
-	female_common_first_names = {
-		Alliquippa
-		Barbe
-		Dahteste
-		Esiteri
-		Gwolyoowa
-		Irene
-		Josephte
-		Laurencita Lindaura
-		Najjuka Nakangu Nalubowa Nalunga Nfambe
-		Samali
-		Wahnenauhi
-	}
-	common_last_names = {
-		Armstrong
-		Kary
-		Mmamba Mohawk
-		Ngo Njovu
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-bny_southeast_asian = { # Southeast Asian-Bunyoro (BNY)
-	color = hsv { 0.17 0.51 0.53 }
-	religion = animist
-	traits = { southeast_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Bui_An
-		Haimie
-		Kabulu Kalema Kyabaggo
-		Manthaturath Mwanga
-		Namugala Naungdawkyi Nerus
-		Semakookiro
-		Tran
-	}
-	female_common_first_names = {
-		Aut
-		Esiteri
-		Fatmawati
-		Loyiroosa
-		Made Megawati
-		Najjuka Nakangu Nalubowa Nalunga Nawaguma Nfambe Nokiang Nyoman
-		Supayalat
-		Wayan
-	}
-	common_last_names = {
-		Muadzam
-		Ndiga Ngabi Njovu
-		Pasi Phahonyothin
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-bny_indigenous_oceanic = { # Indigenous Oceanic-Bunyoro (BNY)
-	color = hsv { 0.13 0.95 0.01 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Alizu
-		Kabulu Kanas Kikulwe Kyabaggo
-		Maehua Makiatia Musanje
-		Namugala
-		Semakookiro
-		Tawu
-		Wylie
-	}
-	female_common_first_names = {
-		Ahia
-		Damali
-		Esiteri
-		Gewas
-		Kauwahine
-		Laakeeri
-		Mindup Mona Muganzirwazzaza
-		Najjuka Nakijoba Nalunga
-		Peishan
-		Samali Sorong
-		Te_Tahuna
-	}
-	common_last_names = {
-		Akina
-		Lanne
-		Ngo Ngonge Nseenene
-		SiApenKotan
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-bny_european = { # European-Bunyoro (BNY)
-	color = hsv { 0.27 0.87 0.99 }
-	religion = animist
-	traits = { european_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Carlo
-		Francois
-		Ismael
-		Jesus Jjunju
-		Kabulu Kikulwe
-		Musanje Mutesa
-		Papken
-		Solomon
-		Terwewalwa
-	}
-	female_common_first_names = {
-		Berthe Birgitta Brigitte
-		Damali
-		Ekaterina Esiteri
-		Friederike
-		Gwolyoowa
-		Muganzirwazzaza
-		Nakangu Nakijoba Nalubowa Narcisca Nawaguma
-		Philloma
-		Violeta
-	}
-	common_last_names = {
-		Gilchrist
-		Landazabal
-		Ngabi Ngo Njovu
-		Persakis
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-bny_south_asian = { # South Asian-Bunyoro (BNY)
-	color = hsv { 0.81 0.21 0.1 }
-	religion = animist
-	traits = { south_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Jassa Jjunju
-		Kagali Kiweewa
-		Musanje
-		Najimuddin Namugala
-		Rajasingha
-		Sardar Senarat Surachandra
-		Terwewalwa
-	}
-	female_common_first_names = {
-		Abisagi Anjali Asha
-		Chandrakanti
-		Degiri
-		Fathima
-		Gwolyoowa
-		Jind
-		Laakeeri Loyiroosa
-		Moran Muganzirwazzaza
-		Nalunga Nawaguma Nfambe
-		Yakada
-	}
-	common_last_names = {
-		Kalash
-		Ngabi Ngonge Nseenene
-		Rajadhirajasimha
-		Taseer
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-bny_east_asian = { # East Asian-Bunyoro (BNY)
-	color = hsv { 0.8 0.99 0.87 }
-	religion = animist
-	traits = { east_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Gentaro
-		Hiroshi
-		Kabulu Kalema Kazushige Kyabaggo
-		Lin
-		Musanje Mwanga
-		Namugala
-		Pa
-		Yoshinori
-	}
-	female_common_first_names = {
-		Basuuta
-		Damali
-		Esiteri
-		Muganzirwazzaza
-		Nalubowa Nalunga Nawaguma Nfambe Nobu
-		Sanniang Shih Sinjeong Sunghee
-		Xiugu
-		Yeongsuhap Yunjidang
-	}
-	common_last_names = {
-		Fang
-		Huiyin
-		Khanh
-		Ngabi Ngonge Nseenene
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-bny_north_asian = { # North Asian-Bunyoro (BNY)
-	color = hsv { 0.07 0.65 0.36 }
-	religion = animist
-	traits = { north_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Baterdene
-		Deng
-		Gennadi Gonchigjalzangiin
-		Jjunju
-		Kaadyr-ool Kabulu Kagali Kiweewa
-		Maksim
-		Namugala
-		Semakookiro
-	}
-	female_common_first_names = {
-		Abisagi
-		Basuuta Belek Belek-maa
-		Esiteri
-		Gwolyoowa
-		Huixing
-		Khertek
-		Loyiroosa
-		Najjuka Nalubowa Nawaguma
-		Sardana Shizue Sonomyn
-		Xingzhen
-	}
-	common_last_names = {
-		Harukor
-		Mmamba
-		Nemtushkin Njovu Nseenene
-		Sat
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-bny_middle_eastern = { # Middle Eastern-Bunyoro (BNY)
-	color = hsv { 0.39 0.06 0.13 }
-	religion = animist
-	traits = { middle_eastern_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Abdolsamad
-		Daniyel
-		Farid
-		Kikulwe
-		Musanje Mutesa Mwanga
-		Namugala
-		Sa_d_al-Din Sadegh Shamil
-		Terwewalwa
-	}
-	female_common_first_names = {
-		Arram
-		Basuuta
-		Esiteri
-		Ghazaleh Gwolyoowa
-		Heyran
-		Jamila
-		Latifa Loyiroosa
-		Mastoureh Muganzirwazzaza
-		Nakangu Nakijoba Nalunga Nura
-		Sefika
-	}
-	common_last_names = {
-		Asmar
-		Guchev
-		Mmamba
-		Ndiga Nseenene
-		al-Zarqali
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-bny_central_asian = { # Central Asian-Bunyoro (BNY)
-	color = hsv { 0.01 0.27 0.47 }
-	religion = animist
-	traits = { central_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Abbas Afzal
-		Damdin
-		Jjunju
-		Kabulu Kagali
-		Mahsud Mullanur Mutesa Mwanga
-		Qaysar
-		Semakookiro
-	}
-	female_common_first_names = {
-		Aisha
-		Demesh
-		Esiteri
-		Gulrukh Gwolyoowa
-		Muganzirwazzaza
-		Nakangu Nalubowa Nalunga Nawaguma Nfambe
-		Semsat Sima Sonomyn
-		Yulduz
-		Zilola
-	}
-	common_last_names = {
-		Abdulbaqi
-		Bukhari
-		Ngabi Ngo Ngonge Nurali
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-ank_indigenous_american = { # Indigenous American-Ankole (ANK)
-	color = hsv { 0.38 0.55 0.75 }
-	religion = animist
-	traits = { indigenous_american_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Everardo
-		Guujaaw
-		Honayawas
-		Jeremy
-		Kenojuak Klaesh Kyabaggo
-		Mutesa Mwanga
-		Namugala
-		Semakookiro
-		Terwewalwa
-	}
-	female_common_first_names = {
-		Damali
-		Esiteri
-		Gwolyoowa
-		Kwiigeliones
-		Loyiroosa
-		Marta Mary Mineru
-		Najjuka Nalunga Nawaguma
-		Qawkuna
-		Samali Skil_Kew_Wat
-		Virginia
-		Wakanmaniwin
-	}
-	common_last_names = {
-		Dimas
-		Fields
-		Gonzalez
-		Ngabi Njovu Nseenene
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-ank_southeast_asian = { # Southeast Asian-Ankole (ANK)
-	color = hsv { 0.9 0.7 0.94 }
-	religion = animist
-	traits = { southeast_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Idris
-		Jjunju
-		Kabulu Ketut Kikulwe Kiweewa Kyabaggo
-		Mangigin Mutesa
-		Nengah Nguyen
-		Tifatul
-	}
-	female_common_first_names = {
-		Brijida
-		Damali
-		Ghalia Gwolyoowa
-		Laakeeri Loyiroosa
-		Muganzirwazzaza
-		Nakangu Nakijoba Nyoman
-		Prabha
-		Rafidah Ros
-		Samali
-		Tatiek
-		Vichitra
-	}
-	common_last_names = {
-		Khai
-		Ndiga Ngo Nseenene
-		Pelmelay Polphantin
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-ank_indigenous_oceanic = { # Indigenous Oceanic-Ankole (ANK)
-	color = hsv { 0.21 0.59 0.55 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Auha
-		Calyute
-		Ieremia
-		Jandamarra
-		Kabulu Kepano Kikulwe Kyabaggo
-		Mutesa
-		Namugala
-		Terwewalwa
-		Wylie
-	}
-	female_common_first_names = {
-		Ana
-		Elizabeth
-		Kahiliopua Kauwa
-		Laakeeri Lanihau
-		Manjula Muganzirwazzaza
-		Najjuka Nakangu Nakijoba Nalunga Naomi Nfambe
-		Samali
-		Te_Tahuna
-	}
-	common_last_names = {
-		Apaka
-		Boyd
-		Ndiga Ngabi Ngonge
-		_I_i
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-ank_european = { # European-Ankole (ANK)
-	color = hsv { 0.92 0.55 0.01 }
-	religion = animist
-	traits = { european_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Alexei Angel
-		Christovao
-		Julian
-		Kagali Kikulwe Kyabaggo
-		Merkourios Musanje Mwanga
-		Saul Semakookiro
-	}
-	female_common_first_names = {
-		Abisagi Akrivi Angharad Anna_Louisa
-		Basuuta Bisera
-		Damali
-		Elsa Esiteri
-		Gundelinde
-		Katie
-		Muganzirwazzaza
-		Nakangu Nakijoba Nawaguma
-		Reutelia
-	}
-	common_last_names = {
-		Croce
-		Mmamba
-		Ngonge Nseenene
-		Petts
-		Terlinden
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-ank_south_asian = { # South Asian-Ankole (ANK)
-	color = hsv { 0.23 0.24 0.61 }
-	religion = animist
-	traits = { south_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Chithira
-		Kabulu Kagali Khemchand
-		Maniraj Musanje
-		Namugala
-		Rajaram
-		Sagolli Semakookiro Shanmukham
-		Terwewalwa
-	}
-	female_common_first_names = {
-		Basuuta
-		Damali Durga
-		Esiteri
-		Gangabai Giribala Gwolyoowa
-		Kalsoom
-		Laila
-		Muganzirwazzaza
-		Nakijoba Nalunga Nawaguma Nidhi
-		Parbati
-		Rohini
-	}
-	common_last_names = {
-		Kapoor
-		Mmamba
-		Ngo Njovu
-		Shekha
-		Wodeyar
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-ank_east_asian = { # East Asian-Ankole (ANK)
-	color = hsv { 0.49 0.77 0.8 }
-	religion = animist
-	traits = { east_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Be
-		Jinzaburo
-		Kikulwe
-		Musanje Mutesa Mwanga
-		Neng
-		Semakookiro
-		Terwewalwa Tsepon
-		Wu
-		Yu
-	}
-	female_common_first_names = {
-		Abisagi
-		Basuuta
-		Chikako
-		Damali
-		Ginko
-		Laakeeri
-		Masako
-		Najjuka Nakangu Nawaguma Nfambe Ngawang
-		Rengetsu
-		Toyoko
-		Yu Yunjidang
-	}
-	common_last_names = {
-		Kamimura
-		Ndiga Ngabi Nseenene
-		Phung
-		Yongfu
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-ank_north_asian = { # North Asian-Ankole (ANK)
-	color = hsv { 0.62 0.86 0.1 }
-	religion = animist
-	traits = { north_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Aldyn-ool
-		Deng
-		Jjunju
-		Kabulu Kagali
-		Maksim Mingzhu Mwanga
-		Namugala
-		Peljidiin
-		Shitekka
-		Terwewalwa
-	}
-	female_common_first_names = {
-		Abisagi Anna
-		Esiteri
-		Galina Gwolyoowa
-		Khertek
-		Laakeeri Loyiroosa
-		Nakangu Nakijoba Nalunga
-		Osku-saar
-		Sardana Sonomyn
-		Wengjing
-		Yaeko
-	}
-	common_last_names = {
-		Khovalyg
-		Mmamba
-		Ngabi Ngonge
-		Shchapov
-		Xiangying
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-ank_middle_eastern = { # Middle Eastern-Ankole (ANK)
-	color = hsv { 0.08 0.74 0.78 }
-	religion = animist
-	traits = { middle_eastern_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Hormuzd
-		Ibn_Muhammad Izzet
-		Jjunju
-		Kagali Kalema Kikulwe
-		Musa Mutesa Mwanga
-		Nasr
-		Reshid
-	}
-	female_common_first_names = {
-		Aaliyah
-		Damali
-		Gwolyoowa
-		Hagigat
-		Mastoureh
-		Najjuka Nalubowa Nalunga Nawaguma Nawal Nfambe Nuriyya
-		Saffet Samali Shafira Shirin
-	}
-	common_last_names = {
-		Mmamba
-		Ngonge Nseenene
-		Sabanci
-		al-Mawsili al-Najdi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-ank_central_asian = { # Central Asian-Ankole (ANK)
-	color = hsv { 0.99 0.43 0.62 }
-	religion = animist
-	traits = { central_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Abdullah Aryn Askar
-		Kagali Kikulwe
-		Makhmut Musanje Mutesa
-		Satuq Semakookiro
-		Terwewalwa
-		Yaqub
-	}
-	female_common_first_names = {
-		Basuuta
-		Damali Dilraba Dondogdulam
-		Esiteri
-		Guljahon
-		Kiran Kuluypa
-		Madina
-		Najjuka Nakangu Nakijoba Nalubowa Nalunga
-		Semsat
-		Zulfiya
-	}
-	common_last_names = {
-		Baitursynov
-		Gulkhani
-		Hamdan
-		Mmamba
-		Ndiga Ngabi
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
 luo_indigenous_american = { # Indigenous American-Luo (ACH LUO)
 	color = hsv { 0.33 0.71 0.11 }
 	religion = animist
@@ -87285,366 +85695,6 @@ luo_central_asian = { # Central Asian-Luo (ACH LUO)
 		Keshtmand Khusainov
 		Luwum
 		Obote Oculi Orombi
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-krg_indigenous_american = { # Indigenous American-Karagwe (KRG)
-	color = hsv { 0.8 0.81 0.35 }
-	religion = animist
-	traits = { indigenous_american_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Andikan Aren Averey
-		Bahari Bakari Bayode Bitalo
-		Chane
-		Dakarai Damaso
-		Everardo
-		Fabunni
-		Greenwood
-		Hajari Henry_Chee
-		Ilo Issay
-		Jabari Jose_2 Jose_Maria Julio
-		Khairi
-		Lalawethika Lawoughqua
-		Mabey Makalo Melchor
-		Raimi Ramiro Razi Reth
-		Segundo Sigwaahdohgwih
-		Tawaquenah Thaoyate_Duta Titus Toohoolhoolzote
-		WeS_ihS_imo
-	}
-	female_common_first_names = {
-		Khalila
-		Matilde
-		Tuhbenahneequay
-		Wema
-	}
-	common_last_names = {
-		Bulungute
-		Guerrero
-		Jemison
-		Mirambo Mnywasele
-		Thawikila
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-krg_southeast_asian = { # Southeast Asian-Karagwe (KRG)
-	color = hsv { 0.68 0.01 0.15 }
-	religion = animist
-	traits = { southeast_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Abdullah Apolinario Aren Aziz
-		Bakari Bash Bayode Bitalo
-		Chantha Chata
-		Dume
-		Gamba Guban
-		Hajari Hermano Hso
-		Ife Issay
-		Jabari Jabilo
-		Kamwimbile
-		La Ladislao
-		Marcelo Morathi
-		Naritsaranuwatiwong Natsu
-		Plaek Prajadhipok
-		Raimi Rangsit Razi Reth
-		Sarip Satha Setthathirath
-		Than Tuam
-	}
-	female_common_first_names = {
-		Adibah
-		Debsirindra
-		Kajala
-		Yobnesh
-	}
-	common_last_names = {
-		Akbar
-		Bintang
-		Mirambo Mkasiwa Msemwa
-		Padang
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-krg_indigenous_oceanic = { # Indigenous Oceanic-Karagwe (KRG)
-	color = hsv { 0.45 0.9 0.67 }
-	religion = animist
-	traits = { indigenous_oceanic_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Amadi Aren Auha Averey
-		Bakari Bash Bitalo Botel
-		Chata
-		Dakarai Dume
-		Eroni
-		Gamba
-		Ife Ioane Iosefo
-		Jabari
-		Kamwimbile Kasim Kenyi
-		Lubati
-		Makalo Mareko Midgegooroo Mona Morathi Musawenkosi
-		Pelin Pilipo Poiaka Pokaia
-		Raimi
-		Tawehi Tawhiao Te_Ata-i Ti-Toorou Tollamareena Tupou
-	}
-	female_common_first_names = {
-		Kala
-		Sumay
-		Wema
-		Yobnesh
-	}
-	common_last_names = {
-		Kaai
-		Mirambo Mnywasele Msemwa
-		Tupou
-		Vendegou
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-krg_european = { # European-Karagwe (KRG)
-	color = hsv { 0.61 0.91 0.02 }
-	religion = animist
-	traits = { european_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Agustin Anacleto Averey
-		Balthazar Bitalo
-		Chane Christian
-		David Davu Dume
-		Eemil Erik_Gustaf
-		Fabunni Felipe Fiqri
-		Grigore Guglielmo
-		Hajari Haruni Hashim
-		Ife Ilo Issay
-		Jabari Jerolim
-		Kabili Kamwimbile Kasim
-		Makalo Mansa Martin_2 Morathi
-		Niklas
-		Raimi Ruben
-		Sven
-		Ulysses
-		Voldemar
-	}
-	female_common_first_names = {
-		Kajala
-		Marian
-		Ursula
-		Wema
-	}
-	common_last_names = {
-		Bosman Bulungute
-		Engelvaart
-		Mkasiwa Mnywasele
-		Tikhanov
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-krg_south_asian = { # South Asian-Karagwe (KRG)
-	color = hsv { 0.15 0.16 0.1 }
-	religion = animist
-	traits = { south_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Amadi Andikan
-		Bakari Bijjala Bitalo
-		Chandra_Shamsher Chane Chidambaram Curumsey
-		Davu Dharma Dume
-		Gamba Gopinathdeva Guban
-		Ife
-		Jabilo Jaguan
-		Kabili Kamwimbile Khairi
-		Maharshi Mahip Makalo Mansa Mansur Mirdad Morathi
-		Najimuddin
-		Pitambara
-		Raimi Rajaram Reza
-		Shambhaji Sher Sobhdar
-		Tanguturi
-		Zainul
-	}
-	female_common_first_names = {
-		Moran
-		Saraswati
-		Wema
-		Yobnesh
-	}
-	common_last_names = {
-		Bulungute
-		Kalash
-		Mkasiwa Mnywasele
-		Naidu
-		Tiwana
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-krg_east_asian = { # East Asian-Karagwe (KRG)
-	color = hsv { 0.35 0.59 0.35 }
-	religion = animist
-	traits = { east_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Averey
-		Bash
-		Chamba Chane Chata
-		Dakarai Duc
-		Gamba Genet Guban
-		Hajari Hang Haruni Hayao Hou
-		Ife Ilo
-		Jabilo
-		Kabili Kagenori Kazushige
-		Makalo Mansa Morathi
-		Nong
-		Quynh
-		Raimi Reth
-		Sang-yong Shigeto Shu Soong Sun
-		Tetsutaro Trimon
-		Xue
-		Yan Yoshika
-	}
-	female_common_first_names = {
-		Kajala
-		Sanniang Sayoko
-		Wema
-	}
-	common_last_names = {
-		Hau
-		Mirambo Msemwa Mudimbe
-		Takasugi
-		Wu
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-krg_north_asian = { # North Asian-Karagwe (KRG)
-	color = hsv { 0.89 0.11 0.36 }
-	religion = animist
-	traits = { north_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Akihi Amadi Andikan Aren Averey Ay-demir
-		Bahari Bakari Bayode
-		Chata
-		Dambyan Deng Dogsomyn Dume
-		Fabunni Fu
-		Gamba
-		Ilo Issay
-		Jabilo Jaguan
-		Kenyi Khairi
-		Maksim Morathi
-		Nyurgun
-		Oyun-ool
-		Pasekur
-		Qolxoz-Bay
-		Razi Resaak
-		Shiratekka Shitekka Sihabetdin Songgotu Sonin
-		Unayanke
-		Zhao
-	}
-	female_common_first_names = {
-		Khertek
-		Quejing
-		Wema
-		Yobnesh
-	}
-	common_last_names = {
-		Khovalyg
-		Linge
-		Mirambo Mnywasele Mudimbe
-		Zhanshan
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-krg_middle_eastern = { # Middle Eastern-Karagwe (KRG)
-	color = hsv { 0.55 0.94 0.78 }
-	religion = animist
-	traits = { middle_eastern_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Abdullah Amadi Amira Andikan Aram Averey
-		Bahari Bash Bayode
-		Chane Chata
-		Dakarai Dawid
-		Farouk
-		Gamba Guban
-		Hajari Hayrullah Hayyan Husrev
-		Issay Istefane
-		Jabilo Jaguan Jalil Jamal_al-Din
-		Kazim Kenyi
-		Maymun Murat Musawenkosi
-		Razi Reshid Reth Riza
-		Sharbel Shlemon
-		Ubaydallah
-	}
-	female_common_first_names = {
-		Emmita
-		Jokate
-		Noura
-		Wema
-	}
-	common_last_names = {
-		Bulungute
-		Chemiakin
-		Msemwa Mudimbe
-		Rokni
-		al-Maraghi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-krg_central_asian = { # Central Asian-Karagwe (KRG)
-	color = hsv { 0.07 0.92 0.23 }
-	religion = animist
-	traits = { central_asian_heritage east_african_culture_group bantu }
-	male_common_first_names = {
-		Abbas Abdolhossein Ahmad Amadi Asaf Ayyub
-		Bahari Bakari Bash Bayode Bayymbet Bitalo Borkluce
-		Chane Chingis
-		Dakarai Davu
-		Guban
-		Haruni Hossein
-		Ife Iltazar Ishim Issay
-		Jabilo
-		Kabili Kamran Kasim
-		Mansa Morathi Muhsin Musa Musawenkosi
-		Nasrallah
-		Qayip
-		Rashidin Rustam
-		Salman
-	}
-	female_common_first_names = {
-		Roza
-		Semsat
-		Wema
-		Yobnesh
-	}
-	common_last_names = {
-		Abdulbaqi
-		Bulungute
-		Kutebar_uli
-		Mirambo Mnywasele Muhammad_uli
 	}
 	ethnicities = {
 		1 = central_asian
