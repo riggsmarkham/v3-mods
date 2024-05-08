@@ -214,8 +214,22 @@ def files_to_country_adj_dict(filelist):
 country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/countries_l_english.yml",
                                               "diaspora-cultures-generation/content_1_l_english.yml",
                                               "diaspora-cultures-generation/content_3_l_english.yml",
+                                              "diaspora-cultures-generation/content_4_l_english.yml",
                                               "diaspora-cultures-generation/content_103_l_english.yml"])
 print("Country Adjectives: " + str(len(country_adj_dict)))
+
+class Country:
+    def __init__(self, input):
+        self.code = re.search(r'(\w{3})\s*=\s*{.*', input, re.DOTALL).group(1)
+        self.adj = ''
+        self.color = []
+        self.country_type = re.search(r'.*country_type\s*=\s*(\w+)', input, re.DOTALL).group(1)
+        self.tier = re.search(r'.*tier\s*=\s*(\w+)', input, re.DOTALL).group(1)
+        self.cultures = re.search(r'.*cultures\s*=\s*{([^}]*)}', input, re.DOTALL).group(1).strip().split()
+        capital_match = re.search(r'.*\scapital\s*=\s*(\w+)', input, re.DOTALL)
+        self.capital = capital_match.group(1) if capital_match != None else ""
+        named_match = re.search(r'.*is_named_from_capital\s*=\s*(\w+)', input, re.DOTALL)
+        self.is_named_from_capital = named_match != None and named_match.group(1) == "yes"
 
 def extract_country_info(filelist):
     country_info = {}
@@ -251,6 +265,13 @@ country_files = ["diaspora-cultures-generation/00_countries.txt",
                  "diaspora-cultures-generation/01_pacific_and_australasia.txt"]
 
 country_info = extract_country_info(country_files)
+
+country_list = [Country(text) for text in files_to_elements(country_files)]
+# for el in country_list:
+#     print(el.__dict__)
+
+# for capital, codes in capital_dict.items():
+#     # print(capital + " " + str(codes))
 
 print("Countries: ",len(country_info))
 
@@ -377,6 +398,56 @@ def special_cultures_to_dict(special_culture_list):
 
 special_culture_dict = special_cultures_to_dict(special_culture_list)
 
+# country_files = ["diaspora-cultures-generation/african_strategic_regions.txt",
+#                  "diaspora-cultures-generation/east_asia_strategic_regions.txt",
+#                  "diaspora-cultures-generation/europe_strategic_regions.txt",
+#                  "diaspora-cultures-generation/north_america_strategic_regions.txt",
+#                  "diaspora-cultures-generation/south_america_strategic_regions.txt",
+#                  "diaspora-cultures-generation/west_south_asia_strategic_regions.txt"]
+
+# region_dict = {}
+# for text in files_to_elements(country_files):
+#     region_dict[re.search(r'(\w+)\s*=\s*{.*', text, re.DOTALL).group(1)] = text
+
+# def get_strategic_region(state):
+#     for region, text in region_dict.items():
+#         if state in text:
+#             return region
+#     return None
+
+
+# for country in country_list:
+#     region = get_strategic_region(country.capital)
+#     if region != None:
+#         if region not in capital_dict:
+#             capital_dict[region] = set()
+#         if country.code in special_culture_dict:
+#             capital_dict[region].add(culture_dict[special_culture_dict[country.code].original_culture].heritage)
+#         else:
+#             capital_dict[region].add(culture_dict[country.cultures[0]].heritage)
+# for el in capital_dict:
+#     print(el + " " + str(capital_dict[el]))
+# for country in country_list:
+#     region = get_strategic_region(country.capital)
+#     if region != None:
+#         if region not in capital_dict:
+#             capital_dict[region] = set()
+#         capital_dict[region].add(country.code)
+# for el in capital_dict:
+#     print(el + " " + str(capital_dict[el]))
+# for region in region_dict:
+#     capital_dict = {}
+#     for country in country_list:
+#         if get_strategic_region(country.capital) == region:
+#             heritage = culture_dict[special_culture_dict[country.code].original_culture].heritage if country.code in special_culture_dict else culture_dict[country.cultures[0]].heritage
+#             if heritage not in capital_dict:
+#                 capital_dict[heritage] = set()
+#             capital_dict[heritage].add(country.code)
+#     print(region)
+#     for el in capital_dict:
+#         print(el + " " + str(capital_dict[el]))
+#     print()
+
 existing_culture_dict = {
     "american_african": "afro_american",
     "maghrebi_african": "haratin",
@@ -427,6 +498,43 @@ additional_tag_assignments = {
 fully_defined_tags = {
     "ASA": "afro_american",
     "AGJ": "afro_brazilian"
+}
+
+# for region in region_dict:
+#     capital_dict = {}
+#     for country in country_list:
+#         if get_strategic_region(country.capital) == region:
+#             heritage = culture_dict[special_culture_dict[country.code].original_culture].heritage if country.code in special_culture_dict else culture_dict[country.cultures[0]].heritage
+#             if heritage not in capital_dict:
+#                 capital_dict[heritage] = set()
+#             capital_dict[heritage].add(country.code)
+#     print(region)
+#     for el in capital_dict:
+#         print(el + " " + str(capital_dict[el]))
+#     print()
+
+
+# for key in country_info:
+#     print(key + ": " + country_adj_dict[key] + " " + country_info[key]['cultures'][0])
+
+
+blocked_heritages = {
+    "african_heritage": ['NAL', 'ORA', 'SAF', 'TRN'],
+    "southeast_asian_heritage": ['LAN', 'PPU', 'DEI'],
+    "east_asian_heritage": ['YUZ', 'MGL', 'SKH', 'AIN'],
+    "indigenous_oceania_heritage": ['NSW', 'NZL', 'TAS', 'WAS', 'SAS', 'AST'],
+    "indigenous_american_heritage":
+        ['ONT', 'CAN', 'NEW', 'QUE', 'HBC', 'NBS', 'NVS', 'FSA', 'NEN', 'COL', 'ORG', 'CAL',
+         'DES', 'UOM', 'TEX', 'LOU', 'GRG', 'CSA', 'SCR', 'USA', 'FLR', 'NCR', 'CLI', 'ASA',
+         'RIO', 'MEX', 'HON', 'YUC', 'UCA', 'COS', 'ALT', 'ELS', 'GUA', 'PNM', 'NIC', 'FND',
+         'PCO', 'DOM', 'CUB', 'BAH', 'WIN', 'HAI', 'JAM', 'AGJ', 'MNG', 'PAU', 'URU', 'BHI',
+         'EQT', 'BRZ', 'PRA', 'PNI', 'CTR', 'NPU', 'PBC', 'ECU', 'BOL', 'SPU', 'PEU', 'ARG',
+         'CHL', 'PLT', 'PRG', 'GCO', 'VNZ', 'CLM'],
+    "middle_eastern_heritage": ['CYP', 'BYZ', 'ISR', 'GEO', 'CIR', 'DON', 'ARM', 'KLM'],
+    "south_asian_heritage": ['BIC', 'LAD', 'SIK', 'TIB', 'BHU'],
+    "north_asian_heritage": ['KOR', 'PRM'],
+    "european_heritage": ['IUS', 'NCA', 'CRI'],
+    "central_asian_heritage": ['PER']
 }
 
 def create_diaspora_cultures(countries, cultures, heritages, special_cultures, existing_culture_dict) -> list:
