@@ -343,7 +343,29 @@ special_culture_list = [
     UnitedCultures("Polish", "polish", ["PLC"]),
     UnitedCultures("Ukrainian", "ukrainian", ["GAL"]),
     UnitedCultures("Siberian", "siberian",
-                   ['SIB', 'FER', 'TNS', 'YAK'])
+                   ['SIB', 'FER', 'TNS', 'YAK']),
+    UnitedCultures("Thai", "thai", ['CMI']),
+    UnitedCultures("Japanese", "japanese", ['EZO']),
+    UnitedCultures("Platinean", "platinean", ['PRG']),
+    UnitedCultures("Ainu", "ainu", ['SKH']),
+    UnitedCultures("Bornean", "bornean", ['KLT']),
+    UnitedCultures("Somali", "somali", ['HAR']),
+    UnitedCultures("Bakongo", "bakongo", ['YKA']),
+    UnitedCultures("Mande", "mande", ['BRG']),
+    UnitedCultures("Nilotic", "nilotic", ['TRK']),
+    UnitedCultures("Turtle Islander", "iroquoian", ['TIS']),
+    UnitedCultures("American Indian", "cherokee", ['SEQ']),
+    UnitedCultures("Sidama", "sidama", ['KFA', 'SDM']),
+    UnitedCultures("Fulbe", "fulbe", ['BND', 'FTR']),
+    UnitedCultures("Mongo", "mongo", ['BOB', 'BNG']),
+    UnitedCultures("Fur", "fur", ['DFR', 'DAK']),
+    UnitedCultures("Khoisan", "khoisan", ['WBL']),
+    UnitedCultures("Equatorial Bantu", "equatorial_bantu", ['DFT']),
+    UnitedCultures("Luo", "luo", ['ACH']),
+    UnitedCultures("Baganda", "baganda", ['BNY', 'ANK']),
+    UnitedCultures("Lacustrine Bantu", "lacustrine_bantu", ['KRG']),
+    UnitedCultures("Lunda", "lunda",
+                   ['KSN', 'CHK', 'LND'])
 ]
 
 def special_cultures_to_dict(special_culture_list):
