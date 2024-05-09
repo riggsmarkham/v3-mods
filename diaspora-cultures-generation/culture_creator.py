@@ -2,6 +2,7 @@ from copy import deepcopy
 import random
 import re
 
+# file reading helpers
 def files_to_elements(filelist):
     elements = []
     for filename in filelist:
@@ -32,6 +33,7 @@ def string_to_elements(input):
         elements.append(input[start_index:end_index+1])
     return elements
 
+# culture definition and functions
 class Culture:
     def __init__(self, input):
         self.code = re.search(r'(\w+)\s*=\s*{.*', input, re.DOTALL).group(1)
@@ -200,6 +202,7 @@ def files_to_culture_name_dict(filelist):
 culture_name_dict = files_to_culture_name_dict(["diaspora-cultures-generation/cultures_l_english.yml"])
 print("Culture Names: " + str(len(culture_name_dict)))
 
+# Country adjectives?
 def files_to_country_adj_dict(filelist):
     country_adj_dict = {}
     pattern = r'([\w-]+)_[Aa][Dd][Jj]:.*?"(.+?)"'
@@ -218,6 +221,7 @@ country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/coun
                                               "diaspora-cultures-generation/content_103_l_english.yml"])
 print("Country Adjectives: " + str(len(country_adj_dict)))
 
+# Country
 class Country:
     def __init__(self, input):
         self.code = re.search(r'(\w{3})\s*=\s*{.*', input, re.DOTALL).group(1)
@@ -275,6 +279,7 @@ country_list = [Country(text) for text in files_to_elements(country_files)]
 
 print("Countries: ",len(country_info))
 
+# Heritage
 class Heritage:
     def __init__(self, code, name, cultures, ethnicity):
         self.code = code;
@@ -313,6 +318,7 @@ heritage_list = [
     Heritage('central_asian_heritage','Central Asian',culture_dict, 'central_asian')
 ]
 
+# UnitedCultures
 class UnitedCultures:
     def __init__(self, name, original_culture, tags):
         self.name = name
@@ -448,6 +454,7 @@ special_culture_dict = special_cultures_to_dict(special_culture_list)
 #         print(el + " " + str(capital_dict[el]))
 #     print()
 
+# Exceptions
 existing_culture_dict = {
     "american_african": "afro_american",
     "maghrebi_african": "haratin",
@@ -533,6 +540,7 @@ blocked_heritages = {
     "southeast_asian_heritage": ['LAN', 'DEI']
 }
 
+# big creation methods
 def create_diaspora_cultures(countries, cultures, heritages, special_cultures, existing_culture_dict) -> list:
     new_cultures = []
     new_culture_dict = {}
