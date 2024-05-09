@@ -1,6 +1,9 @@
 from copy import deepcopy
 import random
 import re
+from culture import Culture
+from country import Country
+from heritage import Heritage
 
 # file reading helpers
 def files_to_elements(filelist):
@@ -33,145 +36,11 @@ def string_to_elements(input):
         elements.append(input[start_index:end_index+1])
     return elements
 
-# culture definition and functions
-class Culture:
-    def __init__(self, input):
-        self.code = re.search(r'(\w+)\s*=\s*{.*', input, re.DOTALL).group(1)
-        self.name = ''
-        self.color = []
-        self.religion = re.search(r'.*religion\s*=\s*(\w+).*', input, re.DOTALL).group(1)
-        self.obsessions = check_for_list(input, 'obsessions')
-        traits = re.search(r'.*traits\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
-        self.heritage = traits[[idx for idx, s in enumerate(traits) if s.endswith('heritage')][0]]
-        self.other_traits = list(filter(lambda x: not x.endswith('heritage'), traits))
-
-        self.male_common_first_names = check_for_list(input, 'male_common_first_names')
-        self.female_common_first_names = check_for_list(input, 'female_common_first_names')
-        self.common_last_names = check_for_list(input, 'common_last_names')
-        self.male_noble_first_names = check_for_list(input, 'male_noble_first_names')
-        self.female_noble_first_names = check_for_list(input, 'female_noble_first_names')
-        self.noble_last_names = check_for_list(input, 'noble_last_names')
-        self.male_regal_first_names = check_for_list(input, 'male_regal_first_names')
-        self.female_regal_first_names = check_for_list(input, 'female_regal_first_names')
-        self.regal_last_names = check_for_list(input, 'regal_last_names')
-
-        self.ethnicities = [x.strip() for x in re.search(r'.*ethnicities\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().splitlines()]
-        self.graphics = re.search(r'.*graphics\s*=\s*(\w+).*', input, re.DOTALL).group(1)
-
-        self.tags = []
-
-    def __str__(self) -> str:
-        if self.name:
-            return str(self.name)
-        else:
-            return self.code
-    
-    def file_format(self, only_ascii) -> str:
-        lines = []
-        first_line = f"{self.code} = {{"
-        if self.name or self.tags:
-            first_line += ' #'
-        if self.name:
-            first_line += ' ' + (self.name if not only_ascii else convert_to_ascii(self.name))
-        if self.tags:
-            first_line += ' (' + ' '.join(self.tags) + ')'
-        lines.append(first_line)
-        if self.color:
-            lines.append(f"\tcolor = hsv {{ {self.color[0]} {self.color[1]} {self.color[2]} }}")
-        lines.append(f"\treligion = {self.religion}")
-        lines.append(f"\ttraits = {{ {self.heritage} {' '.join(self.other_traits)} }}")
-        if self.obsessions:
-            lines.append("\tobsessions = {")
-            lines.extend([f"\t\t{obsession}" for obsession in self.obsessions])
-            lines.append("\t}")
-        lines.append("\tmale_common_first_names = {")
-        lines.extend(name_lines(self.male_common_first_names))
-        lines.append("\t}")
-        lines.append("\tfemale_common_first_names = {")
-        lines.extend(name_lines(self.female_common_first_names))
-        lines.append("\t}")
-        lines.append("\tcommon_last_names = {")
-        lines.extend(name_lines(self.common_last_names))
-        lines.append("\t}")
-        if self.male_noble_first_names:
-            lines.append("\tmale_noble_first_names = {")
-            lines.extend(name_lines(self.male_noble_first_names))
-            lines.append("\t}")
-        if self.female_noble_first_names:
-            lines.append("\tfemale_noble_first_names = {")
-            lines.extend(name_lines(self.female_noble_first_names))
-            lines.append("\t}")
-        if self.noble_last_names:
-            lines.append("\tnoble_last_names = {")
-            lines.extend(name_lines(self.noble_last_names))
-            lines.append("\t}")
-        if self.male_regal_first_names:
-            lines.append("\tmale_regal_first_names = {")
-            lines.extend(name_lines(self.male_regal_first_names))
-            lines.append("\t}")
-        if self.female_regal_first_names:
-            lines.append("\tfemale_regal_first_names = {")
-            lines.extend(name_lines(self.female_regal_first_names))
-            lines.append("\t}")
-        if self.regal_last_names:
-            lines.append("\tregal_last_names = {")
-            lines.extend(name_lines(self.regal_last_names))
-            lines.append("\t}")
-        lines.append("\tethnicities = {")
-        lines.extend([f"\t\t{ethnicity}" for ethnicity in self.ethnicities])
-        lines.append("\t}")
-        lines.append(f"\tgraphics = {self.graphics}")
-        lines.append("}\n\n")
-        return '\n'.join(lines)
-
-def check_for_list(input, key):
-    pattern = '.*\s' + key + '\s*=\s*{([^}]*)}.*'
-    match = re.search(pattern, input, re.DOTALL)
-    if match != None:
-        text = match.group(1).strip()
-        if '#' in text:
-            return remove_commented_lines(text).split()
-        else:
-            return text.split()
-    else:
-        return []
-    
-def remove_commented_lines(input):
-    lines = input.splitlines()
-    for i, line in enumerate(lines):
-        if '#' in line:
-            hash_index = line.index('#')
-            lines[i] = line[:hash_index]
-    return '\n'.join(lines)
-
-def name_lines(name_list):
-    grouped_names = {}
-    for name in name_list:
-        first_letter = name[0]
-        if first_letter not in grouped_names:
-            grouped_names[first_letter] = []
-        grouped_names[first_letter].append(name)
-    return sorted(["\t\t" + ' '.join(x) for x in grouped_names.values()])
-
-def convert_to_ascii(name):
-    ascii_equivalents = {
-        "ñ": "n",
-        "é": "e",
-        "á": "a",
-        "ç": "c",
-        "ā": "a"
-        # Add more mappings as needed
-    }
-    ascii_string = name
-    for utf8_char, ascii_char in ascii_equivalents.items():
-        ascii_string = ascii_string.replace(utf8_char, ascii_char)
-    return ascii_string
-    
 def files_to_culture_dict(filelist):
     elements = files_to_elements(filelist)
     culture_dict = dict()
     for element in elements:
-        culture = Culture(element)
+        culture = culture.Culture(element)
         culture_dict[culture.code] = culture
     return culture_dict
 
@@ -221,19 +90,6 @@ country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/coun
                                               "diaspora-cultures-generation/content_103_l_english.yml"])
 print("Country Adjectives: " + str(len(country_adj_dict)))
 
-# Country
-class Country:
-    def __init__(self, input):
-        self.code = re.search(r'(\w{3})\s*=\s*{.*', input, re.DOTALL).group(1)
-        self.adj = ''
-        self.color = []
-        self.country_type = re.search(r'.*country_type\s*=\s*(\w+)', input, re.DOTALL).group(1)
-        self.tier = re.search(r'.*tier\s*=\s*(\w+)', input, re.DOTALL).group(1)
-        self.cultures = re.search(r'.*cultures\s*=\s*{([^}]*)}', input, re.DOTALL).group(1).strip().split()
-        capital_match = re.search(r'.*\scapital\s*=\s*(\w+)', input, re.DOTALL)
-        self.capital = capital_match.group(1) if capital_match != None else ""
-        named_match = re.search(r'.*is_named_from_capital\s*=\s*(\w+)', input, re.DOTALL)
-        self.is_named_from_capital = named_match != None and named_match.group(1) == "yes"
 
 def extract_country_info(filelist):
     country_info = {}
@@ -279,27 +135,6 @@ country_list = [Country(text) for text in files_to_elements(country_files)]
 
 print("Countries: ",len(country_info))
 
-# Heritage
-class Heritage:
-    def __init__(self, code, name, cultures, ethnicity):
-        self.code = code;
-        self.name = name
-        self.name_code = name.lower().replace(' ', '_')
-        male_first_set = set()
-        female_first_set = set()
-        last_set = set()
-        for key, culture in cultures.items():
-            if (culture.heritage == self.code):
-                male_first_set.update(culture.male_common_first_names)
-                female_first_set.update(culture.female_common_first_names)
-                last_set.update(culture.common_last_names)
-        self.male_common_first_names = sorted(list(male_first_set))
-        self.female_common_first_names = sorted(list(female_first_set))
-        self.common_last_names = sorted(list(last_set))
-        self.ethnicities = ["1 = " + ethnicity]
-
-    def __str__(self) -> str:
-        return self.name
     
 def mix_names(list_1, list_2):
     count = min(len(list_1) // 2, len(list_2) // 2)
@@ -548,7 +383,7 @@ def create_diaspora_cultures(countries, cultures, heritages, special_cultures, e
         source_culture, key, name_suffix = None, "", ""
         if code in special_cultures:
             source_culture = cultures[special_cultures[code].original_culture]
-            key = convert_to_ascii(special_cultures[code].name.lower()).replace(' ', '_')
+            key = clean_key(special_cultures[code].name)
             name_suffix = special_cultures[code].name
         elif len(country['cultures']) > 1:
             source_culture = cultures[country['cultures'][0]]
@@ -596,6 +431,19 @@ def create_diaspora_cultures(countries, cultures, heritages, special_cultures, e
             for new_culture in new_culture_dict[key]:
                 new_culture.tags.append(code)
     return new_cultures
+
+def clean_key(name):
+    ascii_equivalents = {
+        "ñ": "n",
+        "é": "e",
+        "á": "a",
+        "ç": "c",
+        "ā": "a"
+    }
+    ascii_string = name.lower().replace(' ', '_')
+    for utf8_char, ascii_char in ascii_equivalents.items():
+        ascii_string = ascii_string.replace(utf8_char, ascii_char)
+    return ascii_string
 
 def update_tags(cultures, additional_tag_assignments):
     for culture in cultures:
