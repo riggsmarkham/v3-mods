@@ -53,8 +53,8 @@ def files_to_culture_list(filelist):
             print(i)
     return culture_list
 
-culture_dict = files_to_culture_dict(["diaspora-cultures-generation/00_cultures.txt",
-                                      "diaspora-cultures-generation/00_additional_cultures.txt"])
+culture_dict = files_to_culture_dict(["diaspora-cultures-generation/cultures/00_cultures.txt",
+                                      "diaspora-cultures-generation/cultures/00_additional_cultures.txt"])
 print("Cultures: ", len(culture_dict))
 
 def files_to_culture_name_dict(filelist):
@@ -68,7 +68,7 @@ def files_to_culture_name_dict(filelist):
                 culture_name_dict[match.group(1)] = match.group(2)
     return culture_name_dict
 
-culture_name_dict = files_to_culture_name_dict(["diaspora-cultures-generation/cultures_l_english.yml"])
+culture_name_dict = files_to_culture_name_dict(["diaspora-cultures-generation/cultures/cultures_l_english.yml"])
 print("Culture Names: " + str(len(culture_name_dict)))
 
 # Country adjectives?
@@ -83,11 +83,11 @@ def files_to_country_adj_dict(filelist):
                 country_adj_dict[match.group(1)] = match.group(2)
     return country_adj_dict
 
-country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/countries_l_english.yml",
-                                              "diaspora-cultures-generation/content_1_l_english.yml",
-                                              "diaspora-cultures-generation/content_3_l_english.yml",
-                                              "diaspora-cultures-generation/content_4_l_english.yml",
-                                              "diaspora-cultures-generation/content_103_l_english.yml"])
+country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/countries/countries_l_english.yml",
+                                              "diaspora-cultures-generation/countries/content_1_l_english.yml",
+                                              "diaspora-cultures-generation/countries/content_3_l_english.yml",
+                                              "diaspora-cultures-generation/countries/content_4_l_english.yml",
+                                              "diaspora-cultures-generation/countries/content_103_l_english.yml"])
 print("Country Adjectives: " + str(len(country_adj_dict)))
 
 
@@ -120,9 +120,9 @@ tier_dict = {
     'city_state': '6'
 }
 
-country_files = ["diaspora-cultures-generation/00_countries.txt",
-                 "diaspora-cultures-generation/01_africa.txt",
-                 "diaspora-cultures-generation/01_pacific_and_australasia.txt"]
+country_files = ["diaspora-cultures-generation/countries/00_countries.txt",
+                 "diaspora-cultures-generation/countries/01_africa.txt",
+                 "diaspora-cultures-generation/countries/01_pacific_and_australasia.txt"]
 
 country_info = extract_country_info(country_files)
 
