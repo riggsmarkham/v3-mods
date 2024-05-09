@@ -525,7 +525,7 @@ blocked_heritages = {
     "african_heritage": ['NAL', 'ORA', 'SAF', 'TRN'],
     "central_asian_heritage": ['RUS', 'PER'],
     "east_asian_heritage": ['YUZ'],
-    "european_heritage": ['CRI'],
+    "european_heritage": ['CRI', 'KLM'],
     "indigenous_american_heritage":
         ['ONT', 'CAN', 'NEW', 'QUE', 'HBC', 'NBS', 'NVS', 'FSA', 'NEN', 'COL', 'ORG', 'CAL',
          'DES', 'UOM', 'TEX', 'LOU', 'GRG', 'CSA', 'SCR', 'USA', 'FLR', 'NCR', 'CLI', 'ASA',
@@ -534,7 +534,7 @@ blocked_heritages = {
          'EQT', 'BRZ', 'PRA', 'PNI', 'CTR', 'NPU', 'PBC', 'ECU', 'BOL', 'SPU', 'PEU', 'ARG',
          'CHL', 'PLT', 'PRG', 'GCO', 'VNZ', 'CLM'],
     "indigenous_oceania_heritage": ['NSW', 'NZL', 'TAS', 'WAS', 'SAS', 'AST'],
-    "middle_eastern_heritage": ['ISR'],
+    "middle_eastern_heritage": ['ISR', 'ARM'],
     "north_asian_heritage": ['RUS', 'CHI'],
     "south_asian_heritage": ['BIC'],
     "southeast_asian_heritage": ['LAN', 'DEI']
