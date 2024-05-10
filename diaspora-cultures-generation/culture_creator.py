@@ -1,87 +1,17 @@
 from copy import deepcopy
 import random
 import re
-from culture import Culture
-from country import Country
+from culture import files_to_culture_dict, files_to_culture_name_dict
+from country import Country, files_to_country_adj_dict, extract_country_info
 from heritage import Heritage
-
-# file reading helpers
-def files_to_elements(filelist):
-    elements = []
-    for filename in filelist:
-        with open(filename, 'r') as file:
-            elements.extend(string_to_elements(file.read()))
-    return elements
-
-def string_to_elements(input):
-    elements = []
-    opening = [i.start() for i in re.finditer(r'\w+\s*=[^}{]*{', input)]
-    closing = [i.start() for i in re.finditer('}', input)]
-    oi = 0
-    ci = 0
-    while (oi < len(opening) and ci < len(closing)):
-        start_index = opening[oi]
-        end_index = -1
-        balance = 1
-        oi += 1
-        while end_index == -1:
-            if oi < len(opening) and opening[oi] < closing[ci]:
-                balance += 1
-                oi += 1
-            else:
-                balance -= 1
-                if balance == 0:
-                    end_index = closing[ci]
-                ci += 1
-        elements.append(input[start_index:end_index+1])
-    return elements
-
-def files_to_culture_dict(filelist):
-    elements = files_to_elements(filelist)
-    culture_dict = dict()
-    for element in elements:
-        culture = culture.Culture(element)
-        culture_dict[culture.code] = culture
-    return culture_dict
-
-def files_to_culture_list(filelist):
-    elements = files_to_elements(filelist)
-    culture_list = []
-    for i in range(len(elements)):
-        culture_list.append(Culture(elements[i]))
-        if i % 100 == 0:
-            print(i)
-    return culture_list
+import file_utils
 
 culture_dict = files_to_culture_dict(["diaspora-cultures-generation/cultures/00_cultures.txt",
                                       "diaspora-cultures-generation/cultures/00_additional_cultures.txt"])
 print("Cultures: ", len(culture_dict))
 
-def files_to_culture_name_dict(filelist):
-    culture_name_dict = {}
-    pattern = r'([\w-]+):.*?"(.+?)"'
-    for filename in filelist:
-        with open(filename, 'r', encoding="utf-8") as file:
-            data = file.read()
-            matches = re.finditer(pattern, data)
-            for match in matches:
-                culture_name_dict[match.group(1)] = match.group(2)
-    return culture_name_dict
-
 culture_name_dict = files_to_culture_name_dict(["diaspora-cultures-generation/cultures/cultures_l_english.yml"])
 print("Culture Names: " + str(len(culture_name_dict)))
-
-# Country adjectives?
-def files_to_country_adj_dict(filelist):
-    country_adj_dict = {}
-    pattern = r'([\w-]+)_[Aa][Dd][Jj]:.*?"(.+?)"'
-    for filename in filelist:
-        with open(filename, 'r', encoding="utf-8") as file:
-            data = file.read()
-            matches = re.finditer(pattern, data)
-            for match in matches:
-                country_adj_dict[match.group(1)] = match.group(2)
-    return country_adj_dict
 
 country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/countries/countries_l_english.yml",
                                               "diaspora-cultures-generation/countries/content_1_l_english.yml",
@@ -90,43 +20,13 @@ country_adj_dict = files_to_country_adj_dict(["diaspora-cultures-generation/coun
                                               "diaspora-cultures-generation/countries/content_103_l_english.yml"])
 print("Country Adjectives: " + str(len(country_adj_dict)))
 
-
-def extract_country_info(filelist):
-    country_info = {}
-    pattern = r'(\w{3})\s*=\s*{.*?tier\s*=\s*(\w+).*?cultures\s*=\s*{([^}]*)}[^}]*}'
-    for filename in filelist:
-        with open(filename, 'r') as file:
-            data = file.read()
-            matches = re.finditer(pattern, data, re.DOTALL)
-            
-            for match in matches:
-                country_code = match.group(1)
-                tier = match.group(2)
-                cultures = match.group(3).strip().split()
-                
-                country_info[country_code] = {
-                    'tier': tier,
-                    'cultures': cultures
-                }
-
-    return country_info
-
-tier_dict = {
-    'hegemony': '1',
-    'empire': '2',
-    'kingdom': '3',
-    'grand_principality': '4',
-    'principality': '5',
-    'city_state': '6'
-}
-
 country_files = ["diaspora-cultures-generation/countries/00_countries.txt",
                  "diaspora-cultures-generation/countries/01_africa.txt",
                  "diaspora-cultures-generation/countries/01_pacific_and_australasia.txt"]
 
 country_info = extract_country_info(country_files)
 
-country_list = [Country(text) for text in files_to_elements(country_files)]
+country_list = [Country(text) for text in file_utils.files_to_elements(country_files)]
 # for el in country_list:
 #     print(el.__dict__)
 
@@ -239,56 +139,6 @@ def special_cultures_to_dict(special_culture_list):
 
 special_culture_dict = special_cultures_to_dict(special_culture_list)
 
-# country_files = ["diaspora-cultures-generation/african_strategic_regions.txt",
-#                  "diaspora-cultures-generation/east_asia_strategic_regions.txt",
-#                  "diaspora-cultures-generation/europe_strategic_regions.txt",
-#                  "diaspora-cultures-generation/north_america_strategic_regions.txt",
-#                  "diaspora-cultures-generation/south_america_strategic_regions.txt",
-#                  "diaspora-cultures-generation/west_south_asia_strategic_regions.txt"]
-
-# region_dict = {}
-# for text in files_to_elements(country_files):
-#     region_dict[re.search(r'(\w+)\s*=\s*{.*', text, re.DOTALL).group(1)] = text
-
-# def get_strategic_region(state):
-#     for region, text in region_dict.items():
-#         if state in text:
-#             return region
-#     return None
-
-
-# for country in country_list:
-#     region = get_strategic_region(country.capital)
-#     if region != None:
-#         if region not in capital_dict:
-#             capital_dict[region] = set()
-#         if country.code in special_culture_dict:
-#             capital_dict[region].add(culture_dict[special_culture_dict[country.code].original_culture].heritage)
-#         else:
-#             capital_dict[region].add(culture_dict[country.cultures[0]].heritage)
-# for el in capital_dict:
-#     print(el + " " + str(capital_dict[el]))
-# for country in country_list:
-#     region = get_strategic_region(country.capital)
-#     if region != None:
-#         if region not in capital_dict:
-#             capital_dict[region] = set()
-#         capital_dict[region].add(country.code)
-# for el in capital_dict:
-#     print(el + " " + str(capital_dict[el]))
-# for region in region_dict:
-#     capital_dict = {}
-#     for country in country_list:
-#         if get_strategic_region(country.capital) == region:
-#             heritage = culture_dict[special_culture_dict[country.code].original_culture].heritage if country.code in special_culture_dict else culture_dict[country.cultures[0]].heritage
-#             if heritage not in capital_dict:
-#                 capital_dict[heritage] = set()
-#             capital_dict[heritage].add(country.code)
-#     print(region)
-#     for el in capital_dict:
-#         print(el + " " + str(capital_dict[el]))
-#     print()
-
 # Exceptions
 existing_culture_dict = {
     "american_african": "afro_american",
@@ -299,6 +149,7 @@ existing_culture_dict = {
     "lou_african": "afro_antillean",
     "haratin_middle_eastern": "bidan",
     "afro_american_european": "dixie",
+    "afro_american_indigenous_american": "american_indigenous_american",
     "afro_american_southeast_asian": "american_southeast_asian",
     "afro_american_indigenous_oceanic": "american_indigenous_oceanic",
     "afro_american_south_asian": "american_south_asian",
@@ -307,6 +158,7 @@ existing_culture_dict = {
     "afro_american_middle_eastern": "american_middle_eastern",
     "afro_american_central_asian": "american_central_asian",
     "afro_brazilian_european": "brazilian",
+    "afro_brazilian_indigenous_american": "brazilian_indigenous_american",
     "afro_brazilian_southeast_asian": "brazilian_southeast_asian",
     "afro_brazilian_indigenous_oceanic": "brazilian_indigenous_oceanic",
     "afro_brazilian_south_asian": "brazilian_south_asian",
@@ -324,33 +176,21 @@ additional_tag_assignments = {
     "american_north_asian": ["ASA"],
     "american_middle_eastern": ["ASA"],
     "american_central_asian": ["ASA"],
+    "american_indigenous_american": ["ASA"],
     "brazilian_southeast_asian": ["AGJ"],
     "brazilian_indigenous_oceanic": ["AGJ"],
     "brazilian_south_asian": ["AGJ"],
     "brazilian_east_asian": ["AGJ"],
     "brazilian_north_asian": ["AGJ"],
     "brazilian_middle_eastern": ["AGJ"],
-    "brazilian_central_asian": ["AGJ"]
+    "brazilian_central_asian": ["AGJ"],
+    "brazilian_indigenous_american": ["AGJ"]
 }
 
 fully_defined_tags = {
     "ASA": "afro_american",
     "AGJ": "afro_brazilian"
 }
-
-# for region in region_dict:
-#     capital_dict = {}
-#     for country in country_list:
-#         if get_strategic_region(country.capital) == region:
-#             heritage = culture_dict[special_culture_dict[country.code].original_culture].heritage if country.code in special_culture_dict else culture_dict[country.cultures[0]].heritage
-#             if heritage not in capital_dict:
-#                 capital_dict[heritage] = set()
-#             capital_dict[heritage].add(country.code)
-#     print(region)
-#     for el in capital_dict:
-#         print(el + " " + str(capital_dict[el]))
-#     print()
-
 
 # for key in country_info:
 #     print(key + ": " + country_adj_dict[key] + " " + country_info[key]['cultures'][0])
@@ -383,7 +223,7 @@ def create_diaspora_cultures(countries, cultures, heritages, special_cultures, e
         source_culture, key, name_suffix = None, "", ""
         if code in special_cultures:
             source_culture = cultures[special_cultures[code].original_culture]
-            key = clean_key(special_cultures[code].name)
+            key = file_utils.convert_to_ascii(special_cultures[code].name.lower()).replace(' ', '_')
             name_suffix = special_cultures[code].name
         elif len(country['cultures']) > 1:
             source_culture = cultures[country['cultures'][0]]
@@ -431,19 +271,6 @@ def create_diaspora_cultures(countries, cultures, heritages, special_cultures, e
             for new_culture in new_culture_dict[key]:
                 new_culture.tags.append(code)
     return new_cultures
-
-def clean_key(name):
-    ascii_equivalents = {
-        "ñ": "n",
-        "é": "e",
-        "á": "a",
-        "ç": "c",
-        "ā": "a"
-    }
-    ascii_string = name.lower().replace(' ', '_')
-    for utf8_char, ascii_char in ascii_equivalents.items():
-        ascii_string = ascii_string.replace(utf8_char, ascii_char)
-    return ascii_string
 
 def update_tags(cultures, additional_tag_assignments):
     for culture in cultures:

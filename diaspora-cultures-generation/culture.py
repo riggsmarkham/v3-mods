@@ -1,4 +1,5 @@
 import re
+import file_utils
 
 class Culture:
     def __init__(self, input):
@@ -38,7 +39,7 @@ class Culture:
         if self.name or self.tags:
             first_line += ' #'
         if self.name:
-            first_line += ' ' + (self.name if not only_ascii else convert_to_ascii(self.name))
+            first_line += ' ' + (self.name if not only_ascii else file_utils.convert_to_ascii(self.name))
         if self.tags:
             first_line += ' (' + ' '.join(self.tags) + ')'
         lines.append(first_line)
@@ -119,16 +120,30 @@ def name_lines(name_list):
         grouped_names[first_letter].append(name)
     return sorted(["\t\t" + ' '.join(x) for x in grouped_names.values()])
 
-def convert_to_ascii(name):
-    ascii_equivalents = {
-        "ñ": "n",
-        "é": "e",
-        "á": "a",
-        "ç": "c",
-        "ā": "a"
-        # Add more mappings as needed
-    }
-    ascii_string = name
-    for utf8_char, ascii_char in ascii_equivalents.items():
-        ascii_string = ascii_string.replace(utf8_char, ascii_char)
-    return ascii_string
+def files_to_culture_dict(filelist):
+    elements = file_utils.files_to_elements(filelist)
+    culture_dict = dict()
+    for element in elements:
+        culture = Culture(element)
+        culture_dict[culture.code] = culture
+    return culture_dict
+
+def files_to_culture_list(filelist):
+    elements = file_utils.files_to_elements(filelist)
+    culture_list = []
+    for i in range(len(elements)):
+        culture_list.append(Culture(elements[i]))
+        if i % 100 == 0:
+            print(i)
+    return culture_list
+
+def files_to_culture_name_dict(filelist):
+    culture_name_dict = {}
+    pattern = r'([\w-]+):.*?"(.+?)"'
+    for filename in filelist:
+        with open(filename, 'r', encoding="utf-8") as file:
+            data = file.read()
+            matches = re.finditer(pattern, data)
+            for match in matches:
+                culture_name_dict[match.group(1)] = match.group(2)
+    return culture_name_dict
