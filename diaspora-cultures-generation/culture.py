@@ -32,7 +32,10 @@ class Culture:
             return str(self.name)
         else:
             return self.code
-    
+
+    def __repr__(self):
+        return self.code
+
     def file_format(self, only_ascii) -> str:
         lines = []
         first_line = f"{self.code} = {{"
@@ -41,7 +44,7 @@ class Culture:
         if self.name:
             first_line += ' ' + (self.name if not only_ascii else file_utils.convert_to_ascii(self.name))
         if self.tags:
-            first_line += ' (' + ' '.join(self.tags) + ')'
+            first_line += ' (' + ' '.join(sorted(self.tags)) + ')'
         lines.append(first_line)
         if self.color:
             lines.append(f"\tcolor = hsv {{ {self.color[0]} {self.color[1]} {self.color[2]} }}")
@@ -102,7 +105,7 @@ def check_for_list(input, key):
             return text.split()
     else:
         return []
-    
+
 def remove_commented_lines(input):
     lines = input.splitlines()
     for i, line in enumerate(lines):
@@ -147,3 +150,19 @@ def files_to_culture_name_dict(filelist):
             for match in matches:
                 culture_name_dict[match.group(1)] = match.group(2)
     return culture_name_dict
+
+def get_cultures(culture_files, culture_name_files):
+    culture_name_dict = {}
+    pattern = r'([\w-]+):.*?"(.+?)"'
+    for filename in culture_name_files:
+        with open(filename, 'r', encoding="utf-8") as file:
+            data = file.read()
+            matches = re.finditer(pattern, data)
+            for match in matches:
+                culture_name_dict[match.group(1)] = match.group(2)
+    elements = file_utils.files_to_elements(culture_files)
+    cultures = [Culture(element) for element in elements]
+    for parsed_culture in cultures:
+        if parsed_culture.code in culture_name_dict:
+            parsed_culture.name = culture_name_dict[parsed_culture.code]
+    return cultures
