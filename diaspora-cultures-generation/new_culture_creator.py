@@ -9,9 +9,9 @@ culture_files = [
     "diaspora-cultures-generation/cultures/00_additional_cultures.txt",
 ]
 culture_name_files = [
-    "diaspora-cultures-generation/cultures/cultures_l_english.yml",
-    "diaspora-cultures-generation/countries/content_3_l_english.yml",
-    "diaspora-cultures-generation/countries/content_103_l_english.yml",
+    "diaspora-cultures-generation/localization/cultures_l_english.yml",
+    "diaspora-cultures-generation/localization/content_3_l_english.yml",
+    "diaspora-cultures-generation/localization/content_103_l_english.yml",
 ]
 cultures = get_cultures(culture_files, culture_name_files)
 
@@ -22,11 +22,11 @@ country_files = [
     "diaspora-cultures-generation/countries/01_pacific_and_australasia.txt",
 ]
 country_name_files = [
-    "diaspora-cultures-generation/countries/countries_l_english.yml",
-    "diaspora-cultures-generation/countries/content_1_l_english.yml",
-    "diaspora-cultures-generation/countries/content_3_l_english.yml",
-    "diaspora-cultures-generation/countries/content_4_l_english.yml",
-    "diaspora-cultures-generation/countries/content_103_l_english.yml",
+    "diaspora-cultures-generation/localization/countries_l_english.yml",
+    "diaspora-cultures-generation/localization/content_1_l_english.yml",
+    "diaspora-cultures-generation/localization/content_3_l_english.yml",
+    "diaspora-cultures-generation/localization/content_4_l_english.yml",
+    "diaspora-cultures-generation/localization/content_103_l_english.yml",
 ]
 countries = get_countries(country_files, country_name_files)
 
