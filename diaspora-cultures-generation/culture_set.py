@@ -104,7 +104,7 @@ def get_culture_sets(countries, cultures, additional, assignments):
             name, code, source_culture = "", "", None
             if len(country.cultures) > 1:
                 name = country.adj
-                code = country.code.lower() # change code to just come from the adjective
+                code = name_to_code(name)
                 source_culture = culture_dict[country.cultures[0]]
             else:
                 source_culture = culture_dict[country.cultures[0]]
