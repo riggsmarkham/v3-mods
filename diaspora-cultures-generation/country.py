@@ -17,37 +17,6 @@ class Country:
     def __str__(self) -> str:
         return self.code
 
-def files_to_country_adj_dict(filelist):
-    country_adj_dict = {}
-    pattern = r'([\w-]+)_[Aa][Dd][Jj]:.*?"(.+?)"'
-    for filename in filelist:
-        with open(filename, 'r', encoding="utf-8") as file:
-            data = file.read()
-            matches = re.finditer(pattern, data)
-            for match in matches:
-                country_adj_dict[match.group(1)] = match.group(2)
-    return country_adj_dict
-
-def extract_country_info(filelist):
-    country_info = {}
-    pattern = r'(\w{3})\s*=\s*{.*?tier\s*=\s*(\w+).*?cultures\s*=\s*{([^}]*)}[^}]*}'
-    for filename in filelist:
-        with open(filename, 'r') as file:
-            data = file.read()
-            matches = re.finditer(pattern, data, re.DOTALL)
-            
-            for match in matches:
-                country_code = match.group(1)
-                tier = match.group(2)
-                cultures = match.group(3).strip().split()
-                
-                country_info[country_code] = {
-                    'tier': tier,
-                    'cultures': cultures
-                }
-
-    return country_info
-
 def get_countries(country_files, country_name_files):
     country_adj_dict = {}
     adj_pattern = r'([\w-]+)_[Aa][Dd][Jj]:.*?"(.+?)"'

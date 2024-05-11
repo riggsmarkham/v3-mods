@@ -18,26 +18,6 @@ def get_strategic_region(state):
             return region
     return None
 
-# for country in country_list:
-#     region = get_strategic_region(country.capital)
-#     if region != None:
-#         if region not in capital_dict:
-#             capital_dict[region] = set()
-#         if country.code in special_culture_dict:
-#             capital_dict[region].add(culture_dict[special_culture_dict[country.code].original_culture].heritage)
-#         else:
-#             capital_dict[region].add(culture_dict[country.cultures[0]].heritage)
-# for el in capital_dict:
-#     print(el + " " + str(capital_dict[el]))
-# for country in country_list:
-#     region = get_strategic_region(country.capital)
-#     if region != None:
-#         if region not in capital_dict:
-#             capital_dict[region] = set()
-#         capital_dict[region].add(country.code)
-# for el in capital_dict:
-#     print(el + " " + str(capital_dict[el]))
-
 def print_regions(country_list, culture_dict, special_culture_dict):
     for region in region_dict:
         capital_dict = {}
