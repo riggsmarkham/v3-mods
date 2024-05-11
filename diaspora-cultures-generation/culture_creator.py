@@ -281,7 +281,7 @@ def write_cultures_to_files(cultures, culture_filename, culture_name_filename):
     with open(culture_filename, 'w', encoding='utf-8-sig') as culture_file, \
         open(culture_name_filename, 'w', encoding='utf-8-sig') as culture_name_file:
         culture_name_file.write("l_english:\n")
-        for culture in cultures:
+        for culture in sorted(cultures, key=lambda x: x.code):
             culture_file.write(culture.file_format(True))
             culture_name_file.write(f' {culture.code}: "{culture.name}"\n')
 
@@ -296,7 +296,7 @@ def write_assignment_effect(cultures, existing_culture_dict, fully_defined_tags,
     code_country_dict = {}
     code_culture_dict = {}
     culture_heritage_dict = {}
-    for culture in cultures:
+    for culture in sorted(cultures, key=lambda x: x.code):
         code = re.search(pattern, culture.code).group(1)
         heritage = re.search(pattern, culture.code).group(2)
         if code not in code_country_dict:
