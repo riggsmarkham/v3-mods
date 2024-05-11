@@ -82,14 +82,14 @@ class CultureSet:
         for heritage, exception_dict in self.exceptions.items():
             if country_code in exception_dict:
                 exceptions[heritage] = exception_dict[country_code]
-        for culture in sorted(self.cultures, key=lambda x: x.code):
+        for culture in self.cultures:
             if culture.heritage not in exceptions:
                 string_list.append(f"\t\tset_variable = {{ name = {culture.heritage[:-9]}_diaspora_culture value = cu:{culture.code} }}\n")
         for heritage, culture_code in exceptions.items():
             if culture_code:
-                string_list.append(f"\t\tset_variable = {{ name = {heritage[:-9]}_diaspora_culture value = cu:{culture_code} }}\n")
-                string_list.append(f"\t\tset_variable = {heritage[:-9]}_diaspora_spawned\n")
-        return ''.join(string_list)
+                string_list.append(f"\t\tset_variable = {{ name = {heritage[:-9]}_diaspora_culture value = cu:{culture_code} }}\n" + 
+                                   f"\t\tset_variable = {heritage[:-9]}_diaspora_spawned\n")
+        return ''.join(sorted(string_list))
 
 def mix_names(list_1, list_2):
     count = min(len(list_1) // 2, len(list_2) // 2)
