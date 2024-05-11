@@ -35,13 +35,6 @@ heritages = get_heritages(cultures)
 
 # define additional culture sets
 additional_culture_sets = {
-    "German": "north_german",
-    "British": "british",
-    "Scandinavian": "swedish",
-    "Italian": "north_italian",
-    "American": "yankee",
-    "Canadian": "anglo_canadian",
-    "Ethiopian": "amhara",
     "Indian": "marathi",
     "Indonesian": "javan",
     "Chinese": "han",
@@ -52,24 +45,10 @@ additional_culture_sets = {
     "Liberian": "afro_american",
     "Haitian": "afro_antillean",
     "Turtle Islander": "iroquoian",
-    "Sidama": "sidama",
     "Mongo": "mongo"
 }
 
 additional_assignments = {
-    "german": ['GER', 'PRU', 'WES', 'POM', 'ANH', 'BRA', 'BRE', 'DZG',
-               'FRM', 'HAM', 'HAN', 'HES', 'HOL', 'LUB', 'MEC', 'NAS',
-               'OLD', 'SAX', 'NGF', 'COB', 'MEI', 'WEI', 'SCW', 'HEK',
-               'LIP', 'SCM', 'MST', 'WLD', 'RHE', 'AUS', 'BAD', 'BAV',
-               'WUR', 'SGF', 'HOH', 'SCH', 'HRE', 'RHN'], # Maybe remove HRE
-    "british": ['GBR', 'ENG', 'COL', 'BIC', 'CNW', 'SCO', 'ULS', 'SAF'],
-    "scandinavian": ['SCA', 'SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'],
-    "italian": ['ITA', 'LOM', 'LUC', 'MOD', 'PAP', 'PAR', 'SAR', 'TRE',
-                'TUS', 'VEN', 'RSM', 'SIC'],
-    "american": ['USA', 'CSA', 'FSA', 'CAL', 'DES', 'TEX', 'NEN', 'ORG',
-                 'UOM', 'NCR', 'SCR', 'CLI', 'GRG', 'FLR', 'ASA', 'SEQ'],
-    "canadian": ['CAN', 'NEW', 'HBC', 'ONT', 'NBS', 'NVS'],
-    "ethiopian": ['ETH', 'SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG'],
     "indian": ['BHT', 'HND'],
     "indonesian": ['IDN'],
     "chinese": ['CHI', 'HNA', 'AHU', 'ZHI', 'SHN', 'GUI', 'GNG', 'SIH',
@@ -83,8 +62,21 @@ additional_assignments = {
     "liberian": ['LIB'],
     "haitian": ['HAI'],
     "turtle_islander": ['TIS'],
-    "sidama": ['KFA', 'SDM'],
     "mongo": ['BOB', 'BNG'],
+    "german": ['PRU', 'WES', 'POM', 'ANH', 'BRA', 'BRE', 'DZG', 'FRM',
+               'HAM', 'HAN', 'HES', 'HOL', 'LUB', 'MEC', 'NAS', 'OLD',
+               'SAX', 'NGF', 'COB', 'MEI', 'WEI', 'SCW', 'HEK', 'LIP',
+               'SCM', 'MST', 'WLD', 'RHE', 'AUS', 'BAD', 'BAV', 'WUR',
+               'SGF', 'HOH', 'SCH', 'HRE', 'RHN'], # Maybe remove HRE
+    "british": ['ENG', 'COL', 'BIC', 'CNW', 'SCO', 'ULS', 'SAF'],
+    "scandinavian": ['SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'],
+    "italian": ['LOM', 'LUC', 'MOD', 'PAP', 'PAR', 'SAR', 'TRE', 'TUS',
+                'VEN', 'RSM', 'SIC'],
+    "american": ['CSA', 'FSA', 'CAL', 'DES', 'TEX', 'NEN', 'ORG', 'UOM',
+                 'NCR', 'SCR', 'CLI', 'GRG', 'FLR', 'ASA', 'SEQ'],
+    "canadian": ['NEW', 'HBC', 'ONT', 'NBS', 'NVS'],
+    "ethiopian": ['SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG'],
+    "sidama": ['KFA'],
     "brazilian": ['MNG', 'PRA', 'BHI', 'EQT', 'PAU', 'PNI', 'CTR', 'AGJ'],
     "maghrebi": ['MGB', 'ALD', 'CON', 'MAS', 'MOR', 'TRZ', 'OUA'], # SAH, TUG, AIT are only berber
     "caribeno": ['DOM'],
