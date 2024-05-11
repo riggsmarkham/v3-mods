@@ -328,7 +328,7 @@ def write_assignment_effect(cultures, existing_culture_dict, fully_defined_tags,
                 file.write(f" c:{tags[0].upper()} ?= this }}\n")
             else:
                 file.write("\n\t\t\tOR = {\n")
-                for tag in tags:
+                for tag in sorted(tags):
                     file.write(f"\t\t\t\tc:{tag.upper()} ?= this\n")
                 file.write("\t\t\t}\n\t\t}\n")
             for culture in code_culture_dict[code]:
