@@ -135,15 +135,17 @@
 		set_variable = { name = european_diaspora_culture value = cu:dixie }
 		set_variable = european_diaspora_spawned
 	} else_if = { limit = { c:SEQ ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:american_indian_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:american_indian_central_asian }
-		set_variable = { name = east_asian_diaspora_culture value = cu:american_indian_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:american_indian_european }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:american_indian_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:american_indian_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:american_indian_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:american_indian_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:american_indian_southeast_asian }
+		set_variable = { name = central_asian_diaspora_culture value = cu:american_central_asian }
+		set_variable = { name = east_asian_diaspora_culture value = cu:american_east_asian }
+		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:american_indigenous_oceanic }
+		set_variable = { name = middle_eastern_diaspora_culture value = cu:american_middle_eastern }
+		set_variable = { name = north_asian_diaspora_culture value = cu:american_north_asian }
+		set_variable = { name = south_asian_diaspora_culture value = cu:american_south_asian }
+		set_variable = { name = southeast_asian_diaspora_culture value = cu:american_southeast_asian }
+		set_variable = { name = european_diaspora_culture value = cu:dixie }
+		set_variable = european_diaspora_spawned
+		set_variable = { name = african_diaspora_culture value = cu:afro_american }
+		set_variable = african_diaspora_spawned
 	} else_if = { limit = { c:APC ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:apache_african }
 		set_variable = { name = central_asian_diaspora_culture value = cu:apache_central_asian }

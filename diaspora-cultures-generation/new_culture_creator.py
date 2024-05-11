@@ -52,7 +52,6 @@ additional_culture_sets = {
     "Liberian": "afro_american",
     "Haitian": "afro_antillean",
     "Turtle Islander": "iroquoian",
-    "American Indian": "cherokee",
     "Sidama": "sidama",
     "Mongo": "mongo"
 }
@@ -68,7 +67,7 @@ additional_assignments = {
     "italian": ['ITA', 'LOM', 'LUC', 'MOD', 'PAP', 'PAR', 'SAR', 'TRE',
                 'TUS', 'VEN', 'RSM', 'SIC'],
     "american": ['USA', 'CSA', 'FSA', 'CAL', 'DES', 'TEX', 'NEN', 'ORG',
-                 'UOM', 'NCR', 'SCR', 'CLI', 'GRG', 'FLR', 'ASA'],
+                 'UOM', 'NCR', 'SCR', 'CLI', 'GRG', 'FLR', 'ASA', 'SEQ'],
     "canadian": ['CAN', 'NEW', 'HBC', 'ONT', 'NBS', 'NVS'],
     "ethiopian": ['ETH', 'SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG'],
     "indian": ['BHT', 'HND'],
@@ -84,7 +83,6 @@ additional_assignments = {
     "liberian": ['LIB'],
     "haitian": ['HAI'],
     "turtle_islander": ['TIS'],
-    "american_indian": ['SEQ'],
     "sidama": ['KFA', 'SDM'],
     "mongo": ['BOB', 'BNG'],
     "brazilian": ['MNG', 'PRA', 'BHI', 'EQT', 'PAU', 'PNI', 'CTR', 'AGJ'],
@@ -144,6 +142,7 @@ exceptions = [
     [['QUE', 'COL', 'LOU', 'FND', 'HAI'], "indigenous_american_heritage", ""],
     [['ASA'], "european_heritage", "dixie"],
     [['ASA'], "african_heritage", ""],
+    [['SEQ'], "european_heritage", "dixie"],
     [['AGJ'], "european_heritage", "brazilian"],
     [['AGJ'], "african_heritage", ""],
     [['MKT'], "african_heritage", "afro_caribbean"],

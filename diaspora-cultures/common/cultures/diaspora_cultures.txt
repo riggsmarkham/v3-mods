@@ -3209,7 +3209,7 @@ amazonian_southeast_asian = { # Southeast Asian-Amazonian (AMZ)
 	graphics = decentralised_americas
 }
 
-american_central_asian = { # Central Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR TEX UOM USA)
+american_central_asian = { # Central Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR SEQ TEX UOM USA)
 	color = hsv { 0.19 0.88 0.83 }
 	religion = protestant
 	traits = { central_asian_heritage anglophone }
@@ -3288,7 +3288,7 @@ american_central_asian = { # Central Asian-American (ASA CAL CLI CSA DES FLR FSA
 	graphics = european
 }
 
-american_east_asian = { # East Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR TEX UOM USA)
+american_east_asian = { # East Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR SEQ TEX UOM USA)
 	color = hsv { 0.05 0.16 0.49 }
 	religion = protestant
 	traits = { east_asian_heritage anglophone }
@@ -3369,7 +3369,7 @@ american_east_asian = { # East Asian-American (ASA CAL CLI CSA DES FLR FSA GRG N
 	graphics = european
 }
 
-american_indigenous_oceanic = { # Indigenous Oceanic-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR TEX UOM USA)
+american_indigenous_oceanic = { # Indigenous Oceanic-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR SEQ TEX UOM USA)
 	color = hsv { 0.06 0.08 0.63 }
 	religion = protestant
 	traits = { indigenous_oceanic_heritage anglophone }
@@ -3453,7 +3453,7 @@ american_indigenous_oceanic = { # Indigenous Oceanic-American (ASA CAL CLI CSA D
 	graphics = european
 }
 
-american_middle_eastern = { # Middle Eastern-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR TEX UOM USA)
+american_middle_eastern = { # Middle Eastern-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR SEQ TEX UOM USA)
 	color = hsv { 0.03 1.0 0.43 }
 	religion = protestant
 	traits = { middle_eastern_heritage anglophone }
@@ -3539,7 +3539,7 @@ american_middle_eastern = { # Middle Eastern-American (ASA CAL CLI CSA DES FLR F
 	graphics = european
 }
 
-american_north_asian = { # North Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR TEX UOM USA)
+american_north_asian = { # North Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR SEQ TEX UOM USA)
 	color = hsv { 0.01 0.62 0.93 }
 	religion = protestant
 	traits = { north_asian_heritage anglophone }
@@ -3616,7 +3616,7 @@ american_north_asian = { # North Asian-American (ASA CAL CLI CSA DES FLR FSA GRG
 	graphics = european
 }
 
-american_south_asian = { # South Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR TEX UOM USA)
+american_south_asian = { # South Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR SEQ TEX UOM USA)
 	color = hsv { 0.6 0.92 0.39 }
 	religion = protestant
 	traits = { south_asian_heritage anglophone }
@@ -3694,7 +3694,7 @@ american_south_asian = { # South Asian-American (ASA CAL CLI CSA DES FLR FSA GRG
 	graphics = european
 }
 
-american_southeast_asian = { # Southeast Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR TEX UOM USA)
+american_southeast_asian = { # Southeast Asian-American (ASA CAL CLI CSA DES FLR FSA GRG NCR NEN ORG SCR SEQ TEX UOM USA)
 	color = hsv { 0.15 0.23 0.23 }
 	religion = protestant
 	traits = { southeast_asian_heritage anglophone }
@@ -3783,519 +3783,6 @@ american_southeast_asian = { # Southeast Asian-American (ASA CAL CLI CSA DES FLR
 		1 = south_east_asian
 	}
 	graphics = european
-}
-
-american_indian_african = { # African-American Indian (SEQ)
-	color = hsv { 0.64 0.63 0.48 }
-	religion = protestant
-	traits = { african_heritage north_american_group }
-	male_common_first_names = {
-		Charles
-		Dennis
-		Esigie
-		Frank
-		Gbadegesin Generoso
-		Ilunga
-		Lewis
-		Manyang Marcus
-		Ruai
-		Tahlonteeskee Takatoka Thomas
-	}
-	female_common_first_names = {
-		Cecile
-		Frances
-		Martha Myra
-		Ntlo-Kholo
-		Oceanna
-		Raketaka Rebecca Ruth
-		Sharon
-		Touty Tsehai
-		Virginia
-		Wahnenauhi
-	}
-	common_last_names = {
-		Allstring Amari Antowie Ashtola Audu Awiakta
-		Bakri Bamangwato Barbosa Barley Bearmeat Bellegarde Boggs Bowlegs Broom Bucknor Burner
-		Cheeseman Christophe Congacou Crummell
-		Dick
-		El-Fadl
-		Fairbanks Fields Fry Fupi
-		Garnet Gilbreath Gloucester Glover Goddard Grasshopper
-		Hagos Haingura Harnage Harriss Hass Hogshooter Horse Hundungulu
-		KaMdlela Kandeya Khawatu Kulei
-		Landrum Lasley Love Lowen Lyingfish
-		Mande Mankiller Mays Mbewe McCamin McCoy McCray McDaniel McIntosh Miller Mink More Muskrat
-		Neal Nockman Nyembo Nzimiro
-		O-Naimab Oladigbolu
-		Pecanha Potter Preston Price-Mars Proctor
-		Reed
-		Salterfield Sam Sanders Sanders Scrimsher Sinnes Sixkiller Snail
-		Tehee Timpson Towie Turnsaa
-		Vann
-		Walkingstick Ward Weaver Wickliff Wilkinson Wolf
-		Zumaw
-		bi_Faruku bi_Salifu bi_Saydu
-		dos_Santos
-		wad_Nyakwac
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = decentralised_americas
-}
-
-american_indian_central_asian = { # Central Asian-American Indian (SEQ)
-	color = hsv { 0.08 0.18 0.86 }
-	religion = protestant
-	traits = { central_asian_heritage north_american_group }
-	male_common_first_names = {
-		Abdallah
-		Bahayeddin
-		Dambyan Dennis
-		Edward Elias
-		Firuz_al-Din
-		Jeremiah
-		Murat
-		Rizaeddin
-		Suleyman
-		Tahlonteeskee Thomas
-		William
-	}
-	female_common_first_names = {
-		Aisha
-		Barbara Bayan
-		Eva
-		Jenny
-		Lydia
-		Martha Muza
-		Norma
-		Samal Shakardokht Sima
-		Wahnenauhi
-		Zilola
-	}
-	common_last_names = {
-		Abdulbaqi Agumov Amirkhanov Arif
-		Bayramov Bechunter Bodoo Boryak Broom Buffington Bugti Bukhari Bumeatt
-		Cheek Coulson
-		Damolla Dulatuli Dunbeans
-		Euker
-		Faysi Frog Fry
-		Genden Gizzat Grasshopper Graves Gurmani
-		Hamdan Harriss Hydyr
-		Ibraimov
-		Jamyan
-		Kamal Kasym Keshtmand Khoja Kutebar_uli
-		Lamar Landrum Lauchee Love Lowen Lowry
-		Maksum Masanchi Mayes Mazari McCamin More Muhammad_uli
-		Neal Niyaz Nurali
-		Potter Proctor
-		Qurbani
-		Reed
-		Sanders Scrimsher Sinnes Snail
-		Taunsvi Tore Towie Tucker
-		Vanchinbalyn Vann Vickory
-		Woodard
-		Yanbayev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = decentralised_americas
-}
-
-american_indian_east_asian = { # East Asian-American Indian (SEQ)
-	color = hsv { 0.37 0.36 0.51 }
-	religion = protestant
-	traits = { east_asian_heritage north_american_group }
-	male_common_first_names = {
-		Andrew
-		Charles
-		Elias
-		Jamphel John
-		Kotohito
-		Lewis
-		Rokuro
-		Shigeto
-		Takatoka Thomas Toshiyoshi
-		Yoshika Yoshinobu
-	}
-	female_common_first_names = {
-		Amanda
-		Barbara
-		Jamyang Jenny Junying
-		Kaho
-		Martha
-		Shanziang Sharon
-		Taiqing Toyoko
-		Virginia
-		Wahnenauhi
-		Yeongsuhap
-	}
-	common_last_names = {
-		Antowie
-		Baldridge Ballard Baozhen Bearmeat Bechunter Benge Boggs Broom Buffington Bumeatt Burner
-		Cahoost Cao Cheek Chophel Chung Cowart Cullake
-		Dreadfulwater Dunbeans
-		Fields Fish Fu
-		Grass Grasshopper Graves Grimmett Guk Gyu
-		Harnage Harriss Her Hogshooter Hwan
-		Ichinohe Itagaki
-		Jip
-		Kamio Kanin Kataoka Katsura Khanh
-		Lamar Lauchee Liangyu Lo Love Lu
-		Mays McCamin McCray McDaniel McIntosh Minami More
-		Nai-siong Nee Nire Nockman
-		Oku Omura Oyama
-		Peck Phung Potter Pritchett
-		Qiu
-		Reed
-		Sakura Salterfield Sanders Sankier Sen Shatra Shimamura Shine Shinjong Sinnes Snail Sun Sweecullee Swimmer
-		Tachibana Takasugi Thao Thayah Ting Trieu Tsuboi Tucker
-		Ueda
-		Xin Xiuquan
-		Yamakawa Yamaya Yang Yong Yucheng Yui
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = decentralised_americas
-}
-
-american_indian_european = { # European-American Indian (SEQ)
-	color = hsv { 0.22 0.9 0.27 }
-	religion = protestant
-	traits = { european_heritage north_american_group }
-	male_common_first_names = {
-		Andrew August
-		Charles
-		Edward
-		Frank
-		Hermanus
-		Isham
-		Maxmilian
-		Obadiah
-		Quintino
-		Tahlonteeskee Thomas Thomas
-		William
-	}
-	female_common_first_names = {
-		Ann
-		BE_atriz Barbara Benedikta
-		Dalia Delima
-		Jenny Justina
-		Lydia
-		Martha
-		Norma
-		Rebecca Reutelia Rowena
-	}
-	common_last_names = {
-		Aldaz Allstring Ambrosi Andonov Antowie Asensio Ashtola Aspara
-		Balodis Barley Bechunter Benge Bewick Bumeatt Burner Burnet
-		Cahoost Ceric Chappuis Cheek Chickleece Claes Cox Cullake Cumin
-		Dessommes Downing Dreadfulwater Ducman Dunbeans
-		Escurra Euker
-		Fontenot Freudentheil
-		Geeska Goodwin Gowans Grasshopper
-		Haab Harley Harris Harriss Haustein
-		Jonasson Joudan Jungblutte
-		Kary Kehl Khelaia
-		Lamar Lazarov Love Lowen Lyingfish
-		Mallet Mankiller Marroquin Mays McCray Metsk More
-		Orr Owane
-		Parsons Peck Peeters Pogge Potter Pritchett
-		Reed Rei Ruddle
-		Sanders Sansone Schmitt Schnabel Selkirk Shields Shine Sinnes Slezevicius Snail Sweecullee Sweeney
-		Tehee Toter Tucker Turrisi
-		Vann Vickory Villette
-		Walkingstick Weaver Wickliff Wolf
-		Zenger
-		d_Oreye de_Roo
-		van_Troyen van_de_Werve_de_Vorselaar
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = decentralised_americas
-}
-
-american_indian_indigenous_oceanic = { # Indigenous Oceanic-American Indian (SEQ)
-	color = hsv { 0.54 0.26 0.03 }
-	religion = protestant
-	traits = { indigenous_oceanic_heritage north_american_group }
-	male_common_first_names = {
-		Alizu Andrew
-		Dennis Difang
-		Edward Elias Eroni
-		Frank
-		Iosua
-		Jeremiah
-		Kimo
-		Lewis
-		Pokaia
-		Tjyllyungoo
-	}
-	female_common_first_names = {
-		Ahia Amanda
-		Barbara
-		Eva
-		Haleloke Hulijun
-		Jenny
-		Kamaikui
-		Lucy
-		Manjula
-		Norma
-		Rowena
-		Tain
-		Wahnenauhi
-	}
-	common_last_names = {
-		Aki Akina Apoliona Ashtola Awiakta
-		Bearmeat Bechunter Binoka Bipikane Broom Buffington Bumeatt Burner Bushead
-		Cahoost Ciro Cokanauto Cowart
-		Danapan Deerhead Dick Dreadfulwater
-		Feletoa Fields Fry
-		Geeska Grass Grasshopper Graves Grimmett Grubworm
-		Haili Hakuole Hanaike Harriss Hass Hiwauli Ho_opi_i Hogshooter
-		Ielemia
-		Kaapana Kahanamoku Kahanawai Kahauolopua Kamakahi Kanahele Karotu Kary Kauhi Kawelo Kekumano Kenena Kosang
-		Lauchee Love Lyingfish
-		Mahealani Malo McCamin McCray McIntosh Moengangongo Momoa Muolo Muskrat
-		Nainoa Nannup Napuaelua Ngapora Nowlein Nungurray
-		Orr
-		Pavao Pritchett Proctor Pua Pukui
-		Reed Rudao
-		Salloee Scrimsher Shiqatafu SiApenKotan Sinnes Sixkiller Still Swimmer
-		Tawaia Tehee Thao Thompson Timpson Towie Tuabayi Tupou
-		Waipa Waipuilani Walkingstick Wolf Woodard
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = decentralised_americas
-}
-
-american_indian_middle_eastern = { # Middle Eastern-American Indian (SEQ)
-	color = hsv { 0.15 0.47 0.6 }
-	religion = protestant
-	traits = { middle_eastern_heritage north_american_group }
-	male_common_first_names = {
-		Andrew
-		Bahaeddin
-		Cemal
-		Dennis
-		Edward
-		Fahri
-		Jeremiah John
-		Lewis
-		Nur_al-Din
-		Omar
-		Saadi Salim
-		William
-	}
-	female_common_first_names = {
-		Barbara
-		Eva
-		Ghalia
-		Hatice
-		Khalida
-		Lilah Lydia
-		Martha
-		Nasiba Noura
-		Ruth
-		Shlama
-		Virginia
-		Zeliha
-	}
-	common_last_names = {
-		Abd_al-Rahman Allstring Ashtola
-		Badirkhan Baldridge Ballard Barzani Bechunter Belkadi Benge Bey Boggs Broom Buffington
-		Cahoost Chemiakin Cowart
-		Deerhead Digna Dreadfulwater Dunbeans
-		El_Saadawi Euker
-		Falling Fehmy Firnas Fish Fry
-		Grass Grasshopper Grubworm
-		Harnage Hass Hogshooter
-		Imalayen Ishaq
-		Kamil Kary Kashani Kosalay
-		Landrum Lauchee Lowry Lyingfish
-		Manas Mankiller Mayes McCray McDaniel McIntosh Messaoudi Mikhail
-		Orr Ould_Boulkheir Owane
-		Pasha Peck Proctor
-		Rasulzade Reed Rokni Rowil Ruddle Rushd
-		Sadegh Salloee Scrimsher Sweecullee
-		Tabrizi Tanut Tehee Thompson Timpson Towie Tucker
-		Vickory
-		Wanly Weaver
-		Ziyad
-		al-Arusi al-Bajuri al-Binzarti al-Ghazzawi al-Habashiya al-Hasi al-Mawsili al-Murrakushi al-Nablusi al-Qalasadi al-Rahman al-Rifi al-Safaqisi al-Shiluhi al-Warqali al-Wujdi
-		ibm_Kamil ibn_Ali ibn_Hasan ibn_Ishaq ibn_Muhammad
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = decentralised_americas
-}
-
-american_indian_north_asian = { # North Asian-American Indian (SEQ)
-	color = hsv { 0.75 0.86 0.26 }
-	religion = protestant
-	traits = { north_asian_heritage north_american_group }
-	male_common_first_names = {
-		Baterdene
-		Changlin
-		Elias Elley
-		Frank
-		Gabdull Guan
-		Injinash
-		Jeremiah John
-		Songgotu
-		Tahlonteeskee Takatoka Thomas
-	}
-	female_common_first_names = {
-		Amanda
-		Barbara
-		Huixing
-		Ider
-		Jenny
-		Martha
-		Norma
-		Oyuungerel
-		Sainkho Sharon Shizue
-		Umeko
-		Wahnenauhi Wengjing
-	}
-	common_last_names = {
-		Ando Aterui
-		Bearmeat Bodoo Bumeatt Burner
-		Chagdarjav Cowart
-		Damdinbazar Deerhead Dunbeans
-		Euker
-		Falling
-		Harriss Harukor
-		Isonash
-		Kary Krakovetsky Kuvezin
-		Lauchee Love Lowen
-		Mayes Mays Munzuk
-		Namtchylak Nemtushkin Nockman Nulgynet
-		Okhlopkov Ondar
-		Peck Pinigin Potanin Proctor
-		Reed Ruddle
-		Shakushine Shangzhi Shishigin Shtyrov Sinnes Sivtsev Snail Sukhbaatar Sweecullee
-		Thayah Timpson Tomorbaatar Toter Towie Tserendorj Turushno
-		Vanchinbalyn
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = decentralised_americas
-}
-
-american_indian_south_asian = { # South Asian-American Indian (SEQ)
-	color = hsv { 0.41 0.56 0.2 }
-	religion = protestant
-	traits = { south_asian_heritage north_american_group }
-	male_common_first_names = {
-		Andrew
-		Charles Chennamma
-		Dennis
-		Elias
-		Fateh Frank
-		Jivraj Joel John Jugal
-		Kirtisri
-		Rahmatullah
-		Zainul
-	}
-	female_common_first_names = {
-		Amanda
-		Chaobiton
-		Gayatri
-		Kalsoom
-		Lydia
-		Martha Maryam
-		Rebecca
-		Sada Saraswati Sharon
-		Virginia
-		Wahnenauhi
-		Yumsangbi
-	}
-	common_last_names = {
-		Acharya Aideo Akaba Alokzai Ambani Ashtola
-		Bachittar_Singh Ballal Barley Benge Bhandari Bhil Bhurgari Bjaeen Boggs Bora Buffington Bumeatt Burner Bushead
-		Chandio Chaudhury Crawfeeder
-		Das Debi Deerhead Deshmukh Dharmasurya Downing Dreadfulwater
-		Falling Fish Frog
-		Gabol Geeska Gilbreath Grass Graves Gupta
-		Hanumathu Harris Hogshooter
-		Janak
-		Kalash Kattabomman Kaur Kolhi Krishnamachari Kunwar
-		Lamar Lasley Lowry Lyingfish
-		Mallaah Mankiller Mayes McCray McDaniel McIntosh Mohaptra Mohite More Muhammad Muskrat
-		Naidu Narayan Neupane
-		Owane
-		Pansara Parmar Peck Potter Proctor
-		Rajasimha Rajpar Ram Ramgarhia Rayanna Reed Ruddle
-		Sai Salloee Salterfield Sarki Scrimsher Shekha Singh Sinnes Sirki Sixkiller Snail Sob Solangi Swimmer
-		Tajuddin Tehee Timpson Towie Tucker
-		Wickliff
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = decentralised_americas
-}
-
-american_indian_southeast_asian = { # Southeast Asian-American Indian (SEQ)
-	color = hsv { 0.18 0.45 0.45 }
-	religion = protestant
-	traits = { southeast_asian_heritage north_american_group }
-	male_common_first_names = {
-		Al-Mukammal
-		Dennis
-		Elias
-		Hseng
-		Jamalul_Kiram Jeremiah Joel
-		Karijosoedarmo
-		Lewis
-		Setthathirath Sisavang Sisowath
-		Tahlonteeskee
-		William
-	}
-	female_common_first_names = {
-		Amanda Atiqah
-		Barbara
-		Lilah
-		Nang_Khin Naw_Ohn
-		Pun Putu
-		Rebecca Ruth
-		Sharena Sharon Sunarti
-		Virginia
-	}
-	common_last_names = {
-		Aadzam Alaeddin Antowie Anuvong Arellano Ashtola
-		Bada Baldridge Ballard Barley Basa Bearmeat Bendahara Berasa Broom Buffington Bumeatt
-		Capah Chickleece Cibro Crawfeeder Cullake
-		Deerhead
-		Falling Fields Fry
-		Geeska Grass Graves
-		Harnage Harris Harriss Hung
-		Intharavong
-		Jacinto Justice
-		Koroh Kridakorn
-		Landrum Langkau Lasa Lasley Lauchee Lek Letya Lilipaly Longga Love Lowen Lowry
-		Maung Mayes Meka Mey Muadzam Mufakhir Myo
-		Nawng Ne_Myo Neal Ngakan Nockman
-		Oeray Orr
-		Padang Pasi Peck Phonphayuhasena Potter Pritchett
-		Raja_Ahmad Reed Ruddle
-		Sanders Si Sieng Sinhaseni Sinn Sinnes Sixkiller Som Still Sulau Sumontame Suriyawongse Swimmer
-		Tajul Tehee Thompson Thura Tie Tong Toter Trong_Hiep Turutan
-		Vickory
-		Walkingstick Weaver Weisapy Wickliff
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = decentralised_americas
 }
 
 apache_african = { # African-Apache (APC)
