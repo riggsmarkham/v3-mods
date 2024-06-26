@@ -56,7 +56,7 @@ additional_assignments = {
     "quebecois": ['QUE'],
     "arab": ['ARA', 'EOT', 'EGY', 'IRQ', 'SYR', 'LEB', 'PAL', 'ABU',
              'HDJ', 'NEJ', 'OMA', 'JAB', 'BHN', 'MAH', 'KAT', 'LAH',
-             'YEM', 'ZAI'],
+             'YEM', 'ZAI', 'ARB'],
     "west_indian": ['WIN', 'JAM', 'BAH'],
     "sierra_leonean": ['SIL'],
     "liberian": ['LIB'],
@@ -86,7 +86,7 @@ additional_assignments = {
     "dutch": ["UNL"],
     "polish": ["PLC"],
     "ukrainian": ["GAL"],
-    "siberian": ['SIB', 'FER', 'YAK'],
+    "siberian": ['SIB', 'FER'],
     "thai": ['CMI'],
     "japanese": ['EZO'],
     "platinean": ['PRG'],
@@ -104,7 +104,11 @@ additional_assignments = {
     "baganda": ['BNY', 'ANK'],
     "lacustrine_bantu": ['KRG'],
     "lunda": ['KSN', 'CHK', 'LND'],
-    "polynesian": ['PNS']
+    "polynesian": ['PNS'],
+    "tatar": ['IUS'],
+    "panjabi": ['BHW'],
+    "afghan": ['KAB', 'KAN', 'HER'],
+    "uzbek": ['KUN', 'MAI']
 }
 
 # create culture sets
@@ -113,12 +117,17 @@ culture_sets = get_culture_sets(countries, cultures, additional_culture_sets, ad
 # define and add exceptions to culture sets
 exceptions = [
     [['NAL', 'ORA', 'SAF', 'TRN'], "african_heritage", ""],
-    [['RUS', 'PER'], "central_asian_heritage", ""],
+    ["russian", "central_asian_heritage", ""],
+    [['PER', 'CHC', 'CHT', 'BKR', 'CHV', 'MRI', 'MAZ', 'MRD', 'UDM'], "central_asian_heritage", ""],
     [['YUZ'], "east_asian_heritage", ""],
-    [['CRI', 'KLM'], "european_heritage", ""],
+    ["tatar", "european_heritage", ""],
+    [['KLM'], "european_heritage", ""],
     ["australian", "indigenous_oceania_heritage", ""],
-    [['ISR', 'ARM'], "middle_eastern_heritage", ""],
-    [['RUS', 'CHI'], "north_asian_heritage", ""],
+    ["afghan", "middle_eastern_heritage", ""],
+    [['ISR', 'ARM', 'CHC'], "middle_eastern_heritage", ""],
+    ["russian", "north_asian_heritage", ""],
+    [['CHI'], "north_asian_heritage", ""],
+    ["afghan", "south_asian_heritage", ""],
     [['BIC'], "south_asian_heritage", ""],
     [['LAN', 'DEI'], "southeast_asian_heritage", ""],
     ["american", "indigenous_american_heritage", ""],

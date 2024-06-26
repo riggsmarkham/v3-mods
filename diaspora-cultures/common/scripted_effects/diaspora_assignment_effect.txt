@@ -18,15 +18,20 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:aborigine_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:aborigine_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:aborigine_southeast_asian }
-	} else_if = { limit = { c:AFG ?= this }
+	} else_if = { limit = {
+			OR = {
+				c:AFG ?= this
+				c:HER ?= this
+				c:KAB ?= this
+				c:KAN ?= this
+			}
+		}
 		set_variable = { name = african_diaspora_culture value = cu:afghan_african }
 		set_variable = { name = east_asian_diaspora_culture value = cu:afghan_east_asian }
 		set_variable = { name = european_diaspora_culture value = cu:afghan_european }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:afghan_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:afghan_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:afghan_middle_eastern }
 		set_variable = { name = north_asian_diaspora_culture value = cu:afghan_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:afghan_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:afghan_southeast_asian }
 	} else_if = { limit = { c:AYM ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:aimara_african }
@@ -181,6 +186,7 @@
 			OR = {
 				c:ABU ?= this
 				c:ARA ?= this
+				c:ARB ?= this
 				c:BHN ?= this
 				c:EGY ?= this
 				c:EOT ?= this
@@ -337,16 +343,6 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:baguirmi_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:baguirmi_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:baguirmi_southeast_asian }
-	} else_if = { limit = { c:BHW ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:bahawalpuri_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:bahawalpuri_central_asian }
-		set_variable = { name = east_asian_diaspora_culture value = cu:bahawalpuri_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:bahawalpuri_european }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:bahawalpuri_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:bahawalpuri_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:bahawalpuri_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:bahawalpuri_north_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:bahawalpuri_southeast_asian }
 	} else_if = { limit = {
 			OR = {
 				c:AFS ?= this
@@ -418,7 +414,6 @@
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:bambara_southeast_asian }
 	} else_if = { limit = { c:BKR ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:bashkir_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:bashkir_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:bashkir_east_asian }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:bashkir_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:bashkir_indigenous_oceanic }
@@ -760,11 +755,9 @@
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:central_american_southeast_asian }
 	} else_if = { limit = { c:CHC ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:chechen_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:chechen_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:chechen_east_asian }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:chechen_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:chechen_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:chechen_middle_eastern }
 		set_variable = { name = north_asian_diaspora_culture value = cu:chechen_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:chechen_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:chechen_southeast_asian }
@@ -838,7 +831,6 @@
 		set_variable = { name = south_asian_diaspora_culture value = cu:chinese_south_asian }
 	} else_if = { limit = { c:CHV ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:chuvash_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:chuvash_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:chuvash_east_asian }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:chuvash_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:chuvash_indigenous_oceanic }
@@ -877,15 +869,15 @@
 		set_variable = { name = south_asian_diaspora_culture value = cu:corsican_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:corsican_southeast_asian }
 	} else_if = { limit = { c:IRC ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:cree–assiniboine_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:cree–assiniboine_central_asian }
-		set_variable = { name = east_asian_diaspora_culture value = cu:cree–assiniboine_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:cree–assiniboine_european }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:cree–assiniboine_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:cree–assiniboine_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:cree–assiniboine_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:cree–assiniboine_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:cree–assiniboine_southeast_asian }
+		set_variable = { name = african_diaspora_culture value = cu:cree_assiniboine_african }
+		set_variable = { name = central_asian_diaspora_culture value = cu:cree_assiniboine_central_asian }
+		set_variable = { name = east_asian_diaspora_culture value = cu:cree_assiniboine_east_asian }
+		set_variable = { name = european_diaspora_culture value = cu:cree_assiniboine_european }
+		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:cree_assiniboine_indigenous_oceanic }
+		set_variable = { name = middle_eastern_diaspora_culture value = cu:cree_assiniboine_middle_eastern }
+		set_variable = { name = north_asian_diaspora_culture value = cu:cree_assiniboine_north_asian }
+		set_variable = { name = south_asian_diaspora_culture value = cu:cree_assiniboine_south_asian }
+		set_variable = { name = southeast_asian_diaspora_culture value = cu:cree_assiniboine_southeast_asian }
 	} else_if = { limit = { c:CRO ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:croat_african }
 		set_variable = { name = central_asian_diaspora_culture value = cu:croat_central_asian }
@@ -1332,16 +1324,6 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:hazara_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:hazara_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:hazara_southeast_asian }
-	} else_if = { limit = { c:HER ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:herati_african }
-		set_variable = { name = east_asian_diaspora_culture value = cu:herati_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:herati_european }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:herati_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:herati_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:herati_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:herati_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:herati_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:herati_southeast_asian }
 	} else_if = { limit = { c:HRO ?= this }
 		set_variable = { name = central_asian_diaspora_culture value = cu:herero_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:herero_east_asian }
@@ -1392,16 +1374,6 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:ibo_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:ibo_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:ibo_southeast_asian }
-	} else_if = { limit = { c:IUS ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:idel_ural_african }
-		set_variable = { name = east_asian_diaspora_culture value = cu:idel_ural_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:idel_ural_european }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:idel_ural_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:idel_ural_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:idel_ural_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:idel_ural_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:idel_ural_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:idel_ural_southeast_asian }
 	} else_if = { limit = {
 			OR = {
 				c:BHT ?= this
@@ -1522,16 +1494,6 @@
 		set_variable = { name = middle_eastern_diaspora_culture value = cu:javan_middle_eastern }
 		set_variable = { name = north_asian_diaspora_culture value = cu:javan_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:javan_south_asian }
-	} else_if = { limit = { c:KAB ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:kabuli_african }
-		set_variable = { name = east_asian_diaspora_culture value = cu:kabuli_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:kabuli_european }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:kabuli_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:kabuli_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:kabuli_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:kabuli_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:kabuli_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:kabuli_southeast_asian }
 	} else_if = { limit = { c:KHN ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:kachin_african }
 		set_variable = { name = central_asian_diaspora_culture value = cu:kachin_central_asian }
@@ -1561,16 +1523,6 @@
 		set_variable = { name = middle_eastern_diaspora_culture value = cu:kanauji_middle_eastern }
 		set_variable = { name = north_asian_diaspora_culture value = cu:kanauji_north_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:kanauji_southeast_asian }
-	} else_if = { limit = { c:KAN ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:kandahari_african }
-		set_variable = { name = east_asian_diaspora_culture value = cu:kandahari_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:kandahari_european }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:kandahari_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:kandahari_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:kandahari_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:kandahari_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:kandahari_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:kandahari_southeast_asian }
 	} else_if = { limit = { c:MYS ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:kannada_african }
 		set_variable = { name = central_asian_diaspora_culture value = cu:kannada_central_asian }
@@ -1670,7 +1622,6 @@
 		set_variable = { name = south_asian_diaspora_culture value = cu:khmu_south_asian }
 	} else_if = { limit = { c:CHT ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:kho_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:kho_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:kho_east_asian }
 		set_variable = { name = european_diaspora_culture value = cu:kho_european }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:kho_indigenous_american }
@@ -1758,16 +1709,6 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:kru_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:kru_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:kru_southeast_asian }
-	} else_if = { limit = { c:KUN ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:kunduzi_african }
-		set_variable = { name = east_asian_diaspora_culture value = cu:kunduzi_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:kunduzi_european }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:kunduzi_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:kunduzi_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:kunduzi_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:kunduzi_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:kunduzi_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:kunduzi_southeast_asian }
 	} else_if = { limit = { c:KUR ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:kurdish_african }
 		set_variable = { name = central_asian_diaspora_culture value = cu:kurdish_central_asian }
@@ -1958,16 +1899,6 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:maghrebi_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:maghrebi_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:maghrebi_southeast_asian }
-	} else_if = { limit = { c:MAI ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:maimanan_african }
-		set_variable = { name = east_asian_diaspora_culture value = cu:maimanan_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:maimanan_european }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:maimanan_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:maimanan_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:maimanan_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:maimanan_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:maimanan_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:maimanan_southeast_asian }
 	} else_if = { limit = { c:MKU ?= this }
 		set_variable = { name = central_asian_diaspora_culture value = cu:makua_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:makua_east_asian }
@@ -2109,7 +2040,6 @@
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:marathi_southeast_asian }
 	} else_if = { limit = { c:MRI ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:mari_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:mari_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:mari_east_asian }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:mari_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:mari_indigenous_oceanic }
@@ -2117,16 +2047,6 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:mari_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:mari_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:mari_southeast_asian }
-	} else_if = { limit = { c:ARB ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:mashriqi_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:mashriqi_central_asian }
-		set_variable = { name = east_asian_diaspora_culture value = cu:mashriqi_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:mashriqi_european }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:mashriqi_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:mashriqi_indigenous_oceanic }
-		set_variable = { name = north_asian_diaspora_culture value = cu:mashriqi_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:mashriqi_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:mashriqi_southeast_asian }
 	} else_if = { limit = { c:MTB ?= this }
 		set_variable = { name = central_asian_diaspora_culture value = cu:matabele_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:matabele_east_asian }
@@ -2149,7 +2069,6 @@
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:mayan_southeast_asian }
 	} else_if = { limit = { c:MAZ ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:mazanderani_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:mazanderani_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:mazanderani_east_asian }
 		set_variable = { name = european_diaspora_culture value = cu:mazanderani_european }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:mazanderani_indigenous_american }
@@ -2291,7 +2210,6 @@
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:mongol_southeast_asian }
 	} else_if = { limit = { c:MRD ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:mordvin_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:mordvin_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:mordvin_east_asian }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:mordvin_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:mordvin_indigenous_oceanic }
@@ -2547,7 +2465,12 @@
 		set_variable = { name = middle_eastern_diaspora_culture value = cu:pakistani_middle_eastern }
 		set_variable = { name = north_asian_diaspora_culture value = cu:pakistani_north_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:pakistani_southeast_asian }
-	} else_if = { limit = { c:PAN ?= this }
+	} else_if = { limit = {
+			OR = {
+				c:BHW ?= this
+				c:PAN ?= this
+			}
+		}
 		set_variable = { name = african_diaspora_culture value = cu:panjabi_african }
 		set_variable = { name = central_asian_diaspora_culture value = cu:panjabi_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:panjabi_east_asian }
@@ -2739,27 +2662,18 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:rundi_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:rundi_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:rundi_southeast_asian }
-	} else_if = { limit = { c:RUS ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:russian_african }
-		set_variable = { name = east_asian_diaspora_culture value = cu:russian_east_asian }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:russian_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:russian_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:russian_middle_eastern }
-		set_variable = { name = south_asian_diaspora_culture value = cu:russian_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:russian_southeast_asian }
 	} else_if = { limit = {
 			OR = {
 				c:DON ?= this
+				c:RUS ?= this
 				c:URL ?= this
 			}
 		}
 		set_variable = { name = african_diaspora_culture value = cu:russian_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:russian_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:russian_east_asian }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:russian_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:russian_indigenous_oceanic }
 		set_variable = { name = middle_eastern_diaspora_culture value = cu:russian_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:russian_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:russian_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:russian_southeast_asian }
 	} else_if = { limit = {
@@ -2866,7 +2780,6 @@
 				c:KMC ?= this
 				c:SIB ?= this
 				c:TNS ?= this
-				c:YAK ?= this
 			}
 		}
 		set_variable = { name = african_diaspora_culture value = cu:siberian_african }
@@ -3128,19 +3041,15 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:tarascan_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:tarascan_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:tarascan_southeast_asian }
-	} else_if = { limit = { c:CRI ?= this }
+	} else_if = { limit = {
+			OR = {
+				c:CRI ?= this
+				c:IUS ?= this
+				c:TAR ?= this
+			}
+		}
 		set_variable = { name = african_diaspora_culture value = cu:tatar_african }
 		set_variable = { name = east_asian_diaspora_culture value = cu:tatar_east_asian }
-		set_variable = { name = indigenous_american_diaspora_culture value = cu:tatar_indigenous_american }
-		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:tatar_indigenous_oceanic }
-		set_variable = { name = middle_eastern_diaspora_culture value = cu:tatar_middle_eastern }
-		set_variable = { name = north_asian_diaspora_culture value = cu:tatar_north_asian }
-		set_variable = { name = south_asian_diaspora_culture value = cu:tatar_south_asian }
-		set_variable = { name = southeast_asian_diaspora_culture value = cu:tatar_southeast_asian }
-	} else_if = { limit = { c:TAR ?= this }
-		set_variable = { name = african_diaspora_culture value = cu:tatar_african }
-		set_variable = { name = east_asian_diaspora_culture value = cu:tatar_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:tatar_european }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:tatar_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:tatar_indigenous_oceanic }
 		set_variable = { name = middle_eastern_diaspora_culture value = cu:tatar_middle_eastern }
@@ -3323,7 +3232,6 @@
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:tuvan_southeast_asian }
 	} else_if = { limit = { c:UDM ?= this }
 		set_variable = { name = african_diaspora_culture value = cu:udmurt_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:udmurt_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:udmurt_east_asian }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:udmurt_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:udmurt_indigenous_oceanic }
@@ -3385,6 +3293,8 @@
 			OR = {
 				c:BUK ?= this
 				c:KHI ?= this
+				c:KUN ?= this
+				c:MAI ?= this
 				c:UZB ?= this
 			}
 		}
@@ -3467,6 +3377,16 @@
 		set_variable = { name = north_asian_diaspora_culture value = cu:xhosa_north_asian }
 		set_variable = { name = south_asian_diaspora_culture value = cu:xhosa_south_asian }
 		set_variable = { name = southeast_asian_diaspora_culture value = cu:xhosa_southeast_asian }
+	} else_if = { limit = { c:YAK ?= this }
+		set_variable = { name = african_diaspora_culture value = cu:yakut_african }
+		set_variable = { name = central_asian_diaspora_culture value = cu:yakut_central_asian }
+		set_variable = { name = east_asian_diaspora_culture value = cu:yakut_east_asian }
+		set_variable = { name = european_diaspora_culture value = cu:yakut_european }
+		set_variable = { name = indigenous_american_diaspora_culture value = cu:yakut_indigenous_american }
+		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:yakut_indigenous_oceanic }
+		set_variable = { name = middle_eastern_diaspora_culture value = cu:yakut_middle_eastern }
+		set_variable = { name = south_asian_diaspora_culture value = cu:yakut_south_asian }
+		set_variable = { name = southeast_asian_diaspora_culture value = cu:yakut_southeast_asian }
 	} else_if = { limit = { c:UYA ?= this }
 		set_variable = { name = central_asian_diaspora_culture value = cu:yao_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:yao_east_asian }

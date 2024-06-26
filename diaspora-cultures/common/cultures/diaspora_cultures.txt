@@ -321,7 +321,7 @@ aborigine_southeast_asian = { # Southeast Asian-Aboriginal (GML KAU MRN NNG ULR 
 	graphics = decentralised_americas
 }
 
-afghan_african = { # African-Afghan (AFG)
+afghan_african = { # African-Afghan (AFG HER KAB KAN)
 	color = hsv { 0.76 0.6 0.62 }
 	religion = sunni
 	traits = { african_heritage iranian_turanian_culture_group }
@@ -363,7 +363,7 @@ afghan_african = { # African-Afghan (AFG)
 	graphics = south_asian
 }
 
-afghan_east_asian = { # East Asian-Afghan (AFG)
+afghan_east_asian = { # East Asian-Afghan (AFG HER KAB KAN)
 	color = hsv { 0.86 0.98 0.55 }
 	religion = sunni
 	traits = { east_asian_heritage iranian_turanian_culture_group }
@@ -403,7 +403,7 @@ afghan_east_asian = { # East Asian-Afghan (AFG)
 	graphics = south_asian
 }
 
-afghan_european = { # European-Afghan (AFG)
+afghan_european = { # European-Afghan (AFG HER KAB KAN)
 	color = hsv { 0.89 0.02 0.64 }
 	religion = sunni
 	traits = { european_heritage iranian_turanian_culture_group }
@@ -450,7 +450,7 @@ afghan_european = { # European-Afghan (AFG)
 	graphics = south_asian
 }
 
-afghan_indigenous_american = { # Indigenous American-Afghan (AFG)
+afghan_indigenous_american = { # Indigenous American-Afghan (AFG HER KAB KAN)
 	color = hsv { 0.18 0.59 0.02 }
 	religion = sunni
 	traits = { indigenous_american_heritage iranian_turanian_culture_group }
@@ -495,7 +495,7 @@ afghan_indigenous_american = { # Indigenous American-Afghan (AFG)
 	graphics = south_asian
 }
 
-afghan_indigenous_oceanic = { # Indigenous Oceanic-Afghan (AFG)
+afghan_indigenous_oceanic = { # Indigenous Oceanic-Afghan (AFG HER KAB KAN)
 	color = hsv { 0.85 0.91 0.73 }
 	religion = sunni
 	traits = { indigenous_oceanic_heritage iranian_turanian_culture_group }
@@ -537,43 +537,7 @@ afghan_indigenous_oceanic = { # Indigenous Oceanic-Afghan (AFG)
 	graphics = south_asian
 }
 
-afghan_middle_eastern = { # Middle Eastern-Afghan (AFG)
-	color = hsv { 0.75 0.08 0.22 }
-	religion = sunni
-	traits = { middle_eastern_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abdallah Abdolmohammad Abdulhamid Afzal Ahmad Ayyub
-		Firudin Fuad
-		Habib_Alllah Hassan Haydar Hossein Humayun
-		Ismayil
-		Kamran Khalid
-		Mahmud Mahsud Massoud Mikal Muhammad
-		Nasr_Allah
-		Sa_ud Shahpur Shalimoon Shamil Shuja Soferbi Suleyman
-		Tamim Timur
-		Yusuf
-		Zaman Ziyauddin
-	}
-	female_common_first_names = {
-		Ayse
-		Ghazala
-		Nada Nazia Nilofar
-		Samiye
-	}
-	common_last_names = {
-		Ayati
-		Jan
-		Shinwari Sotoudeh
-		Taunsvi
-		al-Tanjawi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = south_asian
-}
-
-afghan_north_asian = { # North Asian-Afghan (AFG)
+afghan_north_asian = { # North Asian-Afghan (AFG HER KAB KAN)
 	color = hsv { 0.17 0.39 0.8 }
 	religion = sunni
 	traits = { north_asian_heritage iranian_turanian_culture_group }
@@ -614,49 +578,7 @@ afghan_north_asian = { # North Asian-Afghan (AFG)
 	graphics = south_asian
 }
 
-afghan_south_asian = { # South Asian-Afghan (AFG)
-	color = hsv { 0.13 0.17 0.22 }
-	religion = sunni
-	traits = { south_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abd_al-Rahman Ahmad Ahmad Akbar Ayyub
-		Chandra_Shamsher
-		Devendra
-		Firuz_al-Din
-		Haji Hao Humayun
-		Ishaq
-		Jamal Jassa
-		Mihrdil Muhammad
-		Nasr_Allah
-		Omar
-		Patalang Pingali
-		Qaysar
-		Raghuraj Raja
-		Samudragupta Shahpur Shanmukham Sher_Ali Sobhdar
-		Tailapa Taimur Timur
-		Veer Veerapandiya
-	}
-	female_common_first_names = {
-		Gulrukh
-		Hazrat
-		Manjula
-		Nilofar
-		Sheorajvati Sitara
-	}
-	common_last_names = {
-		Arif
-		Ghazi
-		Modhvadia Mohaptra
-		Naqshbandi
-		Shinwari
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = south_asian
-}
-
-afghan_southeast_asian = { # Southeast Asian-Afghan (AFG)
+afghan_southeast_asian = { # Southeast Asian-Afghan (AFG HER KAB KAN)
 	color = hsv { 0.5 0.69 0.7 }
 	religion = sunni
 	traits = { southeast_asian_heritage iranian_turanian_culture_group }
@@ -5117,7 +5039,7 @@ apache_southeast_asian = { # Southeast Asian-Apache (APC)
 	graphics = decentralised_americas
 }
 
-arab_african = { # African-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_african = { # African-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.8 0.06 0.99 }
 	religion = sunni
 	traits = { african_heritage arab_speaking }
@@ -5168,7 +5090,7 @@ arab_african = { # African-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH
 	graphics = arabic
 }
 
-arab_central_asian = { # Central Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_central_asian = { # Central Asian-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.86 0.59 0.18 }
 	religion = sunni
 	traits = { central_asian_heritage arab_speaking }
@@ -5220,7 +5142,7 @@ arab_central_asian = { # Central Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT
 	graphics = arabic
 }
 
-arab_east_asian = { # East Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_east_asian = { # East Asian-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.59 0.49 0.06 }
 	religion = sunni
 	traits = { east_asian_heritage arab_speaking }
@@ -5274,7 +5196,7 @@ arab_east_asian = { # East Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH L
 	graphics = arabic
 }
 
-arab_european = { # European-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_european = { # European-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.48 0.02 0.92 }
 	religion = sunni
 	traits = { european_heritage arab_speaking }
@@ -5328,7 +5250,7 @@ arab_european = { # European-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB M
 	graphics = arabic
 }
 
-arab_indigenous_american = { # Indigenous American-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_indigenous_american = { # Indigenous American-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.32 0.41 0.11 }
 	religion = sunni
 	traits = { indigenous_american_heritage arab_speaking }
@@ -5376,7 +5298,7 @@ arab_indigenous_american = { # Indigenous American-Arab (ABU ARA BHN EGY EOT HDJ
 	graphics = arabic
 }
 
-arab_indigenous_oceanic = { # Indigenous Oceanic-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_indigenous_oceanic = { # Indigenous Oceanic-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.73 0.93 0.7 }
 	religion = sunni
 	traits = { indigenous_oceanic_heritage arab_speaking }
@@ -5431,7 +5353,7 @@ arab_indigenous_oceanic = { # Indigenous Oceanic-Arab (ABU ARA BHN EGY EOT HDJ I
 	graphics = arabic
 }
 
-arab_north_asian = { # North Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_north_asian = { # North Asian-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.34 0.59 0.96 }
 	religion = sunni
 	traits = { north_asian_heritage arab_speaking }
@@ -5486,7 +5408,7 @@ arab_north_asian = { # North Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH
 	graphics = arabic
 }
 
-arab_south_asian = { # South Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_south_asian = { # South Asian-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.96 0.49 0.95 }
 	religion = sunni
 	traits = { south_asian_heritage arab_speaking }
@@ -5539,7 +5461,7 @@ arab_south_asian = { # South Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH
 	graphics = arabic
 }
 
-arab_southeast_asian = { # Southeast Asian-Arab (ABU ARA BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
+arab_southeast_asian = { # Southeast Asian-Arab (ABU ARA ARB BHN EGY EOT HDJ IRQ JAB KAT LAH LEB MAH NEJ OMA PAL SYR YEM ZAI)
 	color = hsv { 0.73 0.15 0.34 }
 	religion = sunni
 	traits = { southeast_asian_heritage arab_speaking }
@@ -9675,363 +9597,6 @@ baguirmi_southeast_asian = { # Southeast Asian-Baguirmi (BGI)
 	graphics = african
 }
 
-bahawalpuri_african = { # African-Bahawalpuri (BHW)
-	color = hsv { 0.09 0.58 0.36 }
-	religion = sikh
-	traits = { african_heritage hindustani }
-	male_common_first_names = {
-		Amda
-		Banda Berhanu Bhuma
-		Dhalip Diwan
-		Gaha
-		Hari
-		Ikenna
-		Kapur Kimoi Kwabena
-		Leandro
-		Nawab Nelson
-		Ranjit
-	}
-	female_common_first_names = {
-		Dadji
-		Jind
-		Kalsoume
-		Moran
-		Nwametu
-		Rani
-		Savita Sy
-	}
-	common_last_names = {
-		Bari_Bwana
-		Congacou
-		Dhillon
-		Khaari Kunwar
-		Mal
-		Ramgarhia
-		Santos
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = south_asian
-}
-
-bahawalpuri_central_asian = { # Central Asian-Bahawalpuri (BHW)
-	color = hsv { 0.12 0.54 0.7 }
-	religion = sikh
-	traits = { central_asian_heritage hindustani }
-	male_common_first_names = {
-		Afzal
-		Banda
-		Chingiz
-		Hari
-		Jamal
-		Kapur Kemal Kharak
-		Mashur Muhammad
-		Nau Nawab
-		Omar
-		Ranjit
-		Shir Suleyman
-	}
-	female_common_first_names = {
-		Gulrukh
-		Latofat
-		Mehtab Moran
-		Nilufar
-		Rani Riffat
-		Shahlyla
-	}
-	common_last_names = {
-		Ahluwalia
-		Bukhari
-		Gurmani
-		Keshtmand Kunwar
-		Mulraj Murdorj
-		Ramgarhia
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = south_asian
-}
-
-bahawalpuri_east_asian = { # East Asian-Bahawalpuri (BHW)
-	color = hsv { 0.61 0.22 0.4 }
-	religion = sikh
-	traits = { east_asian_heritage hindustani }
-	male_common_first_names = {
-		Banda Bhuma
-		Ganda
-		Hari Hayao Hikonojo
-		Iwao
-		Jiro
-		Kapur Kharak
-		Masujiro
-		Nariaki Nawab
-		Ranjit
-		Wang
-		Yoshida
-	}
-	female_common_first_names = {
-		Fateh
-		Mehtab Moran
-		Savita Sayoko Sinjeong
-		Xuanjiao
-		Yunmei
-	}
-	common_last_names = {
-		Dhillon
-		Hu
-		Jin
-		Kamio Kaur Kunwar
-		Mulraj
-		Ye
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = south_asian
-}
-
-bahawalpuri_european = { # European-Bahawalpuri (BHW)
-	color = hsv { 0.58 0.36 0.22 }
-	religion = sikh
-	traits = { european_heritage hindustani }
-	male_common_first_names = {
-		Chand
-		Dhalip
-		Elmars
-		Fabio
-		Giesebert
-		Jassa Just
-		Kapur Kaur Koos
-		Nau Nawab Nihal
-		Rui
-		Seknab
-		Vladimiras
-	}
-	female_common_first_names = {
-		Datar
-		Ewelina
-		Jind
-		Margaretha Mehtab
-		Natallia
-		Riffat
-		Tatyana
-	}
-	common_last_names = {
-		Ahluwalia
-		KO_nitzer Kunwar
-		Littlejohn
-		Morgigier Mulraj
-		Nalwa
-		Stanton
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = south_asian
-}
-
-bahawalpuri_indigenous_american = { # Indigenous American-Bahawalpuri (BHW)
-	color = hsv { 0.92 0.53 0.64 }
-	religion = sikh
-	traits = { indigenous_american_heritage hindustani }
-	male_common_first_names = {
-		Banda Bhuma
-		Cuautehmoc
-		David Dhalip Duarte
-		Eusebio
-		Ganda
-		Jassa
-		Kharak Kose
-		Melchor
-		Nau
-		Peter
-		Shir
-		Xhuuyaa
-	}
-	female_common_first_names = {
-		Datar
-		Gowongo
-		Isani
-		Kung_Jaadee
-		Mehtab Moran
-		Sada
-		Wakantakawin
-	}
-	common_last_names = {
-		Cahoost Carrillo
-		Dhillon
-		Hass
-		Kaur Kunwar
-		Mulraj
-		Potiguara
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = south_asian
-}
-
-bahawalpuri_indigenous_oceanic = { # Indigenous Oceanic-Bahawalpuri (BHW)
-	color = hsv { 0.59 0.6 0.81 }
-	religion = sikh
-	traits = { indigenous_oceanic_heritage hindustani }
-	male_common_first_names = {
-		Baba Banda Bhuma
-		Chand
-		Hairama Hari
-		Ioane
-		Kilash
-		Mareko
-		Nau Nawab Nemarluk
-		Shir
-		Takahihi Taltai Tukaroto
-	}
-	female_common_first_names = {
-		Datar
-		Igay
-		Jind
-		Kala
-		Laura
-		Mehtab
-		Peishan
-		Riffat
-	}
-	common_last_names = {
-		Hayung
-		Karotu Kaur Kunwar
-		Mulraj
-		Ramgarhia Raouparah
-		Ukeke
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = south_asian
-}
-
-bahawalpuri_middle_eastern = { # Middle Eastern-Bahawalpuri (BHW)
-	color = hsv { 0.94 0.93 0.19 }
-	religion = sikh
-	traits = { middle_eastern_heritage hindustani }
-	male_common_first_names = {
-		Abd_al-Qadir Abdulkarim
-		Banda Bhuma
-		Farhad
-		Ganda
-		Hari
-		Jassa
-		Kapur Kaur Komeil
-		Salim Shahaboddin Shir
-		Tolmai
-		Ubaydallah
-	}
-	female_common_first_names = {
-		Albina Aziza
-		Datar
-		Leyla
-		Moran
-		Riffat
-		Sada
-		Wardiya
-	}
-	common_last_names = {
-		Ahluwalia Ahmadbek Ayrum
-		Dhillon
-		Kaur
-		Mal
-		Sabiri
-		ibn_Abu_Bakr
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = south_asian
-}
-
-bahawalpuri_north_asian = { # North Asian-Bahawalpuri (BHW)
-	color = hsv { 0.74 0.01 0.27 }
-	religion = sikh
-	traits = { north_asian_heritage hindustani }
-	male_common_first_names = {
-		Agvan
-		Bhuma
-		Changlin
-		Dhalip
-		Ganda
-		Jassa
-		Kaur
-		Lev
-		Menkakush Mingzhu
-		Nau Nawab
-		Ranjit
-		Serenzhab Sodnomyn
-		Tseden
-	}
-	female_common_first_names = {
-		Adele
-		Bayartsetseg
-		Fateh
-		Mehtab
-		Namgar
-		Sada Savita Sonomyn
-	}
-	common_last_names = {
-		Amar
-		Dhillon
-		Jamyan
-		Kaur
-		Mal
-		Nalwa
-		Shoygu
-		Toka
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = south_asian
-}
-
-bahawalpuri_southeast_asian = { # Southeast Asian-Bahawalpuri (BHW)
-	color = hsv { 0.2 0.35 0.88 }
-	religion = sikh
-	traits = { southeast_asian_heritage hindustani }
-	male_common_first_names = {
-		Baba Banda Bhuma
-		Chand
-		Dhalip
-		Ganda
-		Jamalul_Kiram Juhah
-		Kashemsri Kaur
-		Marpuah
-		Nawab
-		Phya
-		Sanidh_Prayurasakdi Sinwa
-		Truong
-	}
-	female_common_first_names = {
-		Fateh
-		Jind
-		Moran
-		Sada Sharena Soepiah Supayalat
-		Yen
-	}
-	common_last_names = {
-		Ahluwalia
-		Dhillon
-		Langkau
-		Mulraj Myo
-		Nalwa
-		Sinn
-		Thephatsadin
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = south_asian
-}
-
 bakongo_central_asian = { # Central Asian-Bakongo (AFS KON LNG TKE YKA)
 	color = hsv { 0.07 0.09 0.7 }
 	religion = animist
@@ -11899,52 +11464,6 @@ bashkir_african = { # African-Bashkir (BKR)
 	}
 	ethnicities = {
 		1 = african
-	}
-	graphics = east_asian
-}
-
-bashkir_central_asian = { # Central Asian-Bashkir (BKR)
-	color = hsv { 0.31 0.72 0.38 }
-	religion = sunni
-	traits = { central_asian_heritage turkic }
-	male_common_first_names = {
-		Abdey Abdulla Abdulzyalil Ablai Abu_al-Khayr Adigut Adyl Allah_Quli
-		Balingiin Batyrkai Bazargul Bekbulat Byashim
-		Damdin
-		Garif
-		Kazsafar Khudadad Kohandil Kuchuk
-		Makhmut Mandar Mehrab Mihrdil Musa
-		Nasrallah Nur_Ali
-		Reza
-		Salawat Sari
-		Tyulkuchura
-		Yulay Yuldash
-	}
-	female_common_first_names = {
-		Fatema Fauzia Firdaus
-		Gulfiya Gulnur
-		Khajidsuren
-		Nilofar
-		Robina
-		Sediqa Sima
-		Zeyneb Zulfiya
-	}
-	common_last_names = {
-		Aitov Akkyskarov Arif Ashmenev
-		Bakkin Balkhi Bigashev Borhan
-		Damdinbazar Davletshin Dyuskiev
-		Faysi
-		Hydyr
-		Isekeev
-		Kamal Kasym Khusainov Kutebar
-		Maksyutov Mazari Mullakaev
-		Nurali
-		Shinwari
-		Timyasev Tinchurin Toktarov Tserendorj Tyulekeev
-		Yulaev Yunaev
-	}
-	ethnicities = {
-		1 = central_asian
 	}
 	graphics = east_asian
 }
@@ -22674,63 +22193,6 @@ chechen_african = { # African-Chechen (CHC)
 	graphics = arabic
 }
 
-chechen_central_asian = { # Central Asian-Chechen (CHC)
-	color = hsv { 0.8 0.12 0.94 }
-	religion = sunni
-	traits = { central_asian_heritage caucasus_group }
-	male_common_first_names = {
-		Abdul-Muslim Abdulla Abdurakhman Abolghasem Akhmad Akram Alibek-Khadzhi Asaf
-		Bekbulat
-		Dzhabrail
-		Fath_Ali
-		Gubash
-		Hossein
-		Iskander Islambek Ismail
-		Khamid Khorloogiin
-		Magoma Makhmut Mavlid Mehrab Murat
-		Nosret
-		Orazgeldi
-		Qilich
-		Salambek Shuja
-		Timur
-		Umar
-		Yahya Yaqub
-		Zaur Zelim
-	}
-	female_common_first_names = {
-		Aimani Aishat
-		Fariza
-		Ghazala
-		Hazrat
-		Khava
-		Latofat
-		Zilola
-	}
-	common_last_names = {
-		Achalo Agumov Albury Allaroy Amar Ammigler Anastoy Aybulat Aytakov
-		Bahadur Baitursynov Bayramov Biltoy Boryak Buni
-		Chagdarjav Chartoy Chermoy Choibalsan
-		Damdinbazar Damolla Dishni
-		Ghoandaloy Gizzat Gordaloy Gurmani
-		Ibrahim Ibraimov Islamgyer
-		Jan Javed
-		Kalkhoy Keloy Khaikharoy Khindkhoy Khoja Khusainov Kutebar
-		Lorisgler
-		Maksum Merzhoy Muhammad_uli Mulkoy Musigyer
-		Nashkhoy Niyaz Nokhchmakhkakhoy
-		Orstkhoy
-		Qambari
-		Salmangier Shonoy Shoshak-ula Sukhbaatar Sultan-Galiev
-		Taunsvi Terloy Tinchurin Tore Tserendorj
-		Yalkharoy
-		Zandkhoy Zumsoy
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
 chechen_east_asian = { # East Asian-Chechen (CHC)
 	color = hsv { 0.5 0.62 0.77 }
 	religion = sunni
@@ -22900,63 +22362,6 @@ chechen_indigenous_oceanic = { # Indigenous Oceanic-Chechen (CHC)
 	}
 	ethnicities = {
 		1 = polynesian
-	}
-	graphics = arabic
-}
-
-chechen_middle_eastern = { # Middle Eastern-Chechen (CHC)
-	color = hsv { 0.64 0.81 0.72 }
-	religion = sunni
-	traits = { middle_eastern_heritage caucasus_group }
-	male_common_first_names = {
-		Abdul-Muslim Abdurakhman Ali Alibek-Khadzhi Amir
-		Dzhabrail Dzhamal Dzhokhar Dziyaudin
-		Elmurza
-		Farraj Fatholah Firudin
-		Gubash
-		Hamza Hamzeh
-		Ibragim Islambek Ismayil Ismet
-		Khalil Khota Khoza
-		Magoma Mansur Mehmet Mozzafer_ed-Din Mujahid
-		Nurettin
-		Qazi
-		Refet
-		Shamil
-		Yahya
-		Zaurbek
-	}
-	female_common_first_names = {
-		Aimani Aishat
-		Lidia
-		Malika Mariam Mihrengiz
-		Qadam
-		Simin
-	}
-	common_last_names = {
-		Achalo Ahmadzade Allaroy Ammigler Anastoy Aybulat
-		Belgatoy Benoy Buni Buzarjomehri
-		Chartoy Chemiakin Chermoy
-		Dishni Dudigyer
-		Elistanzhkhoy Ersenoy
-		Habachy
-		Jamali Jooybari
-		Keloy Keshvari Klushagger
-		Lorisgler
-		Malekpour Manas Merzhoy Mokhmadgyer
-		Nashkhoy Natkho Nizhaloy Noori
-		Orstkhoy
-		Peshkhoy
-		Rasulzade Rigakhoy
-		Sabanci Salmangier Shonoy Shotoy Soltani
-		Tabarsi Taskhiri Tonekaboni Tsechoy Turkoy
-		Wanly
-		Yalkharoy Yohannan Yushij
-		Ziyad Zumsoy
-		al-Biblawi al-Fasi al-Hamawi al-Himsi al-Shami al-Tahtawi al-Warqali
-		ibn_Fuad ibn_Ja_far ibn_Khalid
-	}
-	ethnicities = {
-		1 = arab
 	}
 	graphics = arabic
 }
@@ -24542,50 +23947,6 @@ chuvash_african = { # African-Chuvash (CHV)
 	}
 	ethnicities = {
 		1 = african
-	}
-	graphics = east_asian
-}
-
-chuvash_central_asian = { # Central Asian-Chuvash (CHV)
-	color = hsv { 0.43 0.67 0.23 }
-	religion = orthodox
-	traits = { central_asian_heritage turkic }
-	male_common_first_names = {
-		Abdallah Allah_Quli Anat Aransajpik Askar
-		Boris Byashim
-		Damdin Daniil
-		Iskej Ivan
-		KE_S_tenttin Khudadad
-		Marat MiS_S_i
-		Nurali
-		Otgonbayar
-		Qayip
-		Suleyman
-		Vali Vasley Vitti
-	}
-	female_common_first_names = {
-		Khajidsuren
-		Madina Marina
-		Olimpiada
-		Sediqa Sima
-		Tatyana
-		Veronika
-	}
-	common_last_names = {
-		Arif
-		Bayramov Bichurin
-		CA_vaS_
-		Faysi
-		Hamdan
-		Mazari Mitta
-		Nurali
-		Qasim_uli
-		S_eS_pE_l Serep
-		TktaS_ Tukay
-		Youne Yut
-	}
-	ethnicities = {
-		1 = central_asian
 	}
 	graphics = east_asian
 }
@@ -26434,37 +25795,38 @@ corsican_southeast_asian = { # Southeast Asian-Corsican (COR)
 	graphics = european
 }
 
-cree–assiniboine_african = { # African-Cree–Assiniboine (IRC)
-	color = hsv { 0.87 1.0 0.82 }
+cree_assiniboine_african = { # African-Cree-Assiniboine (IRC)
+	color = hsv { 0.32 0.64 0.08 }
 	religion = animist
 	traits = { african_heritage north_american_group }
 	male_common_first_names = {
-		Agyeman Alexis
-		Cismaan
-		Felix_2
-		Homer
+		Alexis
+		Faustin
 		James
+		Kwame
 		Louis
-		Nonyelum
+		Mahengu
+		Samson
+		Vilombo
 	}
 	female_common_first_names = {
-		Amelia Athenais
-		Bourkou
-		Georgina
-		Judy
-		Muganzirwazzaza
-		Nalubowa
-		Tekarihogen Tuhbenahneequay
-		Ulpiana
+		Akofa
+		Freda
+		Glecia
+		Mary Melnea
+		Rosanna
+		Sadie Sehin_Mikael Shirley
+		Verna
 	}
 	common_last_names = {
-		Assiniwi Assuncao
-		Crane
-		Decoteau Douglas
-		Eato
-		Kaneketela
-		Maina
-		Saddleback Smith
+		Callahan Crane
+		Decoteau Downing
+		Gwaza_Jere
+		Kiskiyew
+		Musa_Quanto
+		Njambayamina
+		Piche
+		dan_Tyeba
 	}
 	ethnicities = {
 		1 = african
@@ -26472,35 +25834,36 @@ cree–assiniboine_african = { # African-Cree–Assiniboine (IRC)
 	graphics = decentralised_americas
 }
 
-cree–assiniboine_central_asian = { # Central Asian-Cree–Assiniboine (IRC)
-	color = hsv { 0.57 0.34 0.54 }
+cree_assiniboine_central_asian = { # Central Asian-Cree-Assiniboine (IRC)
+	color = hsv { 0.16 0.71 0.98 }
 	religion = animist
 	traits = { central_asian_heritage north_american_group }
 	male_common_first_names = {
+		Alexis
 		Baptiste
-		Dulat
-		James Joe
 		Louis
-		Otgonbayar
-		Satuq
-		Timur
+		Musa
+		Nasrallah
+		Pulad
+		Qilich
+		Samson
 	}
 	female_common_first_names = {
-		Amelia
+		Georgina Glecia Gulshat
+		Irina
 		Judy
-		Mavjuda
-		Semsat Shirley
-		Tattybubu Toktayum Tuhbenahneequay Tursunoy
+		Khursheda
+		Mavjuda Mohlaroyim
+		Tuhbenahneequay
 		Verna
 	}
 	common_last_names = {
-		Assiniwi
-		Buffalo
-		Callahan
-		Douglas
-		Ibragimov
-		Muhammad_uli
-		Qasim Qasim_uli Qurbani
+		Callahan Choibalsan Crane
+		Dulatuli
+		Genden
+		Ibragimov Ibraimov
+		Piche
+		Rain
 		Saddleback
 	}
 	ethnicities = {
@@ -26509,38 +25872,37 @@ cree–assiniboine_central_asian = { # Central Asian-Cree–Assiniboine (IRC)
 	graphics = decentralised_americas
 }
 
-cree–assiniboine_east_asian = { # East Asian-Cree–Assiniboine (IRC)
-	color = hsv { 0.23 0.91 0.69 }
+cree_assiniboine_east_asian = { # East Asian-Cree-Assiniboine (IRC)
+	color = hsv { 0.68 0.01 0.99 }
 	religion = animist
 	traits = { east_asian_heritage north_american_group }
 	male_common_first_names = {
-		Alexis
-		Baptiste
-		Jinzaburo
-		Kuranosuke
+		Aritomo
+		Felix_2
+		Jacob
+		Louis
 		Maskipitonew
-		Nariaki
-		Samson
-		Tamemoto
+		Pa
+		Qiu
+		Zheng
 	}
 	female_common_first_names = {
+		Amelia Asako
 		Freda
-		Georgina Gyokuran
-		Jeongildang Junying
-		Kumehachi
-		Shirley
+		Judy
+		Phuntsog
+		Rengetsu
+		Seonhui Sunghee
 		Tishynah
 		Verna
-		Yunjidang
 	}
 	common_last_names = {
-		Decoteau Douglas
-		Kamimura Khanh Kiskiyew
-		Lungshar
-		Phach
-		Rain
-		Saddleback
-		Uryu
+		Araki Assiniwi
+		Buffalo
+		Douglas
+		Gyu
+		Piche
+		Saddleback Sakura Seo Shu
 	}
 	ethnicities = {
 		1 = asian
@@ -26548,34 +25910,40 @@ cree–assiniboine_east_asian = { # East Asian-Cree–Assiniboine (IRC)
 	graphics = decentralised_americas
 }
 
-cree–assiniboine_european = { # European-Cree–Assiniboine (IRC)
-	color = hsv { 0.5 0.06 0.72 }
+cree_assiniboine_european = { # European-Cree-Assiniboine (IRC)
+	color = hsv { 0.29 0.63 0.81 }
 	religion = animist
 	traits = { european_heritage north_american_group }
 	male_common_first_names = {
 		Alexis
-		Baptiste
-		Grover
-		Henrique Hermes
-		Joe
-		Maskipitonew Mikiel
+		BjO_rn
+		Colcord
+		Louis
+		Maskipitonew
+		Neil
+		O_gusto
+		Samson
 	}
 	female_common_first_names = {
-		Amelia
-		Beatrici
-		Georgina Ghjulia
-		Lidija
-		Tekarihogen Tekle Tuhbenahneequay
-		Varvara Verna
+		Evanthia
+		Hortensia
+		Karoline
+		Palmira
+		Rosanna
+		Shirley
+		Tekarihogen Tuhbenahneequay
+		Verna
+		Zdena
 	}
 	common_last_names = {
-		Buffalo
-		Carracosa Cernik Chamberlain Crane
+		Assiniwi
+		Ballingall Buffalo
+		Crane
 		Decoteau
-		Kiskiyew
-		Mancinone
-		Saddleback
-		Ward
+		Escalier
+		Faggianelli
+		Piche
+		Sache Semtona
 	}
 	ethnicities = {
 		1 = caucasian
@@ -26583,36 +25951,39 @@ cree–assiniboine_european = { # European-Cree–Assiniboine (IRC)
 	graphics = decentralised_americas
 }
 
-cree–assiniboine_indigenous_oceanic = { # Indigenous Oceanic-Cree–Assiniboine (IRC)
-	color = hsv { 0.84 0.71 0.59 }
+cree_assiniboine_indigenous_oceanic = { # Indigenous Oceanic-Cree-Assiniboine (IRC)
+	color = hsv { 0.66 0.13 0.31 }
 	religion = animist
 	traits = { indigenous_oceanic_heritage north_american_group }
 	male_common_first_names = {
-		Baptiste
-		James
-		Maskipitonew
-		Samson
-		Ti-Quatchium Ti-Toorou Tjyllyungoo
-		Yellagonga
+		Alexis Attun
+		Felix_2
+		Joe
+		Louis
+		Makini
+		Ti-Toorou
+		Zakaria
 	}
 	female_common_first_names = {
-		Amelia
-		Glecia
-		Jiahui Judy
-		Kahiliopua Kauwahine
-		Mary
-		Namahana
-		Rosanna
-		Tuhbenahneequay
+		Alanieta Amelia
+		Freda
+		Georgina
+		Iami
+		Jacinta
+		Miriama
+		Na_awa
+		Tishynah Tuhbenahneequay
 	}
 	common_last_names = {
-		Assiniwi
+		Alapai
 		Buffalo
-		Callahan Crane
-		Douglas
-		Hohopa
-		Kamakahi
-		Tetabo Thao Tuabayi
+		Callahan
+		Kiskiyew
+		Lakeba Lilikalani
+		Piche
+		Saddleback
+		Thao
+		Vendegou
 	}
 	ethnicities = {
 		1 = polynesian
@@ -26620,32 +25991,34 @@ cree–assiniboine_indigenous_oceanic = { # Indigenous Oceanic-Cree–Assiniboin
 	graphics = decentralised_americas
 }
 
-cree–assiniboine_middle_eastern = { # Middle Eastern-Cree–Assiniboine (IRC)
-	color = hsv { 0.62 0.44 0.34 }
+cree_assiniboine_middle_eastern = { # Middle Eastern-Cree-Assiniboine (IRC)
+	color = hsv { 0.38 0.27 0.46 }
 	religion = animist
 	traits = { middle_eastern_heritage north_american_group }
 	male_common_first_names = {
-		Abdulkerim Alexis
-		James Joe
-		Samson Shahmirza Shalimoon Shlemon
+		Fazlullah
+		Jamal James Joe
+		Louis
+		Maskipitonew
+		Parviz
+		Qazi
 	}
 	female_common_first_names = {
-		Amelia Ayse
-		Bagiyeh
-		Freda
-		Irina
-		Mihrengiz
-		Nour
-		Tekarihogen Tuhbenahneequay
-		Verna
+		Amelia Aziza
+		Judy
+		Layla
+		Marta Maryam
+		Rosanna
+		Sultana
+		Tishynah Tuhbenahneequay
 	}
 	common_last_names = {
-		Assiniwi Ayati
-		Baboli Buffalo
-		Callahan
-		Douglas
-		Kiskiyew
-		al-Rahman al-Rifi al-Sirti
+		Assiniwi
+		Callahan Crane
+		Decoteau Douglas
+		Karayilan
+		Pasha
+		al-Fasi al-Hamawi al-Qudsi
 	}
 	ethnicities = {
 		1 = arab
@@ -26653,38 +26026,38 @@ cree–assiniboine_middle_eastern = { # Middle Eastern-Cree–Assiniboine (IRC)
 	graphics = decentralised_americas
 }
 
-cree–assiniboine_north_asian = { # North Asian-Cree–Assiniboine (IRC)
-	color = hsv { 0.66 0.11 0.18 }
+cree_assiniboine_north_asian = { # North Asian-Cree-Assiniboine (IRC)
+	color = hsv { 0.28 0.7 0.63 }
 	religion = animist
 	traits = { north_asian_heritage north_american_group }
 	male_common_first_names = {
-		Aldyn-ool
-		Baptiste Batozhargal
+		Dunzi
 		Felix_2
-		Jacob
-		Manchaary Maskipitonew
-		Petennouk
+		Jacob James Joe
+		Oboi
+		Shinriki Sodnomyn
 	}
 	female_common_first_names = {
-		Anna
-		Belek-maa
+		Amelia
+		Dondogdulam
 		Freda
-		Glecia
-		Haru
-		Judy
-		Kara-Kat
-		Oyuungerel
+		Mia
+		Olga
 		Rosanna
-		Tuhbenahneequay
+		Shirley Shizue
+		Tekarihogen
+		Xingzhen
 	}
 	common_last_names = {
-		Ando Assiniwi
-		Baradiin
+		Assiniwi
 		Callahan Crane
-		Dondogoy
-		Piche
-		Saddleback Sukhbaatar
-		Tiemei
+		Douglas
+		Isonash
+		Keutoranke
+		Munzuk
+		Potanin
+		Saddleback
+		Xiangying
 	}
 	ethnicities = {
 		1 = circumpolar
@@ -26692,36 +26065,37 @@ cree–assiniboine_north_asian = { # North Asian-Cree–Assiniboine (IRC)
 	graphics = decentralised_americas
 }
 
-cree–assiniboine_south_asian = { # South Asian-Cree–Assiniboine (IRC)
-	color = hsv { 0.43 0.45 0.6 }
+cree_assiniboine_south_asian = { # South Asian-Cree-Assiniboine (IRC)
+	color = hsv { 0.58 0.38 0.89 }
 	religion = animist
 	traits = { south_asian_heritage north_american_group }
 	male_common_first_names = {
-		Alexis Alluri
-		Jacob James
-		Louis
-		Prasan
-		Ramachandradeva Reza
+		Alexis
+		Ishvari
+		James Joe
+		Madhava
+		Potti
+		Samson
+		Vishnuvardhana
 	}
 	female_common_first_names = {
-		Amelia
-		Bibhusita
-		Jind
-		Maji
-		Pushpalata
+		Aparna
+		Divyeshwari
+		Georgina
 		Rosanna
-		Savita
-		Tekarihogen Tishynah Tuhbenahneequay
+		Sunita
+		Tarana Tekarihogen Tishynah
+		Upendramma
+		Verna
 	}
 	common_last_names = {
-		Appa_Sahib
-		Buffalo
-		Callahan
-		Daudpota Douglas Dubey
-		Jarasandh
-		Masholay
-		Piche
-		Rain
+		Ali Assiniwi
+		Callahan Crane
+		Douglas
+		Kiskiyew
+		Mudaliar Mulraj
+		Nalwa
+		Sarfaraz
 	}
 	ethnicities = {
 		1 = indian
@@ -26729,35 +26103,38 @@ cree–assiniboine_south_asian = { # South Asian-Cree–Assiniboine (IRC)
 	graphics = decentralised_americas
 }
 
-cree–assiniboine_southeast_asian = { # Southeast Asian-Cree–Assiniboine (IRC)
-	color = hsv { 0.19 0.02 0.91 }
+cree_assiniboine_southeast_asian = { # Southeast Asian-Cree-Assiniboine (IRC)
+	color = hsv { 0.59 0.91 0.67 }
 	religion = animist
 	traits = { southeast_asian_heritage north_american_group }
 	male_common_first_names = {
+		Al-Mukammal Alexis
 		Baptiste
-		Felix_2
-		Komang
-		La Louis
-		Maskipitonew Mindon
-		Shahabuddin
+		Joe
+		Louis
+		Mindon
+		Naritsaranuwatiwong Nuam
 	}
 	female_common_first_names = {
-		Adibah Amelia
-		Georgina Glecia
-		Judy
-		Megawati
+		Amanah Atiqah
+		Georgina
+		Koming
+		Naw_Ohn
+		Rosanna
 		Shirley
-		Thao Thaung
+		Tekarihogen
+		Verna
 		Zeina
 	}
 	common_last_names = {
-		Akbar
-		Buffalo
+		Anuvong
 		Callahan Crane
-		Mangali Mangudadatu
+		Decoteau
 		Natadiningrat
-		Piche
-		Saddleback Sumontame
+		Padang Phahonyothin
+		Quang
+		Rain
+		Saddleback
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -41492,396 +40869,6 @@ hazara_southeast_asian = { # Southeast Asian-Hazara (HZJ)
 	graphics = east_asian
 }
 
-herati_african = { # African-Herati (HER)
-	color = hsv { 0.61 0.19 0.46 }
-	religion = sunni
-	traits = { african_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Rahman Abdallah Abune Ahmed Akram Al-Buri Ali
-		Boryee
-		Caesar Carlos
-		Firuz_al-Din
-		Inayat_Allah
-		Jahidi Jamal
-		Kamran
-		Leon
-		Magobi Mahmud Mahsud Mihrdil Moetapele Muhammad
-		Nadir Nasr_Allah Ntsama Nyidok
-		Octavius Omar
-		Qaysar
-		Seku Sher_Ali
-		Tsialana
-		Yaqub Yusufu
-	}
-	female_common_first_names = {
-		Aisha
-		Bourkou
-		Gulrukh
-		Hazrat
-		Mantsebo Marie-Claire
-	}
-	common_last_names = {
-		Jan Javed
-		Mzilikazi
-		Shinwari Spriggs
-		wad_Nyidok
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = south_asian
-}
-
-herati_east_asian = { # East Asian-Herati (HER)
-	color = hsv { 0.97 0.92 0.65 }
-	religion = sunni
-	traits = { east_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Rahman Afzal Ahmad
-		Cheng
-		Fath
-		Gentaro Goro
-		Habib_Alllah Hayao Haydar Hong Humayun
-		Inayat_Allah
-		Kamran Kantaro Kohandil
-		Li
-		Mahsud Mao Mihrdil
-		Nadir Nariaki Nasr_Allah Neng
-		Omar
-		Pa
-		Rokuro
-		Samata Shigeto Shuja
-		Tomonosuke Tsugumichi
-		Yasuyoshi
-		Zaman
-	}
-	female_common_first_names = {
-		Gulrukh
-		Hazrat
-		Nilofar Nobu
-		Sayoko
-		Teru
-	}
-	common_last_names = {
-		Arif
-		Fang
-		Hyong
-		Manh
-		Shinwari
-		Taunsvi
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = south_asian
-}
-
-herati_european = { # European-Herati (HER)
-	color = hsv { 0.84 0.57 0.93 }
-	religion = sunni
-	traits = { european_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abd_al-Rahman Abdallah Ahmad Akram Ayyub
-		Barnaby
-		Dominique
-		Eggert Eliass Elijah
-		Firuz_al-Din
-		GaudE_ncio
-		Humayun
-		Ishaq
-		Jamal Josslyn
-		Kamran
-		Leonhard Luka
-		Marceliano Murad
-		Nasr_Allah
-		Periklis
-		Qaysar
-		Segismundo Shahpur Shalom Sven
-		Tiburcio Timur
-		Urho
-		Vasili
-		Zaman
-	}
-	female_common_first_names = {
-		Aisha
-		Gulrukh
-		Luz
-		Malvina Maren
-		Nilofar
-	}
-	common_last_names = {
-		Giovanola
-		Hainisch
-		Jan
-		Naqshbandi
-		Shinwari
-		von_Schoultz
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = south_asian
-}
-
-herati_indigenous_american = { # Indigenous American-Herati (HER)
-	color = hsv { 0.08 0.18 0.17 }
-	religion = sunni
-	traits = { indigenous_american_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Ahmad Akram Antonio Aurelio
-		Basilio
-		Dah-egin
-		Enrique
-		Firuz_al-Din
-		Gerardo
-		Habib_Alllah Haydar
-		Ishaq
-		Jaime Jose_Maria
-		Mahmud Mahsud Miguel Mihrdil Murad
-		Nadir Nicolau
-		Omar
-		Pablo
-		Shahpur Sher_Ali Sigwaahdohgwih Silvestre Simeonie Simon_2
-		Thaoyate_Duta Tuskaloosa
-		Yaqub
-		Zaman
-	}
-	female_common_first_names = {
-		Blanca
-		Gulrukh
-		Hazrat
-		Margarita
-		Nazia
-		Shawsheen
-	}
-	common_last_names = {
-		Jan
-		More
-		Naqshbandi
-		Rivera Roncaglia
-		Taunsvi
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = south_asian
-}
-
-herati_indigenous_oceanic = { # Indigenous Oceanic-Herati (HER)
-	color = hsv { 0.76 0.36 0.75 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abd_al-Rahman Abdallah Akbar
-		Bokeh
-		Fath Firuz_al-Din
-		Hairama Hakana Humayun
-		Inayat_Allah
-		Jamal
-		Kamran Kohandil
-		Lika Longotahi
-		Mahuta Mona Muhammad Murad
-		Nasr_Allah
-		Qaysar
-		Rangi-Kahu
-		Samuel
-		Tikoro Tupou
-		Umbarra Uyongu
-		Yaqub Yavala
-		Zakaria Zaman
-		_Alika _Enoka
-	}
-	female_common_first_names = {
-		Aisha
-		Eidukiri
-		Hazrat
-		Mary Miriama
-		Nilofar
-	}
-	common_last_names = {
-		Babajan Binoka
-		Javed
-		Kekumano
-		Taunsvi Tokatake
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = south_asian
-}
-
-herati_middle_eastern = { # Middle Eastern-Herati (HER)
-	color = hsv { 0.19 0.07 0.93 }
-	religion = sunni
-	traits = { middle_eastern_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abdallah Abdulkerim Afzal Ahmad Akbar
-		Bedr
-		Dawid
-		Firuz_al-Din
-		Habib_Alllah Habibullah Hamzeh Haydar Hayrullah
-		Inayat_Allah Iskhaq Istefane
-		Kamran
-		Mansur Messaoud Mihrdil Murad
-		Naum Ninos
-		Qaysar
-		Shamil Sher_Ali Shuja Soferbi Suleyman
-		Tariq Toma
-		Yaqub Yusef
-	}
-	female_common_first_names = {
-		Aisha
-		Iman
-		Nazia Nilofar
-		Qadam
-		Soraya
-	}
-	common_last_names = {
-		Babajan
-		Farrokhzad
-		Javed
-		Manas
-		Shinwari
-		al-Tanjawi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = south_asian
-}
-
-herati_north_asian = { # North Asian-Herati (HER)
-	color = hsv { 0.62 0.63 0.37 }
-	religion = sunni
-	traits = { north_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abdallah Akbar Akram
-		Badamdorj Bol
-		Changlin
-		Dogsomyn
-		Firuz_al-Din
-		Gonchigtseren
-		Haydar Humayun
-		Ishaq
-		Kamran
-		Ma Mahmud Mahsud Menkakush Mihrdil Mirsayet Muhammad Murad
-		Nyurgun
-		Petennouk
-		Qaysar
-		Resaak
-		Serenzhab Sonin Sunsiamo
-		Tong
-		Unayanke
-		Yaqub
-		Zaman Zelenogorsk
-	}
-	female_common_first_names = {
-		Aisha
-		Fedosia
-		Ghazala
-		Hazrat
-		Linggui
-		Sardana
-	}
-	common_last_names = {
-		Arif
-		Jan
-		Shtyrov
-		Taunsvi Tiemei Tomorbaatar
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = south_asian
-}
-
-herati_south_asian = { # South Asian-Herati (HER)
-	color = hsv { 0.7 0.95 0.29 }
-	religion = sunni
-	traits = { south_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abdallah Afzal Alauddin Anand Ashoka
-		Bhuma
-		Cheraman
-		Dibvyasimhadeva
-		Firuz_al-Din
-		Habib_Alllah Hao Haydar
-		Inayat_Allah
-		Jamal Jawapala
-		Kohandil
-		Lokendra
-		Mahmud Mansur Mir_Muhammad Muhammad Murad
-		Nasr_Allah
-		Prasan Pulakesi
-		Qaysar
-		Ramiengar
-		Shamsher Shir Shuja Sirajuddaula Suleyman
-		Timur
-		Yaqub
-	}
-	female_common_first_names = {
-		Aisha
-		Datar
-		Hazrat
-		Moran
-		Nilofar
-		Riffat
-	}
-	common_last_names = {
-		Arif
-		Gupta
-		Jan
-		Khonay
-		Shinwari Shumuray
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = south_asian
-}
-
-herati_southeast_asian = { # Southeast Asian-Herati (HER)
-	color = hsv { 0.06 0.65 0.37 }
-	religion = sunni
-	traits = { southeast_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abdallah Abdul Afzal Ahmad Akram Ayyub
-		Duwa
-		Fath
-		Haydar Hkun
-		Inayat_Allah Ishaq
-		Jamal Juhah
-		Kashemsri Kohandil Komang
-		Mahsud Marpuah Mohammad_Pulalun_Kiram Mohammed_Esmail_Kiram
-		Nasr_Allah Naungdawkyi Naw
-		Qaysar
-		Shahpur
-		Tran Truong
-		U Unkeo Unkham
-		Yod
-		Zaman
-	}
-	female_common_first_names = {
-		Gulrukh
-		Mey
-		Nazia Nilofar
-		Supayalat
-		Yen
-	}
-	common_last_names = {
-		Jan
-		Lilipaly
-		Myo
-		Pattinama
-		Shinwari
-		Taunsvi
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = south_asian
-}
-
 herero_central_asian = { # Central Asian-Herero (HRO)
 	color = hsv { 0.47 0.48 0.43 }
 	religion = animist
@@ -44208,344 +43195,6 @@ ibo_southeast_asian = { # Southeast Asian-Ibo (IBO)
 		1 = south_east_asian
 	}
 	graphics = african
-}
-
-idel_ural_african = { # African-Idel-Ural (IUS)
-	color = hsv { 0.68 0.06 0.6 }
-	religion = sunni
-	traits = { african_heritage turkic }
-	male_common_first_names = {
-		Amda
-		Baba Baqi
-		Ellis
-		Galiaskar
-		Ismail
-		Kitamba Kiweewa
-		Lennox
-		Makhmut Musa
-		Osayuki
-		Xosayen
-		Yadegar
-	}
-	female_common_first_names = {
-		Hangbe
-		Riza
-	}
-	common_last_names = {
-		Agumov
-		Bari_Bwana Buqul
-		Faysi
-		Geffrad
-		Ibrahim
-		Kamal
-		Moerane More Mwangi
-		Sultan-Galiev
-		Vincent
-		Yamasev Yanbayev
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-idel_ural_east_asian = { # East Asian-Idel-Ural (IUS)
-	color = hsv { 0.48 0.76 0.07 }
-	religion = sunni
-	traits = { east_asian_heritage turkic }
-	male_common_first_names = {
-		Asaf
-		Be Bekbulat
-		Galiaskar
-		Heong-gyo
-		Ismail
-		Kazushige
-		Rizaeddin
-		Shu Soroku
-		Takayoshi
-		Yadegar Yoshida Yusuf
-	}
-	female_common_first_names = {
-		Ginko
-		Masrura
-	}
-	common_last_names = {
-		Agumov Amirkhanov
-		Baochen Borhan
-		Faysi
-		Hau Honjo
-		Ibragimov
-		Kamal Khanh
-		Takasugi Terauchi Tukay
-		Uehara
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = east_asian
-}
-
-idel_ural_european = { # European-Idel-Ural (IUS)
-	color = hsv { 0.29 0.87 0.46 }
-	religion = sunni
-	traits = { european_heritage turkic }
-	male_common_first_names = {
-		Asaf
-		Baqi Bekbulat
-		Felicjan
-		Imanol Iskander
-		Jesper
-		Makhmut Musa
-		RogE_rio
-		Sandro
-		Tadas
-		UL_adzimier
-		Yusuf
-	}
-	female_common_first_names = {
-		Masrura
-		Nylka
-	}
-	common_last_names = {
-		Agumov
-		Borhan Brodhead
-		Christie
-		Faysi
-		Khusainov
-		List
-		Phillips Pironti
-		Rouher
-		Sierada
-		Tinchurin Tukay
-		Yanbayev
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-idel_ural_indigenous_american = { # Indigenous American-Idel-Ural (IUS)
-	color = hsv { 0.74 0.67 0.2 }
-	religion = sunni
-	traits = { indigenous_american_heritage turkic }
-	male_common_first_names = {
-		Bekbulat
-		Cristobal_2
-		Enriquillo
-		Fatxelbayan
-		Galiaskar
-		Iskander
-		Jack
-		Luis
-		Marco_Antonio Mullanur
-		Tabby-To-Hwanah
-		Xosayen
-		Yadegar
-		Zarcillos
-	}
-	female_common_first_names = {
-		Savina
-		Zeyneb
-	}
-	common_last_names = {
-		Amirkhanov
-		Caetes Chiguay
-		Faysi
-		Ge
-		Huachua
-		Ibragimov Ibrahim Isaac
-		Khusainov
-		Naranjo
-		Pritchett
-		Sultan-Galiev
-		Tinchurin
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-idel_ural_indigenous_oceanic = { # Indigenous Oceanic-Idel-Ural (IUS)
-	color = hsv { 0.2 0.68 0.02 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage turkic }
-	male_common_first_names = {
-		Alizu
-		Bokeh
-		Fatxelbayan
-		Galiaskar
-		Iosua Iskander
-		Kawika
-		Makhmut Morndi Musa
-		Paulo
-		Rizaeddin
-		Yadegar Yagan
-	}
-	female_common_first_names = {
-		Ruawehea
-		Zeyneb
-	}
-	common_last_names = {
-		Agumov Akina Amirkhanov
-		Binoka Borhan
-		Ibrahim
-		Kahauolopua Kamal Kanahele
-		Momoa
-		Nahinu Nowlein
-		Yamasev Yanbayev
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-idel_ural_middle_eastern = { # Middle Eastern-Idel-Ural (IUS)
-	color = hsv { 0.05 0.64 0.12 }
-	religion = sunni
-	traits = { middle_eastern_heritage turkic }
-	male_common_first_names = {
-		Abdal Ali_Akbar Asaf
-		Emin
-		Fatholah
-		Galiaskar
-		Mullanur Musa
-		Rizaeddin Rustam
-		Samad Soferbi
-		Yadegar Younan
-	}
-	female_common_first_names = {
-		Mariam
-		Zeyneb
-	}
-	common_last_names = {
-		Agumov Airom
-		Borujerdi
-		Ghazvini Gizzat
-		Ibrahim
-		Jooybari
-		Kamal Khusainov
-		Tukay
-		Waxitov
-		al-Qalasadi al-Tanjawi
-		ibn_Salim
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-idel_ural_north_asian = { # North Asian-Idel-Ural (IUS)
-	color = hsv { 0.23 0.63 0.11 }
-	religion = sunni
-	traits = { north_asian_heritage turkic }
-	male_common_first_names = {
-		Bekbulat Bulat
-		Fatxelbayan
-		Galiaskar Gennadi
-		Ismail
-		Oboi Oyun-ool
-		Rustam
-		Shiratekka Solbon
-		Xosayen
-		Yusuf
-		Zhamso
-	}
-	female_common_first_names = {
-		Maria Masrura
-	}
-	common_last_names = {
-		Agumov Amirkhanov Anchimaa
-		Danshinimaev
-		Gizzat
-		Ibragimov Inkizhinov Isonash
-		Okhlopkov
-		Tinchurin Tukay
-		Xiangying
-		Yamasev
-		Zhamtsarano
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-idel_ural_south_asian = { # South Asian-Idel-Ural (IUS)
-	color = hsv { 0.57 0.9 0.03 }
-	religion = sunni
-	traits = { south_asian_heritage turkic }
-	male_common_first_names = {
-		Abdullah Asaf
-		Ismail
-		Jang
-		Makhmut Mukundadeva Mullanur
-		Narayan
-		Pheran
-		Rustam
-		Shujauddin Sri
-		Yadegar Yusuf
-	}
-	female_common_first_names = {
-		Yumsangbi
-		Zeyneb
-	}
-	common_last_names = {
-		Aideo
-		Deva
-		Ibrahim
-		Khusainov
-		Mudaliar
-		Nayudu
-		Shekha Siyar Sultan-Galiev
-		Tinchurin Tukay
-		Yamasev Yanbayev
-		us-Salam
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-idel_ural_southeast_asian = { # Southeast Asian-Idel-Ural (IUS)
-	color = hsv { 0.84 0.09 0.36 }
-	religion = sunni
-	traits = { southeast_asian_heritage turkic }
-	male_common_first_names = {
-		Alaungphaya
-		Ding
-		Iskander Ismail
-		Mahidol Makhmut Muhammad_Hasyim
-		Plaek
-		Rizaeddin Rustam
-		Satha Setthathirath
-		Xosayen
-		Yusuf
-	}
-	female_common_first_names = {
-		Aut
-		Riza
-	}
-	common_last_names = {
-		Agumov Arellano
-		Borhan
-		Devahastin
-		Ibragimov Ibrahim
-		Kamal
-		Min
-		Non
-		Sang Som Sulau
-		Tukay
-		Waxitov
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
 }
 
 indian_african = { # African-Indian (BHT HND)
@@ -48723,381 +47372,6 @@ javan_south_asian = { # South Asian-Javan (JAV SRK YOG)
 	graphics = east_asian
 }
 
-kabuli_african = { # African-Kabuli (KAB)
-	color = hsv { 0.49 0.67 0.8 }
-	religion = sunni
-	traits = { african_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abd_al-Rahman Afzal Akbar Akram Aleixo Atwa Awin
-		Babato Bekele
-		Firuz_al-Din
-		Garcia Genet
-		Habib_Alllah Haydar Homer Humayun
-		Jamal
-		Kiweewa Kohandil Kwabena
-		Lennox Lewis Losene
-		Mawwolawde Muhammad Murad
-		Nadir Nasr_Allah Nolizwe
-		Orji
-		Rajab
-		Suleyman
-		Yaqub
-	}
-	female_common_first_names = {
-		Callie
-		Fulu
-		Gulrukh
-		Josephine
-		Nazia Nilofar
-	}
-	common_last_names = {
-		Bagby Boum
-		Cimtunga
-		Jan Javed
-		Shinwari
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = south_asian
-}
-
-kabuli_east_asian = { # East Asian-Kabuli (KAB)
-	color = hsv { 0.33 0.53 0.05 }
-	religion = sunni
-	traits = { east_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Afzal Akram
-		Bak
-		Chwa-chin
-		Fath
-		Gentaro
-		Haydar Hu Humayun
-		Inayat_Allah
-		Jamal
-		Ka Kamran Kao Kohandil Kong
-		Lin
-		Mahmud Muhammad Murad
-		Nasr_Allah Neng Nong
-		Ok
-		Penor
-		Shen Shuja Sukenori Sumiyoshi
-		Timur
-		Wu
-		Yaqub Yi
-	}
-	female_common_first_names = {
-		Bingheogak
-		Ghazala Gulrukh
-		Kaho
-		Nazia
-		Tsuneko
-	}
-	common_last_names = {
-		Arif
-		Jan
-		Liangyu
-		Phung
-		Rengan
-		Shinwari
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = south_asian
-}
-
-kabuli_european = { # European-Kabuli (KAB)
-	color = hsv { 0.9 0.25 0.59 }
-	religion = sunni
-	traits = { european_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Afzal Akbar Akram
-		Bertram
-		Carol Corradino
-		Dugald
-		Eerik Emiliano Erwin
-		Firuz_al-Din
-		Ghjirolmu
-		Habib_Alllah Haydar Helmuth
-		Iliya Inayat_Allah Ivari Izaks
-		Leonidas
-		Mahsud Mihrdil Murad
-		Nadir Naser Nasr_Allah
-		Omar
-		Shuja Svante
-		Theodoros
-		Vilho
-		Yaqub
-		Zaman
-	}
-	female_common_first_names = {
-		Aisha
-		Hazrat
-		Ippolita
-		Maria_Enrichetta
-		Nilofar
-		Suzanna
-	}
-	common_last_names = {
-		Granger
-		Jan Javed
-		Katravas Kierulff
-		Shinwari
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = south_asian
-}
-
-kabuli_indigenous_american = { # Indigenous American-Kabuli (KAB)
-	color = hsv { 0.07 0.15 0.82 }
-	religion = sunni
-	traits = { indigenous_american_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abdallah Ayyub
-		Barboncito
-		Ernie
-		Fath
-		Germaine Gideon
-		Habib_Alllah Hector Henry Humayun
-		Inayat_Allah Ishaq
-		Jaque
-		Lewis Lowry
-		Mahmud Mahsud Miguel Mihrdil Murad
-		Nasr_Allah
-		Qaysar
-		Raul_2 Roberto Roley
-		Shahpur Sher_Ali Sinte
-		Tewahangarahken Timur Trelawney
-		Victorio
-	}
-	female_common_first_names = {
-		Aisha
-		Ghazala Gulrukh
-		Julie
-		Marta
-		Otellie
-	}
-	common_last_names = {
-		Babajan
-		Cusurichi
-		Jan Jimenez
-		Marifil
-		Taunsvi
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = south_asian
-}
-
-kabuli_indigenous_oceanic = { # Indigenous Oceanic-Kabuli (KAB)
-	color = hsv { 0.84 0.87 0.25 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Rahman Ahmad Akram Ayyub
-		Habib_Alllah Hakana Hakapeke Humayun
-		Ishaq
-		Jamal Jandamarra
-		Kohandil
-		Lakalo Lewi Loongkoonan Luka
-		Mahmud Malietoa Mareko Mataio Murad
-		Nadir
-		Omar
-		Pelin
-		Shahpur Sher_Ali
-		Tawhiao Timur Tjyllyungoo
-		Ulukalala Umbarra
-		Zaman
-		_Alika _Enoka
-	}
-	female_common_first_names = {
-		Ghazala Gulrukh
-		Mayaw
-		Naata Naomi Nilofar
-	}
-	common_last_names = {
-		Arif
-		Javed
-		Mahealani
-		Taunsvi Tuabayi
-		Waiamau
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = south_asian
-}
-
-kabuli_middle_eastern = { # Middle Eastern-Kabuli (KAB)
-	color = hsv { 0.73 0.22 0.15 }
-	religion = sunni
-	traits = { middle_eastern_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abdallah Abdolazim Abdulkerim Afshin Ahmad Ahmed Akbar Akram Amir
-		Fadi Fazel
-		Habib_Alllah Humayun
-		Inayat_Allah Ismet
-		Mahmud Mahsud Mihrdil
-		Nuri
-		Omar
-		Petros
-		Qaysar
-		Reshad
-		Shahaboddin Shahmirza Shahpur Shahrokh Shuja Soferbi Suleyman
-		Yahya Yaqub Yusuf
-		Zaman
-	}
-	female_common_first_names = {
-		Aisha
-		Brula
-		Gulrukh
-		Laleh
-		Marsha
-		Nazia
-	}
-	common_last_names = {
-		Hasheminejad
-		Jan
-		Shinwari
-		Taunsvi
-		al-Quwaysini al-Tanjawi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = south_asian
-}
-
-kabuli_north_asian = { # North Asian-Kabuli (KAB)
-	color = hsv { 0.48 0.57 0.54 }
-	religion = sunni
-	traits = { north_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Rahman Abdallah Afzal Aleksandr Ardan Aysen Ayyub
-		Bazar Bulat
-		Dashirabdan
-		Elley
-		Fath
-		Gonchigtseren Guan
-		Ishaq
-		Jamal
-		Kaigal-ool Kamran Khorloogiin Khosta Kohandil
-		Mahsud
-		Nadir Namzhal Nasr_Allah
-		Omar Oyun-ool
-		Qaysar Qolxoz-Bay
-		Sher_Ali Shuja Sunsiamo
-		Yaqub
-		Zhamso
-	}
-	female_common_first_names = {
-		Choduraa
-		Hazrat
-		Nazia Nilofar
-		Polly
-		Sofya
-	}
-	common_last_names = {
-		Arif
-		Babajan Bicheldey
-		Shangzhi Shinwari
-		Zhamtsarano
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = south_asian
-}
-
-kabuli_south_asian = { # South Asian-Kabuli (KAB)
-	color = hsv { 0.83 0.72 0.59 }
-	religion = sunni
-	traits = { south_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Rahman Afzal Akbar Akram Ayyub
-		Baba
-		Chand
-		Dhalip
-		Fath Firuz_al-Din
-		Hao Harihara Haydar Hussain
-		Inayat_Allah Ishaq
-		Mahsud Mihrdil Mir Mohammad Murad
-		Omar
-		Prasan Pratapsinha
-		Rajasingha Rao
-		Sarojini Shir Shuja Suleyman Surachandra
-		Uyyalawada
-		Yaqub
-		Zaman
-	}
-	female_common_first_names = {
-		Ghazala Gulrukh
-		Nazia
-		Rani
-		Sitara Sunita
-	}
-	common_last_names = {
-		Kattabomman
-		Mudaliar
-		Naqshbandi
-		Shinwari
-		Taunsvi
-		Valmiki
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = south_asian
-}
-
-kabuli_southeast_asian = { # Southeast Asian-Kabuli (KAB)
-	color = hsv { 0.18 0.98 0.02 }
-	religion = sunni
-	traits = { southeast_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abdulmari Afzal Akram Al-Mukammal Arcadio
-		Badarud_Din
-		Dominggus
-		Firuz_al-Din
-		Habib_Alllah Haydar
-		Inayat_Allah Ishaq
-		Jaafar
-		Kamran Kanang Kiras Kohandil
-		Ladislao
-		Mahmud Maung Mohammad_Israel Mongkut Murad
-		Nasr_Allah
-		Putu
-		Qaysar
-		Safiuddin Shuja Soegija Suleyman
-		Tharawadi
-		Unkham
-		Yaqub
-		Zaman
-	}
-	female_common_first_names = {
-		Adorndibyanibha
-		Di
-		Ghazala Gulrukh
-		Nilofar
-		Ros
-	}
-	common_last_names = {
-		Akbaruddin Arif
-		Jan
-		Kye
-		Shinwari
-		Tong
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = south_asian
-}
-
 kachin_african = { # African-Kachin (KHN)
 	color = hsv { 0.26 0.4 0.32 }
 	religion = animist
@@ -49961,380 +48235,6 @@ kanauji_southeast_asian = { # Southeast Asian-Kanauji (BUN)
 	common_last_names = {
 		Kapoor
 		Lahpai
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = south_asian
-}
-
-kandahari_african = { # African-Kandahari (KAN)
-	color = hsv { 0.07 0.85 0.72 }
-	religion = sunni
-	traits = { african_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abdallah Afzal Akex
-		Babato
-		Chakoma Chata
-		Edwin
-		Fath
-		Haydar
-		Ishaq Itamar
-		Jeremiah
-		Kamran Kaye Kohandil Kumwimba
-		Mahmud Mahsud Mgojana Molefi Muhammad Murad
-		Nadir Nnaemeka Nyambre
-		Said Sebele Sher_Ali Shuja Soumaila Suleyman
-		Tabl
-		Yaqub
-	}
-	female_common_first_names = {
-		Aisha
-		Gulrukh
-		Harriet
-		Martha
-		Nilofar Nyirakabuga
-	}
-	common_last_names = {
-		Babajan
-		Djimasta
-		Javed
-		Matou Mujahid
-		Taunsvi
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = south_asian
-}
-
-kandahari_east_asian = { # East Asian-Kandahari (KAN)
-	color = hsv { 0.25 0.87 0.39 }
-	religion = sunni
-	traits = { east_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Rahman Abdallah Ahmad Akbar Akram Ayyub
-		Cheng
-		Fath
-		Gu
-		Heong-gyo Hikonojo
-		Ishaq
-		Kotohito Kwong
-		Mai Michisura Muhammad Murad
-		Namgang Nasr_Allah
-		Omar
-		Pan
-		Qaysar
-		Rokuro
-		Shahpur Sher_Ali Shigeto
-		Timur Tomasaburo
-		Wang
-		Xu
-		Yaqub Yoshifuru Yoshinobu
-	}
-	female_common_first_names = {
-		Aisha
-		Ghazala Gulrukh
-		Junying
-		Shih Sinjeong
-	}
-	common_last_names = {
-		Babajan
-		Chophel
-		Honjo
-		Naqshbandi
-		Shinwari
-		Tachibana
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = south_asian
-}
-
-kandahari_european = { # European-Kandahari (KAN)
-	color = hsv { 0.66 0.87 0.17 }
-	religion = sunni
-	traits = { european_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Agym Alain Alvaro Aristide
-		Charilaos
-		Demetrio Dionisio
-		Eduardus
-		Fath Firuz_al-Din
-		Habib_Alllah
-		Inayat_Allah Ishaq
-		Jamal JoA_o Joost Juan
-		Kamran
-		Louis-Olivier
-		Mahsud Mihrdil Milan Miroslav Muhammad Murad
-		Nadir
-		Omar
-		Sergejs Sher_Ali Shuja SimO_n
-		Timur
-		Witold
-	}
-	female_common_first_names = {
-		Concepcion
-		Gulrukh
-		Josipina
-		Lucija
-		Nazia Nilofar
-	}
-	common_last_names = {
-		Babajan
-		Javed
-		Naqshbandi
-		Opik
-		Quiner
-		Shaftoe
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = south_asian
-}
-
-kandahari_indigenous_american = { # Indigenous American-Kandahari (KAN)
-	color = hsv { 0.99 0.06 0.13 }
-	religion = sunni
-	traits = { indigenous_american_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Akbar Alonso Amroise-Dydime Ayyub
-		Bedford
-		Diogo Donato
-		Ellis
-		Fidel Francisco
-		Habib_Alllah Herrero
-		Inayat_Allah Ishaq
-		Kamran Kanosh
-		Macario Mahmud Mahsud Micanopy Mihrdil Murad
-		Nadir Nasr_Allah
-		Omar
-		Shahpur Silvestre Sousouquee
-		Tanacharison Tewahangarahken Trelawney
-		Yaqub
-		Zaman
-	}
-	female_common_first_names = {
-		Ghazala Gulrukh
-		Hazrat
-		Isabel
-		Joana
-		Veronica
-	}
-	common_last_names = {
-		Arif
-		Babajan
-		Chalahgawtha
-		Javed
-		Nockman
-		Rivarola
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = south_asian
-}
-
-kandahari_indigenous_oceanic = { # Indigenous Oceanic-Kandahari (KAN)
-	color = hsv { 0.53 0.41 0.89 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abdallah Ahmad Akbar
-		Eroni
-		Finau Firuz_al-Din
-		Habib_Alllah
-		Inayat_Allah Ishaq
-		Jamal
-		Kilash
-		Lubati
-		Mahsud Mareko Mokare Morndi Muhammad
-		Nadir
-		Omar
-		Rangi-Kahu
-		Shahpur Sorong Suleyman Suniuo
-		Taltai Tavita Tawehi Timur
-		William
-		Yaqub Yavala YuKan
-		Zakaria Zaman
-	}
-	female_common_first_names = {
-		Hazrat Hulijun
-		Iami
-		Nazia Nilofar
-		Te_Marama
-	}
-	common_last_names = {
-		Babajan
-		Hakuole Hanaike
-		Naqshbandi
-		Pacidal
-		Taunsvi
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = south_asian
-}
-
-kandahari_middle_eastern = { # Middle Eastern-Kandahari (KAN)
-	color = hsv { 0.33 0.55 0.95 }
-	religion = sunni
-	traits = { middle_eastern_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Quddus Abdallah Abu_l-Fath Ahmad Amirteymour
-		Emmanuel
-		Farraj Fath Ferid
-		Habib_Alllah Haydar
-		Inayat_Allah Iskhaq
-		Mahmud Mahsud Mihrdil Moin_ed-Din Mostafa Mozzafer_ed-Din Munir
-		Nadir
-		Qaysar
-		Shamil Sharbel Shimun Shuja Suleyman
-		Talat Teymur Timur
-		Yaqub Yusef
-		Zaman Ziyauddin
-	}
-	female_common_first_names = {
-		Aisha
-		Ghazala
-		Hazrat
-		Marbita Mastoureh
-		Shirin
-	}
-	common_last_names = {
-		Arif
-		Karroubi
-		Shinwari
-		Taunsvi Tisbaa
-		al-Silawi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = south_asian
-}
-
-kandahari_north_asian = { # North Asian-Kandahari (KAN)
-	color = hsv { 0.81 0.4 0.47 }
-	religion = sunni
-	traits = { north_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Akbar Apniainu Ardan
-		Donduk
-		Firuz_al-Din
-		Gabdull Gunga
-		Habib_Alllah Haydar Hesehn Humayun
-		Inayat_Allah
-		Jamal
-		Kamran Khosta Kubilai
-		Mahmud Mihrdil Mongush Muhammad Munkeke
-		Nadir
-		Peljidiin
-		Qaysar
-		Salchak Seimei Serenzhab Sher_Ali Shiratekka Shiromainu Shuja
-		Yaqub
-		Zaman Zelenogorsk
-	}
-	female_common_first_names = {
-		Aisha
-		Choduraa
-		Nazia Nilofar
-		Tahkonanna
-		Zoya
-	}
-	common_last_names = {
-		Bicheldey
-		Naqshbandi
-		Shinwari Shishigin
-		Taunsvi Tserendorj
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = south_asian
-}
-
-kandahari_south_asian = { # South Asian-Kandahari (KAN)
-	color = hsv { 0.07 0.27 0.84 }
-	religion = sunni
-	traits = { south_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abbakka Abd_al-Quddus Abdallah Afzal Akbar Akram Ayyub
-		Bhim_Shamsher
-		Chand
-		Guvida
-		Hari Haydar
-		Inayat_Allah
-		Kaur Krisnaraja
-		Mahsud Mihrdil Mubarak Muhammad Muhammad
-		Omar
-		Parbhu
-		Qaysar Quli
-		Ranjur
-		Shahpur Sher_Ali Sobhdar
-		Vakil Vimala
-		Yahya Yaqub
-		Zainul Zaman
-	}
-	female_common_first_names = {
-		Aisha
-		Ghazala
-		Kalsoom
-		Malati
-		Nilofar
-		Sudhamani
-	}
-	common_last_names = {
-		Babajan
-		Debi
-		Javed
-		Rawat
-		Taunsvi
-		ur_Rahman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = south_asian
-}
-
-kandahari_southeast_asian = { # Southeast Asian-Kandahari (KAN)
-	color = hsv { 0.11 0.53 0.98 }
-	religion = sunni
-	traits = { southeast_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abdallah Akbar
-		Deodato
-		Habib_Alllah Haydar Humayun
-		Ishaq
-		Jalil Jamal Juhah
-		Kamran Kiram Kohandil
-		Michael Muhammad Muhammad Muhammad_Hasyim Murad
-		Nangklao Nasr_Allah
-		Omar
-		Po Prajadhipok
-		Qaysar
-		Santiago Shahpur Sher_Ali Simeon_2 Sisowath
-		Tharawadi Timur Tuanku
-		Unkeo
-		Yaqub
-	}
-	female_common_first_names = {
-		Aisha
-		Ghazala
-		Ketut
-		Nazia
-		Samira Soepiah
-	}
-	common_last_names = {
-		Jan
-		Lahpai
-		Naqshbandi Nocon
-		Saovabha
-		Taunsvi
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -53508,51 +51408,6 @@ kho_african = { # African-Chitrali (CHT)
 	graphics = arabic
 }
 
-kho_central_asian = { # Central Asian-Chitrali (CHT)
-	color = hsv { 0.41 0.09 0.16 }
-	religion = sunni
-	traits = { central_asian_heritage hindustani }
-	male_common_first_names = {
-		Amir
-		Daud
-		Faizal
-		Hossein
-		Karim
-		Mahmoud Mohammad Moin_ed-Din Muhammad Muzaffar
-		Nasir
-		Qilich
-		Sher Shuja
-		Taimur
-		Yahya
-	}
-	female_common_first_names = {
-		Bibi
-		Falak
-		Sonomyn
-		Zamira
-	}
-	common_last_names = {
-		Agumov Ahmedani Amar
-		Baloshay
-		Chagdarjav Chitrali Chorotay
-		Dashtyari Doulatshay
-		Ghufran Gul
-		Jan
-		Keshtmand Konanbai_uli
-		Masanchi Mohiuddin Mukhay
-		Naji
-		Qambari Qayyum
-		Shukhaye Shumuray Sukhbaatar
-		Waxitov
-		Yazdani
-		Zhikhonay
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
 kho_east_asian = { # East Asian-Chitrali (CHT)
 	color = hsv { 0.15 0.39 0.15 }
 	religion = sunni
@@ -56176,361 +54031,6 @@ kru_southeast_asian = { # Southeast Asian-Kru (KRU)
 		1 = south_east_asian
 	}
 	graphics = african
-}
-
-kunduzi_african = { # African-Kunduzi (KUN)
-	color = hsv { 0.23 0.37 0.54 }
-	religion = sunni
-	traits = { african_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abd_al-Karim Abulfayz Akex Alimqul Allah_Quli Anselm Antonio Aqim
-		Baba
-		Coujoe
-		Gaone
-		Haydar
-		Isfandiyar
-		Jahangir
-		Katuutire Khudayar Kivuzi
-		Lauru
-		Marcos Muhammad
-		Nasir_al-Din Ntsama
-		Raqib
-		Salehe Shir
-		Yadigar Yilma
-	}
-	female_common_first_names = {
-		Bertha
-		Ella Erna
-		Mohlaroyim
-		Nargiz
-		Temwa Tursunoy
-		Zilola
-	}
-	common_last_names = {
-		Bukhari
-		Zumaw
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-kunduzi_east_asian = { # East Asian-Kunduzi (KUN)
-	color = hsv { 0.61 0.26 0.97 }
-	religion = sunni
-	traits = { east_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abd_al-Karim Abu_al-Ghazi Aqim
-		Bing Blong
-		Chamba Chay
-		Duc
-		Goro Gu
-		Isfandiyar
-		Jahangir
-		Koichiro
-		Nariaki Nasir_al-Din Nasrallah
-		Pulad
-		Qilich Qiu Qutlugh
-		Rahim
-		Shir Soong
-		Tomonosuke
-		Umar
-		Wong
-		Yoshinori
-	}
-	female_common_first_names = {
-		Gyokuran
-		Hwahyeop
-		Mohlaroyim
-		Nargiz Nilufar
-		Phuntsog
-		Qingtang
-		Zilola
-	}
-	common_last_names = {
-		Bahadur
-		Seo
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = east_asian
-}
-
-kunduzi_european = { # European-Kunduzi (KUN)
-	color = hsv { 0.94 0.07 0.62 }
-	religion = sunni
-	traits = { european_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Karim Abdulla Abu_al-Ghazi Algernon Allah_Quli Ambros Aqim Azmak
-		Geir Gustavs
-		Hedley
-		Irving
-		Jahangir
-		Madali Mahmud Marino Militiadis Mindaugas Moshe Muhammad
-		Nurali
-		Pulad
-		Qilich
-		Ugo Umar
-		Yadigar Yaqub
-		Zaven
-	}
-	female_common_first_names = {
-		Astrid
-		Beatriz
-		Halima
-		Nargiz Nazokat Nilufar
-		Shadi
-		Wiktoria
-	}
-	common_last_names = {
-		Bukhari
-		Rebolledo
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-kunduzi_indigenous_american = { # Indigenous American-Kunduzi (KUN)
-	color = hsv { 0.49 0.56 0.08 }
-	religion = sunni
-	traits = { indigenous_american_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abulfayz Alchesay Alexis Alimqul Aqim
-		Benjamin
-		Cameahwait
-		Esihabit
-		Iltazar Isfandiyar
-		Jahangir
-		Ketsumse Khudayar
-		Lowry
-		Madali Mahpiya Muhammad Murad
-		Puckenshinwa Pulad
-		Sganyodaiyo Shir Simon_2
-		Taignoagny Takatoka
-		Umar
-		Virgil
-		Yadigar
-	}
-	female_common_first_names = {
-		Amalia Amelia
-		Concepcion
-		Delilah
-		Halima
-		Mohlaroyim
-		Nazokat
-		Yulduz
-	}
-	common_last_names = {
-		Bukhari
-		Lyingfish
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-kunduzi_indigenous_oceanic = { # Indigenous Oceanic-Kunduzi (KUN)
-	color = hsv { 0.85 0.14 0.37 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Karim Abu_al-Ghazi Abulfayz Alimqul
-		Ellemarra Eroni
-		Haydar
-		Iltazar
-		Jahangir Jandamarra
-		Mahmud Mataio Mokare Muhammad Murad
-		Nasir_al-Din Noah
-		Pokaia
-		Samuel Shir
-		Tavita Tem Ti-Toorou Timoteo
-		Vaopuka
-		Yadigar Yaqub
-		_Alika
-	}
-	female_common_first_names = {
-		Kauwa
-		Mohlaroyim
-		Naomi Nazokat
-		Pomare
-		Tain Tursunoy
-		Yulduz
-	}
-	common_last_names = {
-		Bahadur
-		Thao
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-kunduzi_middle_eastern = { # Middle Eastern-Kunduzi (KUN)
-	color = hsv { 0.58 0.54 0.67 }
-	religion = sunni
-	traits = { middle_eastern_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abd_al-Karim Abdolsamad Ahmad Ali Alimqul Allah_Quli Amir
-		Butrus
-		Hamzeh Hanna Haydar Heydar Huseyin
-		Iltazar Isfandiyar
-		Jahangir
-		Murad
-		Nasir_al-Din Nasrallah Nurettin
-		Qasem
-		Rahim Ruslan
-		Shlemon
-		Yadigar Yaqub Yasubedin
-	}
-	female_common_first_names = {
-		Elham
-		Fahda
-		Irina
-		Sakina Sedigheh
-		Tursunoy
-		Yulduz
-		Zilola
-	}
-	common_last_names = {
-		Gulkhani
-		Mortazavi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-kunduzi_north_asian = { # North Asian-Kunduzi (KUN)
-	color = hsv { 0.93 0.3 0.64 }
-	religion = sunni
-	traits = { north_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abu_al-Ghazi
-		Badamdorj Bidia
-		Diniyar
-		Gonchigjalzangiin
-		Haydar
-		Iltazar Isfandiyar
-		Jahangir
-		Kubilai
-		Madali Mahmud Muhammad
-		Nasir_al-Din Nurali
-		Otgonbayar
-		Qolxoz-Bay
-		Rahim Rinchendorj
-		Shir Shiratekka Songgotu Sonin
-		Tong
-		Umar
-		Viktor
-		Zhao
-	}
-	female_common_first_names = {
-		Fedosia
-		Irina
-		Larisa
-		Nargiz
-		Sainkho
-		Wanrong
-		Yulduz
-		Zilola
-	}
-	common_last_names = {
-		Bukhari
-		Yadrintsev
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-kunduzi_south_asian = { # South Asian-Kunduzi (KUN)
-	color = hsv { 0.2 0.53 0.84 }
-	religion = sunni
-	traits = { south_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Allah_Quli Aqim
-		Bhai
-		Chetan
-		Dibvyasimhadeva
-		Haji Husayn
-		Isfandiyar
-		Jafar
-		Khudayar
-		Marjit Mirdad Mohammad Mubarak Muhammad Muhammad Murad
-		Nasir_al-Din
-		Pulad
-		Qilich Qutlugh
-		Rani
-		Shir Subramania
-		Vakil
-		Yadigar Yahya
-	}
-	female_common_first_names = {
-		Iffat Irina
-		Mohlaroyim
-		Nazokat
-		Riffat
-		Sheorajvati
-		Usha
-		Zilola
-	}
-	common_last_names = {
-		Gulkhani
-		Modhvadia
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-kunduzi_southeast_asian = { # Southeast Asian-Kunduzi (KUN)
-	color = hsv { 0.68 0.99 0.41 }
-	religion = sunni
-	traits = { southeast_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abd_al-Karim Abulfayz Alaungphaya
-		Haydar Hso
-		Iskandar
-		Jamalul_Kiram JosE_
-		Ketut Khudayar
-		Madali Mindon Muhammad Murad
-		Nasrallah Nurali
-		Pok Pulad
-		Rahim
-		Safiuddin Sonny
-		Traidos
-		U
-		Wayan_Balik
-		Yadigar Yaqub
-		Zan
-	}
-	female_common_first_names = {
-		Aut
-		Halima
-		Irina
-		Mohlaroyim
-		Pun
-		Sharena
-		Tursunoy
-		Zeina
-	}
-	common_last_names = {
-		Bahadur
-		Langkau
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
 }
 
 kurdish_african = { # African-Kurdish (KUR)
@@ -62948,361 +60448,6 @@ maghrebi_southeast_asian = { # Southeast Asian-Maghrebi (ALD CON MAS MGB MOR OUA
 	graphics = arabic
 }
 
-maimanan_african = { # African-Maimanan (MAI)
-	color = hsv { 0.63 0.1 0.3 }
-	religion = sunni
-	traits = { african_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abulfayz Alimqul Allah_Quli Aqim
-		Bathoen
-		Cali
-		Damaso Desta Dramani
-		Gbadegesin
-		Husayn
-		Ibrahim Iltazar Issouf
-		JosE_
-		Kalema Khudayar
-		Mahmud Moses
-		Nurali Nyankol Nyuon
-		Qilich Qutlugh
-		Reth
-		Shir
-		Umar
-		Yadigar
-	}
-	female_common_first_names = {
-		Irina
-		Jilfidan
-		Maria Mohlaroyim
-		Narcisa Nogaweni
-		Tursunoy
-		Yulduz
-	}
-	common_last_names = {
-		Gulkhani
-		al-Kabir
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = east_asian
-}
-
-maimanan_east_asian = { # East Asian-Maimanan (MAI)
-	color = hsv { 0.06 0.48 0.51 }
-	religion = sunni
-	traits = { east_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abd_al-Karim Alimqul Allah_Quli
-		Jahangir
-		Ka Kagenori Khudayar
-		Le
-		Mahmud Muhammad Murad
-		Namgang Nurali
-		Qutlugh
-		Sadao
-		Tan Taruhito
-		Umar
-		Wang
-		Xue
-		Yadigar Yahachi Yaqub Yasuyoshi Yi Yoshinobu
-		Zhen
-	}
-	female_common_first_names = {
-		Akew
-		Halima
-		Irina
-		Jamyang
-		Nargiz Nazokat
-		Sanniang Sinjeong
-	}
-	common_last_names = {
-		Gulkhani
-		Katsu
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = east_asian
-}
-
-maimanan_european = { # European-Maimanan (MAI)
-	color = hsv { 0.57 0.52 0.94 }
-	religion = sunni
-	traits = { european_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abelardo Abulfayz Andria Antonio Aqim
-		Boghos
-		Clayton
-		Haydar Henric
-		Iliya
-		Jahangir JosE__Joaquin
-		Khudayar
-		Lucio
-		Madali Muhammad
-		Nasir_al-Din Nicolas Nurali
-		Pulad
-		Rahim
-		Tage
-		Umar
-		Vitus
-		Yaqub Yefim
-		Zahar
-	}
-	female_common_first_names = {
-		Adile
-		Bridgetena
-		Celestina
-		Fariza
-		Irina
-		Mohlaroyim
-		Nilufar
-		Yulduz
-	}
-	common_last_names = {
-		Bahadur
-		Holubovych
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-maimanan_indigenous_american = { # Indigenous American-Maimanan (MAI)
-	color = hsv { 0.06 0.46 0.66 }
-	religion = sunni
-	traits = { indigenous_american_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abu_al-Ghazi Abulfayz Alchesay Alimqul Aqim
-		Basilio
-		Domagaya
-		Estanislao
-		Fabio_2
-		Graciano
-		Hector Herrero
-		Iltazar
-		Joseph
-		Kekewepelethy Khudayar
-		Mahmud Murad
-		Nazario Nicolas_2 Nurali
-		Pulad
-		Rahim Roque
-		Sayenqueraghta Shir
-		Umar
-		Yaqub
-	}
-	female_common_first_names = {
-		Laureana
-		Mary Mohlaroyim
-		Nazokat
-		Tonarcy Tursunoy
-		Violeta
-		Yulduz
-	}
-	common_last_names = {
-		Bukhari
-		Sixkiller
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = east_asian
-}
-
-maimanan_indigenous_oceanic = { # Indigenous Oceanic-Maimanan (MAI)
-	color = hsv { 0.23 0.94 0.23 }
-	religion = sunni
-	traits = { indigenous_oceanic_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abu_al-Ghazi Abulfayz Alimqul Aqim
-		Baqah Beniamina
-		Hairama Haydar Hugo
-		Iltazar
-		Jahangir
-		Kolomona
-		Lubati
-		Madali Mahmud Midgegooroo Mona Mose Murad
-		Nasrallah
-		Pelin Petero Pokaia Pulad
-		Tahas
-		Yaqub
-		_Enoka
-	}
-	female_common_first_names = {
-		Biho
-		Halima
-		Igay Irina
-		Maile Mohlaroyim
-		Papapaunauapu
-		Zilola
-	}
-	common_last_names = {
-		Gulkhani
-		Hayung
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = east_asian
-}
-
-maimanan_middle_eastern = { # Middle Eastern-Maimanan (MAI)
-	color = hsv { 0.32 0.38 0.7 }
-	religion = sunni
-	traits = { middle_eastern_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abd_al-Malik Abd_al-Rahman Abulfayz Aqim Aslan
-		Cevdet
-		Fazlollah Fuat
-		Habibullah Haydar Hayyan Heydar
-		Khudayar
-		Mahmud Murad
-		Najaf_Gholi Nurali
-		Pertev Pulad
-		Qilich Qutlugh
-		Sorishu
-		Tabit
-		Umar
-		Wasil
-		Yadigar Yaqub
-	}
-	female_common_first_names = {
-		Alieh
-		Irina
-		Marta
-		Safinaz Sakina
-		Tursunoy
-		Yulduz
-		Zilola
-	}
-	common_last_names = {
-		Bahadur
-		al-Trablusi
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = east_asian
-}
-
-maimanan_north_asian = { # North Asian-Maimanan (MAI)
-	color = hsv { 0.6 0.95 0.39 }
-	religion = sunni
-	traits = { north_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Abu_al-Ghazi Abulfayz Allah_Quli Apniainu Aysen
-		Badamdorj
-		Deng Dogsomyn
-		Galsan Gennadi
-		Haydar Hesehn
-		Iltazar
-		Jahangir
-		Khudayar Kubilai
-		Mahmud
-		Nalan Nasir_al-Din Nasrallah
-		Qutlugh
-		Serenzhab Sunsiamo
-		Tseden Tsokto
-		Yadigar Yaqub
-	}
-	female_common_first_names = {
-		Belek-maa
-		Fedosia
-		Halima
-		Nargiz Nazokat
-		Tuyaa
-		Umeko
-		Yulduz
-	}
-	common_last_names = {
-		Bahadur
-		Shishigin
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = east_asian
-}
-
-maimanan_south_asian = { # South Asian-Maimanan (MAI)
-	color = hsv { 0.49 0.66 0.55 }
-	religion = sunni
-	traits = { south_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abd_al-Ahad Alimqul Aliya Allah_Quli Anagarika
-		Balaji
-		Fateh
-		Genavira
-		Hao Haydar
-		Iltazar
-		Jahangir
-		Kamaleswar Krishnadeva Krisnaraja
-		Mahmud Muhammad
-		Narayan Nasrallah Nurali
-		Pheran Pulad
-		Qilich Qutlugh
-		Rai
-		Shamsher
-		Umar
-		Vatsyayana
-	}
-	female_common_first_names = {
-		Bhawana
-		Fathima
-		Irina
-		Nargiz
-		Sampat Sanjukta
-		Tursunoy
-		Yulduz
-	}
-	common_last_names = {
-		Ambani
-		Bahadur
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = east_asian
-}
-
-maimanan_southeast_asian = { # Southeast Asian-Maimanan (MAI)
-	color = hsv { 0.97 0.47 0.36 }
-	religion = sunni
-	traits = { southeast_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Ali Alimqul Allah_Quli Andres Aqim
-		Edinho Emilio
-		Haydar
-		Iltazar
-		Ketut Khudayar
-		Madali Maha Mahmud Minkyaw Mongkut Muhammad
-		Nasrallah Naw Nguyen_Phuoc
-		Pulad
-		Rahim
-		Thommo Tun
-		Wayan
-		Yadigar Yaqub Yod
-	}
-	female_common_first_names = {
-		Bahira
-		Mohlaroyim
-		Nilufar
-		Tatiek
-		Vanthy
-		Yulduz
-		Zilola Zuhur
-	}
-	common_last_names = {
-		Bahadur
-		Praband
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = east_asian
-}
-
 makua_central_asian = { # Central Asian-Makua (MKU)
 	color = hsv { 0.53 0.23 0.44 }
 	religion = animist
@@ -67084,42 +64229,6 @@ mari_african = { # African-Mari (MRI)
 	graphics = east_asian
 }
 
-mari_central_asian = { # Central Asian-Mari (MRI)
-	color = hsv { 0.25 0.12 0.23 }
-	religion = orthodox
-	traits = { central_asian_heritage finnic }
-	male_common_first_names = {
-		Davlet
-		Ilya Isatai
-		Mihrdil Mozzafer_ed-Din
-		Osyp
-		Rashidin
-		Veniamin
-	}
-	female_common_first_names = {
-		Alexandra
-		Balzhan
-		Mavjuda
-		Vera
-	}
-	common_last_names = {
-		Amirkhanov
-		Chalay
-		Faysi
-		Ibragimov
-		Mukhin
-		Pershut
-		Rozhkin
-		Shabdar Shinwari
-		Taunsvi Tishin
-		Yamasev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
 mari_east_asian = { # East Asian-Mari (MRI)
 	color = hsv { 0.41 0.79 0.2 }
 	religion = orthodox
@@ -67364,481 +64473,6 @@ mari_southeast_asian = { # Southeast Asian-Mari (MRI)
 		1 = south_east_asian
 	}
 	graphics = east_asian
-}
-
-mashriqi_african = { # African-Mashriqi (ARB)
-	color = hsv { 0.01 0.93 0.55 }
-	religion = shiite
-	traits = { african_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Aamir Abd_Allah Abd_al-Qadir Abd_al-Rahman Akyampon Amadu Amha
-		Dabulamanzi Do
-		Fadyet Fawzi Fuad
-		Hasan
-		Ibrahim Iskandar Ismaaciil
-		John Jussuf
-		Kamil Kigeli
-		Mosambaye
-		Sa_d_al-Din Shukri Solomon Sundai
-		Tawfiq Tyeba
-		Umar
-		Yahya
-		Zafir
-	}
-	female_common_first_names = {
-		Abibatu
-		Clara
-		Fayza
-		Ghalia
-		Noura
-		Safiya Samira
-		Zeina
-	}
-	common_last_names = {
-		Abagba Asmar Azrak
-		Bany Barclay Barreto
-		Erevu
-		Fossett
-		Green
-		Katsuva Kindo
-		Lherisson Lopez Luwum
-		Mikael Mokarzel
-		Price-Mars
-		al-Askari al-Hamawi al-Mawsili al-Qudsi
-		ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Ahmad ibn_Halil ibn_Ishaq ibn_Khalid ibn_Salim ibn_Umar ibn_Uthman ibn_Yusuf
-		ole_Tameno
-	}
-	ethnicities = {
-		1 = african
-	}
-	graphics = arabic
-}
-
-mashriqi_central_asian = { # Central Asian-Mashriqi (ARB)
-	color = hsv { 0.82 0.47 0.6 }
-	religion = shiite
-	traits = { central_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Abd_Allah Abd_al-Qadir Abd_al-Rahman Abdolsamad Ahmad Allah_Quli
-		Gonchigtseren
-		Halil Hasan Husayn
-		Iskandar Iskander
-		Kasim
-		Lotf_Ali
-		Mohammad Muhammad Murad Mustafa
-		Orazgeldi
-		Sa_d_al-Din Salim Sirim
-		Tawfiq Turdakun
-		Umar Umar
-		Yadigar Yusuf
-		Zafir Zhurahon
-	}
-	female_common_first_names = {
-		Dilraba
-		Fatema
-		Ghalia
-		Khajidsuren
-		Noura
-		Riza
-		Samira Sulafa
-	}
-	common_last_names = {
-		Asmar
-		Bahadur Balkhi Bayramov Boryak
-		Dulatuli
-		Faysi
-		Gurmani
-		Hamdan
-		Ibraimov
-		Jan
-		Khoja Konanbai_uli
-		Maksum Mokarzel
-		Naqshbandi
-		Vanchinbalyn
-		Waxitov
-		al-Basri al-Halabi al-Hamawi al-Himsi al-Nablusi al-Shami
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ahmad ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Salim ibn_Yusuf
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = arabic
-}
-
-mashriqi_east_asian = { # East Asian-Mashriqi (ARB)
-	color = hsv { 0.28 0.24 0.83 }
-	religion = shiite
-	traits = { east_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Abd_Allah Abd_al-Qadir Abd_al-Rahman Ahmad
-		Hang Hasan Heong-gyo Hisham Hoang
-		Ibrahim
-		Jamal
-		Kamil Kantaro Khalid
-		Lin
-		Muhammad
-		Neng Nur_al-Din
-		Ok
-		Quoc Quynh
-		Shu Shukri Soong
-		Tadakuni
-		Xie
-		Yahya Yoshimichi Yu
-		Zafir
-	}
-	female_common_first_names = {
-		Fayza
-		Junying
-		Noura
-		Samira Sanniang Shih
-		Taiqing
-		Zeina
-	}
-	common_last_names = {
-		Asmar
-		Ch_ok Chophel
-		Hasegawa Honjo Hwan
-		Kabayama Kawakami
-		Mok
-		Phung
-		Saigo Seon Shakabpa
-		Takasugi Tashi Tsuboi
-		Yucheng
-		al-Baghdadi al-Basri al-Ghazzawi al-Himsi al-Nablusi al-Qudsi al-Shami
-		ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Halil ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Yusuf
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = arabic
-}
-
-mashriqi_european = { # European-Mashriqi (ARB)
-	color = hsv { 0.03 0.17 0.09 }
-	religion = shiite
-	traits = { european_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Abd_Allah Abd_al-Karim Abd_al-Malik Alessandru Ali Antonio_Maria
-		Cassia
-		Dzhendo
-		Ferencz Fuad
-		Godfried
-		HA_kan Hisham
-		Ibrahim Iskandar
-		Jamal Joseph
-		Kazsafar
-		Leoncio
-		Nur_al-Din
-		Olav
-		Palme
-		Shukri Syaskabey
-		Tawfiq Tumasgiu
-		Umar
-		Viktor
-		Yahya Yusuf
-	}
-	female_common_first_names = {
-		AntO_nia
-		Bahira
-		Chana
-		Graziella
-		Letitia
-		Nadia
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Arapovic
-		Baudet
-		Deshotel
-		Fieschi
-		Graves
-		Haxthausen
-		Jonasson
-		Logan
-		Makosky Marindin
-		Pfeiffer Puli
-		Signard
-		al-Askari al-Basri al-Ghazzawi al-Himsi al-Mawsili al-Nablusi al-Shami
-		de_Clouet
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Fuad ibn_Ja_far ibn_Khalid ibn_Muhammad ibn_Salim ibn_Yusuf
-		van_Snick van_Wyk
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = arabic
-}
-
-mashriqi_indigenous_american = { # Indigenous American-Mashriqi (ARB)
-	color = hsv { 0.73 0.99 0.0 }
-	religion = shiite
-	traits = { indigenous_american_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Abd_Allah Abd_al-Malik Abd_al-Qadir Abd_al-Rahman Ahmad Akwiraron Ali
-		Damaso Domingo
-		Ellis Enrique Ernesto
-		Fawzi
-		Graciano
-		Halil Hasan
-		Ibrahim
-		Jamal Jose_Maria
-		Loco Lowry Lucas
-		Manuelito Marco
-		Sergio
-		Uthman
-		Wiisheyksh
-		Yahya Yusuf
-		Zafir
-	}
-	female_common_first_names = {
-		Akat
-		Bahira
-		Fayza
-		Haya
-		Irene
-		Mary
-		Nadia
-		Samira
-	}
-	common_last_names = {
-		Aguilar Asmar
-		Calisaya Carr Chickleece Chihuan
-		Dagardo
-		Hogshooter Hokolesqua
-		Ilwen Irgittuq
-		Mes
-		Pitts
-		Quissa
-		Shal
-		Velasquez
-		Witko
-		al-Baghdadi al-Basri al-Ghazzawi al-Hamawi al-Himsi al-Mawsili al-Nablusi al-Qudsi al-Shami
-		ibn_Halil ibn_Hisham ibn_Ishaq ibn_Mustafa ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = arabic
-}
-
-mashriqi_indigenous_oceanic = { # Indigenous Oceanic-Mashriqi (ARB)
-	color = hsv { 0.41 0.09 0.79 }
-	religion = shiite
-	traits = { indigenous_oceanic_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Abd_Allah Abd_al-Karim Ahmad
-		Ehu
-		Fawzi Finau Fuad
-		Halil Hasan
-		Ioane Ishaq
-		Jamal
-		Lewi
-		Mahuta Makini Maraos Mika_ele Mustafa
-		Nur_al-Din
-		Pemulwy
-		Sa_d_al-Din Shukri
-		Takahihi Tavita Tawehi
-		Yahya Yavala Yusuf
-		_Alika _Anederea
-	}
-	female_common_first_names = {
-		Ghalia
-		Iami
-		Miriama
-		Na_awa Namahana
-		Sulafa
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Aki Asmar
-		Danapan
-		Hanaike
-		Kaai Kaybaybaw Kekuku
-		Lakeba Lilikalani
-		Ma_ufanga Malo Mokarzel
-		Namoriki
-		Qaraniqio
-		Sapwasap Sasala Shiqatafu Siqeya
-		al-Baghdadi al-Basri al-Halabi al-Hamawi al-Himsi al-Mawsili al-Nablusi al-Shami
-		ibn_Ahmad ibn_Halil ibn_Hasan ibn_Hisham ibn_Khalid ibn_Mustafa
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = arabic
-}
-
-mashriqi_north_asian = { # North Asian-Mashriqi (ARB)
-	color = hsv { 0.03 0.6 0.02 }
-	religion = shiite
-	traits = { north_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Abd_al-Malik Abd_al-Rahman Afanasiy Ahmad Akihi
-		Batozhargal Bidia
-		Dambyan Dogsomyn
-		Fawzi Fuad
-		Gonchigjalzangiin
-		Hasan
-		Ibrahim Ishaq
-		Jamal
-		Kamil Khalid
-		Nur_al-Din Nyurgun
-		Petennouk
-		Shemed-Dorzho Sodnomyn Solbon
-		Tawfiq
-		Unayanke
-		Yahya
-		Zafir Zhamso Zhao
-	}
-	female_common_first_names = {
-		Abahai Anay-kis
-		Bahira
-		Fayza
-		Nadia
-		Osku-saar
-		Sardana Sulafa
-	}
-	common_last_names = {
-		Abiduev Anchimaa
-		Baldano
-		Danshinimaev Dondogoy
-		Genden
-		Kang_an Khovalyg Kuular
-		Linge
-		Murdorj
-		Okhlopkov Ondar
-		Shagzhin Shchapov
-		Vanchinbalyn
-		al-Askari al-Ghazzawi al-Hamawi al-Nablusi
-		ibm_Kamil ibn_Abd_al-Qadir ibn_Ahmad ibn_Ali ibn_Hisham ibn_Ishaq ibn_Ja_far ibn_Khalid ibn_Mustafa ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = arabic
-}
-
-mashriqi_south_asian = { # South Asian-Mashriqi (ARB)
-	color = hsv { 0.84 0.21 0.98 }
-	religion = shiite
-	traits = { south_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Abd_al-Karim Abd_al-Malik Abd_al-Qadir Ahmad Ali
-		Balaji
-		Chand Chandra_Shamsher Chandraka
-		Dhalip Dheeran
-		Fawzi Fuad
-		Halil Hasan Hisham
-		Iskandar
-		Kandukuri
-		Madad Marthanda Mirdad Mirza Mustafa
-		Rao
-		Salim Sawai
-		Tanguturi
-		Uthman
-		Yahya Yahya
-	}
-	female_common_first_names = {
-		Fathima
-		Manjula Marudhar
-		Nadia
-		Rasamanohari
-		Samira
-		Zeina Zuhur
-	}
-	common_last_names = {
-		Bora
-		Chorotay
-		Gabol Ghazi Ghufran
-		Kalash Kattabomman Kesavadas
-		Mokarzel Muhammad
-		Phukan
-		Qaim
-		Sai Sitaramaraju Sriramulu
-		Tajuddin Taseer
-		al-Askari al-Ghazzawi al-Hamawi al-Himsi al-Mawsili al-Nablusi
-		ibm_Kamil ibn_Abd_Allah ibn_Abd_al-Qadir ibn_Abu_Bakr ibn_Fuad ibn_Ishaq ibn_Khalid ibn_Muhammad ibn_Uthman
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = arabic
-}
-
-mashriqi_southeast_asian = { # Southeast Asian-Mashriqi (ARB)
-	color = hsv { 0.51 0.81 0.02 }
-	religion = shiite
-	traits = { southeast_asian_heritage arab_speaking }
-	obsessions = {
-		coffee
-	}
-	male_common_first_names = {
-		Abd_al-Qadir Abdulmari Ahmad Al-Mukammal Ali Apolinario
-		Fuad
-		Haji Hasan Hisham Hkun Hpa Hussin
-		Ibrahim Ishaq
-		Jaafar
-		Khalid
-		Lun
-		Manuel
-		Norodom
-		Papw Plaek
-		Salim Sanidh_Prayurasakdi Setthathirath Shukri
-		Tawfiq
-		Umar Uthman
-		Yusuf
-	}
-	female_common_first_names = {
-		Adorndibyanibha
-		Bahira
-		Catalina
-		Fayza
-		Nur_Maznah
-		Samira Sulafa
-		Tuu
-	}
-	common_last_names = {
-		Akbaruddin Anuvong
-		Baw
-		Cheng
-		Han Hpu
-		Inswang
-		Kesogihen Kye
-		Mey Mokarzel Mufakhir
-		Pyatin
-		Rizal
-		Sang Sinn Sulau
-		al-Baghdadi al-Basri al-Shami
-		ibm_Kamil ibn_Abd_Allah ibn_Abu_Bakr ibn_Ahmad ibn_Ali ibn_Fuad ibn_Hasan ibn_Hisham ibn_Khalid ibn_Salim ibn_Uthman ibn_Yusuf
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = arabic
 }
 
 matabele_central_asian = { # Central Asian-Matabele (MTB)
@@ -68748,65 +65382,6 @@ mazanderani_african = { # African-Mazanderani (MAZ)
 	}
 	ethnicities = {
 		1 = african
-	}
-	graphics = arabic
-}
-
-mazanderani_central_asian = { # Central Asian-Mazanderani (MAZ)
-	color = hsv { 0.89 0.42 0.21 }
-	religion = shiite
-	traits = { central_asian_heritage iranian_turanian_culture_group }
-	male_common_first_names = {
-		Abdolhossein Abdollah Akbar Amir Amirteymour Aqim
-		Ehsan
-		Gholamhossein
-		Habibullah Hassan Husain
-		Injinash
-		Khorloogiin Kohandil Komeil Kubilai
-		Madali Manouchehr Mohammad Mohammad Mohammad-Ali Mohammad-Reza Murat
-		Orazgeldi
-		Qutlugh
-		Reza Rustam
-		Sadegh Sodnomyn
-		Umar
-		Vali
-		Zhurahon
-	}
-	female_common_first_names = {
-		Aktar Alieh
-		Balzhan
-		Demesh
-		Fatemeh
-		Guljahon
-		Halima Homa
-		Khursheda
-		Nargiz
-		Pooran
-		Roghayeh
-		Shazdeh
-		Tursunoy
-	}
-	common_last_names = {
-		Abadi Ahmedani Allamehzadeh Amirkhanov
-		Babajan Baboli Baitursynov Balkhi Banan Bayramov Borhan Boryak
-		Chitgar
-		Damdinbazar
-		Emadi Esfandiari
-		Genden Ghasemi Gizzat Gulkhani
-		Hamdan Hasheminejad
-		Jan Jooybari
-		Kamal Kani Keshvari Khansari Kianouri Kijouri
-		Larijani
-		Masanchi Mazari Meskoob Mokhtabad Movahed
-		Noshirvani
-		Qasim_uli Qurbani
-		Sukhbaatar
-		Taunsvi
-		Waxitov
-		Yachkaschi Yamasev Yazdani Yushij
-	}
-	ethnicities = {
-		1 = central_asian
 	}
 	graphics = arabic
 }
@@ -72846,42 +69421,6 @@ mordvin_african = { # African-Mordvin (MRD)
 	}
 	ethnicities = {
 		1 = african
-	}
-	graphics = east_asian
-}
-
-mordvin_central_asian = { # Central Asian-Mordvin (MRD)
-	color = hsv { 0.46 0.23 0.69 }
-	religion = orthodox
-	traits = { central_asian_heritage finnic }
-	male_common_first_names = {
-		Ablai
-		Fath
-		Ilya
-		Makar
-		Nikolai Nurali
-		Reza
-		Vasili
-	}
-	female_common_first_names = {
-		Fatema
-		Raisa
-	}
-	common_last_names = {
-		Alekseev Amirkhanov Anikin Aytakov
-		Balkhi Bayramov Borhan Bugti
-		Doronin
-		Irkaev
-		Konanbai_uli Kutorkin
-		Matvijenko MerkuS_kin
-		OvetS_kin
-		Sultan-Galiev
-		Tinchurin
-		Voronin
-		Yanbayev Yevseyev
-	}
-	ethnicities = {
-		1 = central_asian
 	}
 	graphics = east_asian
 }
@@ -80538,7 +77077,7 @@ pakistani_southeast_asian = { # Southeast Asian-Pakistani (PAK)
 	graphics = south_asian
 }
 
-panjabi_african = { # African-Panjabi (PAN)
+panjabi_african = { # African-Panjabi (BHW PAN)
 	color = hsv { 0.62 0.01 0.33 }
 	religion = sikh
 	traits = { african_heritage hindustani }
@@ -80578,7 +77117,7 @@ panjabi_african = { # African-Panjabi (PAN)
 	graphics = south_asian
 }
 
-panjabi_central_asian = { # Central Asian-Panjabi (PAN)
+panjabi_central_asian = { # Central Asian-Panjabi (BHW PAN)
 	color = hsv { 0.17 0.11 0.58 }
 	religion = sikh
 	traits = { central_asian_heritage hindustani }
@@ -80615,7 +77154,7 @@ panjabi_central_asian = { # Central Asian-Panjabi (PAN)
 	graphics = south_asian
 }
 
-panjabi_east_asian = { # East Asian-Panjabi (PAN)
+panjabi_east_asian = { # East Asian-Panjabi (BHW PAN)
 	color = hsv { 0.44 0.52 0.59 }
 	religion = sikh
 	traits = { east_asian_heritage hindustani }
@@ -80654,7 +77193,7 @@ panjabi_east_asian = { # East Asian-Panjabi (PAN)
 	graphics = south_asian
 }
 
-panjabi_european = { # European-Panjabi (PAN)
+panjabi_european = { # European-Panjabi (BHW PAN)
 	color = hsv { 0.44 0.41 0.14 }
 	religion = sikh
 	traits = { european_heritage hindustani }
@@ -80692,7 +77231,7 @@ panjabi_european = { # European-Panjabi (PAN)
 	graphics = south_asian
 }
 
-panjabi_indigenous_american = { # Indigenous American-Panjabi (PAN)
+panjabi_indigenous_american = { # Indigenous American-Panjabi (BHW PAN)
 	color = hsv { 0.24 0.37 0.05 }
 	religion = sikh
 	traits = { indigenous_american_heritage hindustani }
@@ -80732,7 +77271,7 @@ panjabi_indigenous_american = { # Indigenous American-Panjabi (PAN)
 	graphics = south_asian
 }
 
-panjabi_indigenous_oceanic = { # Indigenous Oceanic-Panjabi (PAN)
+panjabi_indigenous_oceanic = { # Indigenous Oceanic-Panjabi (BHW PAN)
 	color = hsv { 0.55 0.33 0.47 }
 	religion = sikh
 	traits = { indigenous_oceanic_heritage hindustani }
@@ -80772,7 +77311,7 @@ panjabi_indigenous_oceanic = { # Indigenous Oceanic-Panjabi (PAN)
 	graphics = south_asian
 }
 
-panjabi_middle_eastern = { # Middle Eastern-Panjabi (PAN)
+panjabi_middle_eastern = { # Middle Eastern-Panjabi (BHW PAN)
 	color = hsv { 0.53 0.54 0.49 }
 	religion = sikh
 	traits = { middle_eastern_heritage hindustani }
@@ -80813,7 +77352,7 @@ panjabi_middle_eastern = { # Middle Eastern-Panjabi (PAN)
 	graphics = south_asian
 }
 
-panjabi_north_asian = { # North Asian-Panjabi (PAN)
+panjabi_north_asian = { # North Asian-Panjabi (BHW PAN)
 	color = hsv { 0.09 0.39 0.94 }
 	religion = sikh
 	traits = { north_asian_heritage hindustani }
@@ -80854,7 +77393,7 @@ panjabi_north_asian = { # North Asian-Panjabi (PAN)
 	graphics = south_asian
 }
 
-panjabi_southeast_asian = { # Southeast Asian-Panjabi (PAN)
+panjabi_southeast_asian = { # Southeast Asian-Panjabi (BHW PAN)
 	color = hsv { 0.68 0.47 0.66 }
 	religion = sikh
 	traits = { southeast_asian_heritage hindustani }
@@ -87368,67 +83907,6 @@ russian_african = { # African-Russian (DON RUS URL)
 	graphics = european
 }
 
-russian_central_asian = { # Central Asian-Russian (DON URL)
-	color = hsv { 0.44 0.76 0.8 }
-	religion = orthodox
-	traits = { central_asian_heritage east_slavic }
-	male_common_first_names = {
-		Abdolsamad Abu_al-Ghazi Aleksandr Anton Arshad Askar
-		Galiaskar Gennady Grigoriy
-		Husayin
-		Igor Iltazar Ismail Ivan
-		Konstantin Kurman
-		Lavr Lev
-		Madali Makhmut Maxim Mirza
-		Nasir Nasir_al-Din Nikita Nosret
-		Pyotr
-		Semyon Sirim
-		Viktor Vladislav
-		Yevgeny Yuri Yusuf
-	}
-	female_common_first_names = {
-		Aleksandra Anna Avdotya
-		Bakhargul
-		Dilraba
-		Evgenia
-		Gozel
-		Kira Kiran
-		Latofat Lydia
-		Madina Maria
-		Nargiz Nilofar
-		Olga
-		Roza
-		Shaima Sofia
-		Tatiana
-		Xenia
-		Zulfiya
-	}
-	common_last_names = {
-		Alexseyev Amar Antonov
-		Badanov Bahadur Bodoo Bolkhovitinov Budyonny
-		Chibisov
-		Damdinbazar
-		Gizzat Grishin Gurmani
-		Hamdan Hydyr
-		Ivanov
-		Jan Javed
-		Kasym Konev Konstantinov Kuropatkin Kutebar_uli
-		Lazarev
-		Maksum Murdorj
-		Nakhimov Naqshbandi Nikolaevich
-		Ostrovsky
-		Rozhestvensky
-		Shuvalov Skobelev
-		Tinchurin Tomorbaatar Tserendorj Tukay Tukhachevsky
-		Vorontsov
-		Yanbayev
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 russian_east_asian = { # East Asian-Russian (DON RUS URL)
 	color = hsv { 0.32 0.43 0.91 }
 	religion = orthodox
@@ -87680,73 +84158,6 @@ russian_middle_eastern = { # Middle Eastern-Russian (DON RUS URL)
 	}
 	ethnicities = {
 		1 = arab
-	}
-	graphics = european
-}
-
-russian_north_asian = { # North Asian-Russian (DON URL)
-	color = hsv { 0.72 0.83 0.02 }
-	religion = orthodox
-	traits = { north_asian_heritage east_slavic }
-	male_common_first_names = {
-		Akihi Alexei Anton Ardan
-		Batbayar Buyanto
-		Changlin
-		Dashirabdan
-		Elley
-		Giorgi
-		Igor
-		Konstantin
-		Lev
-		Maxim Mongush
-		Namzhal Nikolai
-		Oleg
-		Petennouk Pyotr
-		Qolxoz-Bay
-		Roman
-		Salchak Semyon Sergei Sergey Shiratekka Sonny
-		Valery Viktor Viktor Vladislav
-		Yuri
-		Zelenogorsk
-	}
-	female_common_first_names = {
-		Aleksandra Anastasiya Anay-kis
-		Bayartsetseg
-		Choduraa
-		Elena Evgenia Evlalia
-		Ider
-		Kira
-		Lydia Lyobov
-		Mia
-		Namgar
-		Oyuungerel
-		Polly
-		Sofia Sofya
-		Tuyaa
-		Umeko
-		Vera
-		Yulia
-	}
-	common_last_names = {
-		Alexseyev Anchimaa Antonov Aterui
-		Bicheldey Brusilov Budyonny
-		Chaoke Chibisov
-		Dandaron Dragomirov
-		Golovin Gurko
-		Isonash
-		Jamyan
-		Khovalyg Konstantinov Kornilov Koshamine Krakovetsky Kuropatkin
-		Lazarev
-		Menshikov Murdorj
-		Nakhimov Nikolaevich Nulgynet
-		Okhlopkov Ostrovsky
-		Putyatin
-		Sevek Shagzhin Shishigin Shtyrov Shuvalov Sivtsev Surkov
-		Tserendorj Turushno
-		Zavoyko
-	}
-	ethnicities = {
-		1 = circumpolar
 	}
 	graphics = european
 }
@@ -90707,7 +87118,7 @@ shona_southeast_asian = { # Southeast Asian-Shona (MNC MSH MSK)
 	graphics = african
 }
 
-siberian_african = { # African-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_african = { # African-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.92 0.51 0.18 }
 	religion = animist
 	traits = { african_heritage siberian_culture_group }
@@ -90742,7 +87153,7 @@ siberian_african = { # African-Siberian (CKC FER KMC SIB TNS YAK)
 	graphics = east_asian
 }
 
-siberian_central_asian = { # Central Asian-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_central_asian = { # Central Asian-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.07 0.51 0.9 }
 	religion = animist
 	traits = { central_asian_heritage siberian_culture_group }
@@ -90778,7 +87189,7 @@ siberian_central_asian = { # Central Asian-Siberian (CKC FER KMC SIB TNS YAK)
 	graphics = east_asian
 }
 
-siberian_east_asian = { # East Asian-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_east_asian = { # East Asian-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.76 0.89 0.44 }
 	religion = animist
 	traits = { east_asian_heritage siberian_culture_group }
@@ -90810,7 +87221,7 @@ siberian_east_asian = { # East Asian-Siberian (CKC FER KMC SIB TNS YAK)
 	graphics = east_asian
 }
 
-siberian_european = { # European-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_european = { # European-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.31 0.84 0.29 }
 	religion = animist
 	traits = { european_heritage siberian_culture_group }
@@ -90842,7 +87253,7 @@ siberian_european = { # European-Siberian (CKC FER KMC SIB TNS YAK)
 	graphics = east_asian
 }
 
-siberian_indigenous_american = { # Indigenous American-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_indigenous_american = { # Indigenous American-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.92 0.28 0.21 }
 	religion = animist
 	traits = { indigenous_american_heritage siberian_culture_group }
@@ -90875,7 +87286,7 @@ siberian_indigenous_american = { # Indigenous American-Siberian (CKC FER KMC SIB
 	graphics = east_asian
 }
 
-siberian_indigenous_oceanic = { # Indigenous Oceanic-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_indigenous_oceanic = { # Indigenous Oceanic-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.56 0.17 0.18 }
 	religion = animist
 	traits = { indigenous_oceanic_heritage siberian_culture_group }
@@ -90909,7 +87320,7 @@ siberian_indigenous_oceanic = { # Indigenous Oceanic-Siberian (CKC FER KMC SIB T
 	graphics = east_asian
 }
 
-siberian_middle_eastern = { # Middle Eastern-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_middle_eastern = { # Middle Eastern-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.95 0.89 0.47 }
 	religion = animist
 	traits = { middle_eastern_heritage siberian_culture_group }
@@ -90944,7 +87355,7 @@ siberian_middle_eastern = { # Middle Eastern-Siberian (CKC FER KMC SIB TNS YAK)
 	graphics = east_asian
 }
 
-siberian_south_asian = { # South Asian-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_south_asian = { # South Asian-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.52 0.35 0.74 }
 	religion = animist
 	traits = { south_asian_heritage siberian_culture_group }
@@ -90975,7 +87386,7 @@ siberian_south_asian = { # South Asian-Siberian (CKC FER KMC SIB TNS YAK)
 	graphics = east_asian
 }
 
-siberian_southeast_asian = { # Southeast Asian-Siberian (CKC FER KMC SIB TNS YAK)
+siberian_southeast_asian = { # Southeast Asian-Siberian (CKC FER KMC SIB TNS)
 	color = hsv { 0.19 0.55 0.62 }
 	religion = animist
 	traits = { southeast_asian_heritage siberian_culture_group }
@@ -99863,7 +96274,7 @@ tarascan_southeast_asian = { # Southeast Asian-Tarascan (MCO)
 	graphics = decentralised_americas
 }
 
-tatar_african = { # African-Tatar (CRI TAR)
+tatar_african = { # African-Tatar (CRI IUS TAR)
 	color = hsv { 0.94 0.83 0.43 }
 	religion = sunni
 	traits = { african_heritage turkic }
@@ -99902,7 +96313,7 @@ tatar_african = { # African-Tatar (CRI TAR)
 	graphics = east_asian
 }
 
-tatar_east_asian = { # East Asian-Tatar (CRI TAR)
+tatar_east_asian = { # East Asian-Tatar (CRI IUS TAR)
 	color = hsv { 0.19 0.77 0.91 }
 	religion = sunni
 	traits = { east_asian_heritage turkic }
@@ -99939,45 +96350,7 @@ tatar_east_asian = { # East Asian-Tatar (CRI TAR)
 	graphics = east_asian
 }
 
-tatar_european = { # European-Tatar (TAR)
-	color = hsv { 0.13 0.07 0.2 }
-	religion = sunni
-	traits = { european_heritage turkic }
-	male_common_first_names = {
-		Adelbert Ambrogio
-		Celedonio
-		Fatxelbayan
-		Hunter
-		Iskander Ismail Ivari
-		Jan_Nepomuk
-		Makhmut Mullanur
-		Rustam
-		Tryggvi
-		Yusuf
-	}
-	female_common_first_names = {
-		Beatrici
-		Zeyneb
-	}
-	common_last_names = {
-		Achard Agumov Amilakhvari
-		Borhan
-		Cobb Colletaz
-		Gizzat Guyote
-		Kamal
-		Lameda
-		Mattingly
-		Tukay
-		Waxitov
-		Yanbayev
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = east_asian
-}
-
-tatar_indigenous_american = { # Indigenous American-Tatar (CRI TAR)
+tatar_indigenous_american = { # Indigenous American-Tatar (CRI IUS TAR)
 	color = hsv { 0.84 0.26 0.41 }
 	religion = sunni
 	traits = { indigenous_american_heritage turkic }
@@ -100017,7 +96390,7 @@ tatar_indigenous_american = { # Indigenous American-Tatar (CRI TAR)
 	graphics = east_asian
 }
 
-tatar_indigenous_oceanic = { # Indigenous Oceanic-Tatar (CRI TAR)
+tatar_indigenous_oceanic = { # Indigenous Oceanic-Tatar (CRI IUS TAR)
 	color = hsv { 0.83 0.36 0.71 }
 	religion = sunni
 	traits = { indigenous_oceanic_heritage turkic }
@@ -100057,7 +96430,7 @@ tatar_indigenous_oceanic = { # Indigenous Oceanic-Tatar (CRI TAR)
 	graphics = east_asian
 }
 
-tatar_middle_eastern = { # Middle Eastern-Tatar (CRI TAR)
+tatar_middle_eastern = { # Middle Eastern-Tatar (CRI IUS TAR)
 	color = hsv { 0.32 0.27 0.08 }
 	religion = sunni
 	traits = { middle_eastern_heritage turkic }
@@ -100094,7 +96467,7 @@ tatar_middle_eastern = { # Middle Eastern-Tatar (CRI TAR)
 	graphics = east_asian
 }
 
-tatar_north_asian = { # North Asian-Tatar (CRI TAR)
+tatar_north_asian = { # North Asian-Tatar (CRI IUS TAR)
 	color = hsv { 0.72 0.15 0.8 }
 	religion = sunni
 	traits = { north_asian_heritage turkic }
@@ -100132,7 +96505,7 @@ tatar_north_asian = { # North Asian-Tatar (CRI TAR)
 	graphics = east_asian
 }
 
-tatar_south_asian = { # South Asian-Tatar (CRI TAR)
+tatar_south_asian = { # South Asian-Tatar (CRI IUS TAR)
 	color = hsv { 0.73 0.92 0.62 }
 	religion = sunni
 	traits = { south_asian_heritage turkic }
@@ -100169,7 +96542,7 @@ tatar_south_asian = { # South Asian-Tatar (CRI TAR)
 	graphics = east_asian
 }
 
-tatar_southeast_asian = { # Southeast Asian-Tatar (CRI TAR)
+tatar_southeast_asian = { # Southeast Asian-Tatar (CRI IUS TAR)
 	color = hsv { 0.09 0.24 0.44 }
 	religion = sunni
 	traits = { southeast_asian_heritage turkic }
@@ -105512,75 +101885,6 @@ udmurt_african = { # African-Udmurt (UDM)
 	graphics = east_asian
 }
 
-udmurt_central_asian = { # Central Asian-Udmurt (UDM)
-	color = hsv { 0.91 0.57 0.26 }
-	religion = orthodox
-	traits = { central_asian_heritage finnic }
-	male_common_first_names = {
-		Abd_al-Rahman Ablai Abolghasem Adai Adyr Afaq Afzal Aisuly Aitemysh Akbar Akbay Akchubey Akki Akman Akmaya Aksyabey Akzyan Arkady Arshad Aryn Azam
-		Badamdorj Bahayeddin Bakhytzhan Begeney Bekeldey Bekta Budya
-		Chingiz
-		Datugym Daud Dzyuika
-		Edey
-		Faizal
-		Galiaskar Gonchigtseren
-		Habib_Alllah Humayun Husayin
-		Ignatiy Inayat_Allah Injinash Iskander Ivan Izzat
-		Kasim Keldyk Kenisary Khorloogiin Kurbanay Kuzebay Kuzma
-		Moin_ed-Din
-		Nadir Nasrallah Nurberdi
-		Otgonbayar
-		Padek Pavo
-		Qilich
-		Sadyk Sarzhan Sedyk Semyon Syaskabey
-		Toktogul
-		Ulfat
-		Yadigar Yadygar Yagi Yarkipey Yazbike Yuber
-		Zyankhvat
-	}
-	female_common_first_names = {
-		Adiya Aino Almas
-		Balzhan
-		Chima
-		Dzusvan
-		Evika
-		Fatema
-		Ghazala Gulnazar Gulrukh
-		Halima
-		Invu
-		Kuluypa
-		Lymash
-		Mavjuda Melania Muza
-		Nazokat
-		Shahlyla Sonomyn Stepanida
-		Tatyana
-		Zamira Zangari Zyansula
-	}
-	common_last_names = {
-		Ahmedani Akkuzin Amirkhanov Assylov
-		Bagai Balkhi Bayramov Begishev Blinov Borisov Budin Bugti Bukhari
-		Chaynikov Chorygov Chushyalov
-		Damdinbazar
-		Gavrilov Gizzat Gulkhani
-		Ibragimov Ibrahim Ibraimov Ilyin
-		Jamyan Javed Juin
-		Kaisin Kamal Khoja Khusainov Konev Korepanov
-		Masanchi Mozhgin Mozhgov Murdorj
-		Ozhmegov
-		Pislegin Pyatchenko
-		Qambari
-		Shklyaev Shudegov Solovyov Sukhbaatar
-		Tserendorj
-		Vanchinbalyn Vekshin
-		Waxitov
-		Yazdani
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = east_asian
-}
-
 udmurt_east_asian = { # East Asian-Udmurt (UDM)
 	color = hsv { 0.91 0.73 0.68 }
 	religion = orthodox
@@ -107663,7 +103967,7 @@ unyamwezi_southeast_asian = { # Southeast Asian-Unyamwezi (NYM)
 	graphics = african
 }
 
-uzbek_african = { # African-Uzbek (BUK KHI UZB)
+uzbek_african = { # African-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.58 0.17 0.57 }
 	religion = sunni
 	traits = { african_heritage iranian_turanian_culture_group }
@@ -107701,7 +104005,7 @@ uzbek_african = { # African-Uzbek (BUK KHI UZB)
 	graphics = east_asian
 }
 
-uzbek_east_asian = { # East Asian-Uzbek (BUK KHI UZB)
+uzbek_east_asian = { # East Asian-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.36 0.46 0.66 }
 	religion = sunni
 	traits = { east_asian_heritage iranian_turanian_culture_group }
@@ -107743,7 +104047,7 @@ uzbek_east_asian = { # East Asian-Uzbek (BUK KHI UZB)
 	graphics = east_asian
 }
 
-uzbek_european = { # European-Uzbek (BUK KHI UZB)
+uzbek_european = { # European-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.91 0.13 0.13 }
 	religion = sunni
 	traits = { european_heritage iranian_turanian_culture_group }
@@ -107782,7 +104086,7 @@ uzbek_european = { # European-Uzbek (BUK KHI UZB)
 	graphics = east_asian
 }
 
-uzbek_indigenous_american = { # Indigenous American-Uzbek (BUK KHI UZB)
+uzbek_indigenous_american = { # Indigenous American-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.55 0.86 0.15 }
 	religion = sunni
 	traits = { indigenous_american_heritage iranian_turanian_culture_group }
@@ -107820,7 +104124,7 @@ uzbek_indigenous_american = { # Indigenous American-Uzbek (BUK KHI UZB)
 	graphics = east_asian
 }
 
-uzbek_indigenous_oceanic = { # Indigenous Oceanic-Uzbek (BUK KHI UZB)
+uzbek_indigenous_oceanic = { # Indigenous Oceanic-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.71 0.76 0.98 }
 	religion = sunni
 	traits = { indigenous_oceanic_heritage iranian_turanian_culture_group }
@@ -107860,7 +104164,7 @@ uzbek_indigenous_oceanic = { # Indigenous Oceanic-Uzbek (BUK KHI UZB)
 	graphics = east_asian
 }
 
-uzbek_middle_eastern = { # Middle Eastern-Uzbek (BUK KHI UZB)
+uzbek_middle_eastern = { # Middle Eastern-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.38 0.54 0.1 }
 	religion = sunni
 	traits = { middle_eastern_heritage iranian_turanian_culture_group }
@@ -107903,7 +104207,7 @@ uzbek_middle_eastern = { # Middle Eastern-Uzbek (BUK KHI UZB)
 	graphics = east_asian
 }
 
-uzbek_north_asian = { # North Asian-Uzbek (BUK KHI UZB)
+uzbek_north_asian = { # North Asian-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.22 0.7 0.28 }
 	religion = sunni
 	traits = { north_asian_heritage iranian_turanian_culture_group }
@@ -107939,7 +104243,7 @@ uzbek_north_asian = { # North Asian-Uzbek (BUK KHI UZB)
 	graphics = east_asian
 }
 
-uzbek_south_asian = { # South Asian-Uzbek (BUK KHI UZB)
+uzbek_south_asian = { # South Asian-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.57 0.95 0.19 }
 	religion = sunni
 	traits = { south_asian_heritage iranian_turanian_culture_group }
@@ -107978,7 +104282,7 @@ uzbek_south_asian = { # South Asian-Uzbek (BUK KHI UZB)
 	graphics = east_asian
 }
 
-uzbek_southeast_asian = { # Southeast Asian-Uzbek (BUK KHI UZB)
+uzbek_southeast_asian = { # Southeast Asian-Uzbek (BUK KHI KUN MAI UZB)
 	color = hsv { 0.66 0.99 0.5 }
 	religion = sunni
 	traits = { southeast_asian_heritage iranian_turanian_culture_group }
@@ -110807,6 +107111,257 @@ xhosa_southeast_asian = { # Southeast Asian-Xhosa (XHO)
 		1 = south_east_asian
 	}
 	graphics = african
+}
+
+yakut_african = { # African-Yakut (YAK)
+	color = hsv { 0.2 0.69 0.14 }
+	religion = orthodox
+	traits = { african_heritage siberian_culture_group }
+	male_common_first_names = {
+		Kiara
+		Manchaary
+		Nyurgun
+		Tilahun
+	}
+	female_common_first_names = {
+		Anna Assiga
+		Delores
+		Sardana
+	}
+	common_last_names = {
+		Mbikije Mengesha
+		Nechocho
+		Okhlopkov
+		Shishigin Shtyrov
+	}
+	ethnicities = {
+		1 = african
+	}
+	graphics = east_asian
+}
+
+yakut_central_asian = { # Central Asian-Yakut (YAK)
+	color = hsv { 0.84 0.0 0.85 }
+	religion = orthodox
+	traits = { central_asian_heritage siberian_culture_group }
+	male_common_first_names = {
+		Allah_Quli
+		Elley
+		Mozzafer_ed-Din
+		Nyurgun
+	}
+	female_common_first_names = {
+		Aksoltan Anna
+		Khajidsuren
+		Sardana
+	}
+	common_last_names = {
+		Agumov
+		Faysi
+		Ibrahim
+		Okhlopkov
+		Shtyrov Sivtsev
+	}
+	ethnicities = {
+		1 = central_asian
+	}
+	graphics = east_asian
+}
+
+yakut_east_asian = { # East Asian-Yakut (YAK)
+	color = hsv { 0.31 0.05 0.03 }
+	religion = orthodox
+	traits = { east_asian_heritage siberian_culture_group }
+	male_common_first_names = {
+		Aytal
+		Hikonojo
+		Manchaary
+		Yoshika
+	}
+	female_common_first_names = {
+		Anna
+		Bingheogak
+		Sardana Sinjeong
+	}
+	common_last_names = {
+		Arichi
+		Bo
+		Hu
+		Okhlopkov
+		Shishigin Sivtsev
+	}
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+yakut_european = { # European-Yakut (YAK)
+	color = hsv { 0.83 0.04 0.33 }
+	religion = orthodox
+	traits = { european_heritage siberian_culture_group }
+	male_common_first_names = {
+		Aytal
+		Calvin
+		Manchaary Mattiyahu
+	}
+	female_common_first_names = {
+		Anna
+		Georgia
+		Ingrid
+		Natalia
+	}
+	common_last_names = {
+		Dunlop
+		Lastouski
+		Okhlopkov
+		Regembal
+		Shishigin Sivtsev
+	}
+	ethnicities = {
+		1 = caucasian
+	}
+	graphics = east_asian
+}
+
+yakut_indigenous_american = { # Indigenous American-Yakut (YAK)
+	color = hsv { 0.06 0.58 0.72 }
+	religion = orthodox
+	traits = { indigenous_american_heritage siberian_culture_group }
+	male_common_first_names = {
+		Manchaary Melchor MihS_ihkinaahkwa
+		Nyurgun
+	}
+	female_common_first_names = {
+		Mary
+		Natalia
+		Shawsheen
+		Zoya
+	}
+	common_last_names = {
+		Jemison Johnson
+		Pinigin
+		Shishigin Shtyrov Suarez
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = east_asian
+}
+
+yakut_indigenous_oceanic = { # Indigenous Oceanic-Yakut (YAK)
+	color = hsv { 0.9 0.7 0.95 }
+	religion = orthodox
+	traits = { indigenous_oceanic_heritage siberian_culture_group }
+	male_common_first_names = {
+		Aytal
+		Calyute
+		Hekekia
+		Nyurgun
+	}
+	female_common_first_names = {
+		Elizabeth
+		Kacaw
+		Natalia
+		Sardana
+	}
+	common_last_names = {
+		Boyd
+		Ho_opi_i Hortense
+		Okhlopkov Ondar
+		Sivtsev
+	}
+	ethnicities = {
+		1 = polynesian
+	}
+	graphics = east_asian
+}
+
+yakut_middle_eastern = { # Middle Eastern-Yakut (YAK)
+	color = hsv { 0.95 0.26 0.16 }
+	religion = orthodox
+	traits = { middle_eastern_heritage siberian_culture_group }
+	male_common_first_names = {
+		Aysen
+		Manchaary
+		Nazim
+		Zamudin
+	}
+	female_common_first_names = {
+		Bayan
+		Saffet Sardana
+		Zoya
+	}
+	common_last_names = {
+		Messaoudi
+		Ondar
+		Pinigin
+		Shishigin
+		al-Asfawi al-Basri
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = east_asian
+}
+
+yakut_south_asian = { # South Asian-Yakut (YAK)
+	color = hsv { 0.34 0.28 0.77 }
+	religion = orthodox
+	traits = { south_asian_heritage siberian_culture_group }
+	male_common_first_names = {
+		Aytal
+		Krisnaraja
+		Nyurgun
+		Shambhaji
+	}
+	female_common_first_names = {
+		Bhawana
+		Datar
+		Natalia
+		Sardana
+	}
+	common_last_names = {
+		Bamzai
+		Ondar
+		Pinigin
+		Rawat
+		Shishigin Sirki
+	}
+	ethnicities = {
+		1 = indian
+	}
+	graphics = east_asian
+}
+
+yakut_southeast_asian = { # Southeast Asian-Yakut (YAK)
+	color = hsv { 0.22 0.67 0.98 }
+	religion = orthodox
+	traits = { southeast_asian_heritage siberian_culture_group }
+	male_common_first_names = {
+		Aysen
+		Elley
+		Jordao
+		Tun
+	}
+	female_common_first_names = {
+		Anna
+		Faridah
+		Natalia
+		Sirabhorn
+	}
+	common_last_names = {
+		Bun
+		Lasa
+		Nyaring
+		Ondar
+		Pinigin
+		Shishigin
+	}
+	ethnicities = {
+		1 = south_east_asian
+	}
+	graphics = east_asian
 }
 
 yao_central_asian = { # Central Asian-Yao (UYA)
