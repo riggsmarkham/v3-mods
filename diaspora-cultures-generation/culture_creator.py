@@ -118,9 +118,11 @@ culture_sets = get_culture_sets(countries, cultures, additional_culture_sets, ad
 exceptions = [
     [['NAL', 'ORA', 'SAF', 'TRN'], "african_heritage", ""],
     ["russian", "central_asian_heritage", ""],
+    ["north_caucasian", "central_asian_heritage", ""],
     [['PER', 'CHC', 'CHT', 'BKR', 'CHV', 'MRI', 'MAZ', 'MRD', 'UDM'], "central_asian_heritage", ""],
     [['YUZ'], "east_asian_heritage", ""],
     ["tatar", "european_heritage", ""],
+    ["north_caucasian", "european_heritage", ""],
     [['KLM'], "european_heritage", ""],
     ["australian", "indigenous_oceania_heritage", ""],
     ["afghan", "middle_eastern_heritage", ""],

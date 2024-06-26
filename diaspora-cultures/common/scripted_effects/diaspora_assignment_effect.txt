@@ -2362,9 +2362,7 @@
 			}
 		}
 		set_variable = { name = african_diaspora_culture value = cu:north_caucasian_african }
-		set_variable = { name = central_asian_diaspora_culture value = cu:north_caucasian_central_asian }
 		set_variable = { name = east_asian_diaspora_culture value = cu:north_caucasian_east_asian }
-		set_variable = { name = european_diaspora_culture value = cu:north_caucasian_european }
 		set_variable = { name = indigenous_american_diaspora_culture value = cu:north_caucasian_indigenous_american }
 		set_variable = { name = indigenous_oceanic_diaspora_culture value = cu:north_caucasian_indigenous_oceanic }
 		set_variable = { name = north_asian_diaspora_culture value = cu:north_caucasian_north_asian }

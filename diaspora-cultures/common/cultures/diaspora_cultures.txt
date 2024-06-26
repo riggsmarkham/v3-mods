@@ -73536,41 +73536,6 @@ north_caucasian_african = { # African-North Caucasian (ABK DAG NCA)
 	graphics = european
 }
 
-north_caucasian_central_asian = { # Central Asian-North Caucasian (ABK DAG NCA)
-	color = hsv { 0.66 0.05 0.13 }
-	religion = sunni
-	traits = { central_asian_heritage caucasus_group }
-	male_common_first_names = {
-		Ayyub
-		Hossein
-		Jamal
-		Khorloogiin
-		Mohammad
-		Ruslan
-		Sadyk Shamil Soferbi
-		Zamudin
-	}
-	female_common_first_names = {
-		Aksoltan
-		Irina
-		Khajidsuren
-		Maria Masrura Medeniyet Melek
-		Svetlana
-	}
-	common_last_names = {
-		Agumov
-		Bek
-		Chemiakin
-		Hydyr
-		Ibrahim
-		Nafash
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = european
-}
-
 north_caucasian_east_asian = { # East Asian-North Caucasian (ABK DAG NCA)
 	color = hsv { 0.44 0.93 0.34 }
 	religion = sunni
@@ -73599,44 +73564,6 @@ north_caucasian_east_asian = { # East Asian-North Caucasian (ABK DAG NCA)
 	}
 	ethnicities = {
 		1 = asian
-	}
-	graphics = european
-}
-
-north_caucasian_european = { # European-North Caucasian (ABK DAG NCA)
-	color = hsv { 0.15 0.78 0.77 }
-	religion = sunni
-	traits = { european_heritage caucasus_group }
-	male_common_first_names = {
-		Aslan
-		Gumercindo
-		Hamza Hanno
-		JA_que Jamal_al-Din
-		Mohammad
-		Oswald
-		Yoakim
-		Zamudin
-	}
-	female_common_first_names = {
-		Elsa
-		Irina
-		Maria
-		Nadia
-		Petra
-		Svetlana
-		Vincentia
-		Zaharina
-	}
-	common_last_names = {
-		Carta
-		Horetsky
-		Jardinier
-		Mollah
-		Natkho
-		Shaaban
-	}
-	ethnicities = {
-		1 = caucasian
 	}
 	graphics = european
 }
