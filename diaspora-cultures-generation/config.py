@@ -56,11 +56,11 @@ ADDITIONAL_CULTURE_SETS = {
     "Québécois": "franco_canadian",
     "Arab": "bedouin",
     "West Indian": "afro_caribbean",
-    "Sierra Leonean": "afro_caribbean",
     "Liberian": "afro_american",
     "Haitian": "afro_antillean",
     "Turtle Islander": "iroquoian",
     "Mongo": "mongo",
+    "Siberian": "yakut",  # 1.15 removed the generic siberian culture
 }
 
 # Countries placed in a set by hand, by set code. A code that isn't a set yet but is a culture
@@ -75,7 +75,6 @@ ADDITIONAL_ASSIGNMENTS = {
              'HDJ', 'NEJ', 'OMA', 'JAB', 'BHN', 'MAH', 'KAT', 'LAH',
              'YEM', 'ZAI', 'ARB'],
     "west_indian": ['WIN', 'JAM', 'BAH'],
-    "sierra_leonean": ['SIL'],
     "liberian": ['LIB'],
     "haitian": ['HAI'],
     "turtle_islander": ['TIS'],
@@ -85,14 +84,16 @@ ADDITIONAL_ASSIGNMENTS = {
                'SAX', 'NGF', 'COB', 'MEI', 'WEI', 'SCW', 'HEK', 'LIP',
                'SCM', 'MST', 'WLD', 'RHE', 'AUS', 'BAD', 'BAV', 'WUR',
                'SGF', 'HOH', 'SCH', 'HRE', 'RHN'],  # maybe remove HRE
-    "british": ['ENG', 'COL', 'BIC', 'CNW', 'SCO', 'ULS', 'SAF'],
+    "british": ['ENG', 'COL', 'BIC', 'CNW', 'SCO', 'ULS', 'SAF',
+                'SIL'],  # Sierra Leone is a British colony in 1.15
     "scandinavian": ['SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'],
     "italian": ['LOM', 'LUC', 'MOD', 'PAP', 'PAR', 'SAR', 'TRE', 'TUS',
                 'VEN', 'RSM', 'SIC'],
     "american": ['CSA', 'FSA', 'CAL', 'DES', 'TEX', 'NEN', 'ORG', 'UOM',
                  'NCR', 'SCR', 'CLI', 'GRG', 'FLR', 'ASA', 'SEQ'],
     "canadian": ['NEW', 'HBC', 'ONT', 'NBS', 'NVS'],
-    "ethiopian": ['SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG'],
+    "ethiopian": ['SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG',
+                  'HAR'],  # Harar is Amhara in 1.15
     "sidama": ['KFA'],
     "brazilian": ['MNG', 'PRA', 'BHI', 'EQT', 'PAU', 'PNI', 'CTR', 'AGJ'],
     "maghrebi": ['MGB', 'ALD', 'CON', 'MAS', 'MOR', 'TRZ', 'OUA'],  # SAH, TUG, AIT are only berber
@@ -107,9 +108,7 @@ ADDITIONAL_ASSIGNMENTS = {
     "thai": ['CMI'],
     "japanese": ['EZO'],
     "platinean": ['PRG'],
-    "ainu": ['SKH'],
     "bornean": ['KLT'],
-    "somali": ['HAR'],
     "bakongo": ['YKA'],
     "mande": ['BRG'],
     "nilotic": ['TRK'],
