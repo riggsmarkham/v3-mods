@@ -36,6 +36,13 @@ ETHNICITY_OVERRIDES = {
     'north_asian': 'circumpolar',
 }
 
+# Cultures with these heritages never assimilate into a diaspora culture, and don't count toward
+# one: diasporas of their own, which kept their identity wherever they lived.
+UNASSIMILATED_HERITAGES = {
+    'heritage_ashkenazi',
+    'heritage_sephardic',
+}
+
 # Heritages of cultures descended from settlers, slaves or other migrants (yankee, boer,
 # afro_american, ...). A heritage group counts as native to the strategic regions where its
 # cultures have homelands, and a country gets no diaspora culture for a group native to its

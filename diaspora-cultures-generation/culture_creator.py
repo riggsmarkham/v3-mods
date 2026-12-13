@@ -248,7 +248,7 @@ def main():
         'common/static_modifiers/diaspora_culture_modifiers.txt': writers.static_modifiers_file(culture_sets),
         'common/scripted_effects/diaspora_assignment_effect.txt': writers.assignment_effect_file(culture_sets, excluded, fallback),
         'common/scripted_effects/diaspora_group_effects.txt': writers.group_effects_file(groups),
-        'common/scripted_triggers/diaspora_group_triggers.txt': writers.group_triggers_file(groups, cultures),
+        'common/scripted_triggers/diaspora_group_triggers.txt': writers.group_triggers_file(groups, cultures, config.UNASSIMILATED_HERITAGES),
         'common/script_values/diaspora_group_values.txt': writers.group_values_file(groups),
         'localization/english/diaspora_cultures_l_english.yml': writers.localization_file(culture_sets, new_heritages),
     }

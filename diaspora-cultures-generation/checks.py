@@ -31,6 +31,7 @@ def config_errors(cultures, heritage_traits, group_suffixes, all_countries, regi
     for name, heritages in (('MIGRANT_HERITAGES', config.MIGRANT_HERITAGES),
                             ('NAME_POOL_EXCLUDED_HERITAGES', config.NAME_POOL_EXCLUDED_HERITAGES),
                             ('VANILLA_DIASPORA_SET_HERITAGES', config.VANILLA_DIASPORA_SET_HERITAGES),
+                            ('UNASSIMILATED_HERITAGES', config.UNASSIMILATED_HERITAGES),
                             ('DIASPORA_HERITAGES', config.DIASPORA_HERITAGES.values())):
         yield from (f"{name}: no heritage trait {h}" for h in sorted(heritages) if h not in heritage_traits)
     for name, groups in (('DIASPORA_HERITAGES', config.DIASPORA_HERITAGES),

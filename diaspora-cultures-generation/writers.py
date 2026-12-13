@@ -131,7 +131,7 @@ def group_effects_file(groups):
             f"diaspora_assimilate_pop = {{\n" + '\n'.join(dispatch) + "\n}\n")
 
 
-def group_triggers_file(groups, vanilla_cultures):
+def group_triggers_file(groups, vanilla_cultures, unassimilated_heritages):
     any_active = '\n'.join(f"\t\tdiaspora_group_is_active = {{ GROUP = {g.suffix} }}" for g in groups)
     active_culture = '\n'.join(f"\t\tvar:diaspora_{g.suffix}_active ?= $CULTURE$" for g in groups)
     generated = []
@@ -146,6 +146,8 @@ def group_triggers_file(groups, vanilla_cultures):
         else:
             generated.append(f"\t\thas_discrimination_trait = {g.diaspora_heritage}")
     generated = '\n'.join(generated)
+    unassimilated = '\n'.join(f"\t\thas_discrimination_trait = {h}" for h in sorted(unassimilated_heritages))
+    unassimilated = unassimilated or "\t\talways = no"
     return (GENERATED_HEADER +
             "# Country scope. Does the country have any active diaspora culture?\n"
             f"diaspora_has_any_active_group = {{\n\tOR = {{\n{any_active}\n\t}}\n}}\n\n"
@@ -153,7 +155,10 @@ def group_triggers_file(groups, vanilla_cultures):
             f"diaspora_has_active_culture = {{\n\tOR = {{\n{active_culture}\n\t}}\n}}\n\n"
             "# Culture scope. Is this one of the mod's diaspora cultures, rather than a vanilla culture\n"
             "# such as afro_american that shares a diaspora heritage?\n"
-            f"diaspora_is_generated_culture = {{\n\tOR = {{\n{generated}\n\t}}\n}}\n")
+            f"diaspora_is_generated_culture = {{\n\tOR = {{\n{generated}\n\t}}\n}}\n\n"
+            "# Culture scope. Does this culture never assimilate into a diaspora culture? (config.py's\n"
+            "# UNASSIMILATED_HERITAGES)\n"
+            f"diaspora_keeps_own_culture = {{\n\tOR = {{\n{unassimilated}\n\t}}\n}}\n")
 
 
 def group_values_file(groups):
