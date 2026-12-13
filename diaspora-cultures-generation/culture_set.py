@@ -116,8 +116,9 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
     4. a country with several joins the set of its first-listed culture, if that has one,
        unless it is a formable country or in config.OWN_SETS: those get a set of their own,
        named after them.
-    config.ADDITIONAL_CULTURE_SETS adds sets of its own. With hand_made off, neither it nor
-    ADDITIONAL_ASSIGNMENTS is used, to see what the rules alone do."""
+    config.ADDITIONAL_CULTURE_SETS adds sets, or bases a set the rules made on another culture.
+    With hand_made off, neither it nor ADDITIONAL_ASSIGNMENTS is used, to see what the rules
+    alone do."""
     assignments = config.ADDITIONAL_ASSIGNMENTS if hand_made else {}
     additional_sets = config.ADDITIONAL_CULTURE_SETS if hand_made else {}
     assigned = {tag for tags in assignments.values() for tag in tags}
@@ -157,8 +158,7 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
 
     for name, culture_code in additional_sets.items():
         culture_set = CultureSet(name, name_to_code(name), cultures[culture_code])
-        if culture_set.code in sets:
-            warn(f"additional set {name} replaces the automatic set {culture_set.code}")
+        if culture_set.code in sets:  # a set the rules made, which this one rebases
             culture_set.countries = sets[culture_set.code].countries
         sets[culture_set.code] = culture_set
 

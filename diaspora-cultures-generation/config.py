@@ -91,78 +91,39 @@ OWN_SETS = {
     'LUX',  # Luxembourgish, not Walloon
 }
 
-# Sets for particular countries rather than cultures, by display name -> the culture they are
-# based on. ADDITIONAL_ASSIGNMENTS puts countries in them.
+# Sets based on a culture chosen by hand, by display name -> culture. A set of that name the
+# rules make (one named after a formable, like Indian) is based on that culture instead of the
+# country's first-listed one; ADDITIONAL_ASSIGNMENTS puts countries in the others.
 ADDITIONAL_CULTURE_SETS = {
     "Indian": "marathi",
     "Indonesian": "javan",
     "Turtle Islander": "iroquoian",
-    "Mongo": "mongo",
     "Siberian": "yakut",  # 1.15 removed the generic siberian culture
 }
 
-# Countries placed in a set by hand, by set code. A code that isn't a set yet but is a culture
-# becomes a set based on that culture.
+# Countries placed in a set by hand, by set code, where the rules above put them elsewhere. A
+# code that isn't a set yet but is a culture becomes a set based on that culture. The generator
+# warns about entries that change nothing.
 ADDITIONAL_ASSIGNMENTS = {
-    "indian": ['BHT', 'HND'],
-    "indonesian": ['IDN'],
-    "chinese": ['CHI', 'HNA', 'AHU', 'ZHI', 'SHN', 'GUI', 'GNG', 'SIH',
-                'SHA', 'XIB', 'TPG', 'LAN', 'FRS', 'YUE'],  # all han_chinese cultures
-    "quebecois": ['QUE'],
-    "arab": ['ARA', 'EOT', 'EGY', 'IRQ', 'SYR', 'LEB', 'PAL', 'ABU',
-             'HDJ', 'NEJ', 'OMA', 'JAB', 'BHN', 'MAH', 'KAT', 'LAH',
-             'YEM', 'ZAI', 'ARB'],
-    "west_indian": ['WIN', 'JAM', 'BAH'],
-    "liberian": ['LIB'],
-    "haitian": ['HAI'],
+    # the sets in ADDITIONAL_CULTURE_SETS
+    "indian": ['HND'],
     "turtle_islander": ['TIS'],
-    "mongo": ['BOB', 'BNG'],
-    "german": ['PRU', 'WES', 'POM', 'ANH', 'BRA', 'BRE', 'DZG', 'FRM',
-               'HAM', 'HAN', 'HES', 'HOL', 'LUB', 'MEC', 'NAS', 'OLD',
-               'SAX', 'NGF', 'COB', 'MEI', 'WEI', 'SCW', 'HEK', 'LIP',
-               'SCM', 'MST', 'WLD', 'RHE', 'AUS', 'BAD', 'BAV', 'WUR',
-               'SGF', 'HOH', 'SCH', 'HRE', 'RHN'],  # maybe remove HRE
-    "british": ['ENG', 'COL', 'BIC', 'CNW', 'SCO', 'ULS', 'SAF',
-                'SIL'],  # Sierra Leone is a British colony in 1.15
-    "scandinavian": ['SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'],
-    "italian": ['LOM', 'LUC', 'MOD', 'PAP', 'PAR', 'SAR', 'TRE', 'TUS',
-                'VEN', 'RSM', 'SIC'],
-    "american": ['CSA', 'FSA', 'CAL', 'DES', 'TEX', 'NEN', 'ORG', 'UOM',
-                 'NCR', 'SCR', 'CLI', 'GRG', 'FLR', 'ASA', 'SEQ'],
-    "canadian": ['NEW', 'HBC', 'ONT', 'NBS', 'NVS'],
-    "ethiopian": ['SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG',
-                  'HAR'],  # Harar is Amhara in 1.15
-    "sidama": ['KFA'],
-    "brazilian": ['MNG', 'PRA', 'BHI', 'EQT', 'PAU', 'PNI', 'CTR', 'AGJ'],
-    "maghrebi": ['MGB', 'ALD', 'CON', 'MAS', 'MOR', 'TRZ', 'OUA'],  # SAH, TUG, AIT are only berber
-    "caribeno": ['DOM'],
-    "romanian": ['TRS'],
-    "russian": ['DON'],
-    "czech": ['CZH'],
-    "dutch": ['UNL'],
-    "polish": ['PLC'],
-    "ukrainian": ['GAL'],
     "siberian": ['SIB', 'FER'],
-    "thai": ['CMI'],
+    # a nation that not all the country's cultures belong to
+    "german": ['HRE'],  # maybe remove HRE
+    "american": ['ASA', 'SEQ'],  # New Africa and Sequoyah
+    "brazilian": ['AGJ'],  # New Angola
+    "maghrebi": ['ALD'],
+    "czech": ['CZH'],
+    "polish": ['PLC'],
+    # the main culture isn't listed first
+    "romanian": ['TRS'],
+    "ukrainian": ['GAL'],
     "japanese": ['EZO'],
-    "platinean": ['PRG'],
-    "bornean": ['KLT'],
-    "bakongo": ['YKA'],
+    # named after their main culture rather than the country
     "mande": ['BRG'],
-    "nilotic": ['TRK'],
-    "fulbe": ['BND', 'FTR'],
-    "fur": ['DFR', 'DAK'],
-    "khoisan": ['WBL'],
-    "equatorial_bantu": ['DFT'],
-    "luo": ['ACH'],
-    "baganda": ['BNY', 'ANK'],
     "lacustrine_bantu": ['KRG'],
-    "lunda": ['KSN', 'CHK', 'LND'],
-    "polynesian": ['PNS'],
-    "tatar": ['IUS'],
-    "panjabi": ['BHW'],
-    "afghan": ['KAB', 'KAN', 'HER'],
-    "uzbek": ['KUN', 'MAI'],
+    "khoisan": ['WBL'],
 }
 
 # Exceptions: (countries, heritage group, culture).
