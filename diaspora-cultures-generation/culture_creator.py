@@ -1,70 +1,107 @@
+"""Generates the Diaspora Cultures mod's culture definitions and assignment scripts
+from the installed game's files.
+
+Usage (from the repository root):
+    python diaspora-cultures-generation/culture_creator.py [--game-dir PATH]
+
+PATH is the game's `game` folder, the one that holds `common` and `localization`.
+"""
+
+import argparse
+import sys
+from pathlib import Path
+
 import config
-from culture import get_cultures
+import writers
+import pdx_parser
 from country import get_countries
-from heritage import get_heritages
+from culture import get_cultures
 from culture_set import get_culture_sets, add_exceptions
+from file_utils import load_localization, write_text
+from heritage import get_heritage_traits, get_heritage_groups
 
-# read existing cultures (including their names)
-culture_files = [
-    "diaspora-cultures-generation/cultures/00_cultures.txt",
-    "diaspora-cultures-generation/cultures/00_additional_cultures.txt",
-]
-culture_name_files = [
-    "diaspora-cultures-generation/localization/cultures_l_english.yml",
-    "diaspora-cultures-generation/localization/content_3_l_english.yml",
-    "diaspora-cultures-generation/localization/content_103_l_english.yml",
-]
-cultures = get_cultures(culture_files, culture_name_files)
+REPO_ROOT = Path(__file__).resolve().parent.parent
+MOD_DIR = REPO_ROOT / 'diaspora-cultures'
 
-# read existing countries (including their adjectives)
-country_files = [
-    "diaspora-cultures-generation/countries/00_countries.txt",
-    "diaspora-cultures-generation/countries/01_africa.txt",
-    "diaspora-cultures-generation/countries/01_pacific_and_australasia.txt",
-]
-country_name_files = [
-    "diaspora-cultures-generation/localization/countries_l_english.yml",
-    "diaspora-cultures-generation/localization/content_1_l_english.yml",
-    "diaspora-cultures-generation/localization/content_3_l_english.yml",
-    "diaspora-cultures-generation/localization/content_4_l_english.yml",
-    "diaspora-cultures-generation/localization/content_103_l_english.yml",
-]
-countries = get_countries(country_files, country_name_files)
+warnings = []
 
-# get all possible heritages from the cultures
-heritages = get_heritages(cultures)
 
-# create culture sets
-culture_sets = get_culture_sets(countries, cultures, config.ADDITIONAL_CULTURE_SETS, config.ADDITIONAL_ASSIGNMENTS)
+def warn(message):
+    warnings.append(message)
 
-# add exceptions to culture sets
-add_exceptions(culture_sets, config.EXCEPTIONS)
 
-# create cultures for each culture set
-for culture_set in culture_sets: culture_set.create_cultures(heritages)
+def find_game_dir(argument):
+    candidates = [argument] if argument else config.DEFAULT_GAME_DIRS
+    for candidate in candidates:
+        path = Path(candidate).expanduser()
+        if (path / 'common' / 'cultures').is_dir():
+            return path
+    sys.exit("Couldn't find the game. Pass --game-dir with the path to Victoria 3's `game` folder.")
 
-# write to culture, assignment, and localization files using culture sets
-def write_cultures_to_files(culture_sets, culture_filename, culture_name_filename):
-    with open(culture_filename, 'w', encoding='utf-8-sig') as culture_file, \
-        open(culture_name_filename, 'w', encoding='utf-8-sig') as culture_name_file:
-        culture_name_file.write("l_english:\n")
-        for culture_set in sorted(culture_sets, key=lambda x: x.code):
-            for culture in sorted(culture_set.cultures, key=lambda x: x.code):
-                culture_file.write(culture.file_format(True))
-                culture_name_file.write(f' {culture.code}: "{culture.name}"\n')
 
-def write_assignment_effect(culture_sets, filename):
-    with open(filename, 'w', encoding='utf-8-sig') as file:
-        first_line = True
-        file.write("set_diaspora_cultures = {\n")
-        for culture_set in sorted(culture_sets, key=lambda x: x.code):
-            file.write(culture_set.get_assignment_text(first_line))
-            if first_line:
-                first_line = False
-        file.write("\t}\n}\n")
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--game-dir', help="Victoria 3's `game` folder")
+    args = parser.parse_args()
+    game_dir = find_game_dir(args.game_dir)
+    print(f"Reading the game from {game_dir}")
 
-culture_filename = "diaspora-cultures/common/cultures/diaspora_cultures.txt"
-culture_name_filename = "diaspora-cultures/localization/english/diaspora_cultures_l_english.yml"
-assignment_effect_filename = "diaspora-cultures/common/scripted_effects/diaspora_assignment_effect.txt"
-write_cultures_to_files(culture_sets, culture_filename, culture_name_filename)
-write_assignment_effect(culture_sets, assignment_effect_filename)
+    localization = load_localization(game_dir / 'localization' / 'english',
+                                     priority_files=('cultures_l_english.yml', 'countries_l_english.yml'))
+    heritage_traits = get_heritage_traits(game_dir / 'common' / 'discrimination_traits')
+    cultures = get_cultures(game_dir / 'common' / 'cultures', localization, heritage_traits)
+    groups = get_heritage_groups(cultures, localization, config)
+    group_suffixes = {g.suffix for g in groups}
+
+    all_countries = get_countries(game_dir / 'common' / 'country_definitions', localization)
+    countries = [c for c in all_countries.values()
+                 if not c.is_dynamic and c.cultures
+                 and not any(cultures[cu].group in config.EXCLUDED_HERITAGE_GROUPS for cu in c.cultures)]
+    ethnicities = set()
+    for path in (game_dir / 'common' / 'ethnicities').glob('*.txt'):
+        ethnicities.update(key for key, _, value in pdx_parser.parse_file(path).pairs()
+                           if isinstance(value, pdx_parser.Block))
+    for group in groups:
+        if group.ethnicity not in ethnicities:
+            raise ValueError(f"Ethnicity {group.ethnicity} for {group.suffix} doesn't exist")
+
+    culture_sets = get_culture_sets(countries, cultures, config, warn)
+    add_exceptions(culture_sets, config.EXCEPTIONS, group_suffixes, warn)
+    for culture_set in culture_sets:
+        for by_tag in culture_set.exceptions.values():
+            for culture_code in by_tag.values():
+                if culture_code and culture_code not in cultures:
+                    raise ValueError(f"Exception culture {culture_code} doesn't exist")
+
+    for culture_set in culture_sets:
+        culture_set.create_cultures(groups)
+    generated = [c for s in culture_sets for c in s.cultures.values()]
+    clashes = sorted(c.code for c in generated if c.code in cultures)
+    if clashes:
+        raise ValueError(f"Generated culture codes clash with vanilla cultures: {clashes}")
+
+    new_heritages = {g.diaspora_heritage: f"{g.name} Diaspora"
+                     for g in groups if g.diaspora_heritage not in heritage_traits}
+
+    outputs = {
+        'common/cultures/diaspora_cultures.txt': writers.cultures_file(culture_sets),
+        'common/discrimination_traits/diaspora_heritages.txt': writers.heritage_traits_file(groups, new_heritages),
+        'common/scripted_effects/diaspora_assignment_effect.txt': writers.assignment_effect_file(culture_sets),
+        'common/scripted_effects/diaspora_group_effects.txt': writers.group_effects_file(groups),
+        'common/scripted_triggers/diaspora_group_triggers.txt': writers.group_triggers_file(groups),
+        'common/script_values/diaspora_group_values.txt': writers.group_values_file(groups),
+        'localization/english/diaspora_cultures_l_english.yml': writers.localization_file(culture_sets, new_heritages),
+    }
+    for relative_path, text in outputs.items():
+        write_text(MOD_DIR / relative_path, text)
+
+    print(f"{len(culture_sets)} culture sets, {len(generated)} diaspora cultures, "
+          f"{len(groups)} heritage groups, {len(new_heritages)} new heritage traits")
+    for group in groups:
+        print(f"  {group.suffix}: {group.name}, {group.diaspora_heritage}, ethnicity {group.ethnicity}")
+    for message in warnings:
+        print(f"warning: {message}")
+
+
+if __name__ == '__main__':
+    main()

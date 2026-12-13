@@ -1,140 +1,129 @@
-import re
-import file_utils
+from copy import deepcopy
+
+import pdx_parser
+from file_utils import to_ascii
+
+COMMON_NAME_KEYS = [
+    'male_common_first_names',
+    'female_common_first_names',
+    'common_last_names',
+]
+EXTRA_NAME_KEYS = [
+    'female_common_last_names',
+    'male_noble_first_names',
+    'female_noble_first_names',
+    'noble_last_names',
+    'female_noble_last_names',
+    'male_regal_first_names',
+    'female_regal_first_names',
+    'regal_last_names',
+    'female_regal_last_names',
+]
+
 
 class Culture:
-    def __init__(self, input):
-        self.code = re.search(r'(\w+)\s*=\s*{.*', input, re.DOTALL).group(1)
+    def __init__(self, code):
+        self.code = code
         self.name = ''
-        self.color = []
-        self.religion = re.search(r'.*religion\s*=\s*(\w+).*', input, re.DOTALL).group(1)
-        self.obsessions = check_for_list(input, 'obsessions')
-        traits = re.search(r'.*traits\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().split()
-        self.heritage = traits[[idx for idx, s in enumerate(traits) if s.endswith('heritage')][0]]
-        self.other_traits = list(filter(lambda x: not x.endswith('heritage'), traits))
+        self.color = None          # (kind, [components]) e.g. ('hsv', ['0.1', '0.2', '0.3'])
+        self.religion = ''
+        self.heritage = ''
+        self.group = ''            # heritage group, e.g. heritage_group_african
+        self.language = ''
+        self.traditions = []
+        self.obsessions = []
+        self.taboos = []
+        self.name_format = None
+        self.names = {key: [] for key in COMMON_NAME_KEYS + EXTRA_NAME_KEYS}
+        self.ethnicities = []      # [(weight, ethnicity)]
+        self.graphics = ''
+        self.tags = []             # countries using this culture (for generated cultures)
 
-        self.male_common_first_names = check_for_list(input, 'male_common_first_names')
-        self.female_common_first_names = check_for_list(input, 'female_common_first_names')
-        self.common_last_names = check_for_list(input, 'common_last_names')
-        self.male_noble_first_names = check_for_list(input, 'male_noble_first_names')
-        self.female_noble_first_names = check_for_list(input, 'female_noble_first_names')
-        self.noble_last_names = check_for_list(input, 'noble_last_names')
-        self.male_regal_first_names = check_for_list(input, 'male_regal_first_names')
-        self.female_regal_first_names = check_for_list(input, 'female_regal_first_names')
-        self.regal_last_names = check_for_list(input, 'regal_last_names')
+    @classmethod
+    def from_block(cls, code, block):
+        culture = cls(code)
+        color = block.get('color')
+        if isinstance(color, pdx_parser.TypedBlock):
+            culture.color = (color.kind, color.block.values())
+        elif isinstance(color, pdx_parser.Block):
+            culture.color = ('rgb', color.values())
+        culture.religion = block.get('religion', '')
+        culture.heritage = block.get('heritage', '')
+        culture.language = block.get('language', '')
+        culture.traditions = block.get_list('traditions')
+        culture.obsessions = block.get_list('obsessions')
+        culture.taboos = block.get_list('taboos')
+        culture.name_format = block.get('name_format')
+        for key in culture.names:
+            culture.names[key] = block.get_list(key)
+        ethnicities = block.get('ethnicities')
+        if isinstance(ethnicities, pdx_parser.Block):
+            culture.ethnicities = [(k, v) for k, _, v in ethnicities.pairs()]
+        culture.graphics = block.get('graphics', '')
+        return culture
 
-        self.ethnicities = [x.strip() for x in re.search(r'.*ethnicities\s*=\s*{([^}]*)}.*', input, re.DOTALL).group(1).strip().splitlines()]
-        self.graphics = re.search(r'.*graphics\s*=\s*(\w+).*', input, re.DOTALL).group(1)
+    def copy(self):
+        return deepcopy(self)
 
-        self.tags = []
-
-    def __str__(self) -> str:
-        if self.name:
-            return str(self.name)
-        else:
-            return self.code
+    def __str__(self):
+        return self.name or self.code
 
     def __repr__(self):
         return self.code
 
-    def file_format(self, only_ascii) -> str:
-        lines = []
-        first_line = f"{self.code} = {{"
-        if self.name or self.tags:
-            first_line += ' #'
+    def file_format(self):
+        header = f"{self.code} = {{"
+        comment = []
         if self.name:
-            first_line += ' ' + (self.name if not only_ascii else file_utils.convert_to_ascii(self.name))
+            comment.append(to_ascii(self.name))
         if self.tags:
-            first_line += ' (' + ' '.join(sorted(self.tags)) + ')'
-        lines.append(first_line)
+            comment.append('(' + ' '.join(sorted(self.tags)) + ')')
+        if comment:
+            header += ' # ' + ' '.join(comment)
+        lines = [header]
         if self.color:
-            lines.append(f"\tcolor = hsv {{ {self.color[0]} {self.color[1]} {self.color[2]} }}")
+            kind, components = self.color
+            lines.append(f"\tcolor = {kind}{{ {' '.join(components)} }}")
         lines.append(f"\treligion = {self.religion}")
-        lines.append(f"\ttraits = {{ {self.heritage} {' '.join(self.other_traits)} }}")
+        lines.append(f"\theritage = {self.heritage}")
+        lines.append(f"\tlanguage = {self.language}")
+        lines.append(f"\ttraditions = {{ {' '.join(self.traditions)} }}".replace('{  }', '{ }'))
         if self.obsessions:
-            lines.append("\tobsessions = {")
-            lines.extend([f"\t\t{obsession}" for obsession in self.obsessions])
-            lines.append("\t}")
-        lines.append("\tmale_common_first_names = {")
-        lines.extend(name_lines(self.male_common_first_names))
-        lines.append("\t}")
-        lines.append("\tfemale_common_first_names = {")
-        lines.extend(name_lines(self.female_common_first_names))
-        lines.append("\t}")
-        lines.append("\tcommon_last_names = {")
-        lines.extend(name_lines(self.common_last_names))
-        lines.append("\t}")
-        if self.male_noble_first_names:
-            lines.append("\tmale_noble_first_names = {")
-            lines.extend(name_lines(self.male_noble_first_names))
-            lines.append("\t}")
-        if self.female_noble_first_names:
-            lines.append("\tfemale_noble_first_names = {")
-            lines.extend(name_lines(self.female_noble_first_names))
-            lines.append("\t}")
-        if self.noble_last_names:
-            lines.append("\tnoble_last_names = {")
-            lines.extend(name_lines(self.noble_last_names))
-            lines.append("\t}")
-        if self.male_regal_first_names:
-            lines.append("\tmale_regal_first_names = {")
-            lines.extend(name_lines(self.male_regal_first_names))
-            lines.append("\t}")
-        if self.female_regal_first_names:
-            lines.append("\tfemale_regal_first_names = {")
-            lines.extend(name_lines(self.female_regal_first_names))
-            lines.append("\t}")
-        if self.regal_last_names:
-            lines.append("\tregal_last_names = {")
-            lines.extend(name_lines(self.regal_last_names))
-            lines.append("\t}")
+            lines.append(f"\tobsessions = {{ {' '.join(self.obsessions)} }}")
+        if self.taboos:
+            lines.append(f"\ttaboos = {{ {' '.join(self.taboos)} }}")
+        if self.name_format:
+            lines.append(f"\tname_format = {self.name_format}")
+        for key in COMMON_NAME_KEYS + EXTRA_NAME_KEYS:
+            if self.names[key] or key in COMMON_NAME_KEYS:
+                lines.append(f"\t{key} = {{")
+                lines.extend(name_lines(self.names[key]))
+                lines.append("\t}")
         lines.append("\tethnicities = {")
-        lines.extend([f"\t\t{ethnicity}" for ethnicity in self.ethnicities])
+        lines.extend(f"\t\t{weight} = {ethnicity}" for weight, ethnicity in self.ethnicities)
         lines.append("\t}")
         lines.append(f"\tgraphics = {self.graphics}")
         lines.append("}\n\n")
         return '\n'.join(lines)
 
-def check_for_list(input, key):
-    pattern = '.*\s' + key + '\s*=\s*{([^}]*)}.*'
-    match = re.search(pattern, input, re.DOTALL)
-    if match != None:
-        text = match.group(1).strip()
-        if '#' in text:
-            return remove_commented_lines(text).split()
-        else:
-            return text.split()
-    else:
-        return []
-
-def remove_commented_lines(input):
-    lines = input.splitlines()
-    for i, line in enumerate(lines):
-        if '#' in line:
-            hash_index = line.index('#')
-            lines[i] = line[:hash_index]
-    return '\n'.join(lines)
 
 def name_lines(name_list):
-    grouped_names = {}
+    """Group names onto one line per starting letter, like the vanilla files."""
+    grouped = {}
     for name in name_list:
-        first_letter = name[0]
-        if first_letter not in grouped_names:
-            grouped_names[first_letter] = []
-        grouped_names[first_letter].append(name)
-    return sorted(["\t\t" + ' '.join(x) for x in grouped_names.values()])
+        grouped.setdefault(name[0].upper(), []).append(name)
+    return [f"\t\t{' '.join(grouped[letter])}" for letter in sorted(grouped)]
 
-def get_cultures(culture_files, culture_name_files):
-    culture_name_dict = {}
-    pattern = r'([\w-]+):.*?"(.+?)"'
-    for filename in culture_name_files:
-        with open(filename, 'r', encoding="utf-8") as file:
-            data = file.read()
-            matches = re.finditer(pattern, data)
-            for match in matches:
-                culture_name_dict[match.group(1)] = match.group(2)
-    elements = file_utils.files_to_elements(culture_files)
-    cultures = [Culture(element) for element in elements]
-    for parsed_culture in cultures:
-        if parsed_culture.code in culture_name_dict:
-            parsed_culture.name = culture_name_dict[parsed_culture.code]
+
+def get_cultures(cultures_dir, localization, heritage_groups):
+    """Parse every vanilla culture, attaching its English name and heritage group."""
+    cultures = {}
+    for path in sorted(cultures_dir.glob('*.txt')):
+        block = pdx_parser.parse_file(path)
+        for code, _, value in block.pairs():
+            if isinstance(value, pdx_parser.Block):
+                culture = Culture.from_block(code, value)
+                culture.name = localization.get(code, '')
+                culture.group = heritage_groups.get(culture.heritage, '')
+                cultures[code] = culture
     return cultures

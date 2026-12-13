@@ -1,4 +1,37 @@
-"""Hand-curated data for the diaspora culture generator."""
+"""Hand-curated data for the diaspora culture generator.
+
+Heritage groups are written by their suffix: 'african' means heritage_group_african.
+"""
+
+# Where to look for the game when --game-dir isn't given (the folder that holds `common`).
+DEFAULT_GAME_DIRS = [
+    r"C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game",
+    r"D:\SteamLibrary\steamapps\common\Victoria 3\game",
+    "~/.steam/steam/steamapps/common/Victoria 3/game",
+    "~/Library/Application Support/Steam/steamapps/common/Victoria 3/game",
+]
+
+# Heritage groups that never get diaspora cultures.
+EXCLUDED_HERITAGE_GROUPS = {'heritage_group_promethean'}  # the Halloween event culture
+
+# The heritage trait each group's diaspora cultures get. Groups not listed here get a new
+# trait called heritage_<group>_diaspora, which the generator defines in the mod.
+DIASPORA_HERITAGES = {
+    'african': 'heritage_african_diaspora',  # vanilla, used by afro_american and friends
+}
+
+# Cultures with these heritages don't contribute names to their group's name pool:
+# their names come from a colonial language (afro_american has English names, etc.).
+NAME_POOL_EXCLUDED_HERITAGES = {
+    'heritage_african_diaspora',
+}
+
+# Ethnicity for each group's diaspora cultures. Groups not listed use the ethnicity that is
+# most common among the group's vanilla cultures.
+ETHNICITY_OVERRIDES = {
+    'southeast_asian': 'south_east_asian',
+    'north_asian': 'circumpolar',
+}
 
 # Extra culture sets, by display name -> the culture they are based on.
 ADDITIONAL_CULTURE_SETS = {
@@ -12,15 +45,16 @@ ADDITIONAL_CULTURE_SETS = {
     "Liberian": "afro_american",
     "Haitian": "afro_antillean",
     "Turtle Islander": "iroquoian",
-    "Mongo": "mongo"
+    "Mongo": "mongo",
 }
 
-# Countries placed in a set by hand, by set code.
+# Countries placed in a set by hand, by set code. A code that isn't a set yet but is a culture
+# becomes a set based on that culture.
 ADDITIONAL_ASSIGNMENTS = {
     "indian": ['BHT', 'HND'],
     "indonesian": ['IDN'],
     "chinese": ['CHI', 'HNA', 'AHU', 'ZHI', 'SHN', 'GUI', 'GNG', 'SIH',
-                'SHA', 'XIB', 'TPG', 'LAN', 'FRS', 'YUE'], # All han_chinese cultures
+                'SHA', 'XIB', 'TPG', 'LAN', 'FRS', 'YUE'],  # all han_chinese cultures
     "quebecois": ['QUE'],
     "arab": ['ARA', 'EOT', 'EGY', 'IRQ', 'SYR', 'LEB', 'PAL', 'ABU',
              'HDJ', 'NEJ', 'OMA', 'JAB', 'BHN', 'MAH', 'KAT', 'LAH',
@@ -35,7 +69,7 @@ ADDITIONAL_ASSIGNMENTS = {
                'HAM', 'HAN', 'HES', 'HOL', 'LUB', 'MEC', 'NAS', 'OLD',
                'SAX', 'NGF', 'COB', 'MEI', 'WEI', 'SCW', 'HEK', 'LIP',
                'SCM', 'MST', 'WLD', 'RHE', 'AUS', 'BAD', 'BAV', 'WUR',
-               'SGF', 'HOH', 'SCH', 'HRE', 'RHN'], # Maybe remove HRE
+               'SGF', 'HOH', 'SCH', 'HRE', 'RHN'],  # maybe remove HRE
     "british": ['ENG', 'COL', 'BIC', 'CNW', 'SCO', 'ULS', 'SAF'],
     "scandinavian": ['SWE', 'SCN', 'NOR', 'JAN', 'DEN', 'GRN', 'ICL'],
     "italian": ['LOM', 'LUC', 'MOD', 'PAP', 'PAR', 'SAR', 'TRE', 'TUS',
@@ -46,14 +80,14 @@ ADDITIONAL_ASSIGNMENTS = {
     "ethiopian": ['SHW', 'TGR', 'GJM', 'BGM', 'WLO', 'BRN', 'WLG'],
     "sidama": ['KFA'],
     "brazilian": ['MNG', 'PRA', 'BHI', 'EQT', 'PAU', 'PNI', 'CTR', 'AGJ'],
-    "maghrebi": ['MGB', 'ALD', 'CON', 'MAS', 'MOR', 'TRZ', 'OUA'], # SAH, TUG, AIT are only berber
+    "maghrebi": ['MGB', 'ALD', 'CON', 'MAS', 'MOR', 'TRZ', 'OUA'],  # SAH, TUG, AIT are only berber
     "caribeno": ['DOM'],
     "romanian": ['TRS'],
-    "russian": ["DON"],
-    "czech": ["CZH"],
-    "dutch": ["UNL"],
-    "polish": ["PLC"],
-    "ukrainian": ["GAL"],
+    "russian": ['DON'],
+    "czech": ['CZH'],
+    "dutch": ['UNL'],
+    "polish": ['PLC'],
+    "ukrainian": ['GAL'],
     "siberian": ['SIB', 'FER'],
     "thai": ['CMI'],
     "japanese": ['EZO'],
@@ -76,51 +110,54 @@ ADDITIONAL_ASSIGNMENTS = {
     "tatar": ['IUS'],
     "panjabi": ['BHW'],
     "afghan": ['KAB', 'KAN', 'HER'],
-    "uzbek": ['KUN', 'MAI']
+    "uzbek": ['KUN', 'MAI'],
 }
 
-# Exceptions: [countries, heritage, culture].
+# Exceptions: (countries, heritage group, culture).
 #   countries is a list of tags or a set code (meaning every country in that set).
-#   culture "": those countries get no diaspora culture for the heritage.
-#   culture "x": those countries use the existing culture x for the heritage, already spawned.
+#   culture None: those countries get no diaspora culture for the group.
+#   culture 'x': those countries use the existing culture x for the group, active from the start.
+# Exceptions for specific tags win over set-wide ones.
 EXCEPTIONS = [
-    [['NAL', 'ORA', 'SAF', 'TRN'], "african_heritage", ""],
-    ["russian", "central_asian_heritage", ""],
-    ["north_caucasian", "central_asian_heritage", ""],
-    [['PER', 'CHC', 'CHT', 'BKR', 'CHV', 'MRI', 'MAZ', 'MRD', 'UDM'], "central_asian_heritage", ""],
-    [['YUZ'], "east_asian_heritage", ""],
-    ["tatar", "european_heritage", ""],
-    ["north_caucasian", "european_heritage", ""],
-    [['KLM'], "european_heritage", ""],
-    ["australian", "indigenous_oceanic_heritage", ""],
-    ["afghan", "middle_eastern_heritage", ""],
-    [['ISR', 'ARM', 'CHC'], "middle_eastern_heritage", ""],
-    ["russian", "north_asian_heritage", ""],
-    [['CHI'], "north_asian_heritage", ""],
-    ["afghan", "south_asian_heritage", ""],
-    [['BIC'], "south_asian_heritage", ""],
-    [['LAN', 'DEI'], "southeast_asian_heritage", ""],
-    ["american", "indigenous_american_heritage", ""],
-    ["brazilian", "indigenous_american_heritage", ""],
-    ["canadian", "indigenous_american_heritage", ""],
-    ["caribeno", "indigenous_american_heritage", ""],
-    ["central_american", "indigenous_american_heritage", ""],
-    ["mexican", "indigenous_american_heritage", ""],
-    ["north_andean", "indigenous_american_heritage", ""],
-    ["platinean", "indigenous_american_heritage", ""],
-    ["south_andean", "indigenous_american_heritage", ""],
-    ["west_indian", "indigenous_american_heritage", ""],
-    [['QUE', 'COL', 'LOU', 'FND', 'HAI'], "indigenous_american_heritage", ""],
-    [['ASA'], "european_heritage", "dixie"],
-    [['ASA'], "african_heritage", ""],
-    [['SEQ'], "european_heritage", "dixie"],
-    [['AGJ'], "european_heritage", "brazilian"],
-    [['AGJ'], "african_heritage", ""],
-    [['MKT'], "african_heritage", "afro_caribbean"],
-    [['LOU'], "african_heritage", "afro_antillean"],
-    ["american", "african_heritage", "afro_american"],
-    ["maghrebi", "african_heritage", "haratin"],
-    ["brazilian", "african_heritage", "afro_brazilian"],
-    ["caribeno", "african_heritage", "afro_caribeno"],
-    ["haratin", "middle_eastern_heritage", "bidan"]
+    # Africans in the southern African settler states live in their own homelands
+    (['NAL', 'ORA', 'SAF', 'TRN'], 'african', None),
+    # The peoples of the Russian Empire, the Caucasus and Persia live in their own homelands
+    ('russian', 'central_asian', None),
+    ('russian', 'north_asian', None),
+    ('north_caucasian', 'central_asian', None),
+    ('north_caucasian', 'european', None),
+    (['PER', 'CHC', 'BKR', 'CHV', 'MRI', 'MAZ', 'MRD', 'UDM'], 'central_asian', None),
+    ('tatar', 'european', None),
+    (['KLM'], 'european', None),
+    (['ISR', 'ARM', 'CHC'], 'middle_eastern', None),
+    (['YUZ'], 'east_asian', None),
+    ('afghan', 'middle_eastern', None),
+    ('afghan', 'south_asian', None),
+    (['CHI'], 'north_asian', None),
+    (['BIC'], 'south_asian', None),
+    (['LAN', 'DEI'], 'southeast_asian', None),
+    # Native peoples of the Americas and Oceania live in their own homelands there
+    ('american', 'indigenous_american', None),
+    ('brazilian', 'indigenous_american', None),
+    ('canadian', 'indigenous_american', None),
+    ('caribeno', 'indigenous_american', None),
+    ('central_american', 'indigenous_american', None),
+    ('mexican', 'indigenous_american', None),
+    ('north_andean', 'indigenous_american', None),
+    ('platinean', 'indigenous_american', None),
+    ('south_andean', 'indigenous_american', None),
+    ('west_indian', 'indigenous_american', None),
+    (['QUE', 'COL', 'LOU', 'FND', 'HAI'], 'indigenous_american', None),
+    ('australian', 'indigenous_oceanic', None),
+    # Existing vanilla diaspora cultures
+    (['ASA', 'SEQ'], 'european', 'dixie'),
+    (['AGJ'], 'european', 'brazilian'),
+    (['ASA', 'AGJ'], 'african', None),
+    (['MKT'], 'african', 'afro_caribbean'),
+    (['LOU'], 'african', 'afro_antillean'),
+    ('american', 'african', 'afro_american'),
+    ('brazilian', 'african', 'afro_brazilian'),
+    ('caribeno', 'african', 'afro_caribeno'),
+    ('maghrebi', 'african', 'haratin'),
+    ('haratin', 'middle_eastern', 'bidan'),
 ]
