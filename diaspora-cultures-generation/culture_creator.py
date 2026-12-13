@@ -26,6 +26,10 @@ from heritage import get_heritage_traits, get_heritage_groups
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MOD_DIR = REPO_ROOT / 'diaspora-cultures'
 
+# The game's languages besides English, which get copies of the English localization.
+OTHER_LANGUAGES = ['braz_por', 'french', 'german', 'japanese', 'korean', 'polish', 'russian',
+                   'simp_chinese', 'spanish', 'turkish']
+
 warnings = []
 
 
@@ -40,6 +44,21 @@ def find_game_dir(argument):
         if (path / 'common' / 'cultures').is_dir():
             return path
     sys.exit("Couldn't find the game. Pass --game-dir with the path to Victoria 3's `game` folder.")
+
+
+def copy_localization(mod_dir):
+    """Copy every English localization file of the mod, generated or hand-written, to the
+    other languages. The game shows a missing key as the key itself, so without a copy players
+    of those languages would see american_east_asian instead of East Asian-American."""
+    for path in sorted((mod_dir / 'localization' / 'english').glob('*_l_english.yml')):
+        lines = path.read_text(encoding='utf-8-sig').splitlines()
+        assert lines[0].strip() == 'l_english:', path
+        for language in OTHER_LANGUAGES:
+            text = '\n'.join([f"l_{language}:",
+                              f" # Copied from localization/english/{path.name} by culture_creator.py,",
+                              f" # until there's a translation. Edit the English file, not this one."]
+                             + lines[1:]) + '\n'
+            write_text(mod_dir / 'localization' / language / path.name.replace('_l_english', f'_l_{language}'), text)
 
 
 def get_strategic_regions(game_dir):
@@ -254,6 +273,7 @@ def main():
     }
     for relative_path, text in outputs.items():
         write_text(MOD_DIR / relative_path, text)
+    copy_localization(MOD_DIR)
 
     print(f"{len(culture_sets)} culture sets, {len(generated)} diaspora cultures, "
           f"{len(groups)} heritage groups, {len(new_heritages)} new heritage traits")

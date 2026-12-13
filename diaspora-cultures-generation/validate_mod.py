@@ -175,6 +175,17 @@ for g in set(re.findall(r'heritage_group_(\w+)', expanded)):
     if f'heritage_group_{g}' not in trait_groups and '$' not in g:
         err(f"unknown heritage group heritage_group_{g}")
 
+# 7b. every language has every key the English localization has
+english_keys = set(loc_keys(MOD / 'localization/english'))
+for folder in sorted(p for p in (MOD / 'localization').iterdir() if p.is_dir() and p.name != 'english'):
+    missing = english_keys - set(loc_keys(folder))
+    if missing:
+        err(f"localization/{folder.name} lacks {len(missing)} keys, such as {sorted(missing)[0]}")
+    for path in folder.glob('*.yml'):
+        first = path.read_text(encoding='utf-8-sig').splitlines()[0].strip()
+        if first != f'l_{folder.name}:' or not path.name.endswith(f'_l_{folder.name}.yml'):
+            err(f"{path.name} doesn't declare {folder.name}")
+
 # 7. event loc
 ev = (MOD / 'events/diaspora/diaspora_spawning.txt').read_text(encoding='utf-8-sig')
 for key in re.findall(r'(?:title|desc|flavor|name) = ([\w.]+)', ev):
