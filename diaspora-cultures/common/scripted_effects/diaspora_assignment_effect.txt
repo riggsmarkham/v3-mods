@@ -1125,8 +1125,8 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_south_asian value = cu:greek_south_asian }
 		set_variable = { name = diaspora_southeast_asian value = cu:greek_southeast_asian }
 	}
-	else_if = { # griqua: PHL
-		limit = { c:PHL ?= this }
+	else_if = { # griqua: PHL WBL
+		limit = { OR = { c:PHL ?= this c:WBL ?= this } }
 		set_variable = { name = diaspora_central_asian value = cu:griqua_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:griqua_east_asian }
 		set_variable = { name = diaspora_european value = cu:griqua_european }
@@ -1457,18 +1457,6 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:kho_indigenous_oceanic }
 		set_variable = { name = diaspora_north_asian value = cu:kho_north_asian }
 		set_variable = { name = diaspora_southeast_asian value = cu:kho_southeast_asian }
-	}
-	else_if = { # khoisan: WBL
-		limit = { c:WBL ?= this }
-		set_variable = { name = diaspora_central_asian value = cu:khoisan_central_asian }
-		set_variable = { name = diaspora_east_asian value = cu:khoisan_east_asian }
-		set_variable = { name = diaspora_european value = cu:khoisan_european }
-		set_variable = { name = diaspora_indigenous_american value = cu:khoisan_indigenous_american }
-		set_variable = { name = diaspora_indigenous_oceanic value = cu:khoisan_indigenous_oceanic }
-		set_variable = { name = diaspora_middle_eastern value = cu:khoisan_middle_eastern }
-		set_variable = { name = diaspora_north_asian value = cu:khoisan_north_asian }
-		set_variable = { name = diaspora_south_asian value = cu:khoisan_south_asian }
-		set_variable = { name = diaspora_southeast_asian value = cu:khoisan_southeast_asian }
 	}
 	else_if = { # kirgiz: KOK KYR
 		limit = { OR = { c:KOK ?= this c:KYR ?= this } }

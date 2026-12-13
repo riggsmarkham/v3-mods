@@ -37262,7 +37262,7 @@ greek_southeast_asian = { # Southeast Asian-Greek (BYZ CRE CYP GRE ION)
 	graphics = balkan
 }
 
-griqua_central_asian = { # Central Asian-Griqua (PHL)
+griqua_central_asian = { # Central Asian-Griqua (PHL WBL)
 	color = hsv{ 0.78 0.11 0.27 }
 	religion = protestant
 	heritage = heritage_central_asian_diaspora
@@ -37316,7 +37316,7 @@ griqua_central_asian = { # Central Asian-Griqua (PHL)
 	graphics = european
 }
 
-griqua_east_asian = { # East Asian-Griqua (PHL)
+griqua_east_asian = { # East Asian-Griqua (PHL WBL)
 	color = hsv{ 0.47 0.77 0.56 }
 	religion = protestant
 	heritage = heritage_east_asian_diaspora
@@ -37385,7 +37385,7 @@ griqua_east_asian = { # East Asian-Griqua (PHL)
 	graphics = european
 }
 
-griqua_european = { # European-Griqua (PHL)
+griqua_european = { # European-Griqua (PHL WBL)
 	color = hsv{ 0.51 0.02 0.20 }
 	religion = protestant
 	heritage = heritage_european_diaspora
@@ -37451,7 +37451,7 @@ griqua_european = { # European-Griqua (PHL)
 	graphics = european
 }
 
-griqua_indigenous_american = { # Indigenous American-Griqua (PHL)
+griqua_indigenous_american = { # Indigenous American-Griqua (PHL WBL)
 	color = hsv{ 0.79 0.63 0.69 }
 	religion = protestant
 	heritage = heritage_indigenous_american_diaspora
@@ -37520,7 +37520,7 @@ griqua_indigenous_american = { # Indigenous American-Griqua (PHL)
 	graphics = european
 }
 
-griqua_indigenous_oceanic = { # Indigenous Oceanic-Griqua (PHL)
+griqua_indigenous_oceanic = { # Indigenous Oceanic-Griqua (PHL WBL)
 	color = hsv{ 0.90 0.11 0.17 }
 	religion = protestant
 	heritage = heritage_indigenous_oceanic_diaspora
@@ -37587,7 +37587,7 @@ griqua_indigenous_oceanic = { # Indigenous Oceanic-Griqua (PHL)
 	graphics = european
 }
 
-griqua_middle_eastern = { # Middle Eastern-Griqua (PHL)
+griqua_middle_eastern = { # Middle Eastern-Griqua (PHL WBL)
 	color = hsv{ 0.89 0.24 0.44 }
 	religion = protestant
 	heritage = heritage_middle_eastern_diaspora
@@ -37656,7 +37656,7 @@ griqua_middle_eastern = { # Middle Eastern-Griqua (PHL)
 	graphics = european
 }
 
-griqua_north_asian = { # North Asian-Griqua (PHL)
+griqua_north_asian = { # North Asian-Griqua (PHL WBL)
 	color = hsv{ 0.30 0.31 0.54 }
 	religion = protestant
 	heritage = heritage_north_asian_diaspora
@@ -37722,7 +37722,7 @@ griqua_north_asian = { # North Asian-Griqua (PHL)
 	graphics = european
 }
 
-griqua_south_asian = { # South Asian-Griqua (PHL)
+griqua_south_asian = { # South Asian-Griqua (PHL WBL)
 	color = hsv{ 0.18 0.32 0.90 }
 	religion = protestant
 	heritage = heritage_south_asian_diaspora
@@ -37792,7 +37792,7 @@ griqua_south_asian = { # South Asian-Griqua (PHL)
 	graphics = european
 }
 
-griqua_southeast_asian = { # Southeast Asian-Griqua (PHL)
+griqua_southeast_asian = { # Southeast Asian-Griqua (PHL WBL)
 	color = hsv{ 0.72 0.83 0.53 }
 	religion = protestant
 	heritage = heritage_southeast_asian_diaspora
@@ -49858,349 +49858,6 @@ kho_southeast_asian = { # Southeast Asian-Chitrali (CHT KAF)
 		1 = south_east_asian
 	}
 	graphics = arabic
-}
-
-khoisan_central_asian = { # Central Asian-Khoisan (WBL)
-	color = hsv{ 0.35 0.15 0.45 }
-	religion = animist
-	heritage = heritage_central_asian_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Autshumato
-		Gaob
-		Hab Hakim Husayin
-		Izzat
-		Kenisary Khaub
-		Murat Musa
-		Na-khom Naresib
-		O-Naib
-		Timur Tolshan
-		Xamseb
-	}
-	female_common_first_names = {
-		Kamboi Kanuni
-		Nargiz
-		Yulduz
-	}
-	common_last_names = {
-		Boryak
-		Hamab
-		Keshtmand Khomaa Kutebar_uli
-		Nakhomab
-		Oasmab
-		Qambari
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-khoisan_east_asian = { # East Asian-Khoisan (WBL)
-	color = hsv{ 0.13 0.53 0.72 }
-	religion = animist
-	heritage = heritage_east_asian_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Autshumato
-		Chamba
-		Gabeb Gaob
-		Hab Hanab
-		Jeong
-		Khomab
-		Liao
-		Mipham
-		Na-khom
-		Oasib
-		Qin
-		TarU_ Taruhito Tsepon
-	}
-	female_common_first_names = {
-		Akew
-		Kamboi Krotoa
-		Magushii
-	}
-	common_last_names = {
-		Im
-		Khaumab
-		Lyfoung
-		Manassee
-		O-Naimab Oasmab
-		Thao Tian
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-khoisan_european = { # European-Khoisan (WBL)
-	color = hsv{ 1.00 0.56 0.19 }
-	religion = animist
-	heritage = heritage_european_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Azamat
-		Bartolomeu
-		Carl_GO_ran Carlu Cleto
-		Gaob Grigore Gudmund
-		Hab Hanab
-		Na-khom Nanseb Naresib
-		Oasib
-		Tivadar
-		Xamseb
-	}
-	female_common_first_names = {
-		Arlevia
-		Berenice
-		Inaviposa
-		Krotoa
-	}
-	common_last_names = {
-		Gamab
-		Hamab
-		Moreira
-		O-Naimab Oasmab
-		PflU_ger
-		Smorenburg Sobrier
-	}
-	ethnicities = {
-		1 = caucasian
-	}
-	graphics = african
-}
-
-khoisan_indigenous_american = { # Indigenous American-Khoisan (WBL)
-	color = hsv{ 0.70 0.14 0.86 }
-	religion = animist
-	heritage = heritage_indigenous_american_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Aruseb
-		Elias
-		Khaub Khomab
-		Macario
-		Nana Nanseb Naresib
-		O-Naib Oasib
-		Segundo Shemanetoo Solomon
-		Tahlonteeskee
-		Virgil
-		Xamseb
-	}
-	female_common_first_names = {
-		Kanuni
-		Martha Maxima
-		Penehupifo
-	}
-	common_last_names = {
-		Awiakta
-		Gamab
-		Hamab
-		Khomaa Kohkophapi
-		Nakhomab
-		Orr
-		Vann
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-khoisan_indigenous_oceanic = { # Indigenous Oceanic-Khoisan (WBL)
-	color = hsv{ 0.21 0.40 0.58 }
-	religion = animist
-	heritage = heritage_indigenous_oceanic_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Aruseb
-		Gabeb Gaob Gorakhab
-		Hugo
-		Lubati
-		Midgegooroo
-		Nanseb Naresib
-		Oasib
-		Paulo
-		Te_Ata-i Ti-Abel Ti-Quatchium Tsawub
-		_Anederea
-	}
-	female_common_first_names = {
-		Ahia
-		Inaviposa
-		Miriama
-		Penehupifo
-	}
-	common_last_names = {
-		Binoka
-		Gamab
-		Hanamab Hortense
-		Khomaa
-		Manassee
-		Piianaia
-		Vendegou
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-khoisan_middle_eastern = { # Middle Eastern-Khoisan (WBL)
-	color = hsv{ 0.13 0.43 0.90 }
-	religion = animist
-	heritage = heritage_middle_eastern_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Abd_Allah Akif Aruseb
-		Eli Emmanuel
-		Gaob
-		Hisham Husrev
-		Khomab
-		Malamah
-		Nanseb Naresib
-		O-Naib Oasib
-		Tamim
-		Xamseb
-	}
-	female_common_first_names = {
-		Beatrice
-		Kanuni Krotoa
-		Nadia
-	}
-	common_last_names = {
-		Babajan Barak
-		Gamab
-		Hanamab
-		Javed
-		Khaumab
-		O-Naimab
-		Rokni
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-khoisan_north_asian = { # North Asian-Khoisan (WBL)
-	color = hsv{ 0.16 0.24 0.12 }
-	religion = animist
-	heritage = heritage_north_asian_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Agvan Apniainu
-		Batozhargal
-		Gabeb Galsan Gorakhab
-		Hanab
-		Mingzhu
-		Na-khom Nanseb Naresib
-		O-Naib Otgonbayar
-		Peljidiin
-		Songgotu
-		Xamseb
-	}
-	female_common_first_names = {
-		Choduraa
-		Inaviposa
-		Kamboi Khertek
-	}
-	common_last_names = {
-		Dorzhiev
-		Hamab Hanamab
-		Jamyan
-		Kuvezin
-		Manassee
-		Oasmab
-		Zhigzhitov
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-khoisan_south_asian = { # South Asian-Khoisan (WBL)
-	color = hsv{ 0.41 0.75 0.87 }
-	religion = animist
-	heritage = heritage_south_asian_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Aliya Autshumato
-		Bhimsen
-		Deshraj Dhekial
-		Gabeb Gaob
-		Hab
-		Maharshi Moolam
-		Naresib
-		O-Naib Oasib
-		Rajesh Ranjit
-		Tsawub
-	}
-	female_common_first_names = {
-		Inaviposa
-		Krishna Krotoa
-		Syeda
-	}
-	common_last_names = {
-		Gamab
-		Khomaa
-		Nakhomab
-		Oasmab
-		Parvin
-		Raya
-		Solangi
-		Upreti
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-khoisan_southeast_asian = { # Southeast Asian-Khoisan (WBL)
-	color = hsv{ 0.12 0.04 0.71 }
-	religion = animist
-	heritage = heritage_southeast_asian_diaspora
-	language = language_khoisan
-	traditions = { }
-	male_common_first_names = {
-		Be
-		Darchhawna
-		Gaob Gorakhab
-		Hab Hanab Hipolito
-		Kabait
-		Mangigin Muhammad_Makakwa
-		Nanseb Naresib
-		O-Naib Oasib
-		QuintI_n
-		Shahabud_Din
-	}
-	female_common_first_names = {
-		Josefa
-		Krotoa
-		Made
-		Penehupifo
-	}
-	common_last_names = {
-		Bunye
-		Dimayuga Doon
-		Hamab Hanamab
-		Khaumab
-		Manassee
-		Ompad
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
 }
 
 kirgiz_african = { # African-Kyrgyz (KOK KYR)
