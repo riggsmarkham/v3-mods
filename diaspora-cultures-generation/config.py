@@ -56,7 +56,6 @@ NATIONS = {
     "Chinese": ['han', 'hakka', 'min', 'yue'],  # the Chinese formable lists only Han and Manchu
     "Ethiopian": ['amhara', 'oromo', 'tigray'],  # three languages
     "Brazilian": ['brazilian', 'paulista', 'sulista', 'nordestino', 'amazonic'],  # no formable lists the regional cultures
-    "Arab": ['bedouin', 'mashriqi', 'misri', 'yemenite'],  # the Arab formable, but based on bedouin
     "Afghan": ['pashtun'],
     "Canadian": ['anglo_canadian'],
     "Québécois": ['franco_canadian'],
@@ -87,6 +86,7 @@ ADDITIONAL_CULTURE_SETS = {
     "Indonesian": "javan",
     "Turtle Islander": "iroquoian",
     "Siberian": "yakut",  # 1.15 removed the generic siberian culture
+    "Arab": "bedouin",  # the Arab formable's set, based on mashriqi otherwise
 }
 
 # Countries placed in a set by hand, by set code, where the rules above put them elsewhere. A
