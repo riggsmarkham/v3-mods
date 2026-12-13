@@ -1,0 +1,26 @@
+﻿# In all of these, root is the country whose diaspora cultures are being handled.
+
+# State scope. The states where diaspora communities form: the country's incorporated
+# states that are homelands of its primary cultures.
+diaspora_state_hosts_diaspora = {
+	is_incorporated = yes
+	is_homeland_of_country_cultures = root
+}
+
+# Pop scope. Can this pop assimilate into a diaspora culture? Not if its culture is primary,
+# or shares a heritage group with a primary culture (vanilla assimilation handles those),
+# or if the pop lives in one of its own culture's homelands.
+diaspora_pop_can_assimilate = {
+	pop_has_primary_culture = no
+	culture = {
+		NOT = { shares_heritage_trait_group_with_any_primary_culture = root }
+		NOT = { has_homeland = prev.state }
+	}
+}
+
+# Country scope. Is the diaspora culture for heritage group $GROUP$ active in this country?
+# It stops being active if the country is reassigned a different culture for the group.
+diaspora_group_is_active = {
+	has_variable = diaspora_$GROUP$
+	var:diaspora_$GROUP$_active ?= var:diaspora_$GROUP$
+}

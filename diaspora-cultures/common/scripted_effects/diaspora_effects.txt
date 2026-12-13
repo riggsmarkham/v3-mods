@@ -1,19 +1,40 @@
-﻿diaspora_assimilation = {
-    every_scope_pop = {
-        limit = {
-            culture = {
-                has_discrimination_trait = $DIASPORA_HERITAGE$
-                NOT = { has_homeland = prev.state }
-            }
-            $DIASPORA_CULTURE$ ?= {
-                NOT = { this = prev.culture }
-                has_homeland = prev.state
-            }
-            state = { is_incorporated = yes }
-        }
-        change_pop_culture = {
-            target = $DIASPORA_CULTURE$
-            value = assimilation_ratio
-        }
-    }
+﻿# How it fits together
+#
+# Every country has a diaspora culture picked for each heritage group, in country variables
+# named diaspora_<group> (set by the generated diaspora_assign_cultures). A diaspora culture
+# shares its country's language and traditions but keeps the immigrants' heritage group:
+# East Asian immigrants to the USA become East Asian-American, not Yankee.
+#
+# The defines file stops vanilla assimilation from crossing heritage groups. Once a group's
+# diaspora culture is active (diaspora_<group>_active), that group's immigrants assimilate
+# into it month by month.
+#
+# In all of these, root is the country.
+
+# Country scope. Monthly.
+diaspora_monthly_assimilation = {
+	if = {
+		limit = { diaspora_has_any_active_group = yes }
+		every_scope_state = {
+			limit = { diaspora_state_hosts_diaspora = yes }
+			every_scope_pop = {
+				limit = { diaspora_pop_can_assimilate = yes }
+				diaspora_assimilate_pop = yes
+			}
+		}
+	}
+}
+
+# Pop scope. Moves some of the pop into its heritage group's diaspora culture, if that is active.
+diaspora_assimilate_pop_into_group = {
+	if = {
+		limit = {
+			root = { diaspora_group_is_active = { GROUP = $GROUP$ } }
+			NOT = { culture = root.var:diaspora_$GROUP$ }
+		}
+		change_pop_culture = {
+			target = root.var:diaspora_$GROUP$
+			value = diaspora_assimilation_rate
+		}
+	}
 }

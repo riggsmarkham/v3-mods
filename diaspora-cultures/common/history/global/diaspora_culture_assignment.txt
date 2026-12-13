@@ -1,5 +1,5 @@
 ﻿GLOBAL = {
-    every_country = {
-        set_diaspora_cultures = yes
-    }
+	every_country = {
+		diaspora_assign_cultures = yes
+	}
 }

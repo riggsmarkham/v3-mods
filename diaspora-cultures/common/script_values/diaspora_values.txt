@@ -1,12 +1,18 @@
-﻿assimilation_ratio = {
-    if = {
-        limit = { is_pop_type = slaves }
-        add = 0.01
-    } else_if = {
-        limit = { owner.has_institution = institution_schools }
-        add = 0.002
-        multiply  = owner.institution:institution_schools.investment
-    } else = {
-        add = 0.001
-    }
+﻿# Tuning
+diaspora_slave_assimilation_mult = 5	# enslaved people lose their original culture this much faster
+
+# Pop scope. The share of the pop that assimilates into its diaspora culture each month:
+# vanilla's assimilation rate, scaled by the state's assimilation modifiers (laws, decrees,
+# institutions), like vanilla assimilation.
+diaspora_assimilation_rate = {
+	value = define:NPops|ASSIMILATION_RATE
+	multiply = {
+		value = 1
+		add = state.modifier:state_assimilation_mult
+		min = 0
+	}
+	if = {
+		limit = { is_pop_type = slaves }
+		multiply = diaspora_slave_assimilation_mult
+	}
 }

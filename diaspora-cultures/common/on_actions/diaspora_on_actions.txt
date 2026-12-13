@@ -1,114 +1,13 @@
-﻿# Hooked in through an on_actions list: vanilla's on_monthly_pulse_country already has an
-# effect block, and a second effect block on the same on_action conflicts with it.
+﻿# Hooked in through on_actions lists: vanilla's pulses already have effect blocks,
+# and a second effect block on the same on_action conflicts with them.
+
 on_monthly_pulse_country = {
-    on_actions = { diaspora_on_monthly_pulse_country }
+	on_actions = { diaspora_on_monthly_pulse_country }
 }
 
 # Root = Country
 diaspora_on_monthly_pulse_country = {
-    events = {
-        diaspora_spawning.1
-    }
 	effect = {
-        if = {
-            limit = {
-				has_variable = indigenous_american_diaspora_spawned
-                has_variable = indigenous_american_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = indigenous_american_heritage
-                DIASPORA_CULTURE = root.var:indigenous_american_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = southeast_asian_diaspora_spawned
-                has_variable = southeast_asian_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = southeast_asian_heritage
-                DIASPORA_CULTURE = root.var:southeast_asian_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = indigenous_oceanic_diaspora_spawned
-                has_variable = indigenous_oceanic_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = indigenous_oceanic_heritage
-                DIASPORA_CULTURE = root.var:indigenous_oceanic_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = european_diaspora_spawned
-                has_variable = european_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = european_heritage
-                DIASPORA_CULTURE = root.var:european_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = south_asian_diaspora_spawned
-                has_variable = south_asian_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = south_asian_heritage
-                DIASPORA_CULTURE = root.var:south_asian_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = african_diaspora_spawned
-                has_variable = african_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = african_heritage
-                DIASPORA_CULTURE = root.var:african_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = east_asian_diaspora_spawned
-                has_variable = east_asian_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = east_asian_heritage
-                DIASPORA_CULTURE = root.var:east_asian_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = north_asian_diaspora_spawned
-                has_variable = north_asian_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = north_asian_heritage
-                DIASPORA_CULTURE = root.var:north_asian_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = middle_eastern_diaspora_spawned
-                has_variable = middle_eastern_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = middle_eastern_heritage
-                DIASPORA_CULTURE = root.var:middle_eastern_diaspora_culture
-            }
-        }
-        if = {
-            limit = {
-				has_variable = central_asian_diaspora_spawned
-                has_variable = central_asian_diaspora_culture
-            }
-            diaspora_assimilation = {
-                DIASPORA_HERITAGE = central_asian_heritage
-                DIASPORA_CULTURE = root.var:central_asian_diaspora_culture
-            }
-        }
+		diaspora_monthly_assimilation = yes
 	}
 }
