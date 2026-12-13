@@ -56,6 +56,7 @@ SETTLER_HOMELANDS = {
     'australian': ['region_oceania'],  # heritage_british
     'british': ['region_la_plata'],    # the Falklands
     'russian': ['region_siberia', 'region_northeast_asia'],
+    'pathan': ['region_north_india'],  # the Rohilla, Pashtuns settled in India
 }
 
 # Nations: cultures whose countries all share one culture set, by display name -> cultures
