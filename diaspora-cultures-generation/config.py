@@ -11,8 +11,7 @@ DEFAULT_GAME_DIRS = [
     "~/Library/Application Support/Steam/steamapps/common/Victoria 3/game",
 ]
 
-# Country types that never receive immigrant communities worth a diaspora culture.
-EXCLUDED_COUNTRY_TYPES = {'decentralized'}
+# ===== Which pops count as immigrants =========================================================
 
 # Cultures with these heritages never assimilate into a diaspora culture, and don't count toward
 # one. A heritage group made up only of such cultures gets no diaspora cultures of its own, and
@@ -45,6 +44,11 @@ SETTLER_HOMELANDS = {
     'russian': ['region_siberia', 'region_northeast_asia'],
     'pathan': ['region_north_india'],  # the Rohilla, Pashtuns settled in India
 }
+
+# ===== Which countries share a culture set ====================================================
+
+# Country types that never receive immigrant communities worth a diaspora culture.
+EXCLUDED_COUNTRY_TYPES = {'decentralized'}
 
 # Nations: cultures whose countries all share one culture set, by display name -> cultures
 # (the first is the set's source culture). A country joins a nation's set if all its primary
@@ -111,6 +115,8 @@ ADDITIONAL_ASSIGNMENTS = {
     "mande": ['BRG'],
     "lacustrine_bantu": ['KRG'],
 }
+
+# ===== Which culture a set uses for each heritage group =======================================
 
 # Sets built on a culture with one of these heritages use, for each heritage group, the vanilla
 # culture with that group's diaspora heritage that speaks their language, if there is exactly one:
