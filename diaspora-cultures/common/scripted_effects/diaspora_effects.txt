@@ -6,8 +6,9 @@
 # East Asian immigrants to the USA become East Asian-American, not Yankee.
 #
 # The defines file stops vanilla assimilation from crossing heritage groups. Once a group's
-# diaspora culture is active (diaspora_<group>_active), that group's immigrants assimilate
-# into it month by month.
+# community in a country is big enough, its diaspora culture becomes active
+# (diaspora_<group>_active), gets homelands in the country's core states, and from then on
+# that group's immigrants assimilate into it month by month.
 #
 # In all of these, root is the country.
 
@@ -36,5 +37,74 @@ diaspora_assimilate_pop_into_group = {
 			target = root.var:diaspora_$GROUP$
 			value = diaspora_assimilation_rate
 		}
+	}
+}
+
+# Country scope. Yearly. Refreshes the culture choices (the country may have changed tag or
+# primary cultures, or be new), then spawns or updates each group's diaspora culture.
+diaspora_yearly_update = {
+	diaspora_assign_cultures = yes
+	diaspora_update_all_groups = yes
+}
+
+# Country scope.
+diaspora_update_group = {
+	if = {
+		limit = { diaspora_group_is_active = { GROUP = $GROUP$ } }
+		# existing vanilla cultures (afro_american and the like) keep their own homelands
+		if = {
+			limit = { NOT = { has_variable = diaspora_$GROUP$_existing } }
+			diaspora_sync_homelands = { GROUP = $GROUP$ }
+		}
+	}
+	else_if = {
+		limit = { diaspora_group_should_spawn = { GROUP = $GROUP$ } }
+		diaspora_spawn_group = { GROUP = $GROUP$ }
+	}
+}
+
+# Country scope. The diaspora culture for $GROUP$ appears: it becomes active, gets its
+# homelands, and part of the community joins it straight away.
+diaspora_spawn_group = {
+	set_variable = { name = diaspora_$GROUP$_active value = var:diaspora_$GROUP$ }
+	diaspora_sync_homelands = { GROUP = $GROUP$ }
+	every_scope_state = {
+		limit = { diaspora_state_hosts_diaspora = yes }
+		every_scope_pop = {
+			limit = {
+				diaspora_pop_can_assimilate = yes
+				culture = { has_discrimination_trait_group = heritage_group_$GROUP$ }
+			}
+			change_pop_culture = {
+				target = root.var:diaspora_$GROUP$
+				value = diaspora_spawn_seed_fraction
+			}
+		}
+	}
+	if = {
+		limit = { is_player = yes }
+		var:diaspora_$GROUP$ = { save_scope_as = diaspora_culture }
+		trigger_event = { id = diaspora_spawning.1 popup = yes }
+	}
+}
+
+# Country scope. Makes the diaspora culture for $GROUP$ a homeland culture of every state
+# it should be, in this country, and removes it from this country's states that no longer
+# qualify and where none of its people live.
+diaspora_sync_homelands = {
+	every_scope_state = {
+		limit = {
+			diaspora_state_hosts_diaspora = yes
+			NOT = { state_region = { is_homeland = root.var:diaspora_$GROUP$ } }
+		}
+		state_region = { add_homeland = root.var:diaspora_$GROUP$ }
+	}
+	every_scope_state = {
+		limit = {
+			NOT = { diaspora_state_hosts_diaspora = yes }
+			state_region = { is_homeland = root.var:diaspora_$GROUP$ }
+			NOT = { any_scope_pop = { culture = root.var:diaspora_$GROUP$ } }
+		}
+		state_region = { remove_homeland = root.var:diaspora_$GROUP$ }
 	}
 }

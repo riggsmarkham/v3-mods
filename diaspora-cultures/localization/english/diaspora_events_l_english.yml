@@ -1,5 +1,5 @@
 ﻿l_english:
- diaspora_spawning.1.t: "Diaspora culture"
- diaspora_spawning.1.d: "The Indigenous American-American culture has spawned."
- diaspora_spawning.1.a: "We welcome them..."
- diaspora_spawning.1.f: "Placeholder 1"
+ diaspora_spawning.1.t: "The [SCOPE.sCulture('diaspora_culture').GetName] Community"
+ diaspora_spawning.1.d: "Across [ROOT.GetCountry.GetName], families who came from distant lands have put down roots. Their children speak our language and keep our customs, yet they have not forgotten where their parents came from. A new identity has taken shape among them: [SCOPE.sCulture('diaspora_culture').GetName]. From now on, newcomers of their heritage will gradually join this community."
+ diaspora_spawning.1.f: "\"My grandmother still sings the old songs. I sing them too, only in a different language.\""
+ diaspora_spawning.1.a: "They are part of our story now."

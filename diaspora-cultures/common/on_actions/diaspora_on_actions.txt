@@ -5,9 +5,20 @@ on_monthly_pulse_country = {
 	on_actions = { diaspora_on_monthly_pulse_country }
 }
 
+on_yearly_pulse_country = {
+	on_actions = { diaspora_on_yearly_pulse_country }
+}
+
 # Root = Country
 diaspora_on_monthly_pulse_country = {
 	effect = {
 		diaspora_monthly_assimilation = yes
+	}
+}
+
+# Root = Country
+diaspora_on_yearly_pulse_country = {
+	effect = {
+		diaspora_yearly_update = yes
 	}
 }

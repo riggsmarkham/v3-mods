@@ -24,3 +24,20 @@ diaspora_group_is_active = {
 	has_variable = diaspora_$GROUP$
 	var:diaspora_$GROUP$_active ?= var:diaspora_$GROUP$
 }
+
+# Country scope. Has a community of heritage group $GROUP$ grown big enough for its
+# diaspora culture to appear? It needs eligible pops in at least two host states, and
+# diaspora_spawn_min_population people in total.
+diaspora_group_should_spawn = {
+	has_variable = diaspora_$GROUP$
+	NOT = { diaspora_group_is_active = { GROUP = $GROUP$ } }
+	any_scope_state = {
+		count >= 2
+		diaspora_state_hosts_diaspora = yes
+		any_scope_pop = {
+			diaspora_pop_can_assimilate = yes
+			culture = { has_discrimination_trait_group = heritage_group_$GROUP$ }
+		}
+	}
+	diaspora_eligible_population_$GROUP$ >= diaspora_spawn_min_population
+}
