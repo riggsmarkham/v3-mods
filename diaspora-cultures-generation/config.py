@@ -155,6 +155,4 @@ EXCEPTIONS = [
     (['ASA', 'SEQ'], 'european', 'dixie'),
     (['AGJ'], 'european', 'brazilian'),
     ('american', 'african', 'afro_american'),
-    ('brazilian', 'african', 'afro_brazilian'),
-    ('caribeno', 'african', 'afro_caribeno'),
 ]
