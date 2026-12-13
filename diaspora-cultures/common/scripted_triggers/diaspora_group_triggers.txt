@@ -37,6 +37,7 @@ diaspora_has_active_culture = {
 diaspora_keeps_own_culture = {
 	OR = {
 		has_discrimination_trait = heritage_ashkenazi
+		has_discrimination_trait = heritage_promethean
 		has_discrimination_trait = heritage_sephardic
 	}
 }
