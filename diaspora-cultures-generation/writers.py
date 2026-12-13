@@ -139,23 +139,30 @@ def group_triggers_file(groups):
 
 
 def group_values_file(groups):
-    """One script value per group: the number of people who would assimilate into that
-    group's diaspora culture. Script values can't take parameters, so they're generated."""
+    """Script values per group: the number of people who would assimilate into that
+    group's diaspora culture, in one state and in the whole country. Script values can't
+    take parameters, so they're generated."""
     parts = [GENERATED_HEADER]
     for g in groups:
         parts.append(
+            f"# State scope, root = its country. People of the {g.name} heritage group in this state\n"
+            f"# who could assimilate.\n"
+            f"diaspora_state_eligible_population_{g.suffix} = {{\n"
+            f"\tvalue = 0\n"
+            f"\tevery_scope_pop = {{\n"
+            f"\t\tlimit = {{\n"
+            f"\t\t\tdiaspora_pop_can_assimilate = yes\n"
+            f"\t\t\tculture = {{ has_discrimination_trait_group = {g.code} }}\n"
+            f"\t\t}}\n"
+            f"\t\tadd = total_size\n"
+            f"\t}}\n"
+            f"}}\n\n"
             f"# Country scope. People of the {g.name} heritage group who could assimilate here.\n"
             f"diaspora_eligible_population_{g.suffix} = {{\n"
             f"\tvalue = 0\n"
             f"\tevery_scope_state = {{\n"
             f"\t\tlimit = {{ diaspora_state_hosts_diaspora = yes }}\n"
-            f"\t\tevery_scope_pop = {{\n"
-            f"\t\t\tlimit = {{\n"
-            f"\t\t\t\tdiaspora_pop_can_assimilate = yes\n"
-            f"\t\t\t\tculture = {{ has_discrimination_trait_group = {g.code} }}\n"
-            f"\t\t\t}}\n"
-            f"\t\t\tadd = total_size\n"
-            f"\t\t}}\n"
+            f"\t\tadd = diaspora_state_eligible_population_{g.suffix}\n"
             f"\t}}\n"
             f"}}\n\n")
     return ''.join(parts)
