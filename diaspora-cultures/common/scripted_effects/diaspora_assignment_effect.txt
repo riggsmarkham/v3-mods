@@ -3024,15 +3024,16 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_south_asian value = cu:liberian_south_asian }
 		set_variable = { name = diaspora_southeast_asian value = cu:liberian_southeast_asian }
 	}
-	else_if = { # louisianian, for any other country with afro_antillean as a primary culture
+	else_if = { # haitian, for any other country with afro_antillean as a primary culture
 		limit = { country_has_primary_culture = cu:afro_antillean }
-		set_variable = { name = diaspora_central_asian value = cu:louisianian_central_asian }
-		set_variable = { name = diaspora_east_asian value = cu:louisianian_east_asian }
-		set_variable = { name = diaspora_indigenous_oceanic value = cu:louisianian_indigenous_oceanic }
-		set_variable = { name = diaspora_middle_eastern value = cu:louisianian_middle_eastern }
-		set_variable = { name = diaspora_north_asian value = cu:louisianian_north_asian }
-		set_variable = { name = diaspora_south_asian value = cu:louisianian_south_asian }
-		set_variable = { name = diaspora_southeast_asian value = cu:louisianian_southeast_asian }
+		set_variable = { name = diaspora_central_asian value = cu:haitian_central_asian }
+		set_variable = { name = diaspora_east_asian value = cu:haitian_east_asian }
+		set_variable = { name = diaspora_european value = cu:haitian_european }
+		set_variable = { name = diaspora_indigenous_oceanic value = cu:haitian_indigenous_oceanic }
+		set_variable = { name = diaspora_middle_eastern value = cu:haitian_middle_eastern }
+		set_variable = { name = diaspora_north_asian value = cu:haitian_north_asian }
+		set_variable = { name = diaspora_south_asian value = cu:haitian_south_asian }
+		set_variable = { name = diaspora_southeast_asian value = cu:haitian_southeast_asian }
 	}
 	else_if = { # brazilian, for any other country with afro_brazilian as a primary culture
 		limit = { country_has_primary_culture = cu:afro_brazilian }
@@ -4016,16 +4017,17 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_south_asian value = cu:georgian_south_asian }
 		set_variable = { name = diaspora_southeast_asian value = cu:georgian_southeast_asian }
 	}
-	else_if = { # indian, for any other country with gondi as a primary culture
+	else_if = { # bastar, for any other country with gondi as a primary culture
 		limit = { country_has_primary_culture = cu:gondi }
-		set_variable = { name = diaspora_african value = cu:indian_african }
-		set_variable = { name = diaspora_central_asian value = cu:indian_central_asian }
-		set_variable = { name = diaspora_east_asian value = cu:indian_east_asian }
-		set_variable = { name = diaspora_european value = cu:indian_european }
-		set_variable = { name = diaspora_indigenous_american value = cu:indian_indigenous_american }
-		set_variable = { name = diaspora_indigenous_oceanic value = cu:indian_indigenous_oceanic }
-		set_variable = { name = diaspora_north_asian value = cu:indian_north_asian }
-		set_variable = { name = diaspora_southeast_asian value = cu:indian_southeast_asian }
+		set_variable = { name = diaspora_african value = cu:bastar_african }
+		set_variable = { name = diaspora_central_asian value = cu:bastar_central_asian }
+		set_variable = { name = diaspora_east_asian value = cu:bastar_east_asian }
+		set_variable = { name = diaspora_european value = cu:bastar_european }
+		set_variable = { name = diaspora_indigenous_american value = cu:bastar_indigenous_american }
+		set_variable = { name = diaspora_indigenous_oceanic value = cu:bastar_indigenous_oceanic }
+		set_variable = { name = diaspora_middle_eastern value = cu:bastar_middle_eastern }
+		set_variable = { name = diaspora_north_asian value = cu:bastar_north_asian }
+		set_variable = { name = diaspora_southeast_asian value = cu:bastar_southeast_asian }
 	}
 	else_if = { # greek, for any other country with greek as a primary culture
 		limit = { country_has_primary_culture = cu:greek }
@@ -4992,16 +4994,16 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_north_asian value = cu:afghan_north_asian }
 		set_variable = { name = diaspora_southeast_asian value = cu:afghan_southeast_asian }
 	}
-	else_if = { # palanpuri, for any other country with pathan as a primary culture
+	else_if = { # kurnooli, for any other country with pathan as a primary culture
 		limit = { country_has_primary_culture = cu:pathan }
-		set_variable = { name = diaspora_african value = cu:palanpuri_african }
-		set_variable = { name = diaspora_central_asian value = cu:palanpuri_central_asian }
-		set_variable = { name = diaspora_east_asian value = cu:palanpuri_east_asian }
-		set_variable = { name = diaspora_european value = cu:palanpuri_european }
-		set_variable = { name = diaspora_indigenous_american value = cu:palanpuri_indigenous_american }
-		set_variable = { name = diaspora_indigenous_oceanic value = cu:palanpuri_indigenous_oceanic }
-		set_variable = { name = diaspora_north_asian value = cu:palanpuri_north_asian }
-		set_variable = { name = diaspora_southeast_asian value = cu:palanpuri_southeast_asian }
+		set_variable = { name = diaspora_african value = cu:kurnooli_african }
+		set_variable = { name = diaspora_central_asian value = cu:kurnooli_central_asian }
+		set_variable = { name = diaspora_east_asian value = cu:kurnooli_east_asian }
+		set_variable = { name = diaspora_european value = cu:kurnooli_european }
+		set_variable = { name = diaspora_indigenous_american value = cu:kurnooli_indigenous_american }
+		set_variable = { name = diaspora_indigenous_oceanic value = cu:kurnooli_indigenous_oceanic }
+		set_variable = { name = diaspora_north_asian value = cu:kurnooli_north_asian }
+		set_variable = { name = diaspora_southeast_asian value = cu:kurnooli_southeast_asian }
 	}
 	else_if = { # brazilian, for any other country with paulista as a primary culture
 		limit = { country_has_primary_culture = cu:paulista }
