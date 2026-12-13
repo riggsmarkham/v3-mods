@@ -23,10 +23,29 @@ It rewrites these files in `diaspora-cultures/`:
 The hand-written logic is in `diaspora_effects.txt`, `diaspora_triggers.txt`, `diaspora_values.txt`,
 `diaspora_on_actions.txt` and `common/defines/diaspora_defines.txt`.
 
+## How countries get their diaspora cultures
+
+Countries are grouped into culture sets, and each set has one diaspora culture per heritage
+group, named after the set (East Asian-American). A country's set is decided by its primary
+cultures:
+
+1. If they all belong to one nation, the nation's set. Nations are the game's formable
+   countries whose cultures share a language and a heritage (Germany, Italy, the USA...), plus
+   the culture lists in `config.NATIONS` (Chinese, Ethiopian, Brazilian...).
+2. Otherwise, with one culture, that culture's set.
+3. With several, the set of the first-listed culture's nation, or of that culture, if there is
+   one; formable countries and those in `config.OWN_SETS` get a set named after themselves
+   instead.
+
+`config.ADDITIONAL_ASSIGNMENTS` overrides this for the few countries it gets wrong. A country
+then gets no diaspora culture for its own heritage groups or for groups native to its
+capital's strategic region (worked out from the homelands), and `config.EXCEPTIONS` adjusts
+the rest. The generator warns about hand-made entries that change nothing.
+
 ## Files
 
 - `culture_creator.py`: entry point
-- `config.py`: hand-curated sets, assignments and exceptions
+- `config.py`: hand-curated nations, sets, assignments and exceptions
 - `culture_set.py`: building culture sets and their cultures
 - `culture.py`, `country.py`, `heritage.py`: game data models
 - `writers.py`: text of each generated file
