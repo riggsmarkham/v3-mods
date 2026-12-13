@@ -36,16 +36,26 @@ ETHNICITY_OVERRIDES = {
     'north_asian': 'circumpolar',
 }
 
-# Groups that are native to these strategic regions. A country whose capital lies in one of
-# them gets no diaspora culture for that group: those people live in their own homelands
-# there, rather than arriving as immigrants (Native Americans in the US, Maori in New Zealand).
-NATIVE_REGIONS = {
-    'indigenous_american': [
-        'region_canada', 'region_pacific_coast', 'region_great_plains', 'region_atlantic_coast',
-        'region_central_america', 'region_brazil', 'region_andes', 'region_la_plata',
-        'region_gran_colombia',
-    ],
-    'indigenous_oceanic': ['region_oceania'],
+# Heritages of cultures descended from settlers, slaves or other migrants (yankee, boer,
+# afro_american, ...). A heritage group counts as native to the strategic regions where its
+# cultures have homelands, and a country gets no diaspora culture for a group native to its
+# capital's region: those people are a local minority, not immigrants (Native Americans in
+# the US, Armenians and Greeks in the Ottoman Empire). These heritages don't count, or the
+# Americas would be native European and African land.
+MIGRANT_HERITAGES = {
+    'heritage_african_diaspora',
+    'heritage_african_settler',
+    'heritage_latin_american_settler',
+    'heritage_north_american_settler',
+    'heritage_oceanic_settler',
+}
+
+# Homelands that settlers of other heritages founded, by culture -> strategic regions. These
+# don't make the culture's group native to the region either.
+SETTLER_HOMELANDS = {
+    'australian': ['region_oceania'],  # heritage_british
+    'british': ['region_la_plata'],    # the Falklands
+    'russian': ['region_siberia', 'region_northeast_asia'],
 }
 
 # Extra culture sets, by display name -> the culture they are based on.
@@ -133,7 +143,8 @@ ADDITIONAL_ASSIGNMENTS = {
 #   culture 'x': those countries use the existing culture x for the group, active from the start.
 # Exceptions for specific tags win over set-wide ones. Countries never get a diaspora culture for
 # their own primary cultures' heritage groups, or for a group native to their capital's region
-# (see NATIVE_REGIONS), so neither needs listing here.
+# (see MIGRANT_HERITAGES), so neither needs listing here; an exception naming a culture still
+# applies to a native group.
 EXCEPTIONS = [
     # Africans in the southern African settler states live in their own homelands
     (['NAL', 'ORA', 'SAF', 'TRN'], 'african', None),

@@ -40,7 +40,7 @@ def find_game_dir(argument):
     sys.exit("Couldn't find the game. Pass --game-dir with the path to Victoria 3's `game` folder.")
 
 
-def get_capital_regions(game_dir):
+def get_strategic_regions(game_dir):
     """Map each state region to its strategic region."""
     regions = {}
     for path in sorted((game_dir / 'common' / 'strategic_regions').glob('*.txt')):
@@ -51,16 +51,46 @@ def get_capital_regions(game_dir):
     return regions
 
 
-def excluded_groups_by_tag(countries, cultures, capital_regions):
+def get_homelands(game_dir):
+    """Map each state region to the cultures that have a homeland there at game start."""
+    homelands = defaultdict(set)
+    for path in sorted((game_dir / 'common' / 'history' / 'states').glob('*.txt')):
+        for _, _, top in pdx_parser.parse_file(path).pairs():
+            if not isinstance(top, pdx_parser.Block):
+                continue
+            for key, _, block in top.pairs():
+                if isinstance(block, pdx_parser.Block) and key.startswith('s:'):
+                    for culture in block.get_all('add_homeland'):
+                        homelands[key[2:]].add(culture.removeprefix('cu:'))
+    return homelands
+
+
+def native_groups_by_region(homelands, cultures, strategic_regions):
+    """Map each strategic region to the heritage groups native to it: the groups of the
+    cultures with a homeland there, leaving out homelands that settlers founded."""
+    native = defaultdict(set)
+    for state, culture_codes in homelands.items():
+        region = strategic_regions.get(state)
+        for code in culture_codes:
+            culture = cultures.get(code)
+            if (culture and culture.group and culture.heritage not in config.MIGRANT_HERITAGES
+                    and region not in config.SETTLER_HOMELANDS.get(code, ())):
+                native[region].add(culture.group[len('heritage_group_'):])
+    return native
+
+
+def excluded_groups_by_tag(countries, cultures, strategic_regions, native_groups, culture_sets):
     """Groups a country never needs a diaspora culture for: its own primary cultures'
-    groups, and groups native to the region of its capital."""
+    groups, and groups native to the strategic region of its capital, whose people
+    there are a local minority rather than immigrants. An exception naming an existing
+    culture for a native group (haratin in the Maghreb) still applies."""
+    chosen = {(tag, group) for s in culture_sets for group, by_tag in s.exceptions.items()
+              for tag, culture_code in by_tag.items() if culture_code}
     excluded = {}
     for country in countries:
         groups = {cultures[c].group[len('heritage_group_'):] for c in country.cultures}
-        region = capital_regions.get(country.capital)
-        for group, regions in config.NATIVE_REGIONS.items():
-            if region in regions:
-                groups.add(group)
+        native = native_groups.get(strategic_regions.get(country.capital), set())
+        groups |= {group for group in native if (country.code, group) not in chosen}
         excluded[country.code] = groups
     return excluded
 
@@ -121,9 +151,9 @@ def main():
                  if not c.is_dynamic and c.cultures
                  and c.country_type not in config.EXCLUDED_COUNTRY_TYPES
                  and not any(cultures[cu].group in config.EXCLUDED_HERITAGE_GROUPS for cu in c.cultures)]
-    capital_regions = get_capital_regions(game_dir)
+    strategic_regions = get_strategic_regions(game_dir)
     for country in countries:
-        if country.capital and country.capital not in capital_regions:
+        if country.capital and country.capital not in strategic_regions:
             warn(f"{country.code}'s capital {country.capital} is in no strategic region")
 
     ethnicities = set()
@@ -142,7 +172,8 @@ def main():
                 if culture_code and culture_code not in cultures:
                     raise ValueError(f"Exception culture {culture_code} doesn't exist")
 
-    excluded = excluded_groups_by_tag(countries, cultures, capital_regions)
+    native_groups = native_groups_by_region(get_homelands(game_dir), cultures, strategic_regions)
+    excluded = excluded_groups_by_tag(countries, cultures, strategic_regions, native_groups, culture_sets)
     for message in unused_exceptions(culture_sets, config.EXCEPTIONS, excluded):
         warn(message)
     for culture_set in culture_sets:
