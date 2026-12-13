@@ -1260,16 +1260,6 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_south_asian value = cu:iberian_south_asian }
 		set_variable = { name = diaspora_southeast_asian value = cu:iberian_southeast_asian }
 	}
-	else_if = { # indian: BHT
-		limit = { c:BHT ?= this }
-		set_variable = { name = diaspora_african value = cu:indian_african }
-		set_variable = { name = diaspora_central_asian value = cu:indian_central_asian }
-		set_variable = { name = diaspora_east_asian value = cu:indian_east_asian }
-		set_variable = { name = diaspora_european value = cu:indian_european }
-		set_variable = { name = diaspora_indigenous_american value = cu:indian_indigenous_american }
-		set_variable = { name = diaspora_indigenous_oceanic value = cu:indian_indigenous_oceanic }
-		set_variable = { name = diaspora_north_asian value = cu:indian_north_asian }
-	}
 	else_if = { # indian: HND
 		limit = { c:HND ?= this }
 		set_variable = { name = diaspora_african value = cu:indian_african }
@@ -1279,6 +1269,16 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_indigenous_american value = cu:indian_indigenous_american }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:indian_indigenous_oceanic }
 		set_variable = { name = diaspora_middle_eastern value = cu:indian_middle_eastern }
+		set_variable = { name = diaspora_north_asian value = cu:indian_north_asian }
+	}
+	else_if = { # indian: BHT
+		limit = { c:BHT ?= this }
+		set_variable = { name = diaspora_african value = cu:indian_african }
+		set_variable = { name = diaspora_central_asian value = cu:indian_central_asian }
+		set_variable = { name = diaspora_east_asian value = cu:indian_east_asian }
+		set_variable = { name = diaspora_european value = cu:indian_european }
+		set_variable = { name = diaspora_indigenous_american value = cu:indian_indigenous_american }
+		set_variable = { name = diaspora_indigenous_oceanic value = cu:indian_indigenous_oceanic }
 		set_variable = { name = diaspora_north_asian value = cu:indian_north_asian }
 	}
 	else_if = { # indonesian: IDN
