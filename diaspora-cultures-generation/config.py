@@ -123,7 +123,6 @@ ADDITIONAL_ASSIGNMENTS = {
     # named after their main culture rather than the country
     "mande": ['BRG'],
     "lacustrine_bantu": ['KRG'],
-    "khoisan": ['WBL'],
 }
 
 # Exceptions: (countries, heritage group, culture).
