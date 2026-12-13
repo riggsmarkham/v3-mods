@@ -150,6 +150,4 @@ EXCEPTIONS = [
     ('american', 'african', 'afro_american'),
     ('brazilian', 'african', 'afro_brazilian'),
     ('caribeno', 'african', 'afro_caribeno'),
-    ('maghrebi', 'african', 'haratin'),
-    # ('haratin', 'middle_eastern', 'bidan') doesn't apply: the only Haratin countries are decentralized
 ]
