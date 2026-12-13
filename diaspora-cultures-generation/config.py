@@ -33,6 +33,18 @@ ETHNICITY_OVERRIDES = {
     'north_asian': 'circumpolar',
 }
 
+# Groups that are native to these strategic regions. A country whose capital lies in one of
+# them gets no diaspora culture for that group: those people live in their own homelands
+# there, rather than arriving as immigrants (Native Americans in the US, Maori in New Zealand).
+NATIVE_REGIONS = {
+    'indigenous_american': [
+        'region_canada', 'region_pacific_coast', 'region_great_plains', 'region_atlantic_coast',
+        'region_central_america', 'region_brazil', 'region_andes', 'region_la_plata',
+        'region_gran_colombia',
+    ],
+    'indigenous_oceanic': ['region_oceania'],
+}
+
 # Extra culture sets, by display name -> the culture they are based on.
 ADDITIONAL_CULTURE_SETS = {
     "Indian": "marathi",
@@ -118,7 +130,8 @@ ADDITIONAL_ASSIGNMENTS = {
 #   culture None: those countries get no diaspora culture for the group.
 #   culture 'x': those countries use the existing culture x for the group, active from the start.
 # Exceptions for specific tags win over set-wide ones. Countries never get a diaspora culture for
-# their own primary cultures' heritage groups, so those don't need listing here.
+# their own primary cultures' heritage groups, or for a group native to their capital's region
+# (see NATIVE_REGIONS), so neither needs listing here.
 EXCEPTIONS = [
     # Africans in the southern African settler states live in their own homelands
     (['NAL', 'ORA', 'SAF', 'TRN'], 'african', None),
@@ -133,19 +146,6 @@ EXCEPTIONS = [
     ('afghan', 'south_asian', None),
     (['BIC'], 'south_asian', None),
     (['LAN', 'DEI'], 'southeast_asian', None),
-    # Native peoples of the Americas and Oceania live in their own homelands there
-    ('american', 'indigenous_american', None),
-    ('brazilian', 'indigenous_american', None),
-    ('canadian', 'indigenous_american', None),
-    ('caribeno', 'indigenous_american', None),
-    ('central_american', 'indigenous_american', None),
-    ('mexican', 'indigenous_american', None),
-    ('north_andean', 'indigenous_american', None),
-    ('platinean', 'indigenous_american', None),
-    ('south_andean', 'indigenous_american', None),
-    ('west_indian', 'indigenous_american', None),
-    (['QUE', 'COL', 'LOU', 'FND', 'HAI'], 'indigenous_american', None),
-    ('australian', 'indigenous_oceanic', None),
     # Existing vanilla diaspora cultures
     (['ASA', 'SEQ'], 'european', 'dixie'),
     (['AGJ'], 'european', 'brazilian'),

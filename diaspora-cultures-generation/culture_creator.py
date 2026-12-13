@@ -39,11 +39,27 @@ def find_game_dir(argument):
     sys.exit("Couldn't find the game. Pass --game-dir with the path to Victoria 3's `game` folder.")
 
 
-def excluded_groups_by_tag(countries, cultures):
-    """Groups a country never needs a diaspora culture for: its own primary cultures' groups."""
+def get_capital_regions(game_dir):
+    """Map each state region to its strategic region."""
+    regions = {}
+    for path in sorted((game_dir / 'common' / 'strategic_regions').glob('*.txt')):
+        for region, _, block in pdx_parser.parse_file(path).pairs():
+            if isinstance(block, pdx_parser.Block):
+                for state in block.get_list('states'):
+                    regions[state] = region
+    return regions
+
+
+def excluded_groups_by_tag(countries, cultures, capital_regions):
+    """Groups a country never needs a diaspora culture for: its own primary cultures'
+    groups, and groups native to the region of its capital."""
     excluded = {}
     for country in countries:
         groups = {cultures[c].group[len('heritage_group_'):] for c in country.cultures}
+        region = capital_regions.get(country.capital)
+        for group, regions in config.NATIVE_REGIONS.items():
+            if region in regions:
+                groups.add(group)
         excluded[country.code] = groups
     return excluded
 
@@ -66,6 +82,11 @@ def main():
     countries = [c for c in all_countries.values()
                  if not c.is_dynamic and c.cultures
                  and not any(cultures[cu].group in config.EXCLUDED_HERITAGE_GROUPS for cu in c.cultures)]
+    capital_regions = get_capital_regions(game_dir)
+    for country in countries:
+        if country.capital and country.capital not in capital_regions:
+            warn(f"{country.code}'s capital {country.capital} is in no strategic region")
+
     ethnicities = set()
     for path in (game_dir / 'common' / 'ethnicities').glob('*.txt'):
         ethnicities.update(key for key, _, value in pdx_parser.parse_file(path).pairs()
@@ -82,7 +103,7 @@ def main():
                 if culture_code and culture_code not in cultures:
                     raise ValueError(f"Exception culture {culture_code} doesn't exist")
 
-    excluded = excluded_groups_by_tag(countries, cultures)
+    excluded = excluded_groups_by_tag(countries, cultures, capital_regions)
     for culture_set in culture_sets:
         culture_set.create_cultures(groups, excluded)
     generated = [c for s in culture_sets for c in s.cultures.values()]
