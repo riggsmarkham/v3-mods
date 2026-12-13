@@ -70,7 +70,7 @@ diaspora_update_group = {
 			var:diaspora_$GROUP$_active = { save_temporary_scope_as = diaspora_former_culture }
 			remove_variable = diaspora_$GROUP$_active
 			if = {
-				limit = { scope:diaspora_former_culture = { diaspora_is_generated_culture = yes } }
+				limit = { scope:diaspora_former_culture = { diaspora_is_mod_culture = yes } }
 				diaspora_drop_homelands = { CULTURE = scope:diaspora_former_culture }
 			}
 		}
@@ -85,6 +85,12 @@ diaspora_update_group = {
 # homelands, and part of the community joins it straight away.
 diaspora_spawn_group = {
 	set_variable = { name = diaspora_$GROUP$_active value = var:diaspora_$GROUP$ }
+	if = {
+		limit = {
+			NOT = { is_target_in_global_variable_list = { name = diaspora_cultures target = var:diaspora_$GROUP$ } }
+		}
+		add_to_global_variable_list = { name = diaspora_cultures target = var:diaspora_$GROUP$ }
+	}
 	diaspora_sync_homelands = { GROUP = $GROUP$ }
 	every_scope_state = {
 		limit = { diaspora_state_hosts_diaspora = yes }
@@ -150,7 +156,7 @@ diaspora_clean_up_homelands = {
 	every_scope_state = {
 		save_temporary_scope_as = diaspora_state
 		every_scope_pop = {
-			limit = { culture = { diaspora_is_generated_culture = yes } }
+			limit = { culture = { diaspora_is_mod_culture = yes } }
 			culture = { save_temporary_scope_as = diaspora_pop_culture }
 			if = {
 				limit = {
