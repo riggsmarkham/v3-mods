@@ -17,7 +17,8 @@ import writers
 import pdx_parser
 from country import get_countries
 from culture import get_cultures
-from checks import config_errors, output_problems, unused_config, unused_exceptions, unused_hand_placements
+from checks import (config_errors, output_problems, redundant_exceptions, unused_config, unused_exceptions,
+                    unused_hand_placements)
 from culture_set import Nation, get_nations, get_culture_sets, add_exceptions
 from file_utils import load_localization, write_text
 from heritage import get_heritage_traits, get_heritage_groups
@@ -89,6 +90,25 @@ def formable_nations(all_countries, cultures, formables):
         if len({c.language for c in members}) == 1 and len({c.heritage for c in members}) == 1:
             nations.append(Nation(country.adj, country.cultures, major))
     return nations
+
+
+def vanilla_diaspora_exceptions(culture_sets, cultures, groups):
+    """Set-wide exceptions for the sets built on a culture with a heritage in
+    config.VANILLA_DIASPORA_SET_HERITAGES: for each heritage group, the vanilla culture with the
+    group's diaspora heritage that speaks the set's language (afro_caribeno for the Mexican set)."""
+    exceptions = []
+    for culture_set in sorted(culture_sets, key=lambda s: s.code):
+        source = culture_set.source_culture
+        if source.heritage not in config.VANILLA_DIASPORA_SET_HERITAGES:
+            continue
+        for group in groups:
+            matches = sorted(c.code for c in cultures.values()
+                             if c.heritage == group.diaspora_heritage and c.language == source.language)
+            if len(matches) == 1:
+                exceptions.append((culture_set.code, group.suffix, matches[0]))
+            elif matches:
+                warn(f"set {culture_set.code} could use any of {matches} for {group.suffix}; using none")
+    return exceptions
 
 
 def native_groups_by_region(homelands, cultures, strategic_regions):
@@ -199,7 +219,10 @@ def main():
                                  hand_made=False)
     for message in unused_hand_placements(culture_sets, rule_sets):
         warn(message)
-    add_exceptions(culture_sets, config.EXCEPTIONS, group_suffixes, warn)
+    automatic_exceptions = vanilla_diaspora_exceptions(culture_sets, cultures, groups)
+    for message in redundant_exceptions(config.EXCEPTIONS, automatic_exceptions):
+        warn(message)
+    add_exceptions(culture_sets, config.EXCEPTIONS + automatic_exceptions, group_suffixes, warn)
 
     native_groups = native_groups_by_region(homelands, cultures, strategic_regions)
     excluded = excluded_groups_by_tag(countries, cultures, strategic_regions, native_groups, culture_sets)

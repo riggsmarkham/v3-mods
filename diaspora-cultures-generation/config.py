@@ -126,6 +126,12 @@ ADDITIONAL_ASSIGNMENTS = {
     "lacustrine_bantu": ['KRG'],
 }
 
+# Sets built on a culture with one of these heritages use, for each heritage group, the vanilla
+# culture with that group's diaspora heritage that speaks their language, if there is exactly one:
+# afro_caribeno for Spanish America, afro_brazilian for Brazil. It is active from the start, like
+# an exception naming a culture.
+VANILLA_DIASPORA_SET_HERITAGES = {'heritage_latin_american_settler'}
+
 # Exceptions: (countries, heritage group, culture).
 #   countries is a list of tags or a set code (meaning every country in that set).
 #   culture None: those countries get no diaspora culture for the group.

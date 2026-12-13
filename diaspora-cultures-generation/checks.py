@@ -30,6 +30,7 @@ def config_errors(cultures, heritage_traits, group_suffixes, all_countries, regi
             yield from unknown_tags(target, f"EXCEPTIONS {group}")
     for name, heritages in (('MIGRANT_HERITAGES', config.MIGRANT_HERITAGES),
                             ('NAME_POOL_EXCLUDED_HERITAGES', config.NAME_POOL_EXCLUDED_HERITAGES),
+                            ('VANILLA_DIASPORA_SET_HERITAGES', config.VANILLA_DIASPORA_SET_HERITAGES),
                             ('DIASPORA_HERITAGES', config.DIASPORA_HERITAGES.values())):
         yield from (f"{name}: no heritage trait {h}" for h in sorted(heritages) if h not in heritage_traits)
     for name, groups in (('DIASPORA_HERITAGES', config.DIASPORA_HERITAGES),
@@ -92,6 +93,15 @@ def unused_exceptions(culture_sets, exceptions, excluded_groups):
                     yield f"exception for {tag} ({group}) never applies: the group is excluded there anyway"
         elif target in by_code and all(group in excluded_groups[tag] for tag in by_code[target].countries):
             yield f"exception for set {target} ({group}) never applies: the group is excluded in all its countries"
+
+
+def redundant_exceptions(exceptions, automatic_exceptions):
+    """Exceptions that give a set the vanilla diaspora culture it gets anyway (see
+    config.VANILLA_DIASPORA_SET_HERITAGES). Yields what to warn about."""
+    automatic = set(automatic_exceptions)
+    for target, group, culture_code in exceptions:
+        if not isinstance(target, list) and (target, group, culture_code) in automatic:
+            yield f"exception giving set {target} {culture_code} for {group} is what the rules do anyway"
 
 
 def unused_hand_placements(culture_sets, rule_sets):
