@@ -32,26 +32,6 @@ diaspora_has_active_culture = {
 	}
 }
 
-# Culture scope. Is this one of the mod's diaspora cultures, rather than a vanilla culture
-# such as afro_american that shares a diaspora heritage?
-diaspora_is_generated_culture = {
-	OR = {
-		AND = {
-			has_discrimination_trait = heritage_african_diaspora
-			NOR = { this = cu:afro_american this = cu:afro_antillean this = cu:afro_brazilian this = cu:afro_caribbean this = cu:afro_caribeno }
-		}
-		has_discrimination_trait = heritage_central_asian_diaspora
-		has_discrimination_trait = heritage_east_asian_diaspora
-		has_discrimination_trait = heritage_european_diaspora
-		has_discrimination_trait = heritage_indigenous_american_diaspora
-		has_discrimination_trait = heritage_indigenous_oceanic_diaspora
-		has_discrimination_trait = heritage_middle_eastern_diaspora
-		has_discrimination_trait = heritage_north_asian_diaspora
-		has_discrimination_trait = heritage_south_asian_diaspora
-		has_discrimination_trait = heritage_southeast_asian_diaspora
-	}
-}
-
 # Culture scope. Does this culture never assimilate into a diaspora culture? (config.py's
 # UNASSIMILATED_HERITAGES)
 diaspora_keeps_own_culture = {
