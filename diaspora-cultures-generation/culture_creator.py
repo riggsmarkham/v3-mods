@@ -67,7 +67,8 @@ def excluded_groups_by_tag(countries, cultures, capital_regions):
 
 def primary_culture_fallback(culture_sets, countries, cultures, excluded_groups):
     """For countries the tag list doesn't know (released, formed or dynamic countries),
-    pick a set from their primary cultures: the set most countries with that culture use."""
+    pick a set from their primary cultures: the set most countries with that culture use.
+    Ties go to the set built on that culture (afro_antillean: Haitian, not Louisianian)."""
     tag_to_set = {tag: s for s in culture_sets for tag in s.countries}
     votes = defaultdict(Counter)
     for country in countries:
@@ -78,7 +79,8 @@ def primary_culture_fallback(culture_sets, countries, cultures, excluded_groups)
     fallback = []
     for culture_code in sorted(votes):
         counts = votes[culture_code]
-        best = max(counts, key=lambda code: (counts[code], code == culture_code, code))
+        best = max(counts, key=lambda code: (counts[code], by_code[code].source_culture.code == culture_code,
+                                             code == culture_code, code))
         culture_set = by_code[best]
         own_group = cultures[culture_code].group[len('heritage_group_'):]
         assignment = {suffix: value for suffix, value in culture_set.typical_assignment(excluded_groups).items()
