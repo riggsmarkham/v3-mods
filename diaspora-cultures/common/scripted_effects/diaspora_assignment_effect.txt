@@ -2014,7 +2014,6 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_european value = cu:panjabi_european }
 		set_variable = { name = diaspora_indigenous_american value = cu:panjabi_indigenous_american }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:panjabi_indigenous_oceanic }
-		set_variable = { name = diaspora_middle_eastern value = cu:panjabi_middle_eastern }
 		set_variable = { name = diaspora_north_asian value = cu:panjabi_north_asian }
 	}
 	else_if = { # persian: PER
@@ -4654,7 +4653,6 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_european value = cu:panjabi_european }
 		set_variable = { name = diaspora_indigenous_american value = cu:panjabi_indigenous_american }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:panjabi_indigenous_oceanic }
-		set_variable = { name = diaspora_middle_eastern value = cu:panjabi_middle_eastern }
 		set_variable = { name = diaspora_north_asian value = cu:panjabi_north_asian }
 	}
 	else_if = { # afghan, for any other country with pashtun as a primary culture
@@ -4936,7 +4934,6 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_european value = cu:panjabi_european }
 		set_variable = { name = diaspora_indigenous_american value = cu:panjabi_indigenous_american }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:panjabi_indigenous_oceanic }
-		set_variable = { name = diaspora_middle_eastern value = cu:panjabi_middle_eastern }
 		set_variable = { name = diaspora_north_asian value = cu:panjabi_north_asian }
 	}
 	else_if = { # sinhala, for any other country with sinhala as a primary culture

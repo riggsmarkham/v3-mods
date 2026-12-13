@@ -38700,36 +38700,6 @@ panjabi_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_panjabi_indigenous_oceanic_standard_of_living_add = 1
 }
 
-panjabi_middle_eastern_cultural_acceptance_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_panjabi_middle_eastern_cultural_acceptance_add = 1
-}
-
-panjabi_middle_eastern_cultural_acceptance_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_panjabi_middle_eastern_cultural_acceptance_add = 1
-}
-
-panjabi_middle_eastern_fervor_target_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_fervor_target_panjabi_middle_eastern_add = 1
-}
-
-panjabi_middle_eastern_fervor_target_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_fervor_target_panjabi_middle_eastern_add = 1
-}
-
-panjabi_middle_eastern_standard_of_living_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	state_panjabi_middle_eastern_standard_of_living_add = 1
-}
-
-panjabi_middle_eastern_standard_of_living_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	state_panjabi_middle_eastern_standard_of_living_add = 1
-}
-
 panjabi_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_panjabi_north_asian_cultural_acceptance_add = 1

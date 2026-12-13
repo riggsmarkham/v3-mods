@@ -30960,30 +30960,6 @@ state_panjabi_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
-country_panjabi_middle_eastern_cultural_acceptance_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_fervor_target_panjabi_middle_eastern_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-state_panjabi_middle_eastern_standard_of_living_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
 country_panjabi_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good

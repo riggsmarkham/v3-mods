@@ -79503,60 +79503,6 @@ panjabi_indigenous_oceanic = { # Indigenous Oceanic-Punjabi (BHW IDS PAN PTA)
 	graphics = south_asian
 }
 
-panjabi_middle_eastern = { # Middle Eastern-Punjabi (BHW IDS PAN PTA)
-	color = hsv{ 0.53 0.54 0.49 }
-	religion = sikh
-	heritage = heritage_middle_eastern_diaspora
-	language = language_northwestern_indic
-	traditions = { }
-	obsessions = { tea }
-	male_common_first_names = {
-		Abolghasem Amirteymour Ayyub
-		Baba Bhuma
-		Chand
-		Dhalip Diwan
-		Fazel
-		Ganda
-		Hari Heydar Huseyin
-		Jassa
-		Mattiyahu
-		Natan
-		Ranjit Roi
-		Shalom Shukru
-	}
-	female_common_first_names = {
-		Aisha
-		Cecile
-		Elham Esmat
-		Fateh
-		Guljahon
-		Izzet
-		Javaher
-		Khursheda
-		Maryam Moran
-		Nazli Nurefsun
-		Pooran
-		Rani
-		Sada Soraya Suhaylah
-		Talitha
-		Zuhur
-	}
-	common_last_names = {
-		Akbas al-Attar al-Hamawi al-Murrakushi al-Nablusi al-Silawi al-Tahtawi al-Tatwani
-		Cohen
-		Dhillon
-		Firuzkuhi
-		ibn_Abu_Bakr ibn_Hasan
-		Karroubi Kaur Keshvari
-		Masoumeh Mortazavi Mulraj
-		Ramgarhia
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = south_asian
-}
-
 panjabi_north_asian = { # North Asian-Punjabi (BHW IDS PAN PTA)
 	color = hsv{ 0.09 0.39 0.94 }
 	religion = sikh
