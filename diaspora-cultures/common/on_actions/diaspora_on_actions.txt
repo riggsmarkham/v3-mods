@@ -1,4 +1,11 @@
-﻿on_monthly_pulse_country = {
+﻿# Hooked in through an on_actions list: vanilla's on_monthly_pulse_country already has an
+# effect block, and a second effect block on the same on_action conflicts with it.
+on_monthly_pulse_country = {
+    on_actions = { diaspora_on_monthly_pulse_country }
+}
+
+# Root = Country
+diaspora_on_monthly_pulse_country = {
     events = {
         diaspora_spawning.1
     }
