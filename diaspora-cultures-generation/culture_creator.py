@@ -167,7 +167,7 @@ def primary_culture_fallback(culture_sets, countries, cultures, nations, exclude
             culture_set = by_code[max(counts, key=lambda code: (
                 counts[code], by_code[code].source_culture.code == culture_code, code == culture_code, code))]
         own_group = cultures[culture_code].group[len('heritage_group_'):]
-        assignment = {suffix: value for suffix, value in culture_set.typical_assignment(excluded_groups).items()
+        assignment = {suffix: value for suffix, value in culture_set.fallback_assignment(excluded_groups).items()
                       if suffix != own_group}
         fallback.append((culture_code, culture_set, assignment))
     return fallback

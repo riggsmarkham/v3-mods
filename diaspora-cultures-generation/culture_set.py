@@ -1,5 +1,5 @@
 import random
-from collections import Counter
+from collections import Counter, defaultdict
 
 from culture import Culture
 from file_utils import name_to_code
@@ -65,11 +65,14 @@ class CultureSet:
                 result[suffix] = (culture_code, True)
         return result
 
-    def typical_assignment(self, excluded_groups):
-        """The assignment most of the set's countries share."""
-        counts = Counter(tuple(sorted(self.assignment(tag, excluded_groups).items()))
-                         for tag in self.countries)
-        return dict(counts.most_common(1)[0][0]) if counts else {}
+    def fallback_assignment(self, excluded_groups):
+        """The assignment for a country that joins the set during the game: every group any of
+        the set's countries gets, with the culture most of them use for it."""
+        counts = defaultdict(Counter)
+        for tag in self.countries:
+            for suffix, value in self.assignment(tag, excluded_groups).items():
+                counts[suffix][value] += 1
+        return {suffix: max(values, key=lambda value: (values[value], value)) for suffix, values in counts.items()}
 
 
 def mix_names(heritage_names, source_names, rng, minimum=20):
