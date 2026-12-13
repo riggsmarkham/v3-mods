@@ -124,7 +124,7 @@ exceptions = [
     ["tatar", "european_heritage", ""],
     ["north_caucasian", "european_heritage", ""],
     [['KLM'], "european_heritage", ""],
-    ["australian", "indigenous_oceania_heritage", ""],
+    ["australian", "indigenous_oceanic_heritage", ""],
     ["afghan", "middle_eastern_heritage", ""],
     [['ISR', 'ARM', 'CHC'], "middle_eastern_heritage", ""],
     ["russian", "north_asian_heritage", ""],
