@@ -19,11 +19,13 @@ diaspora_region_hosts_culture = {
 
 # Pop scope. Can this pop assimilate into a diaspora culture? Not if its culture is primary,
 # or shares a heritage group with a primary culture (vanilla assimilation handles those),
-# or if the pop lives in one of its own culture's homelands.
+# or keeps its own identity (the Jewish diasporas), or if the pop lives in one of its own
+# culture's homelands.
 diaspora_pop_can_assimilate = {
 	pop_has_primary_culture = no
 	culture = {
 		NOT = { shares_heritage_trait_group_with_any_primary_culture = root }
+		diaspora_keeps_own_culture = no
 		NOT = { has_homeland = prev.state }
 	}
 }
