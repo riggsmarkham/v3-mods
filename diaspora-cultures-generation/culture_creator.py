@@ -17,7 +17,7 @@ import writers
 import pdx_parser
 from country import get_countries
 from culture import get_cultures
-from checks import unused_exceptions, unused_hand_placements
+from checks import config_errors, output_problems, unused_config, unused_exceptions, unused_hand_placements
 from culture_set import Nation, get_nations, get_culture_sets, add_exceptions
 from file_utils import load_localization, write_text
 from heritage import get_heritage_traits, get_heritage_groups
@@ -176,6 +176,11 @@ def main():
     for country in countries:
         if country.capital and country.capital not in strategic_regions:
             warn(f"{country.code}'s capital {country.capital} is in no strategic region")
+    errors = list(config_errors(cultures, heritage_traits, group_suffixes, all_countries,
+                                set(strategic_regions.values())))
+    if errors:
+        sys.exit("Mistakes in config.py:\n  " + "\n  ".join(errors))
+    homelands = get_homelands(game_dir)
 
     ethnicities = set()
     for path in (game_dir / 'common' / 'ethnicities').glob('*.txt'):
@@ -186,6 +191,8 @@ def main():
             raise ValueError(f"Ethnicity {group.ethnicity} for {group.suffix} doesn't exist")
 
     formables = get_formables(game_dir)
+    for message in unused_config(all_countries, countries, cultures, formables, homelands, strategic_regions):
+        warn(message)
     nations = get_nations(config.NATIONS, formable_nations(all_countries, cultures, formables))
     culture_sets = get_culture_sets(countries, cultures, nations, formables, config, warn)
     rule_sets = get_culture_sets(countries, cultures, nations, formables, config, lambda message: None,
@@ -193,18 +200,15 @@ def main():
     for message in unused_hand_placements(culture_sets, rule_sets):
         warn(message)
     add_exceptions(culture_sets, config.EXCEPTIONS, group_suffixes, warn)
-    for culture_set in culture_sets:
-        for by_tag in culture_set.exceptions.values():
-            for culture_code in by_tag.values():
-                if culture_code and culture_code not in cultures:
-                    raise ValueError(f"Exception culture {culture_code} doesn't exist")
 
-    native_groups = native_groups_by_region(get_homelands(game_dir), cultures, strategic_regions)
+    native_groups = native_groups_by_region(homelands, cultures, strategic_regions)
     excluded = excluded_groups_by_tag(countries, cultures, strategic_regions, native_groups, culture_sets)
     for message in unused_exceptions(culture_sets, config.EXCEPTIONS, excluded):
         warn(message)
     for culture_set in culture_sets:
         culture_set.create_cultures(groups, excluded)
+    for message in output_problems(culture_sets, all_countries, cultures):
+        warn(message)
     generated = [c for s in culture_sets for c in s.cultures.values()]
     clashes = sorted(c.code for c in generated if c.code in cultures)
     if clashes:
