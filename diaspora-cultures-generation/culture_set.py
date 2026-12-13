@@ -72,12 +72,14 @@ class CultureSet:
         return dict(counts.most_common(1)[0][0]) if counts else {}
 
 
-def mix_names(heritage_names, source_names, rng):
-    """Half of the names come from the heritage group, half from the national culture."""
+def mix_names(heritage_names, source_names, rng, minimum=20):
+    """Half of the national culture's names, and as many from the heritage group's pool, which
+    tops the list up to at least `minimum` names when the national culture has few."""
     if not heritage_names or not source_names:
         return sorted(heritage_names or source_names)
-    count = max(1, min(len(heritage_names), len(source_names)) // 2)
-    picked = rng.sample(sorted(heritage_names), count) + rng.sample(sorted(source_names), count)
+    source_count = max(1, len(source_names) // 2)
+    heritage_count = min(len(heritage_names), max(source_count, minimum - source_count))
+    picked = rng.sample(sorted(heritage_names), heritage_count) + rng.sample(sorted(source_names), source_count)
     return sorted(set(picked))
 
 
