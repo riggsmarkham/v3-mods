@@ -47,6 +47,7 @@ the rest. The generator warns about hand-made entries that change nothing.
 - `culture_creator.py`: entry point
 - `config.py`: hand-curated nations, sets, assignments and exceptions
 - `culture_set.py`: building culture sets and their cultures
+- `checks.py`: checks on `config.py`, for entries that change nothing and for mistakes
 - `culture.py`, `country.py`, `heritage.py`: game data models
 - `writers.py`: text of each generated file
 - `pdx_parser.py`: parser for Paradox script files
