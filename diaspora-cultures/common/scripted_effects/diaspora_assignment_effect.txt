@@ -1592,9 +1592,6 @@ diaspora_assign_cultures = {
 	}
 	else_if = { # maghrebi: ALD CON CYR FZN LBY MAS MGB MOR TRI TUN
 		limit = { OR = { c:ALD ?= this c:CON ?= this c:CYR ?= this c:FZN ?= this c:LBY ?= this c:MAS ?= this c:MGB ?= this c:MOR ?= this c:TRI ?= this c:TUN ?= this } }
-		set_variable = { name = diaspora_african value = cu:haratin }
-		set_variable = { name = diaspora_african_active value = cu:haratin }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:maghrebi_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:maghrebi_east_asian }
 		set_variable = { name = diaspora_european value = cu:maghrebi_european }
@@ -3142,9 +3139,6 @@ diaspora_assign_cultures = {
 	}
 	else_if = { # maghrebi, for any other country with berber as a primary culture
 		limit = { country_has_primary_culture = cu:berber }
-		set_variable = { name = diaspora_african value = cu:haratin }
-		set_variable = { name = diaspora_african_active value = cu:haratin }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:maghrebi_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:maghrebi_east_asian }
 		set_variable = { name = diaspora_european value = cu:maghrebi_european }
@@ -3156,9 +3150,6 @@ diaspora_assign_cultures = {
 	}
 	else_if = { # maghrebi, for any other country with bidan as a primary culture
 		limit = { country_has_primary_culture = cu:bidan }
-		set_variable = { name = diaspora_african value = cu:haratin }
-		set_variable = { name = diaspora_african_active value = cu:haratin }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:maghrebi_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:maghrebi_east_asian }
 		set_variable = { name = diaspora_european value = cu:maghrebi_european }
@@ -4113,9 +4104,6 @@ diaspora_assign_cultures = {
 	}
 	else_if = { # maghrebi, for any other country with maghrebi as a primary culture
 		limit = { country_has_primary_culture = cu:maghrebi }
-		set_variable = { name = diaspora_african value = cu:haratin }
-		set_variable = { name = diaspora_african_active value = cu:haratin }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:maghrebi_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:maghrebi_east_asian }
 		set_variable = { name = diaspora_european value = cu:maghrebi_european }
