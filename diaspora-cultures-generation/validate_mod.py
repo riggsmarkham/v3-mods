@@ -166,7 +166,7 @@ for ident in sorted(set(re.findall(r'\b(diaspora_\w+)', expanded))):
         continue
     if re.match(r'diaspora_spawning(\.\d+)?$', ident) or ident in ('diaspora_on_monthly_pulse_country', 'diaspora_on_yearly_pulse_country'):
         continue
-    if re.match(r'diaspora_(' + '|'.join(groups) + r')(_active|_existing)?$', ident):
+    if re.match(r'diaspora_(' + '|'.join(groups) + r')(_active)?$', ident):
         continue
     err(f"undefined identifier {ident}")
 

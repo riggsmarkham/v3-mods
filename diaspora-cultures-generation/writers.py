@@ -63,9 +63,9 @@ def _assignment_lines(assignment, indent):
     for suffix, (culture_code, existing) in sorted(assignment.items()):
         lines.append(f"{indent}set_variable = {{ name = diaspora_{suffix} value = cu:{culture_code} }}")
         if existing:
-            # an existing culture: active from the start, and its homelands are left alone
+            # an existing culture is active from the start; never being on the mod's list of
+            # cultures, its homelands are left alone
             lines.append(f"{indent}set_variable = {{ name = diaspora_{suffix}_active value = cu:{culture_code} }}")
-            lines.append(f"{indent}set_variable = diaspora_{suffix}_existing")
     return lines
 
 
@@ -109,11 +109,7 @@ def group_effects_file(groups):
         return '\n'.join(f"\t{effect} = {{ GROUP = {g.suffix} }}" for g in groups)
 
     def each_removal():
-        lines = []
-        for g in groups:
-            lines.append(f"\tremove_variable = diaspora_{g.suffix}")
-            lines.append(f"\tremove_variable = diaspora_{g.suffix}_existing")
-        return '\n'.join(lines)
+        return '\n'.join(f"\tremove_variable = diaspora_{g.suffix}" for g in groups)
 
     dispatch = []
     for index, g in enumerate(groups):
