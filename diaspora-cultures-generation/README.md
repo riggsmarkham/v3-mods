@@ -23,6 +23,15 @@ It rewrites these files in `diaspora-cultures/`:
 The hand-written logic is in `diaspora_effects.txt`, `diaspora_triggers.txt`, `diaspora_values.txt`,
 `diaspora_on_actions.txt` and `common/defines/diaspora_defines.txt`.
 
+Then check the result against the game:
+
+```
+python diaspora-cultures-generation/validate_mod.py [--game-dir PATH]
+```
+
+It checks that every file parses and that everything the mod refers to exists. It can't run the
+game's script, so look in the game's `error.log` for anything mentioning `diaspora` as well.
+
 ## How countries get their diaspora cultures
 
 Countries are grouped into culture sets, and each set has one diaspora culture per heritage
@@ -51,3 +60,4 @@ the rest. The generator warns about hand-made entries that change nothing.
 - `culture.py`, `country.py`, `heritage.py`: game data models
 - `writers.py`: text of each generated file
 - `pdx_parser.py`: parser for Paradox script files
+- `validate_mod.py`: static checks of the generated mod against the game
