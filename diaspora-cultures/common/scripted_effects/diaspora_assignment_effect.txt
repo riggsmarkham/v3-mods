@@ -2583,8 +2583,8 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_north_asian value = cu:thai_north_asian }
 		set_variable = { name = diaspora_south_asian value = cu:thai_south_asian }
 	}
-	else_if = { # tibetan: BHU LAD SIK TIB
-		limit = { OR = { c:BHU ?= this c:LAD ?= this c:SIK ?= this c:TIB ?= this } }
+	else_if = { # tibetan: BHU LAD SIK
+		limit = { OR = { c:BHU ?= this c:LAD ?= this c:SIK ?= this } }
 		set_variable = { name = diaspora_african value = cu:tibetan_african }
 		set_variable = { name = diaspora_central_asian value = cu:tibetan_central_asian }
 		set_variable = { name = diaspora_european value = cu:tibetan_european }
@@ -2592,6 +2592,15 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:tibetan_indigenous_oceanic }
 		set_variable = { name = diaspora_middle_eastern value = cu:tibetan_middle_eastern }
 		set_variable = { name = diaspora_southeast_asian value = cu:tibetan_southeast_asian }
+	}
+	else_if = { # tibetan: TIB
+		limit = { c:TIB ?= this }
+		set_variable = { name = diaspora_african value = cu:tibetan_african }
+		set_variable = { name = diaspora_central_asian value = cu:tibetan_central_asian }
+		set_variable = { name = diaspora_european value = cu:tibetan_european }
+		set_variable = { name = diaspora_indigenous_american value = cu:tibetan_indigenous_american }
+		set_variable = { name = diaspora_indigenous_oceanic value = cu:tibetan_indigenous_oceanic }
+		set_variable = { name = diaspora_middle_eastern value = cu:tibetan_middle_eastern }
 	}
 	else_if = { # transcaucasian: CAU
 		limit = { c:CAU ?= this }
@@ -2722,7 +2731,6 @@ diaspora_assign_cultures = {
 		limit = { c:DAI ?= this }
 		set_variable = { name = diaspora_african value = cu:vietnamese_african }
 		set_variable = { name = diaspora_central_asian value = cu:vietnamese_central_asian }
-		set_variable = { name = diaspora_east_asian value = cu:vietnamese_east_asian }
 		set_variable = { name = diaspora_european value = cu:vietnamese_european }
 		set_variable = { name = diaspora_indigenous_american value = cu:vietnamese_indigenous_american }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:vietnamese_indigenous_oceanic }
@@ -5393,7 +5401,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:vietnamese }
 		set_variable = { name = diaspora_african value = cu:vietnamese_african }
 		set_variable = { name = diaspora_central_asian value = cu:vietnamese_central_asian }
-		set_variable = { name = diaspora_east_asian value = cu:vietnamese_east_asian }
 		set_variable = { name = diaspora_european value = cu:vietnamese_european }
 		set_variable = { name = diaspora_indigenous_american value = cu:vietnamese_indigenous_american }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:vietnamese_indigenous_oceanic }

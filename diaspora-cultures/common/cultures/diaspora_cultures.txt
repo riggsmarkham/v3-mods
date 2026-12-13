@@ -89984,7 +89984,7 @@ tibetan_middle_eastern = { # Middle Eastern-Tibetan (BHU LAD SIK TIB)
 	graphics = east_asian
 }
 
-tibetan_southeast_asian = { # Southeast Asian-Tibetan (BHU LAD SIK TIB)
+tibetan_southeast_asian = { # Southeast Asian-Tibetan (BHU LAD SIK)
 	color = hsv{ 0.77 0.91 0.36 }
 	religion = gelugpa
 	heritage = heritage_southeast_asian_diaspora
@@ -94252,44 +94252,6 @@ vietnamese_central_asian = { # Central Asian-Vietnamese (DAI)
 	}
 	ethnicities = {
 		1 = central_asian
-	}
-	graphics = east_asian
-}
-
-vietnamese_east_asian = { # East Asian-Vietnamese (DAI)
-	color = hsv{ 0.40 0.02 0.35 }
-	religion = mahayana
-	heritage = heritage_east_asian_diaspora
-	language = language_vietic
-	traditions = { tradition_sinosphere }
-	name_format = last_first
-	male_common_first_names = {
-		Bui_An
-		Sadao Shi
-		Tan Ton_That Tran
-	}
-	female_common_first_names = {
-		Bich Bingheogak
-		Hinh
-		Lien
-		MakamadU_
-		Qingtang
-		Taiqing
-		Yen
-	}
-	common_last_names = {
-		Gyu
-		Kawakami Khai
-		Makino
-		Nien
-		Rin
-		Than Trong_Hiep Tuan
-		Ueda
-		Vinh_San
-		Yong
-	}
-	ethnicities = {
-		1 = asian
 	}
 	graphics = east_asian
 }

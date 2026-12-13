@@ -43248,30 +43248,6 @@ state_vietnamese_central_asian_standard_of_living_add={
 	}
 }
 
-country_vietnamese_east_asian_cultural_acceptance_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_fervor_target_vietnamese_east_asian_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-state_vietnamese_east_asian_standard_of_living_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
 country_vietnamese_european_cultural_acceptance_add={
 	decimals=1
 	color=good
