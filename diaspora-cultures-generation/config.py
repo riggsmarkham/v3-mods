@@ -152,6 +152,10 @@ EXCEPTIONS = [
     ('north_caucasian', 'central_asian', None),
     (['CHC', 'BKR', 'CHV', 'MRI', 'MRD', 'UDM'], 'central_asian', None),
     (['CHC'], 'middle_eastern', None),
+    # Hill peoples living just outside their homelands, in a neighbouring strategic region:
+    # the Miao in Vietnam, the Kachin and Naga in Tibet
+    (['DAI'], 'east_asian', None),
+    (['TIB'], 'southeast_asian', None),
     # Existing vanilla diaspora cultures
     (['ASA', 'SEQ'], 'european', 'dixie'),
     (['AGJ'], 'european', 'brazilian'),
