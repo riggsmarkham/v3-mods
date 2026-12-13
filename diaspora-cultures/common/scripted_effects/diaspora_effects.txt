@@ -57,9 +57,9 @@ diaspora_yearly_update = {
 diaspora_update_group = {
 	if = {
 		limit = { diaspora_group_is_active = { GROUP = $GROUP$ } }
-		# existing vanilla cultures (afro_american and the like) keep their own homelands
+		# only the mod's own cultures: vanilla ones (afro_american and the like) keep their homelands
 		if = {
-			limit = { NOT = { has_variable = diaspora_$GROUP$_existing } }
+			limit = { var:diaspora_$GROUP$_active = { diaspora_is_mod_culture = yes } }
 			diaspora_sync_homelands = { GROUP = $GROUP$ }
 		}
 	}
