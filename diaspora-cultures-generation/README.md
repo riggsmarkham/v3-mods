@@ -48,8 +48,13 @@ cultures:
 
 `config.ADDITIONAL_ASSIGNMENTS` overrides this for the few countries it gets wrong. A country
 then gets no diaspora culture for its own heritage groups or for groups native to its
-capital's strategic region (worked out from the homelands), and `config.EXCEPTIONS` adjusts
-the rest. The generator warns about hand-made entries that change nothing.
+capital's strategic region (worked out from the homelands). Sets built on a Latin American
+culture use the vanilla diaspora culture that speaks their language (Afro-Caribeño for Spanish
+America), and `config.EXCEPTIONS` adjusts the rest. Cultures with a heritage in
+`config.UNASSIMILATED_HERITAGES` (the Jewish diasporas) never join a diaspora culture.
+
+The generator stops on mistakes in `config.py`, such as names the game doesn't have, and warns
+about entries that change nothing.
 
 ## Files
 
