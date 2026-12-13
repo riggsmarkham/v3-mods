@@ -17,7 +17,7 @@ import writers
 import pdx_parser
 from country import get_countries
 from culture import get_cultures
-from culture_set import get_culture_sets, add_exceptions
+from culture_set import Nation, get_nations, get_culture_sets, add_exceptions
 from file_utils import load_localization, write_text
 from heritage import get_heritage_traits, get_heritage_groups
 
@@ -63,6 +63,31 @@ def get_homelands(game_dir):
                     for culture in block.get_all('add_homeland'):
                         homelands[key[2:]].add(culture.removeprefix('cu:'))
     return homelands
+
+
+def get_formables(game_dir):
+    """Map each formable country's tag to whether it is a major formation (Germany, Italy...)."""
+    formables = {}
+    for path in sorted((game_dir / 'common' / 'country_formation').glob('*.txt')):
+        for tag, _, block in pdx_parser.parse_file(path).pairs():
+            if isinstance(block, pdx_parser.Block):
+                formables[tag] = block.get('is_major_formation') == 'yes'
+    return formables
+
+
+def formable_nations(all_countries, cultures, formables):
+    """The formable countries that unite one nation rather than several: those whose cultures
+    share a language and a heritage (Germany, Italy, Scandinavia, the USA; not Yugoslavia,
+    Iberia or India), unless config.NOT_NATIONS says otherwise."""
+    nations = []
+    for tag, major in sorted(formables.items()):
+        country = all_countries.get(tag)
+        if not country or len(country.cultures) < 2 or tag in config.NOT_NATIONS:
+            continue
+        members = [cultures[code] for code in country.cultures]
+        if len({c.language for c in members}) == 1 and len({c.heritage for c in members}) == 1:
+            nations.append(Nation(country.adj, country.cultures, major))
+    return nations
 
 
 def native_groups_by_region(homelands, cultures, strategic_regions):
@@ -164,7 +189,9 @@ def main():
         if group.ethnicity not in ethnicities:
             raise ValueError(f"Ethnicity {group.ethnicity} for {group.suffix} doesn't exist")
 
-    culture_sets = get_culture_sets(countries, cultures, config, warn)
+    formables = get_formables(game_dir)
+    nations = get_nations(config.NATIONS, formable_nations(all_countries, cultures, formables))
+    culture_sets = get_culture_sets(countries, cultures, nations, formables, config, warn)
     add_exceptions(culture_sets, config.EXCEPTIONS, group_suffixes, warn)
     for culture_set in culture_sets:
         for by_tag in culture_set.exceptions.values():

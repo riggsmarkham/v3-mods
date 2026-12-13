@@ -58,16 +58,44 @@ SETTLER_HOMELANDS = {
     'russian': ['region_siberia', 'region_northeast_asia'],
 }
 
-# Extra culture sets, by display name -> the culture they are based on.
+# Nations: cultures whose countries all share one culture set, by display name -> cultures
+# (the first is the set's source culture). A country joins a nation's set if all its primary
+# cultures belong to the nation, or, if it has several and isn't a formable country, if its
+# first-listed one does. The game's formable countries whose cultures share a language and a
+# heritage are nations too (German, Italian, Scandinavian, British, American, Arab), so these
+# are only what the game's data doesn't show, and new names for single cultures.
+NATIONS = {
+    "Chinese": ['han', 'hakka', 'min', 'yue'],  # the Chinese formable lists only Han and Manchu
+    "Ethiopian": ['amhara', 'oromo', 'tigray'],  # three languages
+    "Brazilian": ['brazilian', 'paulista', 'sulista', 'nordestino', 'amazonic'],  # no formable lists the regional cultures
+    "Arab": ['bedouin', 'mashriqi', 'misri', 'yemenite'],  # the Arab formable, but based on bedouin
+    "Afghan": ['pashtun'],
+    "Canadian": ['anglo_canadian'],
+    "Québécois": ['franco_canadian'],
+    "West Indian": ['afro_caribbean'],
+    "Liberian": ['afro_american'],
+    "Haitian": ['afro_antillean'],
+}
+
+# Formable countries whose cultures share a language and a heritage, but which unite
+# separate nations.
+NOT_NATIONS = {
+    'FND',  # the Andean federation: Gran Colombia's and Peru-Bolivia's cultures
+    'CZH',  # Czechoslovakia: Czechs and Slovaks keep their own sets
+}
+
+# Countries with several primary cultures that get a set of their own, named after them,
+# instead of joining the set of their first-listed culture.
+OWN_SETS = {
+    'BEL',  # Belgian, not Flemish
+    'LUX',  # Luxembourgish, not Walloon
+}
+
+# Sets for particular countries rather than cultures, by display name -> the culture they are
+# based on. ADDITIONAL_ASSIGNMENTS puts countries in them.
 ADDITIONAL_CULTURE_SETS = {
     "Indian": "marathi",
     "Indonesian": "javan",
-    "Chinese": "han",
-    "Québécois": "franco_canadian",
-    "Arab": "bedouin",
-    "West Indian": "afro_caribbean",
-    "Liberian": "afro_american",
-    "Haitian": "afro_antillean",
     "Turtle Islander": "iroquoian",
     "Mongo": "mongo",
     "Siberian": "yakut",  # 1.15 removed the generic siberian culture

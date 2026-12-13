@@ -81,22 +81,77 @@ def mix_names(heritage_names, source_names, rng):
     return sorted(set(picked))
 
 
-def get_culture_sets(countries, cultures, config, warn):
-    """Group countries into culture sets: single-culture countries by their culture,
-    multi-culture countries by their adjective, plus the hand-made sets and assignments."""
-    assigned = {tag for tags in config.ADDITIONAL_ASSIGNMENTS.values() for tag in tags}
+class Nation:
+    """Cultures that make up one national identity, whose countries all share a culture set:
+    north_german and south_german are German, yankee and dixie American."""
+
+    def __init__(self, name, cultures, major=False):
+        self.name = name
+        self.code = name_to_code(name)
+        self.cultures = list(cultures)  # the first is the source culture of the nation's set
+        self.major = major
+
+    def __repr__(self):
+        return self.code
+
+    def contains(self, culture_codes):
+        return set(culture_codes) <= set(self.cultures)
+
+
+def get_nations(hand_nations, formable_nations):
+    """All nations, in the order to try them: the hand-written ones (which replace a formable
+    nation of the same name), then the formable ones, largest and major formations first, so
+    that a country lands in Germany rather than the Confederation of the Rhine."""
+    nations = [Nation(name, codes) for name, codes in hand_nations.items()]
+    hand_codes = {n.code for n in nations}
+    formable_nations = [n for n in formable_nations if n.code not in hand_codes]
+    return nations + sorted(formable_nations, key=lambda n: (-len(n.cultures), not n.major, n.code))
+
+
+def get_culture_sets(countries, cultures, nations, formables, config, warn, hand_assignments=True):
+    """Group countries into culture sets:
+    1. a country in config.ADDITIONAL_ASSIGNMENTS goes where that says (unless
+       hand_assignments is off, to see where the rules alone put it);
+    2. a country whose primary cultures all belong to one nation joins the nation's set;
+    3. a country with one primary culture joins that culture's set;
+    4. a country with several joins the set of its first-listed culture, if that has one,
+       unless it is a formable country or in config.OWN_SETS: those get a set of their own,
+       named after them."""
+    assignments = config.ADDITIONAL_ASSIGNMENTS if hand_assignments else {}
+    assigned = {tag for tags in assignments.values() for tag in tags}
     sets = {}
+
+    def join(code, name, source, tag):
+        if code not in sets:
+            sets[code] = CultureSet(name, code, source)
+        sets[code].countries.append(tag)
+
+    def nation_of(culture_codes):
+        return next((nation for nation in nations if nation.contains(culture_codes)), None)
+
+    several = []
     for country in countries:
         if country.code in assigned:
             continue
-        source = cultures[country.cultures[0]]
-        if len(country.cultures) > 1:
-            name, code = country.adj, name_to_code(country.adj)
+        nation = nation_of(country.cultures)
+        if nation:
+            join(nation.code, nation.name, cultures[nation.cultures[0]], country.code)
+        elif len(country.cultures) == 1:
+            source = cultures[country.cultures[0]]
+            join(source.code, source.name, source, country.code)
         else:
-            name, code = source.name, source.code
-        if code not in sets:
-            sets[code] = CultureSet(name, code, source)
-        sets[code].countries.append(country.code)
+            several.append(country)
+    for country in several:
+        first = country.cultures[0]
+        nation = nation_of([first])
+        if country.code in formables or country.code in config.OWN_SETS:
+            join(name_to_code(country.adj), country.adj, cultures[first], country.code)
+        elif nation:
+            join(nation.code, nation.name, cultures[nation.cultures[0]], country.code)
+        elif first in sets:
+            sets[first].countries.append(country.code)
+        else:
+            join(name_to_code(country.adj), country.adj, cultures[first], country.code)
 
     for name, culture_code in config.ADDITIONAL_CULTURE_SETS.items():
         culture_set = CultureSet(name, name_to_code(name), cultures[culture_code])
@@ -106,8 +161,12 @@ def get_culture_sets(countries, cultures, config, warn):
         sets[culture_set.code] = culture_set
 
     country_codes = {country.code for country in countries}
-    for code, tags in config.ADDITIONAL_ASSIGNMENTS.items():
+    nations_by_code = {nation.code: nation for nation in nations}
+    for code, tags in assignments.items():
         tags = [tag for tag in tags if tag in country_codes]
+        if code not in sets and code in nations_by_code:
+            nation = nations_by_code[code]
+            sets[code] = CultureSet(nation.name, code, cultures[nation.cultures[0]])
         if code not in sets:
             if code not in cultures:
                 warn(f"assignment target {code} is neither a set nor a culture; skipped {tags}")
