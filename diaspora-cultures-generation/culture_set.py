@@ -108,16 +108,18 @@ def get_nations(hand_nations, formable_nations):
     return nations + sorted(formable_nations, key=lambda n: (-len(n.cultures), not n.major, n.code))
 
 
-def get_culture_sets(countries, cultures, nations, formables, config, warn, hand_assignments=True):
+def get_culture_sets(countries, cultures, nations, formables, config, warn, hand_made=True):
     """Group countries into culture sets:
-    1. a country in config.ADDITIONAL_ASSIGNMENTS goes where that says (unless
-       hand_assignments is off, to see where the rules alone put it);
+    1. a country in config.ADDITIONAL_ASSIGNMENTS goes where that says;
     2. a country whose primary cultures all belong to one nation joins the nation's set;
     3. a country with one primary culture joins that culture's set;
     4. a country with several joins the set of its first-listed culture, if that has one,
        unless it is a formable country or in config.OWN_SETS: those get a set of their own,
-       named after them."""
-    assignments = config.ADDITIONAL_ASSIGNMENTS if hand_assignments else {}
+       named after them.
+    config.ADDITIONAL_CULTURE_SETS adds sets of its own. With hand_made off, neither it nor
+    ADDITIONAL_ASSIGNMENTS is used, to see what the rules alone do."""
+    assignments = config.ADDITIONAL_ASSIGNMENTS if hand_made else {}
+    additional_sets = config.ADDITIONAL_CULTURE_SETS if hand_made else {}
     assigned = {tag for tags in assignments.values() for tag in tags}
     sets = {}
 
@@ -153,7 +155,7 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
         else:
             join(name_to_code(country.adj), country.adj, cultures[first], country.code)
 
-    for name, culture_code in config.ADDITIONAL_CULTURE_SETS.items():
+    for name, culture_code in additional_sets.items():
         culture_set = CultureSet(name, name_to_code(name), cultures[culture_code])
         if culture_set.code in sets:
             warn(f"additional set {name} replaces the automatic set {culture_set.code}")

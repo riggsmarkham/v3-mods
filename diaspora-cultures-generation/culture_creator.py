@@ -18,7 +18,7 @@ import pdx_parser
 from country import get_countries
 from culture import get_cultures
 from culture_set import Nation, get_nations, get_culture_sets, add_exceptions
-from file_utils import load_localization, write_text
+from file_utils import load_localization, name_to_code, write_text
 from heritage import get_heritage_traits, get_heritage_groups
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -88,6 +88,29 @@ def formable_nations(all_countries, cultures, formables):
         if len({c.language for c in members}) == 1 and len({c.heritage for c in members}) == 1:
             nations.append(Nation(country.adj, country.cultures, major))
     return nations
+
+
+def unused_hand_placements(culture_sets, rule_sets):
+    """Hand-made sets and assignments that change nothing: the rules make them anyway, or
+    they're for countries that get no diaspora cultures. Yields what to warn about."""
+    by_rule = {tag: s for s in rule_sets for tag in s.countries}
+    by_code = {s.code: s for s in culture_sets}
+    for code, tags in config.ADDITIONAL_ASSIGNMENTS.items():
+        same = [tag for tag in tags if tag in by_rule and by_rule[tag].code == code]
+        if same:
+            yield f"assignment to {code} of {' '.join(same)} is what the rules do anyway"
+        absent = [tag for tag in tags if tag not in by_rule]
+        if absent:
+            yield (f"assignment to {code} of {' '.join(absent)} never applies: no such country, "
+                   f"or one that gets no diaspora cultures")
+    rule_by_code = {s.code: s for s in rule_sets}
+    for name, culture_code in config.ADDITIONAL_CULTURE_SETS.items():
+        rule_set, actual = rule_by_code.get(name_to_code(name)), by_code.get(name_to_code(name))
+        if not actual:
+            yield f"additional set {name} has no countries"
+        elif (rule_set and rule_set.name == name and rule_set.source_culture.code == culture_code
+                and set(rule_set.countries) == set(actual.countries)):
+            yield f"additional set {name} is what the rules make anyway"
 
 
 def native_groups_by_region(homelands, cultures, strategic_regions):
@@ -192,6 +215,10 @@ def main():
     formables = get_formables(game_dir)
     nations = get_nations(config.NATIONS, formable_nations(all_countries, cultures, formables))
     culture_sets = get_culture_sets(countries, cultures, nations, formables, config, warn)
+    rule_sets = get_culture_sets(countries, cultures, nations, formables, config, lambda message: None,
+                                 hand_made=False)
+    for message in unused_hand_placements(culture_sets, rule_sets):
+        warn(message)
     add_exceptions(culture_sets, config.EXCEPTIONS, group_suffixes, warn)
     for culture_set in culture_sets:
         for by_tag in culture_set.exceptions.values():
