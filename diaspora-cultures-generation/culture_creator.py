@@ -156,10 +156,11 @@ def unused_exceptions(culture_sets, exceptions, excluded_groups):
             yield f"exception for set {target} ({group}) never applies: the group is excluded in all its countries"
 
 
-def primary_culture_fallback(culture_sets, countries, cultures, excluded_groups):
+def primary_culture_fallback(culture_sets, countries, cultures, nations, excluded_groups):
     """For countries the tag list doesn't know (released, formed or dynamic countries),
-    pick a set from their primary cultures: the set most countries with that culture use.
-    Ties go to the set built on that culture (afro_antillean: Haitian, not Louisianian)."""
+    pick a set from their primary cultures: the set of the culture's nation, as for any other
+    country, or else the set most countries with that culture use, ties going to the set
+    built on that culture (afro_antillean: Haitian, not Louisianian)."""
     tag_to_set = {tag: s for s in culture_sets for tag in s.countries}
     votes = defaultdict(Counter)
     for country in countries:
@@ -167,12 +168,19 @@ def primary_culture_fallback(culture_sets, countries, cultures, excluded_groups)
             for culture_code in country.cultures:
                 votes[culture_code][tag_to_set[country.code].code] += 1
     by_code = {s.code: s for s in culture_sets}
+    nation_sets = {}
+    for nation in nations:  # in the order they're tried, so the first one wins
+        if nation.code in by_code:
+            for culture_code in nation.cultures:
+                nation_sets.setdefault(culture_code, by_code[nation.code])
     fallback = []
-    for culture_code in sorted(votes):
-        counts = votes[culture_code]
-        best = max(counts, key=lambda code: (counts[code], by_code[code].source_culture.code == culture_code,
-                                             code == culture_code, code))
-        culture_set = by_code[best]
+    for culture_code in sorted(set(votes) | set(nation_sets)):
+        if culture_code in nation_sets:
+            culture_set = nation_sets[culture_code]
+        else:
+            counts = votes[culture_code]
+            culture_set = by_code[max(counts, key=lambda code: (
+                counts[code], by_code[code].source_culture.code == culture_code, code == culture_code, code))]
         own_group = cultures[culture_code].group[len('heritage_group_'):]
         assignment = {suffix: value for suffix, value in culture_set.typical_assignment(excluded_groups).items()
                       if suffix != own_group}
@@ -239,7 +247,7 @@ def main():
 
     new_heritages = {g.diaspora_heritage: f"{g.name} Diaspora"
                      for g in groups if g.diaspora_heritage not in heritage_traits}
-    fallback = primary_culture_fallback(culture_sets, countries, cultures, excluded)
+    fallback = primary_culture_fallback(culture_sets, countries, cultures, nations, excluded)
 
     outputs = {
         'common/cultures/diaspora_cultures.txt': writers.cultures_file(culture_sets),
