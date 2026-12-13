@@ -1,5 +1,5 @@
 ﻿# Tuning
-diaspora_spawn_min_population = 25000	# people of a heritage group a country needs before its diaspora culture appears
+diaspora_spawn_min_population = 10000	# people of a heritage group a country needs before its diaspora culture appears
 diaspora_spawn_min_community = 1000	# people that make a community: it also needs them in one state, and of each of two cultures
 diaspora_spawn_seed_fraction = 0.1		# share of those people who join the new culture the moment it appears
 diaspora_slave_assimilation_mult = 5	# enslaved people lose their original culture this much faster
