@@ -41,8 +41,9 @@ def _assignment_lines(assignment, indent):
     return lines
 
 
-def assignment_effect_file(culture_sets, excluded_groups):
-    """diaspora_assign_cultures: sets each country's diaspora culture variables, by tag."""
+def assignment_effect_file(culture_sets, excluded_groups, fallback):
+    """diaspora_assign_cultures: sets each country's diaspora culture variables, by tag,
+    falling back to its primary cultures for countries created during the game."""
     branches = []
     for culture_set in sorted(culture_sets, key=lambda s: s.code):
         by_assignment = {}
@@ -57,6 +58,10 @@ def assignment_effect_file(culture_sets, excluded_groups):
             else:
                 limit = "OR = { " + ' '.join(f"c:{tag} ?= this" for tag in sorted(tags)) + " }"
             branches.append((f"{culture_set.code}: {' '.join(sorted(tags))}", limit, dict(key)))
+    for culture_code, culture_set, assignment in fallback:
+        if assignment:
+            branches.append((f"{culture_set.code}, for any other country with {culture_code} as a primary culture",
+                             f"country_has_primary_culture = cu:{culture_code}", assignment))
 
     lines = [GENERATED_HEADER.rstrip(), "", "diaspora_assign_cultures = {", "\tdiaspora_clear_culture_variables = yes"]
     for index, (comment, limit, assignment) in enumerate(branches):

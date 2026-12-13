@@ -1,4 +1,5 @@
 import random
+from collections import Counter
 
 from culture import Culture
 from file_utils import name_to_code
@@ -63,6 +64,12 @@ class CultureSet:
             if culture_code and suffix not in excluded_groups[tag]:
                 result[suffix] = (culture_code, True)
         return result
+
+    def typical_assignment(self, excluded_groups):
+        """The assignment most of the set's countries share."""
+        counts = Counter(tuple(sorted(self.assignment(tag, excluded_groups).items()))
+                         for tag in self.countries)
+        return dict(counts.most_common(1)[0][0]) if counts else {}
 
 
 def mix_names(heritage_names, source_names, rng):

@@ -9,6 +9,7 @@ PATH is the game's `game` folder, the one that holds `common` and `localization`
 
 import argparse
 import sys
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import config
@@ -64,6 +65,28 @@ def excluded_groups_by_tag(countries, cultures, capital_regions):
     return excluded
 
 
+def primary_culture_fallback(culture_sets, countries, cultures, excluded_groups):
+    """For countries the tag list doesn't know (released, formed or dynamic countries),
+    pick a set from their primary cultures: the set most countries with that culture use."""
+    tag_to_set = {tag: s for s in culture_sets for tag in s.countries}
+    votes = defaultdict(Counter)
+    for country in countries:
+        if country.code in tag_to_set:
+            for culture_code in country.cultures:
+                votes[culture_code][tag_to_set[country.code].code] += 1
+    by_code = {s.code: s for s in culture_sets}
+    fallback = []
+    for culture_code in sorted(votes):
+        counts = votes[culture_code]
+        best = max(counts, key=lambda code: (counts[code], code == culture_code, code))
+        culture_set = by_code[best]
+        own_group = cultures[culture_code].group[len('heritage_group_'):]
+        assignment = {suffix: value for suffix, value in culture_set.typical_assignment(excluded_groups).items()
+                      if suffix != own_group}
+        fallback.append((culture_code, culture_set, assignment))
+    return fallback
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--game-dir', help="Victoria 3's `game` folder")
@@ -114,11 +137,12 @@ def main():
 
     new_heritages = {g.diaspora_heritage: f"{g.name} Diaspora"
                      for g in groups if g.diaspora_heritage not in heritage_traits}
+    fallback = primary_culture_fallback(culture_sets, countries, cultures, excluded)
 
     outputs = {
         'common/cultures/diaspora_cultures.txt': writers.cultures_file(culture_sets),
         'common/discrimination_traits/diaspora_heritages.txt': writers.heritage_traits_file(groups, new_heritages),
-        'common/scripted_effects/diaspora_assignment_effect.txt': writers.assignment_effect_file(culture_sets, excluded),
+        'common/scripted_effects/diaspora_assignment_effect.txt': writers.assignment_effect_file(culture_sets, excluded, fallback),
         'common/scripted_effects/diaspora_group_effects.txt': writers.group_effects_file(groups),
         'common/scripted_triggers/diaspora_group_triggers.txt': writers.group_triggers_file(groups),
         'common/script_values/diaspora_group_values.txt': writers.group_values_file(groups),
