@@ -14,18 +14,6 @@ DEFAULT_GAME_DIRS = [
 # Country types that never receive immigrant communities worth a diaspora culture.
 EXCLUDED_COUNTRY_TYPES = {'decentralized'}
 
-# The heritage trait each group's diaspora cultures get. Groups not listed here get a new
-# trait called heritage_<group>_diaspora, which the generator defines in the mod.
-DIASPORA_HERITAGES = {
-    'african': 'heritage_african_diaspora',  # vanilla, used by afro_american and friends
-}
-
-# Cultures with these heritages don't contribute names to their group's name pool:
-# their names come from a colonial language (afro_american has English names, etc.).
-NAME_POOL_EXCLUDED_HERITAGES = {
-    'heritage_african_diaspora',
-}
-
 # Ethnicity for each group's diaspora cultures. Groups not listed use the ethnicity that is
 # most common among the group's vanilla cultures.
 ETHNICITY_OVERRIDES = {

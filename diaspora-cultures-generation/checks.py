@@ -29,13 +29,10 @@ def config_errors(cultures, heritage_traits, group_suffixes, all_countries, regi
         if isinstance(target, list):
             yield from unknown_tags(target, f"EXCEPTIONS {group}")
     for name, heritages in (('MIGRANT_HERITAGES', config.MIGRANT_HERITAGES),
-                            ('NAME_POOL_EXCLUDED_HERITAGES', config.NAME_POOL_EXCLUDED_HERITAGES),
                             ('VANILLA_DIASPORA_SET_HERITAGES', config.VANILLA_DIASPORA_SET_HERITAGES),
-                            ('UNASSIMILATED_HERITAGES', config.UNASSIMILATED_HERITAGES),
-                            ('DIASPORA_HERITAGES', config.DIASPORA_HERITAGES.values())):
+                            ('UNASSIMILATED_HERITAGES', config.UNASSIMILATED_HERITAGES)):
         yield from (f"{name}: no heritage trait {h}" for h in sorted(heritages) if h not in heritage_traits)
-    for name, groups in (('DIASPORA_HERITAGES', config.DIASPORA_HERITAGES),
-                         ('ETHNICITY_OVERRIDES', config.ETHNICITY_OVERRIDES)):
+    for name, groups in (('ETHNICITY_OVERRIDES', config.ETHNICITY_OVERRIDES),):
         yield from (f"{name}: no heritage group {g}" for g in groups if g not in group_suffixes)
     yield from unknown_tags(sorted(config.NOT_NATIONS), "NOT_NATIONS")
     yield from unknown_tags(sorted(config.OWN_SETS), "OWN_SETS")
