@@ -7,6 +7,16 @@ diaspora_state_hosts_diaspora = {
 	is_homeland_of_country_cultures = root
 }
 
+# State region scope. Does a state here host diaspora culture $CULTURE$: is it a core state of a
+# country where $CULTURE$ is active? Then $CULTURE$ should be a homeland here.
+diaspora_region_hosts_culture = {
+	any_scope_state = {
+		is_incorporated = yes
+		is_homeland_of_country_cultures = owner
+		owner = { diaspora_has_active_culture = { CULTURE = $CULTURE$ } }
+	}
+}
+
 # Pop scope. Can this pop assimilate into a diaspora culture? Not if its culture is primary,
 # or shares a heritage group with a primary culture (vanilla assimilation handles those),
 # or if the pop lives in one of its own culture's homelands.

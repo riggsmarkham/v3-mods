@@ -10,6 +10,10 @@
 # (diaspora_<group>_active), gets homelands in the country's core states, and from then on
 # that group's immigrants assimilate into it month by month.
 #
+# A diaspora culture is a homeland of exactly the states that host it: the core states of the
+# countries where it is active. When such a state changes hands, or its country picks another
+# culture, the homeland goes, and the people there count as immigrants again.
+#
 # In all of these, root is the country.
 
 # Country scope. Monthly.
@@ -41,10 +45,12 @@ diaspora_assimilate_pop_into_group = {
 }
 
 # Country scope. Yearly. Refreshes the culture choices (the country may have changed tag or
-# primary cultures, or be new), then spawns or updates each group's diaspora culture.
+# primary cultures, or be new), then spawns or updates each group's diaspora culture, then
+# removes homelands that diaspora cultures left behind in the country's states.
 diaspora_yearly_update = {
 	diaspora_assign_cultures = yes
 	diaspora_update_all_groups = yes
+	diaspora_clean_up_homelands = yes
 }
 
 # Country scope.
@@ -57,9 +63,21 @@ diaspora_update_group = {
 			diaspora_sync_homelands = { GROUP = $GROUP$ }
 		}
 	}
-	else_if = {
-		limit = { diaspora_group_should_spawn = { GROUP = $GROUP$ } }
-		diaspora_spawn_group = { GROUP = $GROUP$ }
+	else = {
+		# the country had another culture for the group (it changed tag or primary cultures)
+		if = {
+			limit = { has_variable = diaspora_$GROUP$_active }
+			var:diaspora_$GROUP$_active = { save_temporary_scope_as = diaspora_former_culture }
+			remove_variable = diaspora_$GROUP$_active
+			if = {
+				limit = { scope:diaspora_former_culture = { diaspora_is_generated_culture = yes } }
+				diaspora_drop_homelands = { CULTURE = scope:diaspora_former_culture }
+			}
+		}
+		if = {
+			limit = { diaspora_group_should_spawn = { GROUP = $GROUP$ } }
+			diaspora_spawn_group = { GROUP = $GROUP$ }
+		}
 	}
 }
 
@@ -88,9 +106,8 @@ diaspora_spawn_group = {
 	}
 }
 
-# Country scope. Makes the diaspora culture for $GROUP$ a homeland culture of every state
-# it should be, in this country, and removes it from this country's states that no longer
-# qualify and where none of its people live.
+# Country scope. Makes the diaspora culture for $GROUP$ a homeland of every state of this
+# country that hosts it, and of none of its other states.
 diaspora_sync_homelands = {
 	every_scope_state = {
 		limit = {
@@ -102,9 +119,48 @@ diaspora_sync_homelands = {
 	every_scope_state = {
 		limit = {
 			NOT = { diaspora_state_hosts_diaspora = yes }
-			state_region = { is_homeland = root.var:diaspora_$GROUP$ }
-			NOT = { any_scope_pop = { culture = root.var:diaspora_$GROUP$ } }
+			state_region = {
+				is_homeland = root.var:diaspora_$GROUP$
+				NOT = { diaspora_region_hosts_culture = { CULTURE = root.var:diaspora_$GROUP$ } }
+			}
 		}
 		state_region = { remove_homeland = root.var:diaspora_$GROUP$ }
+	}
+}
+
+# Country scope. $CULTURE$, a diaspora culture, is no longer this country's: it stops being a
+# homeland of this country's states, unless another country's state in the same state region
+# hosts it.
+diaspora_drop_homelands = {
+	every_scope_state = {
+		limit = {
+			state_region = {
+				is_homeland = $CULTURE$
+				NOT = { diaspora_region_hosts_culture = { CULTURE = $CULTURE$ } }
+			}
+		}
+		state_region = { remove_homeland = $CULTURE$ }
+	}
+}
+
+# Country scope. Removes the homelands that diaspora cultures left in this country's states
+# where their people live: those of a country that lost the state, or of a culture its owner
+# no longer uses. Those people then count as immigrants here.
+diaspora_clean_up_homelands = {
+	every_scope_state = {
+		save_temporary_scope_as = diaspora_state
+		every_scope_pop = {
+			limit = { culture = { diaspora_is_generated_culture = yes } }
+			culture = { save_temporary_scope_as = diaspora_pop_culture }
+			if = {
+				limit = {
+					scope:diaspora_pop_culture = { has_homeland = scope:diaspora_state }
+					scope:diaspora_state.state_region = {
+						NOT = { diaspora_region_hosts_culture = { CULTURE = scope:diaspora_pop_culture } }
+					}
+				}
+				scope:diaspora_state.state_region = { remove_homeland = scope:diaspora_pop_culture }
+			}
+		}
 	}
 }
