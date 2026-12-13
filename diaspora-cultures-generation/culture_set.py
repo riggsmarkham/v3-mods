@@ -19,14 +19,15 @@ class CultureSet:
     def __repr__(self):
         return self.code
 
-    def create_cultures(self, groups):
+    def create_cultures(self, groups, excluded_groups):
         """Create one diaspora culture per heritage group that at least one of the
-        set's countries can use."""
+        set's countries can use. excluded_groups maps tag -> groups it never uses."""
         for group in groups:
             if group.code == self.source_culture.group:
                 continue
             excepted = self.exceptions.get(group.suffix, {})
-            valid_countries = [tag for tag in self.countries if tag not in excepted]
+            valid_countries = [tag for tag in self.countries
+                               if tag not in excepted and group.suffix not in excluded_groups[tag]]
             if not valid_countries:
                 continue
             source = self.source_culture
@@ -50,16 +51,16 @@ class CultureSet:
             culture.tags = valid_countries
             self.cultures[group.suffix] = culture
 
-    def assignment(self, tag):
+    def assignment(self, tag, excluded_groups):
         """The diaspora culture for each heritage group in one country, as
         {group suffix: (culture code, is_existing_culture)}."""
         result = {}
         excepted = {suffix: by_tag[tag] for suffix, by_tag in self.exceptions.items() if tag in by_tag}
         for suffix, culture in self.cultures.items():
-            if suffix not in excepted:
+            if suffix not in excepted and suffix not in excluded_groups[tag]:
                 result[suffix] = (culture.code, False)
         for suffix, culture_code in excepted.items():
-            if culture_code:
+            if culture_code and suffix not in excluded_groups[tag]:
                 result[suffix] = (culture_code, True)
         return result
 

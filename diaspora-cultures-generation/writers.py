@@ -41,13 +41,13 @@ def _assignment_lines(assignment, indent):
     return lines
 
 
-def assignment_effect_file(culture_sets):
+def assignment_effect_file(culture_sets, excluded_groups):
     """diaspora_assign_cultures: sets each country's diaspora culture variables, by tag."""
     branches = []
     for culture_set in sorted(culture_sets, key=lambda s: s.code):
         by_assignment = {}
         for tag in culture_set.countries:
-            key = tuple(sorted(culture_set.assignment(tag).items()))
+            key = tuple(sorted(culture_set.assignment(tag, excluded_groups).items()))
             by_assignment.setdefault(key, []).append(tag)
         for key, tags in by_assignment.items():
             if not key:

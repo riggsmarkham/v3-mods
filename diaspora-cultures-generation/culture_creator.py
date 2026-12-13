@@ -39,6 +39,15 @@ def find_game_dir(argument):
     sys.exit("Couldn't find the game. Pass --game-dir with the path to Victoria 3's `game` folder.")
 
 
+def excluded_groups_by_tag(countries, cultures):
+    """Groups a country never needs a diaspora culture for: its own primary cultures' groups."""
+    excluded = {}
+    for country in countries:
+        groups = {cultures[c].group[len('heritage_group_'):] for c in country.cultures}
+        excluded[country.code] = groups
+    return excluded
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--game-dir', help="Victoria 3's `game` folder")
@@ -73,8 +82,9 @@ def main():
                 if culture_code and culture_code not in cultures:
                     raise ValueError(f"Exception culture {culture_code} doesn't exist")
 
+    excluded = excluded_groups_by_tag(countries, cultures)
     for culture_set in culture_sets:
-        culture_set.create_cultures(groups)
+        culture_set.create_cultures(groups, excluded)
     generated = [c for s in culture_sets for c in s.cultures.values()]
     clashes = sorted(c.code for c in generated if c.code in cultures)
     if clashes:
@@ -86,7 +96,7 @@ def main():
     outputs = {
         'common/cultures/diaspora_cultures.txt': writers.cultures_file(culture_sets),
         'common/discrimination_traits/diaspora_heritages.txt': writers.heritage_traits_file(groups, new_heritages),
-        'common/scripted_effects/diaspora_assignment_effect.txt': writers.assignment_effect_file(culture_sets),
+        'common/scripted_effects/diaspora_assignment_effect.txt': writers.assignment_effect_file(culture_sets, excluded),
         'common/scripted_effects/diaspora_group_effects.txt': writers.group_effects_file(groups),
         'common/scripted_triggers/diaspora_group_triggers.txt': writers.group_triggers_file(groups),
         'common/script_values/diaspora_group_values.txt': writers.group_values_file(groups),

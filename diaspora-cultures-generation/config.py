@@ -117,7 +117,8 @@ ADDITIONAL_ASSIGNMENTS = {
 #   countries is a list of tags or a set code (meaning every country in that set).
 #   culture None: those countries get no diaspora culture for the group.
 #   culture 'x': those countries use the existing culture x for the group, active from the start.
-# Exceptions for specific tags win over set-wide ones.
+# Exceptions for specific tags win over set-wide ones. Countries never get a diaspora culture for
+# their own primary cultures' heritage groups, so those don't need listing here.
 EXCEPTIONS = [
     # Africans in the southern African settler states live in their own homelands
     (['NAL', 'ORA', 'SAF', 'TRN'], 'african', None),
@@ -125,15 +126,11 @@ EXCEPTIONS = [
     ('russian', 'central_asian', None),
     ('russian', 'north_asian', None),
     ('north_caucasian', 'central_asian', None),
-    ('north_caucasian', 'european', None),
     (['PER', 'CHC', 'BKR', 'CHV', 'MRI', 'MAZ', 'MRD', 'UDM'], 'central_asian', None),
-    ('tatar', 'european', None),
     (['KLM'], 'european', None),
     (['ISR', 'ARM', 'CHC'], 'middle_eastern', None),
     (['YUZ'], 'east_asian', None),
-    ('afghan', 'middle_eastern', None),
     ('afghan', 'south_asian', None),
-    (['CHI'], 'north_asian', None),
     (['BIC'], 'south_asian', None),
     (['LAN', 'DEI'], 'southeast_asian', None),
     # Native peoples of the Americas and Oceania live in their own homelands there
@@ -152,7 +149,6 @@ EXCEPTIONS = [
     # Existing vanilla diaspora cultures
     (['ASA', 'SEQ'], 'european', 'dixie'),
     (['AGJ'], 'european', 'brazilian'),
-    (['ASA', 'AGJ'], 'african', None),
     (['MKT'], 'african', 'afro_caribbean'),
     (['LOU'], 'african', 'afro_antillean'),
     ('american', 'african', 'afro_american'),
