@@ -20391,7 +20391,7 @@ breton_southeast_asian = { # Southeast Asian-Breton (BRI)
 	graphics = french
 }
 
-british_african = { # African-British (BCE BIC CNW COL ENG GBR SCO ULS)
+british_african = { # African-British (BCE BIC CNW COL ENG GBR SCO SIL ULS)
 	color = hsv{ 0.92 0.81 0.38 }
 	religion = protestant
 	heritage = heritage_african_diaspora
@@ -20480,7 +20480,7 @@ british_african = { # African-British (BCE BIC CNW COL ENG GBR SCO ULS)
 	graphics = european
 }
 
-british_central_asian = { # Central Asian-British (BCE BIC CNW COL ENG GBR SAF SCO ULS)
+british_central_asian = { # Central Asian-British (BCE BIC CNW COL ENG GBR SAF SCO SIL ULS)
 	color = hsv{ 0.66 0.83 0.71 }
 	religion = protestant
 	heritage = heritage_central_asian_diaspora
@@ -20555,7 +20555,7 @@ british_central_asian = { # Central Asian-British (BCE BIC CNW COL ENG GBR SAF S
 	graphics = european
 }
 
-british_east_asian = { # East Asian-British (BCE BIC CNW COL ENG GBR SAF SCO ULS)
+british_east_asian = { # East Asian-British (BCE BIC CNW COL ENG GBR SAF SCO SIL ULS)
 	color = hsv{ 0.28 0.54 0.32 }
 	religion = protestant
 	heritage = heritage_east_asian_diaspora
@@ -20643,7 +20643,7 @@ british_east_asian = { # East Asian-British (BCE BIC CNW COL ENG GBR SAF SCO ULS
 	graphics = european
 }
 
-british_indigenous_american = { # Indigenous American-British (BCE BIC CNW ENG GBR SAF SCO ULS)
+british_indigenous_american = { # Indigenous American-British (BCE BIC CNW ENG GBR SAF SCO SIL ULS)
 	color = hsv{ 0.89 0.24 0.84 }
 	religion = protestant
 	heritage = heritage_indigenous_american_diaspora
@@ -20730,7 +20730,7 @@ british_indigenous_american = { # Indigenous American-British (BCE BIC CNW ENG G
 	graphics = european
 }
 
-british_indigenous_oceanic = { # Indigenous Oceanic-British (BCE BIC CNW COL ENG GBR SAF SCO ULS)
+british_indigenous_oceanic = { # Indigenous Oceanic-British (BCE BIC CNW COL ENG GBR SAF SCO SIL ULS)
 	color = hsv{ 0.94 0.61 0.62 }
 	religion = protestant
 	heritage = heritage_indigenous_oceanic_diaspora
@@ -20816,7 +20816,7 @@ british_indigenous_oceanic = { # Indigenous Oceanic-British (BCE BIC CNW COL ENG
 	graphics = european
 }
 
-british_middle_eastern = { # Middle Eastern-British (BCE BIC CNW COL ENG GBR SAF SCO ULS)
+british_middle_eastern = { # Middle Eastern-British (BCE BIC CNW COL ENG GBR SAF SCO SIL ULS)
 	color = hsv{ 0.67 0.64 0.89 }
 	religion = protestant
 	heritage = heritage_middle_eastern_diaspora
@@ -20903,7 +20903,7 @@ british_middle_eastern = { # Middle Eastern-British (BCE BIC CNW COL ENG GBR SAF
 	graphics = european
 }
 
-british_north_asian = { # North Asian-British (BCE BIC CNW COL ENG GBR SAF SCO ULS)
+british_north_asian = { # North Asian-British (BCE BIC CNW COL ENG GBR SAF SCO SIL ULS)
 	color = hsv{ 0.47 0.88 0.18 }
 	religion = protestant
 	heritage = heritage_north_asian_diaspora
@@ -20981,7 +20981,7 @@ british_north_asian = { # North Asian-British (BCE BIC CNW COL ENG GBR SAF SCO U
 	graphics = european
 }
 
-british_south_asian = { # South Asian-British (BCE CNW COL ENG GBR SAF SCO ULS)
+british_south_asian = { # South Asian-British (BCE CNW COL ENG GBR SAF SCO SIL ULS)
 	color = hsv{ 0.34 0.02 0.84 }
 	religion = protestant
 	heritage = heritage_south_asian_diaspora
@@ -21069,7 +21069,7 @@ british_south_asian = { # South Asian-British (BCE CNW COL ENG GBR SAF SCO ULS)
 	graphics = european
 }
 
-british_southeast_asian = { # Southeast Asian-British (BCE BIC CNW COL ENG GBR SAF SCO ULS)
+british_southeast_asian = { # Southeast Asian-British (BCE BIC CNW COL ENG GBR SAF SCO SIL ULS)
 	color = hsv{ 0.13 0.99 0.25 }
 	religion = protestant
 	heritage = heritage_southeast_asian_diaspora
@@ -34983,7 +34983,7 @@ estonian_southeast_asian = { # Southeast Asian-Estonian (EST)
 	graphics = european
 }
 
-ethiopian_central_asian = { # Central Asian-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_central_asian = { # Central Asian-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 0.39 0.15 0.43 }
 	religion = oriental_orthodox
 	heritage = heritage_central_asian_diaspora
@@ -35016,7 +35016,7 @@ ethiopian_central_asian = { # Central Asian-Ethiopian (BGM ETH GJM SHW TGR WLG W
 	graphics = african
 }
 
-ethiopian_east_asian = { # East Asian-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_east_asian = { # East Asian-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 0.41 0.51 0.63 }
 	religion = oriental_orthodox
 	heritage = heritage_east_asian_diaspora
@@ -35051,7 +35051,7 @@ ethiopian_east_asian = { # East Asian-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
 	graphics = african
 }
 
-ethiopian_european = { # European-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_european = { # European-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 0.65 0.93 0.24 }
 	religion = oriental_orthodox
 	heritage = heritage_european_diaspora
@@ -35086,7 +35086,7 @@ ethiopian_european = { # European-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
 	graphics = african
 }
 
-ethiopian_indigenous_american = { # Indigenous American-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_indigenous_american = { # Indigenous American-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 1.00 0.61 0.55 }
 	religion = oriental_orthodox
 	heritage = heritage_indigenous_american_diaspora
@@ -35120,7 +35120,7 @@ ethiopian_indigenous_american = { # Indigenous American-Ethiopian (BGM ETH GJM S
 	graphics = african
 }
 
-ethiopian_indigenous_oceanic = { # Indigenous Oceanic-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_indigenous_oceanic = { # Indigenous Oceanic-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 0.06 0.24 0.94 }
 	religion = oriental_orthodox
 	heritage = heritage_indigenous_oceanic_diaspora
@@ -35151,7 +35151,7 @@ ethiopian_indigenous_oceanic = { # Indigenous Oceanic-Ethiopian (BGM ETH GJM SHW
 	graphics = african
 }
 
-ethiopian_middle_eastern = { # Middle Eastern-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_middle_eastern = { # Middle Eastern-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 0.93 0.73 0.51 }
 	religion = oriental_orthodox
 	heritage = heritage_middle_eastern_diaspora
@@ -35187,7 +35187,7 @@ ethiopian_middle_eastern = { # Middle Eastern-Ethiopian (BGM ETH GJM SHW TGR WLG
 	graphics = african
 }
 
-ethiopian_north_asian = { # North Asian-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_north_asian = { # North Asian-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 0.30 0.52 0.38 }
 	religion = oriental_orthodox
 	heritage = heritage_north_asian_diaspora
@@ -35221,7 +35221,7 @@ ethiopian_north_asian = { # North Asian-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
 	graphics = african
 }
 
-ethiopian_south_asian = { # South Asian-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_south_asian = { # South Asian-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 0.61 0.07 0.52 }
 	religion = oriental_orthodox
 	heritage = heritage_south_asian_diaspora
@@ -35258,7 +35258,7 @@ ethiopian_south_asian = { # South Asian-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
 	graphics = african
 }
 
-ethiopian_southeast_asian = { # Southeast Asian-Ethiopian (BGM ETH GJM SHW TGR WLG WLO)
+ethiopian_southeast_asian = { # Southeast Asian-Ethiopian (BGM ETH GJM HAR SHW TGR WLG WLO)
 	color = hsv{ 0.99 0.36 0.86 }
 	religion = oriental_orthodox
 	heritage = heritage_southeast_asian_diaspora
@@ -88021,6 +88021,247 @@ shan_south_asian = { # South Asian-Shan (SHS)
 	graphics = east_asian
 }
 
+siberian_african = { # African-Siberian (FER SIB)
+	color = hsv{ 0.92 0.51 0.18 }
+	religion = orthodox
+	heritage = heritage_african_diaspora
+	language = language_siberian
+	traditions = { }
+	male_common_first_names = {
+		Aytal
+		Dakarai
+		Manchaary
+		Petiri
+	}
+	female_common_first_names = {
+		Aisha
+		Fatuma
+		Natalia
+		Zoya
+	}
+	common_last_names = {
+		bin_Kombo bin_Zuberi
+		Diergaardt
+		Ondar
+		Pinigin
+		Shishigin
+	}
+	ethnicities = {
+		1 = african
+	}
+	graphics = east_asian
+}
+
+siberian_central_asian = { # Central Asian-Siberian (FER SIB)
+	color = hsv{ 0.07 0.51 0.90 }
+	religion = orthodox
+	heritage = heritage_central_asian_diaspora
+	language = language_siberian
+	traditions = { }
+	male_common_first_names = {
+		Azim
+		Elley
+		Manchaary
+		Yadigar
+	}
+	female_common_first_names = {
+		Anna
+		Demesh
+		Muza
+		Zoya
+	}
+	common_last_names = {
+		Bukhari
+		Hydyr
+		Khoja
+		Shishigin Shtyrov Sivtsev
+	}
+	ethnicities = {
+		1 = central_asian
+	}
+	graphics = east_asian
+}
+
+siberian_east_asian = { # East Asian-Siberian (FER SIB)
+	color = hsv{ 0.76 0.89 0.44 }
+	religion = orthodox
+	heritage = heritage_east_asian_diaspora
+	language = language_siberian
+	traditions = { }
+	male_common_first_names = {
+		Aytal
+		Jo
+		Nyurgun
+		Tetsutaro
+	}
+	female_common_first_names = {
+		Anna
+		MakadU_
+		Natalia
+		Taiqing
+	}
+	common_last_names = {
+		Arisugawa
+		Ma
+		Shishigin Shtyrov Sivtsev
+		Uehara
+	}
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+siberian_european = { # European-Siberian (FER SIB)
+	color = hsv{ 0.31 0.84 0.29 }
+	religion = orthodox
+	heritage = heritage_european_diaspora
+	language = language_siberian
+	traditions = { }
+	male_common_first_names = {
+		Aytal
+		Calvin
+		Nyurgun
+		Petru
+	}
+	female_common_first_names = {
+		Anna
+		Nadazhda
+		Ruza
+		Sardana
+	}
+	common_last_names = {
+		Bajuk
+		Okhlopkov
+		Pile Pinigin
+		Sapronov Sivtsev
+	}
+	ethnicities = {
+		1 = caucasian
+	}
+	graphics = east_asian
+}
+
+siberian_indigenous_oceanic = { # Indigenous Oceanic-Siberian (FER SIB)
+	color = hsv{ 0.56 0.17 0.18 }
+	religion = orthodox
+	heritage = heritage_indigenous_oceanic_diaspora
+	language = language_siberian
+	traditions = { }
+	male_common_first_names = {
+		Aysen Aytal
+		Jandamarra
+		_Enoka
+	}
+	female_common_first_names = {
+		Alanieta
+		Sardana
+		Tain
+		Zoya
+	}
+	common_last_names = {
+		Bauro
+		Kaluna Kamakahi
+		Ondar
+		Pinigin
+		Shishigin
+	}
+	ethnicities = {
+		1 = polynesian
+	}
+	graphics = east_asian
+}
+
+siberian_middle_eastern = { # Middle Eastern-Siberian (FER SIB)
+	color = hsv{ 0.95 0.89 0.47 }
+	religion = orthodox
+	heritage = heritage_middle_eastern_diaspora
+	language = language_siberian
+	traditions = { }
+	male_common_first_names = {
+		Aysen
+		Elley
+		Mihrdil
+		Yunus
+	}
+	female_common_first_names = {
+		Effat
+		Nahrin Natalia
+		Zoya
+	}
+	common_last_names = {
+		al-Attar
+		ibn_Hisham
+		Jamshidian
+		Okhlopkov
+		Pinigin
+		Shishigin
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = east_asian
+}
+
+siberian_south_asian = { # South Asian-Siberian (FER SIB)
+	color = hsv{ 0.52 0.35 0.74 }
+	religion = orthodox
+	heritage = heritage_south_asian_diaspora
+	language = language_siberian
+	traditions = { }
+	male_common_first_names = {
+		Amratlal Aysen Aytal
+		Jogeshwar
+	}
+	female_common_first_names = {
+		Anna
+		Natalia
+		Shyamkumari
+		Uma
+	}
+	common_last_names = {
+		Kiri
+		Okhlopkov
+		Qadri Qasim_Ali
+		Shtyrov Sivtsev
+	}
+	ethnicities = {
+		1 = indian
+	}
+	graphics = east_asian
+}
+
+siberian_southeast_asian = { # Southeast Asian-Siberian (FER SIB)
+	color = hsv{ 0.19 0.55 0.62 }
+	religion = orthodox
+	heritage = heritage_southeast_asian_diaspora
+	language = language_siberian
+	traditions = { }
+	male_common_first_names = {
+		Aysen
+		Elley
+		Karijosoedarmo
+		Mahidol
+	}
+	female_common_first_names = {
+		Anungla
+		Januaria
+		Natalia
+		Zoya
+	}
+	common_last_names = {
+		Bagasbas
+		Kabasagan
+		Okhlopkov
+		Padang Pinigin
+		Sivtsev
+	}
+	ethnicities = {
+		1 = south_east_asian
+	}
+	graphics = east_asian
+}
+
 sidama_central_asian = { # Central Asian-Sidama (KFA SDM WLT)
 	color = hsv{ 0.13 0.41 0.13 }
 	religion = oriental_orthodox
@@ -88316,499 +88557,6 @@ sidama_southeast_asian = { # Southeast Asian-Sidama (KFA SDM WLT)
 		Sherocho
 		Topacio
 		Villar
-	}
-	ethnicities = {
-		1 = south_east_asian
-	}
-	graphics = african
-}
-
-sierra_leonean_central_asian = { # Central Asian-Sierra Leonean (SIL)
-	color = hsv{ 0.30 0.35 0.46 }
-	religion = protestant
-	heritage = heritage_central_asian_diaspora
-	language = language_patois
-	traditions = { }
-	obsessions = { liquor }
-	male_common_first_names = {
-		Alimqul Allah_Quli Anderson Arthur
-		Colville
-		Earl Edwin
-		George Graham
-		Herbert Hubert
-		Iltazar Izzat
-		Jeffrey
-		Kenisary
-		Madali Mashur Mehmed Mervyn Murad
-		Nicholas Nurberdi
-		Rainford Rashidin Reginald
-		Timur Toktogul Tolshan
-		Vali
-		William
-	}
-	female_common_first_names = {
-		Amy Asylgul
-		Balzhan Barbara
-		Delores
-		Erna
-		Fanny
-		Gozel Gulsat
-		Joanna
-		Obeah
-		Samal Shaima Sima Sylvia
-		Zilola
-	}
-	common_last_names = {
-		Abbott Aytakov
-		Baitursynov Bayramov Blaize Brathwaite Bukhari
-		Carmichael Chambers Clark
-		Findley
-		Gulkhani
-		Hamdan Holder Hydyr
-		Ibraimov
-		Jones
-		Kilgour Konanbai_uli Kutebar_uli
-		Lovelace
-		Masanchi Muhammad_uli
-		Niyaz
-		Qambari Qasim_uli
-		Roberts
-		Shadd Sylvester
-		Young
-	}
-	ethnicities = {
-		1 = central_asian
-	}
-	graphics = african
-}
-
-sierra_leonean_east_asian = { # East Asian-Sierra Leonean (SIL)
-	color = hsv{ 0.09 0.28 0.36 }
-	religion = protestant
-	heritage = heritage_east_asian_diaspora
-	language = language_patois
-	traditions = { }
-	obsessions = { liquor }
-	male_common_first_names = {
-		Anselm
-		Bak Bang Ben
-		Chamba Cuffee Cyril
-		Earl Ellis
-		Henry Hikonojo Hubert
-		Jeffrey John
-		Kantaro Kenkichi Kuranosuke
-		Lloyd
-		Ma Maresuke Mervyn Michitsura Mipham
-		Sang-ok ShO_ken Sotokichi Stokely
-		Toshiyoshi
-		William Winston
-	}
-	female_common_first_names = {
-		Barbara
-		Chikako Cubah
-		Delores
-		Fanny
-		Kaho
-		Louisa
-		MajirU_
-		Natsu
-		Obeah
-		Phuntsog
-		Sayoko Sylvia
-		Umitu
-		Vera
-		Xiefen
-	}
-	common_last_names = {
-		Abbott
-		Best Blaize
-		Clark
-		Douglas Dymally
-		Hall Huiyin
-		James Jin Jip
-		Kataoka Kido Kilgour Kuroda
-		Lassalle Lovelace
-		Makino Moua
-		Nee Nurse
-		Omura
-		Roberts
-		Shakabpa Shinjong Stollmeyer
-		Williams
-		Yamagata Yatsen
-		Zhao
-	}
-	ethnicities = {
-		1 = asian
-	}
-	graphics = african
-}
-
-sierra_leonean_indigenous_american = { # Indigenous American-Sierra Leonean (SIL)
-	color = hsv{ 0.03 0.90 0.84 }
-	religion = protestant
-	heritage = heritage_indigenous_american_diaspora
-	language = language_patois
-	traditions = { }
-	obsessions = { liquor }
-	male_common_first_names = {
-		Anderson Arthur
-		Ben Benito
-		Cuffee
-		Eric
-		Geoffrey Geronimo Graham
-		Hubert
-		Jaque Jeffrey John
-		Macario Malcolm Manuel Mervyn Moluntha
-		Naalak Nicholas Nuno
-		Roque
-		Sganyodaiyo Silvano
-		Titus Tutsegabit
-		William Winston
-		Yumil
-	}
-	female_common_first_names = {
-		Alliquippa
-		Carolyn Christine Claudeen
-		Erna
-		Gladys
-		Ines
-		Joanna
-		Louisa
-		Mary
-		Rowena
-		Sharon
-		Thelma Tinima
-		Vanessa Violet
-	}
-	common_last_names = {
-		Abbott
-		Best Blaize Brathwaite Burner
-		Canek Chambers Chiguay
-		Dick Dymally
-		Findley
-		Garcia Guerrero
-		Hoffmann
-		Jimenez Julian Justice
-		Kilgour
-		Marifil Mexias Moxo
-		Nurse
-		Pillancar
-		Roberts Robinson
-		Stollmeyer Sylvester
-		Wahkoh
-		Xerente
-		Young
-	}
-	ethnicities = {
-		1 = native_american
-	}
-	graphics = african
-}
-
-sierra_leonean_indigenous_oceanic = { # Indigenous Oceanic-Sierra Leonean (SIL)
-	color = hsv{ 0.87 0.04 0.85 }
-	religion = protestant
-	heritage = heritage_indigenous_oceanic_diaspora
-	language = language_patois
-	traditions = { }
-	obsessions = { liquor }
-	male_common_first_names = {
-		Anderson Arthur Auha Aweijeda
-		Ben
-		Cyril
-		Earl Edwin Eric
-		Geoffrey George
-		Hakapeke Hekekia Henry Hugo
-		John
-		Keoni Koroki
-		Maraos
-		Reginald Robert
-		Stokely
-		Tawhiao Te_Taulu Tem Toril
-		Umbarra
-		WaLiSsu Winston
-		YuKan
-	}
-	female_common_first_names = {
-		Amy Auli_i
-		Carolyn Cubah
-		Delores
-		Fanny
-		Giwas
-		Kacaw
-		Mary Mele
-		Papapaunauapu
-		Tarore Te_Kona
-		Vera Violet
-		Whakaawi
-	}
-	common_last_names = {
-		Akaka
-		Blaize Brathwaite
-		Clark
-		Dymally
-		Goddard
-		Haili Hall
-		Isqaqavut
-		James
-		Kapaa Kekuku Kilgour Kosang
-		Lassalle Loganimoce Lovelace
-		Mahealani Mullagh
-		Nahakuelua Nowlein Nurse
-		Perry
-		Robinson
-		Stollmeyer
-		Tetabo Thao Tuabayi
-		Wonga
-		Young
-	}
-	ethnicities = {
-		1 = polynesian
-	}
-	graphics = african
-}
-
-sierra_leonean_middle_eastern = { # Middle Eastern-Sierra Leonean (SIL)
-	color = hsv{ 0.97 0.82 0.56 }
-	religion = protestant
-	heritage = heritage_middle_eastern_diaspora
-	language = language_patois
-	traditions = { }
-	obsessions = { liquor }
-	male_common_first_names = {
-		Abdollah Abol_Ghassem Alif Anderson Arthur
-		Ben
-		Colville Cuffee
-		Edwin Efraim Eric Esmaeil
-		Freydun
-		Geoffrey George
-		Habib_Alllah Hasan Henry
-		Khalil
-		Mahmoud Mohammad
-		Nicholas Nur_al-Din
-		Rainford
-		Salman Shuja Stokely
-		Timur
-		William Winston
-	}
-	female_common_first_names = {
-		Amy Aziza
-		Bethani
-		Christine
-		Delores
-		Erna
-		Haifa Hazel
-		Joanna
-		Louisa
-		Malika
-		Saffet Shafri Simin
-		Tabitha
-		Violet
-	}
-	common_last_names = {
-		Asmar ag_Amastan al-Ghazzawi al-Shami
-		Best Blaize Buldan
-		Carmichael Chambers
-		Dymally
-		Engineri
-		Findley
-		Goddard
-		Henson
-		ibn_Yusuf
-		Jones Julian
-		Kilgour
-		Larijani Lassalle
-		Maimon Meskoob Mirdrekvandi
-		Naqshbandi Nurse
-		Oladghobad
-		Rasulzade Roberts
-		Williams
-		Yazdani
-	}
-	ethnicities = {
-		1 = arab
-	}
-	graphics = african
-}
-
-sierra_leonean_north_asian = { # North Asian-Sierra Leonean (SIL)
-	color = hsv{ 0.26 0.78 0.71 }
-	religion = protestant
-	heritage = heritage_north_asian_diaspora
-	language = language_patois
-	traditions = { }
-	obsessions = { liquor }
-	male_common_first_names = {
-		Akihi Aldyn-ool Anselm Arthur Aytal
-		Batbayar
-		Colville
-		Damba Damdin Dogsomyn
-		Edwin Eric
-		George
-		Henry Herbert Hubert
-		Jeffrey Josiah
-		Kaigal-ool Khorloogiin Kongar-ool
-		Malcolm
-		Namzhal
-		Rainford
-		Shinriki Suksaha
-		Unayanke
-		William Winston
-		Zhamso
-	}
-	female_common_first_names = {
-		Amy
-		Barbara
-		Carolyn
-		Dondogdulam
-		Erna
-		Fedosia
-		Hazel
-		Joanna
-		Khertek
-		Margareta
-		Obeah
-		Serendulma Sofya
-		Violet
-		Wengjing
-		Xingzhen
-	}
-	common_last_names = {
-		Best Blaize
-		Carmichael Chambers
-		Dandaron
-		Henson
-		Inkizhinov
-		James Jones Julian
-		Keulkut Koshamine
-		Lovelace
-		McIntosh Murdorj
-		Nulgynet Nurse
-		Pinigin Potanin
-		Rytkheu
-		Shadd Shtyrov Stollmeyer
-		Toka Tomorbaatar
-		Williams
-		Xiangying
-		Young
-		Zhamtsarano Zubov
-	}
-	ethnicities = {
-		1 = circumpolar
-	}
-	graphics = african
-}
-
-sierra_leonean_south_asian = { # South Asian-Sierra Leonean (SIL)
-	color = hsv{ 0.24 0.99 0.33 }
-	religion = protestant
-	heritage = heritage_south_asian_diaspora
-	language = language_patois
-	traditions = { }
-	obsessions = { liquor }
-	male_common_first_names = {
-		Akshay Anderson
-		Bandishankar Ben Bhim_Shamsher
-		Cyril
-		Earl Ellis
-		George Graham Gunda
-		Hasan Henry Herbert Hosayn Hubert
-		Jeffrey Juma
-		Krishnadeva
-		Lennox Lloyd
-		Madhava Maniraj Mirdad
-		Neel
-		Prasan
-		Rao Reginald
-		Tanguturi
-		William
-	}
-	female_common_first_names = {
-		Amrita Amy Asma Avanti
-		Bhajju
-		Carolyn Christine Cubah
-		Delores
-		Fanny Fathima
-		Joanna
-		Malati
-		Tabassum
-		Vanessa Venkat
-	}
-	common_last_names = {
-		Blaize
-		Chambers Chandels Chitrali Clark
-		Das Douglas Dymally
-		Findley
-		Goddard
-		Henson Holder
-		Jafar James Jones Julian
-		Karmahe Kesavadas
-		Laqani
-		Mal Mangilal
-		Pandit Perry Phukan
-		Raghuwanshi Rayanna
-		Sylvester
-		Vaghela Varun
-		Williams
-	}
-	ethnicities = {
-		1 = indian
-	}
-	graphics = african
-}
-
-sierra_leonean_southeast_asian = { # Southeast Asian-Sierra Leonean (SIL)
-	color = hsv{ 0.13 0.83 0.28 }
-	religion = protestant
-	heritage = heritage_southeast_asian_diaspora
-	language = language_patois
-	traditions = { }
-	obsessions = { liquor }
-	male_common_first_names = {
-		Anastacio Anselm Arturo
-		Bantilan_Muizzud_Din
-		Colville
-		Dat Denny
-		Edwin Ellis
-		Feliciano
-		Geoffrey George Graham
-		Henry Honorio Hubert
-		Jeffrey Jos Josiah
-		Lalzuia Lennox Lloyd
-		Maha Marpuah Mohammed_Esmail_Kiram
-		Nasarud_Din
-		Rainford
-		Sanidh_Prayurasakdi
-		Unkeo
-		Winston
-	}
-	female_common_first_names = {
-		Barbara
-		Carolyn Catalina Christine Cristina Cubah
-		Delores
-		Naw_Ohn
-		Sangkhumi Saturnina Sylvia
-		Teresa Tribhuvanadevi
-		Vanessa Vera
-		Yayuk
-	}
-	common_last_names = {
-		Aadzam Abbott
-		Bintang
-		Carmichael Catalon Clark
-		Flores
-		Hall Henson Holder
-		Intharavong
-		Lassalle Llanera Lovelace Lumocso
-		Madamba Mainaky McIntosh
-		Nepomuceno Nurse
-		Oliveros
-		Perry
-		Ramain Robinson
-		Shadd Sisianun Stollmeyer
-		Tanchanco
-		Vasquez
-		Williams
 	}
 	ethnicities = {
 		1 = south_east_asian
@@ -91051,7 +90799,7 @@ sokoto_southeast_asian = { # Southeast Asian-Sokoto (SOK)
 	graphics = african
 }
 
-somali_central_asian = { # Central Asian-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_central_asian = { # Central Asian-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.37 0.17 0.84 }
 	religion = sunni
 	heritage = heritage_central_asian_diaspora
@@ -91097,7 +90845,7 @@ somali_central_asian = { # Central Asian-Somali (GLD HAR HOB ISQ MJT WSG)
 	graphics = african
 }
 
-somali_east_asian = { # East Asian-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_east_asian = { # East Asian-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.80 0.37 0.01 }
 	religion = sunni
 	heritage = heritage_east_asian_diaspora
@@ -91148,7 +90896,7 @@ somali_east_asian = { # East Asian-Somali (GLD HAR HOB ISQ MJT WSG)
 	graphics = african
 }
 
-somali_european = { # European-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_european = { # European-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.94 0.43 0.00 }
 	religion = sunni
 	heritage = heritage_european_diaspora
@@ -91199,7 +90947,7 @@ somali_european = { # European-Somali (GLD HAR HOB ISQ MJT WSG)
 	graphics = african
 }
 
-somali_indigenous_american = { # Indigenous American-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_indigenous_american = { # Indigenous American-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.76 0.64 0.23 }
 	religion = sunni
 	heritage = heritage_indigenous_american_diaspora
@@ -91248,7 +90996,7 @@ somali_indigenous_american = { # Indigenous American-Somali (GLD HAR HOB ISQ MJT
 	graphics = african
 }
 
-somali_indigenous_oceanic = { # Indigenous Oceanic-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_indigenous_oceanic = { # Indigenous Oceanic-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.95 0.70 0.67 }
 	religion = sunni
 	heritage = heritage_indigenous_oceanic_diaspora
@@ -91297,7 +91045,7 @@ somali_indigenous_oceanic = { # Indigenous Oceanic-Somali (GLD HAR HOB ISQ MJT W
 	graphics = african
 }
 
-somali_middle_eastern = { # Middle Eastern-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_middle_eastern = { # Middle Eastern-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.78 0.86 0.31 }
 	religion = sunni
 	heritage = heritage_middle_eastern_diaspora
@@ -91343,7 +91091,7 @@ somali_middle_eastern = { # Middle Eastern-Somali (GLD HAR HOB ISQ MJT WSG)
 	graphics = african
 }
 
-somali_north_asian = { # North Asian-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_north_asian = { # North Asian-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.74 0.24 0.39 }
 	religion = sunni
 	heritage = heritage_north_asian_diaspora
@@ -91390,7 +91138,7 @@ somali_north_asian = { # North Asian-Somali (GLD HAR HOB ISQ MJT WSG)
 	graphics = african
 }
 
-somali_south_asian = { # South Asian-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_south_asian = { # South Asian-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.57 0.71 0.51 }
 	religion = sunni
 	heritage = heritage_south_asian_diaspora
@@ -91435,7 +91183,7 @@ somali_south_asian = { # South Asian-Somali (GLD HAR HOB ISQ MJT WSG)
 	graphics = african
 }
 
-somali_southeast_asian = { # Southeast Asian-Somali (GLD HAR HOB ISQ MJT WSG)
+somali_southeast_asian = { # Southeast Asian-Somali (GLD HOB ISQ MJT WSG)
 	color = hsv{ 0.45 0.56 0.33 }
 	religion = sunni
 	heritage = heritage_southeast_asian_diaspora
