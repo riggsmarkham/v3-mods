@@ -51,3 +51,12 @@ diaspora_is_generated_culture = {
 		has_discrimination_trait = heritage_southeast_asian_diaspora
 	}
 }
+
+# Culture scope. Does this culture never assimilate into a diaspora culture? (config.py's
+# UNASSIMILATED_HERITAGES)
+diaspora_keeps_own_culture = {
+	OR = {
+		has_discrimination_trait = heritage_ashkenazi
+		has_discrimination_trait = heritage_sephardic
+	}
+}
