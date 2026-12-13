@@ -77,7 +77,7 @@ diaspora_spawn_group = {
 			}
 			change_pop_culture = {
 				target = root.var:diaspora_$GROUP$
-				value = diaspora_spawn_seed_fraction
+				value = diaspora_spawn_seed_share
 			}
 		}
 	}
