@@ -9,7 +9,7 @@ class HeritageGroup:
     """One vanilla heritage group (African, East Asian, ...). Each diaspora culture
     belongs to one of these, and every culture in the group shares its name pool."""
 
-    def __init__(self, code, name, cultures, ethnicity=None):
+    def __init__(self, code, name, cultures):
         self.code = code                         # heritage_group_east_asian
         self.suffix = code[len(GROUP_PREFIX):]   # east_asian: used in culture codes and variables
         self.name = name                         # East Asian
@@ -25,14 +25,12 @@ class HeritageGroup:
             for culture in name_sources:
                 pool.update(culture.names[key])
             self.names[key] = sorted(pool)
-        if ethnicity:
-            self.ethnicity = ethnicity
-        else:
-            counts = Counter()
-            for culture in name_sources:
-                for weight, ethnicity_key in culture.ethnicities:
-                    counts[ethnicity_key] += float(weight)
-            self.ethnicity = counts.most_common(1)[0][0]
+        # The ethnicity most common among the group's cultures, for its diaspora cultures' portraits
+        counts = Counter()
+        for culture in name_sources:
+            for weight, ethnicity_key in culture.ethnicities:
+                counts[ethnicity_key] += float(weight)
+        self.ethnicity = counts.most_common(1)[0][0]
 
     def __str__(self):
         return self.name
@@ -64,6 +62,5 @@ def get_heritage_groups(cultures, localization, config):
             code=code,
             name=localization.get(code, suffix.replace('_', ' ').title()),
             cultures=by_group[code],
-            ethnicity=config.ETHNICITY_OVERRIDES.get(suffix),
         ))
     return groups

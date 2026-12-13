@@ -24,6 +24,8 @@ def config_errors(cultures, heritage_traits, group_suffixes, all_countries, regi
         yield from unknown_cultures([code], "SETTLER_HOMELANDS")
         yield from (f"SETTLER_HOMELANDS {code}: no strategic region {r}" for r in regions if r not in region_names)
     for target, group, code in config.EXCEPTIONS:
+        if group not in group_suffixes:
+            yield f"EXCEPTIONS {target}: no heritage group {group}"
         if code:
             yield from unknown_cultures([code], f"EXCEPTIONS {target} {group}")
         if isinstance(target, list):
@@ -32,8 +34,6 @@ def config_errors(cultures, heritage_traits, group_suffixes, all_countries, regi
                             ('VANILLA_DIASPORA_SET_HERITAGES', config.VANILLA_DIASPORA_SET_HERITAGES),
                             ('UNASSIMILATED_HERITAGES', config.UNASSIMILATED_HERITAGES)):
         yield from (f"{name}: no heritage trait {h}" for h in sorted(heritages) if h not in heritage_traits)
-    for name, groups in (('ETHNICITY_OVERRIDES', config.ETHNICITY_OVERRIDES),):
-        yield from (f"{name}: no heritage group {g}" for g in groups if g not in group_suffixes)
     yield from unknown_tags(sorted(config.NOT_NATIONS), "NOT_NATIONS")
     yield from unknown_tags(sorted(config.OWN_SETS), "OWN_SETS")
     for code, tags in config.ADDITIONAL_ASSIGNMENTS.items():

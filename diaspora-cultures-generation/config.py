@@ -14,13 +14,6 @@ DEFAULT_GAME_DIRS = [
 # Country types that never receive immigrant communities worth a diaspora culture.
 EXCLUDED_COUNTRY_TYPES = {'decentralized'}
 
-# Ethnicity for each group's diaspora cultures. Groups not listed use the ethnicity that is
-# most common among the group's vanilla cultures.
-ETHNICITY_OVERRIDES = {
-    'southeast_asian': 'south_east_asian',
-    'north_asian': 'circumpolar',
-}
-
 # Cultures with these heritages never assimilate into a diaspora culture, and don't count toward
 # one. A heritage group made up only of such cultures gets no diaspora cultures of its own, and
 # countries whose primary cultures are in it get no culture set.
