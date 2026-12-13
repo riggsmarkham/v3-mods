@@ -121,11 +121,10 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
     4. a country with several joins the set of its first-listed culture, if that has one,
        unless it is a formable country or in config.OWN_SETS: those get a set of their own,
        named after them.
-    config.ADDITIONAL_CULTURE_SETS adds sets, or bases a set the rules made on another culture.
-    With hand_made off, neither it nor ADDITIONAL_ASSIGNMENTS is used, to see what the rules
-    alone do."""
+    Then config.SET_SOURCE_CULTURES bases sets on a culture of its choosing. With hand_made off,
+    neither it nor ADDITIONAL_ASSIGNMENTS is used, to see what the rules alone do."""
     assignments = config.ADDITIONAL_ASSIGNMENTS if hand_made else {}
-    additional_sets = config.ADDITIONAL_CULTURE_SETS if hand_made else {}
+    source_cultures = config.SET_SOURCE_CULTURES if hand_made else {}
     assigned = {tag for tags in assignments.values() for tag in tags}
     sets = {}
 
@@ -161,12 +160,6 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
         else:
             join(name_to_code(country.adj), country.adj, cultures[first], country.code)
 
-    for name, culture_code in additional_sets.items():
-        culture_set = CultureSet(name, name_to_code(name), cultures[culture_code])
-        if culture_set.code in sets:  # a set the rules made, which this one rebases
-            culture_set.countries = sets[culture_set.code].countries
-        sets[culture_set.code] = culture_set
-
     country_codes = {country.code for country in countries}
     nations_by_code = {nation.code: nation for nation in nations}
     for code, tags in assignments.items():
@@ -180,6 +173,10 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
                 continue
             sets[code] = CultureSet(cultures[code].name, code, cultures[code])
         sets[code].countries.extend(tags)
+
+    for code, culture_code in source_cultures.items():
+        if code in sets:
+            sets[code].source_culture = cultures[culture_code]
 
     return [culture_set for culture_set in sets.values() if culture_set.countries]
 

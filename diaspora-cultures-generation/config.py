@@ -81,14 +81,14 @@ OWN_SETS = {
     'SIB',  # Siberian, not Yakut
 }
 
-# Sets based on a culture chosen by hand, by display name -> culture. A set of that name the
-# rules make (one named after a formable, like Indian) is based on that culture instead of the
-# country's first-listed one; ADDITIONAL_ASSIGNMENTS puts countries in the others.
-ADDITIONAL_CULTURE_SETS = {
-    "Indian": "marathi",
-    "Indonesian": "javan",
-    "Turtle Islander": "iroquoian",
-    "Arab": "bedouin",  # the Arab formable's set, based on mashriqi otherwise
+# The culture a set is based on, by set code, where it isn't the first-listed culture of its
+# countries or nation. The diaspora cultures take their language, religion, traditions and half
+# their names from it.
+SET_SOURCE_CULTURES = {
+    'indian': 'marathi',
+    'indonesian': 'javan',
+    'turtle_islander': 'iroquoian',
+    'arab': 'bedouin',  # the Arab formable's set, based on mashriqi otherwise
 }
 
 # Countries placed in a set by hand, by set code, where the rules above put them elsewhere. A

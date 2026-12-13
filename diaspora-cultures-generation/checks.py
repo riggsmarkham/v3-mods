@@ -4,7 +4,6 @@ stops on errors and prints warnings."""
 from collections import Counter
 
 import config
-from file_utils import name_to_code
 
 
 def config_errors(cultures, heritage_traits, group_suffixes, all_countries, region_names):
@@ -18,8 +17,8 @@ def config_errors(cultures, heritage_traits, group_suffixes, all_countries, regi
 
     for name, codes in config.NATIONS.items():
         yield from unknown_cultures(codes, f"NATIONS {name}")
-    for name, code in config.ADDITIONAL_CULTURE_SETS.items():
-        yield from unknown_cultures([code], f"ADDITIONAL_CULTURE_SETS {name}")
+    for code, culture_code in config.SET_SOURCE_CULTURES.items():
+        yield from unknown_cultures([culture_code], f"SET_SOURCE_CULTURES {code}")
     for code, regions in config.SETTLER_HOMELANDS.items():
         yield from unknown_cultures([code], "SETTLER_HOMELANDS")
         yield from (f"SETTLER_HOMELANDS {code}: no strategic region {r}" for r in regions if r not in region_names)
@@ -103,8 +102,8 @@ def redundant_exceptions(exceptions, automatic_exceptions):
 
 
 def unused_hand_placements(culture_sets, rule_sets, all_countries):
-    """Hand-made sets and assignments that change nothing: the rules make them anyway, or
-    they're for countries that get no diaspora cultures. Yields what to warn about."""
+    """Hand assignments and source cultures that change nothing: the rules make them anyway, or
+    they're for countries or sets that get no diaspora cultures. Yields what to warn about."""
     by_rule = {tag: s for s in rule_sets for tag in s.countries}
     by_code = {s.code: s for s in culture_sets}
     for code, tags in config.ADDITIONAL_ASSIGNMENTS.items():
@@ -116,12 +115,11 @@ def unused_hand_placements(culture_sets, rule_sets, all_countries):
             yield (f"assignment to {code} of {' '.join(absent)} never applies: no such country, "
                    f"or one that gets no diaspora cultures")
     rule_by_code = {s.code: s for s in rule_sets}
-    for name, culture_code in config.ADDITIONAL_CULTURE_SETS.items():
-        rule_set, actual = rule_by_code.get(name_to_code(name)), by_code.get(name_to_code(name))
-        if not actual:
-            yield f"additional set {name} has no countries"
-        elif (rule_set and rule_set.name == name and rule_set.source_culture.code == culture_code
-                and set(rule_set.countries) == set(actual.countries)
+    for code, culture_code in config.SET_SOURCE_CULTURES.items():
+        rule_set = rule_by_code.get(code)
+        if code not in by_code:
+            yield f"SET_SOURCE_CULTURES {code}: there is no such set"
+        elif (rule_set and rule_set.source_culture.code == culture_code
                 # not when the rules' choice depends on which country comes first in the game's files
                 and all(all_countries[tag].cultures[0] == culture_code for tag in rule_set.countries)):
-            yield f"additional set {name} is what the rules make anyway"
+            yield f"SET_SOURCE_CULTURES {code}: the rules base it on {culture_code} anyway"
