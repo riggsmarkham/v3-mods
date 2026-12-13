@@ -68,3 +68,4 @@ about entries that change nothing.
 - `writers.py`: text of each generated file
 - `pdx_parser.py`: parser for Paradox script files
 - `validate_mod.py`: static checks of the generated mod against the game
+- `workshop_description.txt`: the Steam Workshop description, in Steam's BBCode
