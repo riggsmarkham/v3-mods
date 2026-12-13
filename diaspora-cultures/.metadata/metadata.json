@@ -1,9 +1,9 @@
 {
     "name": "Diaspora Cultures",
     "id": "com.riggsmarkham.diaspora-cultures-mod",
-    "version": "0.1",
+    "version": "0.2",
     "game_id": "victoria3",
-    "supported_game_version": "1.7",
+    "supported_game_version": "1.15.*",
     "short_description": "Adds a bunch of new cultures for diaspora groups to assimilate into.",
     "tags": ["culture","assimilation","migration"],
     "relationships": [],
