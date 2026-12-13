@@ -30,6 +30,34 @@ def heritage_traits_file(groups, new_heritages):
     return '\n'.join(lines) + '\n'
 
 
+def _modifier_type(key):
+    return f"{key}={{\n\tdecimals=1\n\tcolor=good\n\tgame_data={{\n\t\tai_value=0\n\t}}\n}}\n\n"
+
+
+def modifier_types_file(culture_sets):
+    """The per-culture modifier types vanilla defines for every culture. Effects such as
+    add_culture_acceptance_modifier look these up by name."""
+    parts = [GENERATED_HEADER]
+    for culture in all_cultures(culture_sets):
+        parts.append(_modifier_type(f"country_{culture.code}_cultural_acceptance_add"))
+        parts.append(_modifier_type(f"country_fervor_target_{culture.code}_add"))
+        parts.append(_modifier_type(f"state_{culture.code}_standard_of_living_add"))
+    return ''.join(parts)
+
+
+def static_modifiers_file(culture_sets):
+    icon = 'icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_{}.dds"'
+    parts = [GENERATED_HEADER]
+    for culture in all_cultures(culture_sets):
+        code = culture.code
+        for name, modifier in ((f"{code}_cultural_acceptance_modifier", f"country_{code}_cultural_acceptance_add"),
+                               (f"{code}_fervor_target_modifier", f"country_fervor_target_{code}_add"),
+                               (f"{code}_standard_of_living_modifier", f"state_{code}_standard_of_living_add")):
+            for sign in ('positive', 'negative'):
+                parts.append(f"{name}_{sign} = {{\n\t{icon.format(sign)}\n\t{modifier} = 1\n}}\n\n")
+    return ''.join(parts)
+
+
 def _assignment_lines(assignment, indent):
     lines = []
     for suffix, (culture_code, existing) in sorted(assignment.items()):

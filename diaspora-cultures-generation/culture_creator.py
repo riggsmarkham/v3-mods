@@ -142,6 +142,8 @@ def main():
     outputs = {
         'common/cultures/diaspora_cultures.txt': writers.cultures_file(culture_sets),
         'common/discrimination_traits/diaspora_heritages.txt': writers.heritage_traits_file(groups, new_heritages),
+        'common/modifier_type_definitions/diaspora_culture_modifier_types.txt': writers.modifier_types_file(culture_sets),
+        'common/static_modifiers/diaspora_culture_modifiers.txt': writers.static_modifiers_file(culture_sets),
         'common/scripted_effects/diaspora_assignment_effect.txt': writers.assignment_effect_file(culture_sets, excluded, fallback),
         'common/scripted_effects/diaspora_group_effects.txt': writers.group_effects_file(groups),
         'common/scripted_triggers/diaspora_group_triggers.txt': writers.group_triggers_file(groups),
