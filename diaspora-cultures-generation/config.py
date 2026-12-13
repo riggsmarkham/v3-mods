@@ -14,6 +14,9 @@ DEFAULT_GAME_DIRS = [
 # Heritage groups that never get diaspora cultures.
 EXCLUDED_HERITAGE_GROUPS = {'heritage_group_promethean'}  # the Halloween event culture
 
+# Country types that never receive immigrant communities worth a diaspora culture.
+EXCLUDED_COUNTRY_TYPES = {'decentralized'}
+
 # The heritage trait each group's diaspora cultures get. Groups not listed here get a new
 # trait called heritage_<group>_diaspora, which the generator defines in the mod.
 DIASPORA_HERITAGES = {
@@ -155,5 +158,5 @@ EXCEPTIONS = [
     ('brazilian', 'african', 'afro_brazilian'),
     ('caribeno', 'african', 'afro_caribeno'),
     ('maghrebi', 'african', 'haratin'),
-    ('haratin', 'middle_eastern', 'bidan'),
+    # ('haratin', 'middle_eastern', 'bidan') doesn't apply: the only Haratin countries are decentralized
 ]

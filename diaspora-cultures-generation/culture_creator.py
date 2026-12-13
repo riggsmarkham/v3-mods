@@ -81,6 +81,7 @@ def main():
     all_countries = get_countries(game_dir / 'common' / 'country_definitions', localization)
     countries = [c for c in all_countries.values()
                  if not c.is_dynamic and c.cultures
+                 and c.country_type not in config.EXCLUDED_COUNTRY_TYPES
                  and not any(cultures[cu].group in config.EXCLUDED_HERITAGE_GROUPS for cu in c.cultures)]
     capital_regions = get_capital_regions(game_dir)
     for country in countries:
