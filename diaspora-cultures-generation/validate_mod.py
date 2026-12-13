@@ -134,8 +134,9 @@ for c in sorted(set(re.findall(r'\bcu:(\w+)', script_text))):
 effects = top_keys(MOD / 'common/scripted_effects')
 triggers = top_keys(MOD / 'common/scripted_triggers')
 values = top_keys(MOD / 'common/script_values')
-cultural_groups = top_keys(v('discrimination_trait_groups'), '00_cultural_heritage_groups.txt')
-groups = sorted(k[len('heritage_group_'):] for k in cultural_groups if k != 'heritage_group_promethean')
+# the heritage groups the mod has diaspora cultures for, as the generated dispatch lists them
+groups = sorted(set(re.findall(r'diaspora_update_group = \{ GROUP = (\w+) \}',
+                               (MOD / 'common/scripted_effects/diaspora_group_effects.txt').read_text(encoding='utf-8-sig'))))
 defined = set(effects) | set(triggers) | set(values)
 expanded = ""
 for g in groups:

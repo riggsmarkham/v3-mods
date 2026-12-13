@@ -53,7 +53,7 @@ def get_heritage_groups(cultures, localization, config):
         by_group.setdefault(culture.group, []).append(culture)
     groups = []
     for code in sorted(by_group):
-        if not code or code in config.EXCLUDED_HERITAGE_GROUPS:
+        if not code or all(c.heritage in config.UNASSIMILATED_HERITAGES for c in by_group[code]):
             continue
         suffix = code[len(GROUP_PREFIX):]
         groups.append(HeritageGroup(

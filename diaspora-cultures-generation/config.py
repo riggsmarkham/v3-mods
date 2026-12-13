@@ -11,9 +11,6 @@ DEFAULT_GAME_DIRS = [
     "~/Library/Application Support/Steam/steamapps/common/Victoria 3/game",
 ]
 
-# Heritage groups that never get diaspora cultures.
-EXCLUDED_HERITAGE_GROUPS = {'heritage_group_promethean'}  # the Halloween event culture
-
 # Country types that never receive immigrant communities worth a diaspora culture.
 EXCLUDED_COUNTRY_TYPES = {'decentralized'}
 
@@ -37,10 +34,12 @@ ETHNICITY_OVERRIDES = {
 }
 
 # Cultures with these heritages never assimilate into a diaspora culture, and don't count toward
-# one: diasporas of their own, which kept their identity wherever they lived.
+# one. A heritage group made up only of such cultures gets no diaspora cultures of its own, and
+# countries whose primary cultures are in it get no culture set.
 UNASSIMILATED_HERITAGES = {
-    'heritage_ashkenazi',
+    'heritage_ashkenazi',  # the Jewish diasporas, which kept their identity wherever they lived
     'heritage_sephardic',
+    'heritage_promethean',  # the Halloween event culture
 }
 
 # Heritages of cultures descended from settlers, slaves or other migrants (yankee, boer,

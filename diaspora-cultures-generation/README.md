@@ -51,7 +51,8 @@ then gets no diaspora culture for its own heritage groups or for groups native t
 capital's strategic region (worked out from the homelands). Sets built on a Latin American
 culture use the vanilla diaspora culture that speaks their language (Afro-Caribeño for Spanish
 America), and `config.EXCEPTIONS` adjusts the rest. Cultures with a heritage in
-`config.UNASSIMILATED_HERITAGES` (the Jewish diasporas) never join a diaspora culture.
+`config.UNASSIMILATED_HERITAGES` (the Jewish diasporas, and the Halloween event's Promethean
+culture) never join a diaspora culture, and a heritage group made up only of them gets none.
 
 The generator stops on mistakes in `config.py`, such as names the game doesn't have, and warns
 about entries that change nothing.

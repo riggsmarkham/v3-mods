@@ -191,7 +191,7 @@ def main():
     countries = [c for c in all_countries.values()
                  if not c.is_dynamic and c.cultures
                  and c.country_type not in config.EXCLUDED_COUNTRY_TYPES
-                 and not any(cultures[cu].group in config.EXCLUDED_HERITAGE_GROUPS for cu in c.cultures)]
+                 and all(cultures[cu].group in {g.code for g in groups} for cu in c.cultures)]
     strategic_regions = get_strategic_regions(game_dir)
     for country in countries:
         if country.capital and country.capital not in strategic_regions:
