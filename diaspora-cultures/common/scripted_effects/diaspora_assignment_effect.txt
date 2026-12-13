@@ -94,7 +94,6 @@ diaspora_assign_cultures = {
 		limit = { OR = { c:CAL ?= this c:CLI ?= this c:CSA ?= this c:DES ?= this c:FLR ?= this c:FSA ?= this c:GRG ?= this c:NCR ?= this c:NEN ?= this c:ORG ?= this c:SCR ?= this c:TEX ?= this c:UOM ?= this c:USA ?= this } }
 		set_variable = { name = diaspora_african value = cu:afro_american }
 		set_variable = { name = diaspora_african_active value = cu:afro_american }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:american_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:american_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:american_indigenous_oceanic }
@@ -109,7 +108,6 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_east_asian value = cu:american_east_asian }
 		set_variable = { name = diaspora_european value = cu:dixie }
 		set_variable = { name = diaspora_european_active value = cu:dixie }
-		set_variable = diaspora_european_existing
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:american_indigenous_oceanic }
 		set_variable = { name = diaspora_middle_eastern value = cu:american_middle_eastern }
 		set_variable = { name = diaspora_north_asian value = cu:american_north_asian }
@@ -120,12 +118,10 @@ diaspora_assign_cultures = {
 		limit = { c:SEQ ?= this }
 		set_variable = { name = diaspora_african value = cu:afro_american }
 		set_variable = { name = diaspora_african_active value = cu:afro_american }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:american_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:american_east_asian }
 		set_variable = { name = diaspora_european value = cu:dixie }
 		set_variable = { name = diaspora_european_active value = cu:dixie }
-		set_variable = diaspora_european_existing
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:american_indigenous_oceanic }
 		set_variable = { name = diaspora_middle_eastern value = cu:american_middle_eastern }
 		set_variable = { name = diaspora_north_asian value = cu:american_north_asian }
@@ -148,7 +144,6 @@ diaspora_assign_cultures = {
 		limit = { c:FND ?= this }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:andean_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:andean_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:andean_indigenous_oceanic }
@@ -532,7 +527,6 @@ diaspora_assign_cultures = {
 		limit = { OR = { c:BHI ?= this c:BRZ ?= this c:CTR ?= this c:EQT ?= this c:MNG ?= this c:PAU ?= this c:PNI ?= this c:PRA ?= this } }
 		set_variable = { name = diaspora_african value = cu:afro_brazilian }
 		set_variable = { name = diaspora_african_active value = cu:afro_brazilian }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:brazilian_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:brazilian_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:brazilian_indigenous_oceanic }
@@ -547,7 +541,6 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_east_asian value = cu:brazilian_east_asian }
 		set_variable = { name = diaspora_european value = cu:brazilian }
 		set_variable = { name = diaspora_european_active value = cu:brazilian }
-		set_variable = diaspora_european_existing
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:brazilian_indigenous_oceanic }
 		set_variable = { name = diaspora_middle_eastern value = cu:brazilian_middle_eastern }
 		set_variable = { name = diaspora_north_asian value = cu:brazilian_north_asian }
@@ -703,7 +696,6 @@ diaspora_assign_cultures = {
 		limit = { OR = { c:CUB ?= this c:PCO ?= this } }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:caribeno_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:caribeno_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:caribeno_indigenous_oceanic }
@@ -749,7 +741,6 @@ diaspora_assign_cultures = {
 		limit = { OR = { c:ALT ?= this c:COS ?= this c:ELS ?= this c:GUA ?= this c:HON ?= this c:NIC ?= this c:PNM ?= this c:UCA ?= this } }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:central_american_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:central_american_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:central_american_indigenous_oceanic }
@@ -1820,7 +1811,6 @@ diaspora_assign_cultures = {
 		limit = { OR = { c:MEX ?= this c:RIO ?= this c:YUC ?= this } }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:mexican_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:mexican_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:mexican_indigenous_oceanic }
@@ -1954,7 +1944,6 @@ diaspora_assign_cultures = {
 		limit = { OR = { c:CLM ?= this c:ECU ?= this c:GCO ?= this c:VNZ ?= this } }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:north_andean_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:north_andean_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:north_andean_indigenous_oceanic }
@@ -2052,7 +2041,6 @@ diaspora_assign_cultures = {
 		limit = { OR = { c:ARG ?= this c:PLT ?= this c:PRG ?= this c:URU ?= this } }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:platinean_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:platinean_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:platinean_indigenous_oceanic }
@@ -2371,7 +2359,6 @@ diaspora_assign_cultures = {
 		limit = { OR = { c:BOL ?= this c:CHL ?= this c:NPU ?= this c:PBC ?= this c:PEU ?= this c:SPU ?= this } }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:south_andean_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:south_andean_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:south_andean_indigenous_oceanic }
@@ -2833,7 +2820,6 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_east_asian value = cu:brazilian_east_asian }
 		set_variable = { name = diaspora_european value = cu:brazilian }
 		set_variable = { name = diaspora_european_active value = cu:brazilian }
-		set_variable = diaspora_european_existing
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:brazilian_indigenous_oceanic }
 		set_variable = { name = diaspora_middle_eastern value = cu:brazilian_middle_eastern }
 		set_variable = { name = diaspora_north_asian value = cu:brazilian_north_asian }
@@ -2933,7 +2919,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:amazonic }
 		set_variable = { name = diaspora_african value = cu:afro_brazilian }
 		set_variable = { name = diaspora_african_active value = cu:afro_brazilian }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:brazilian_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:brazilian_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:brazilian_indigenous_oceanic }
@@ -3278,7 +3263,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:brazilian }
 		set_variable = { name = diaspora_african value = cu:afro_brazilian }
 		set_variable = { name = diaspora_african_active value = cu:afro_brazilian }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:brazilian_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:brazilian_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:brazilian_indigenous_oceanic }
@@ -3382,7 +3366,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:caribeno }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:caribeno_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:caribeno_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:caribeno_indigenous_oceanic }
@@ -3418,7 +3401,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:central_american }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:central_american_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:central_american_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:central_american_indigenous_oceanic }
@@ -3586,7 +3568,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:dixie }
 		set_variable = { name = diaspora_african value = cu:afro_american }
 		set_variable = { name = diaspora_african_active value = cu:afro_american }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:american_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:american_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:american_indigenous_oceanic }
@@ -4371,7 +4352,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:mexican }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:mexican_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:mexican_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:mexican_indigenous_oceanic }
@@ -4555,7 +4535,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:nordestino }
 		set_variable = { name = diaspora_african value = cu:afro_brazilian }
 		set_variable = { name = diaspora_african_active value = cu:afro_brazilian }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:brazilian_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:brazilian_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:brazilian_indigenous_oceanic }
@@ -4568,7 +4547,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:north_andean }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:north_andean_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:north_andean_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:north_andean_indigenous_oceanic }
@@ -4702,7 +4680,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:paulista }
 		set_variable = { name = diaspora_african value = cu:afro_brazilian }
 		set_variable = { name = diaspora_african_active value = cu:afro_brazilian }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:brazilian_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:brazilian_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:brazilian_indigenous_oceanic }
@@ -4724,7 +4701,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:platinean }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:platinean_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:platinean_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:platinean_indigenous_oceanic }
@@ -5049,7 +5025,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:south_andean }
 		set_variable = { name = diaspora_african value = cu:afro_caribeno }
 		set_variable = { name = diaspora_african_active value = cu:afro_caribeno }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:south_andean_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:south_andean_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:south_andean_indigenous_oceanic }
@@ -5109,7 +5084,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:sulista }
 		set_variable = { name = diaspora_african value = cu:afro_brazilian }
 		set_variable = { name = diaspora_african_active value = cu:afro_brazilian }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:brazilian_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:brazilian_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:brazilian_indigenous_oceanic }
@@ -5421,7 +5395,6 @@ diaspora_assign_cultures = {
 		limit = { country_has_primary_culture = cu:yankee }
 		set_variable = { name = diaspora_african value = cu:afro_american }
 		set_variable = { name = diaspora_african_active value = cu:afro_american }
-		set_variable = diaspora_african_existing
 		set_variable = { name = diaspora_central_asian value = cu:american_central_asian }
 		set_variable = { name = diaspora_east_asian value = cu:american_east_asian }
 		set_variable = { name = diaspora_indigenous_oceanic value = cu:american_indigenous_oceanic }

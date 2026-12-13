@@ -3,25 +3,15 @@
 # Country scope. Removes the culture choices (not the active markers) before reassigning them.
 diaspora_clear_culture_variables = {
 	remove_variable = diaspora_african
-	remove_variable = diaspora_african_existing
 	remove_variable = diaspora_central_asian
-	remove_variable = diaspora_central_asian_existing
 	remove_variable = diaspora_east_asian
-	remove_variable = diaspora_east_asian_existing
 	remove_variable = diaspora_european
-	remove_variable = diaspora_european_existing
 	remove_variable = diaspora_indigenous_american
-	remove_variable = diaspora_indigenous_american_existing
 	remove_variable = diaspora_indigenous_oceanic
-	remove_variable = diaspora_indigenous_oceanic_existing
 	remove_variable = diaspora_middle_eastern
-	remove_variable = diaspora_middle_eastern_existing
 	remove_variable = diaspora_north_asian
-	remove_variable = diaspora_north_asian_existing
 	remove_variable = diaspora_south_asian
-	remove_variable = diaspora_south_asian_existing
 	remove_variable = diaspora_southeast_asian
-	remove_variable = diaspora_southeast_asian_existing
 }
 
 # Country scope. Spawns diaspora cultures that are ready and keeps active ones' homelands in sync.
