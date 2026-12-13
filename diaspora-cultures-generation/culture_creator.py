@@ -65,6 +65,19 @@ def excluded_groups_by_tag(countries, cultures, capital_regions):
     return excluded
 
 
+def unused_exceptions(culture_sets, exceptions, excluded_groups):
+    """Exceptions that change nothing, because the group is already excluded for the
+    country (its own group, or one native to its capital's region). Yields what to warn about."""
+    by_code = {s.code: s for s in culture_sets}
+    for target, group, _ in exceptions:
+        if isinstance(target, list):
+            for tag in target:
+                if group in excluded_groups.get(tag, ()):
+                    yield f"exception for {tag} ({group}) never applies: the group is excluded there anyway"
+        elif target in by_code and all(group in excluded_groups[tag] for tag in by_code[target].countries):
+            yield f"exception for set {target} ({group}) never applies: the group is excluded in all its countries"
+
+
 def primary_culture_fallback(culture_sets, countries, cultures, excluded_groups):
     """For countries the tag list doesn't know (released, formed or dynamic countries),
     pick a set from their primary cultures: the set most countries with that culture use.
@@ -130,6 +143,8 @@ def main():
                     raise ValueError(f"Exception culture {culture_code} doesn't exist")
 
     excluded = excluded_groups_by_tag(countries, cultures, capital_regions)
+    for message in unused_exceptions(culture_sets, config.EXCEPTIONS, excluded):
+        warn(message)
     for culture_set in culture_sets:
         culture_set.create_cultures(groups, excluded)
     generated = [c for s in culture_sets for c in s.cultures.values()]
