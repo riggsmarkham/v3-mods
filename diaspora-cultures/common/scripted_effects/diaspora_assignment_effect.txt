@@ -3630,16 +3630,16 @@ diaspora_assign_cultures = {
 		set_variable = { name = diaspora_south_asian value = cu:fon_south_asian }
 		set_variable = { name = diaspora_southeast_asian value = cu:fon_southeast_asian }
 	}
-	else_if = { # canadian, for any other country with franco_canadian as a primary culture
+	else_if = { # quebecois, for any other country with franco_canadian as a primary culture
 		limit = { country_has_primary_culture = cu:franco_canadian }
-		set_variable = { name = diaspora_african value = cu:canadian_african }
-		set_variable = { name = diaspora_central_asian value = cu:canadian_central_asian }
-		set_variable = { name = diaspora_east_asian value = cu:canadian_east_asian }
-		set_variable = { name = diaspora_indigenous_oceanic value = cu:canadian_indigenous_oceanic }
-		set_variable = { name = diaspora_middle_eastern value = cu:canadian_middle_eastern }
-		set_variable = { name = diaspora_north_asian value = cu:canadian_north_asian }
-		set_variable = { name = diaspora_south_asian value = cu:canadian_south_asian }
-		set_variable = { name = diaspora_southeast_asian value = cu:canadian_southeast_asian }
+		set_variable = { name = diaspora_african value = cu:quebecois_african }
+		set_variable = { name = diaspora_central_asian value = cu:quebecois_central_asian }
+		set_variable = { name = diaspora_east_asian value = cu:quebecois_east_asian }
+		set_variable = { name = diaspora_indigenous_oceanic value = cu:quebecois_indigenous_oceanic }
+		set_variable = { name = diaspora_middle_eastern value = cu:quebecois_middle_eastern }
+		set_variable = { name = diaspora_north_asian value = cu:quebecois_north_asian }
+		set_variable = { name = diaspora_south_asian value = cu:quebecois_south_asian }
+		set_variable = { name = diaspora_southeast_asian value = cu:quebecois_southeast_asian }
 	}
 	else_if = { # francoprovencal, for any other country with francoprovencal as a primary culture
 		limit = { country_has_primary_culture = cu:francoprovencal }
