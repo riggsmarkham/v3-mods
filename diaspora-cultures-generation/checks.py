@@ -102,7 +102,7 @@ def redundant_exceptions(exceptions, automatic_exceptions):
             yield f"exception giving set {target} {culture_code} for {group} is what the rules do anyway"
 
 
-def unused_hand_placements(culture_sets, rule_sets):
+def unused_hand_placements(culture_sets, rule_sets, all_countries):
     """Hand-made sets and assignments that change nothing: the rules make them anyway, or
     they're for countries that get no diaspora cultures. Yields what to warn about."""
     by_rule = {tag: s for s in rule_sets for tag in s.countries}
@@ -121,5 +121,7 @@ def unused_hand_placements(culture_sets, rule_sets):
         if not actual:
             yield f"additional set {name} has no countries"
         elif (rule_set and rule_set.name == name and rule_set.source_culture.code == culture_code
-                and set(rule_set.countries) == set(actual.countries)):
+                and set(rule_set.countries) == set(actual.countries)
+                # not when the rules' choice depends on which country comes first in the game's files
+                and all(all_countries[tag].cultures[0] == culture_code for tag in rule_set.countries)):
             yield f"additional set {name} is what the rules make anyway"

@@ -217,7 +217,7 @@ def main():
     culture_sets = get_culture_sets(countries, cultures, nations, formables, config, warn)
     rule_sets = get_culture_sets(countries, cultures, nations, formables, config, lambda message: None,
                                  hand_made=False)
-    for message in unused_hand_placements(culture_sets, rule_sets):
+    for message in unused_hand_placements(culture_sets, rule_sets, all_countries):
         warn(message)
     automatic_exceptions = vanilla_diaspora_exceptions(culture_sets, cultures, groups)
     for message in redundant_exceptions(config.EXCEPTIONS, automatic_exceptions):

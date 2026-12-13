@@ -76,6 +76,9 @@ NOT_NATIONS = {
 OWN_SETS = {
     'BEL',  # Belgian, not Flemish
     'LUX',  # Luxembourgish, not Walloon
+    'HND',  # the Indian Union, not Marathi
+    'TIS',  # Turtle Islander, not Cherokee
+    'SIB',  # Siberian, not Yakut
 }
 
 # Sets based on a culture chosen by hand, by display name -> culture. A set of that name the
@@ -85,7 +88,6 @@ ADDITIONAL_CULTURE_SETS = {
     "Indian": "marathi",
     "Indonesian": "javan",
     "Turtle Islander": "iroquoian",
-    "Siberian": "yakut",  # 1.15 removed the generic siberian culture
     "Arab": "bedouin",  # the Arab formable's set, based on mashriqi otherwise
 }
 
@@ -93,10 +95,7 @@ ADDITIONAL_CULTURE_SETS = {
 # code that isn't a set yet but is a culture becomes a set based on that culture. The generator
 # warns about entries that change nothing.
 ADDITIONAL_ASSIGNMENTS = {
-    # the sets in ADDITIONAL_CULTURE_SETS
-    "indian": ['HND'],
-    "turtle_islander": ['TIS'],
-    "siberian": ['SIB', 'FER'],
+    "siberian": ['FER'],  # the Far East, with Siberia
     # a nation that not all the country's cultures belong to
     "german": ['HRE'],  # maybe remove HRE
     "american": ['ASA', 'SEQ'],  # New Africa and Sequoyah
