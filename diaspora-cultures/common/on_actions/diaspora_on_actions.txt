@@ -17,7 +17,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = indigenous_american_heritage
-                DIASPORA_CULTURE = this.var:indigenous_american_diaspora_culture
+                DIASPORA_CULTURE = root.var:indigenous_american_diaspora_culture
             }
         }
         if = {
@@ -27,7 +27,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = southeast_asian_heritage
-                DIASPORA_CULTURE = this.var:southeast_asian_diaspora_culture
+                DIASPORA_CULTURE = root.var:southeast_asian_diaspora_culture
             }
         }
         if = {
@@ -37,7 +37,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = indigenous_oceanic_heritage
-                DIASPORA_CULTURE = this.var:indigenous_oceanic_diaspora_culture
+                DIASPORA_CULTURE = root.var:indigenous_oceanic_diaspora_culture
             }
         }
         if = {
@@ -47,7 +47,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = european_heritage
-                DIASPORA_CULTURE = this.var:european_diaspora_culture
+                DIASPORA_CULTURE = root.var:european_diaspora_culture
             }
         }
         if = {
@@ -57,7 +57,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = south_asian_heritage
-                DIASPORA_CULTURE = this.var:south_asian_diaspora_culture
+                DIASPORA_CULTURE = root.var:south_asian_diaspora_culture
             }
         }
         if = {
@@ -67,7 +67,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = african_heritage
-                DIASPORA_CULTURE = this.var:african_diaspora_culture
+                DIASPORA_CULTURE = root.var:african_diaspora_culture
             }
         }
         if = {
@@ -77,7 +77,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = east_asian_heritage
-                DIASPORA_CULTURE = this.var:east_asian_diaspora_culture
+                DIASPORA_CULTURE = root.var:east_asian_diaspora_culture
             }
         }
         if = {
@@ -87,7 +87,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = north_asian_heritage
-                DIASPORA_CULTURE = this.var:north_asian_diaspora_culture
+                DIASPORA_CULTURE = root.var:north_asian_diaspora_culture
             }
         }
         if = {
@@ -97,7 +97,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = middle_eastern_heritage
-                DIASPORA_CULTURE = this.var:middle_eastern_diaspora_culture
+                DIASPORA_CULTURE = root.var:middle_eastern_diaspora_culture
             }
         }
         if = {
@@ -107,7 +107,7 @@ diaspora_on_monthly_pulse_country = {
             }
             diaspora_assimilation = {
                 DIASPORA_HERITAGE = central_asian_heritage
-                DIASPORA_CULTURE = this.var:central_asian_diaspora_culture
+                DIASPORA_CULTURE = root.var:central_asian_diaspora_culture
             }
         }
 	}
