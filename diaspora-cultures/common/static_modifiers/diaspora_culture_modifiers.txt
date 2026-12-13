@@ -2400,36 +2400,6 @@ anahuacan_southeast_asian_standard_of_living_modifier_negative = {
 	state_anahuacan_southeast_asian_standard_of_living_add = 1
 }
 
-andean_african_cultural_acceptance_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_andean_african_cultural_acceptance_add = 1
-}
-
-andean_african_cultural_acceptance_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_andean_african_cultural_acceptance_add = 1
-}
-
-andean_african_fervor_target_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_fervor_target_andean_african_add = 1
-}
-
-andean_african_fervor_target_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_fervor_target_andean_african_add = 1
-}
-
-andean_african_standard_of_living_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	state_andean_african_standard_of_living_add = 1
-}
-
-andean_african_standard_of_living_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	state_andean_african_standard_of_living_add = 1
-}
-
 andean_central_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_andean_central_asian_cultural_acceptance_add = 1
@@ -12628,36 +12598,6 @@ caucasian_turk_southeast_asian_standard_of_living_modifier_positive = {
 caucasian_turk_southeast_asian_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_caucasian_turk_southeast_asian_standard_of_living_add = 1
-}
-
-central_american_african_cultural_acceptance_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_central_american_african_cultural_acceptance_add = 1
-}
-
-central_american_african_cultural_acceptance_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_central_american_african_cultural_acceptance_add = 1
-}
-
-central_american_african_fervor_target_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_fervor_target_central_american_african_add = 1
-}
-
-central_american_african_fervor_target_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_fervor_target_central_american_african_add = 1
-}
-
-central_american_african_standard_of_living_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	state_central_american_african_standard_of_living_add = 1
-}
-
-central_american_african_standard_of_living_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	state_central_american_african_standard_of_living_add = 1
 }
 
 central_american_central_asian_cultural_acceptance_modifier_positive = {
@@ -34560,36 +34500,6 @@ metis_southeast_asian_standard_of_living_modifier_negative = {
 	state_metis_southeast_asian_standard_of_living_add = 1
 }
 
-mexican_african_cultural_acceptance_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_mexican_african_cultural_acceptance_add = 1
-}
-
-mexican_african_cultural_acceptance_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_mexican_african_cultural_acceptance_add = 1
-}
-
-mexican_african_fervor_target_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_fervor_target_mexican_african_add = 1
-}
-
-mexican_african_fervor_target_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_fervor_target_mexican_african_add = 1
-}
-
-mexican_african_standard_of_living_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	state_mexican_african_standard_of_living_add = 1
-}
-
-mexican_african_standard_of_living_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	state_mexican_african_standard_of_living_add = 1
-}
-
 mexican_central_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_mexican_central_asian_cultural_acceptance_add = 1
@@ -37230,36 +37140,6 @@ nguni_southeast_asian_standard_of_living_modifier_negative = {
 	state_nguni_southeast_asian_standard_of_living_add = 1
 }
 
-north_andean_african_cultural_acceptance_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_north_andean_african_cultural_acceptance_add = 1
-}
-
-north_andean_african_cultural_acceptance_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_north_andean_african_cultural_acceptance_add = 1
-}
-
-north_andean_african_fervor_target_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_fervor_target_north_andean_african_add = 1
-}
-
-north_andean_african_fervor_target_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_fervor_target_north_andean_african_add = 1
-}
-
-north_andean_african_standard_of_living_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	state_north_andean_african_standard_of_living_add = 1
-}
-
-north_andean_african_standard_of_living_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	state_north_andean_african_standard_of_living_add = 1
-}
-
 north_andean_central_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_north_andean_central_asian_cultural_acceptance_add = 1
@@ -39298,36 +39178,6 @@ philippine_south_asian_standard_of_living_modifier_positive = {
 philippine_south_asian_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_philippine_south_asian_standard_of_living_add = 1
-}
-
-platinean_african_cultural_acceptance_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_platinean_african_cultural_acceptance_add = 1
-}
-
-platinean_african_cultural_acceptance_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_platinean_african_cultural_acceptance_add = 1
-}
-
-platinean_african_fervor_target_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_fervor_target_platinean_african_add = 1
-}
-
-platinean_african_fervor_target_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_fervor_target_platinean_african_add = 1
-}
-
-platinean_african_standard_of_living_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	state_platinean_african_standard_of_living_add = 1
-}
-
-platinean_african_standard_of_living_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	state_platinean_african_standard_of_living_add = 1
 }
 
 platinean_central_asian_cultural_acceptance_modifier_positive = {
@@ -46108,36 +45958,6 @@ sotho_southeast_asian_standard_of_living_modifier_positive = {
 sotho_southeast_asian_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_sotho_southeast_asian_standard_of_living_add = 1
-}
-
-south_andean_african_cultural_acceptance_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_south_andean_african_cultural_acceptance_add = 1
-}
-
-south_andean_african_cultural_acceptance_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_south_andean_african_cultural_acceptance_add = 1
-}
-
-south_andean_african_fervor_target_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	country_fervor_target_south_andean_african_add = 1
-}
-
-south_andean_african_fervor_target_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	country_fervor_target_south_andean_african_add = 1
-}
-
-south_andean_african_standard_of_living_modifier_positive = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
-	state_south_andean_african_standard_of_living_add = 1
-}
-
-south_andean_african_standard_of_living_modifier_negative = {
-	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
-	state_south_andean_african_standard_of_living_add = 1
 }
 
 south_andean_central_asian_cultural_acceptance_modifier_positive = {

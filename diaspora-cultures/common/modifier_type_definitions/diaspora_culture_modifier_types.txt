@@ -1920,30 +1920,6 @@ state_anahuacan_southeast_asian_standard_of_living_add={
 	}
 }
 
-country_andean_african_cultural_acceptance_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_fervor_target_andean_african_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-state_andean_african_standard_of_living_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
 country_andean_central_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -10097,30 +10073,6 @@ country_fervor_target_caucasian_turk_southeast_asian_add={
 }
 
 state_caucasian_turk_southeast_asian_standard_of_living_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_central_american_african_cultural_acceptance_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_fervor_target_central_american_african_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-state_central_american_african_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -27648,30 +27600,6 @@ state_metis_southeast_asian_standard_of_living_add={
 	}
 }
 
-country_mexican_african_cultural_acceptance_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_fervor_target_mexican_african_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-state_mexican_african_standard_of_living_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
 country_mexican_central_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -29784,30 +29712,6 @@ state_nguni_southeast_asian_standard_of_living_add={
 	}
 }
 
-country_north_andean_african_cultural_acceptance_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_fervor_target_north_andean_african_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-state_north_andean_african_standard_of_living_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
 country_north_andean_central_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -31433,30 +31337,6 @@ country_fervor_target_philippine_south_asian_add={
 }
 
 state_philippine_south_asian_standard_of_living_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_platinean_african_cultural_acceptance_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_fervor_target_platinean_african_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-state_platinean_african_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -36881,30 +36761,6 @@ country_fervor_target_sotho_southeast_asian_add={
 }
 
 state_sotho_southeast_asian_standard_of_living_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_south_andean_african_cultural_acceptance_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-country_fervor_target_south_andean_african_add={
-	decimals=1
-	color=good
-	game_data={
-		ai_value=0
-	}
-}
-
-state_south_andean_african_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
