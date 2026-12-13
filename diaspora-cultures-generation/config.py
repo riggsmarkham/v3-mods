@@ -143,7 +143,7 @@ EXCEPTIONS = [
     ('north_caucasian', 'central_asian', None),
     (['PER', 'CHC', 'BKR', 'CHV', 'MRI', 'MAZ', 'MRD', 'UDM'], 'central_asian', None),
     (['KLM'], 'european', None),
-    (['ISR', 'ARM', 'CHC'], 'middle_eastern', None),
+    (['ARM', 'CHC'], 'middle_eastern', None),
     (['YUZ'], 'east_asian', None),
     ('afghan', 'south_asian', None),
     (['BIC'], 'south_asian', None),
@@ -151,8 +151,6 @@ EXCEPTIONS = [
     # Existing vanilla diaspora cultures
     (['ASA', 'SEQ'], 'european', 'dixie'),
     (['AGJ'], 'european', 'brazilian'),
-    (['MKT'], 'african', 'afro_caribbean'),
-    (['LOU'], 'african', 'afro_antillean'),
     ('american', 'african', 'afro_american'),
     ('brazilian', 'african', 'afro_brazilian'),
     ('caribeno', 'african', 'afro_caribeno'),
