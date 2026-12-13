@@ -146,19 +146,12 @@ ADDITIONAL_ASSIGNMENTS = {
 # (see MIGRANT_HERITAGES), so neither needs listing here; an exception naming a culture still
 # applies to a native group.
 EXCEPTIONS = [
-    # Africans in the southern African settler states live in their own homelands
-    (['NAL', 'ORA', 'SAF', 'TRN'], 'african', None),
-    # The peoples of the Russian Empire, the Caucasus and Persia live in their own homelands
+    # The peoples of the Russian Empire and the Caucasus live in their own homelands
     ('russian', 'central_asian', None),
     ('russian', 'north_asian', None),
     ('north_caucasian', 'central_asian', None),
-    (['PER', 'CHC', 'BKR', 'CHV', 'MRI', 'MAZ', 'MRD', 'UDM'], 'central_asian', None),
-    (['KLM'], 'european', None),
-    (['ARM', 'CHC'], 'middle_eastern', None),
-    (['YUZ'], 'east_asian', None),
-    ('afghan', 'south_asian', None),
-    (['BIC'], 'south_asian', None),
-    (['LAN', 'DEI'], 'southeast_asian', None),
+    (['CHC', 'BKR', 'CHV', 'MRI', 'MRD', 'UDM'], 'central_asian', None),
+    (['CHC'], 'middle_eastern', None),
     # Existing vanilla diaspora cultures
     (['ASA', 'SEQ'], 'european', 'dixie'),
     (['AGJ'], 'european', 'brazilian'),
