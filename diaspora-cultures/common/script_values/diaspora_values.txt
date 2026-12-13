@@ -21,16 +21,32 @@ diaspora_assimilation_mult = {
 	min = 0
 }
 
+# Pop scope. How the pop's culture's fervor slows its assimilation, as it slows vanilla's
+# (NPops CULTURAL_FERVOR_ASSIMILATIOM_EFFECT, 0.01 "harder" per point of fervor). Vanilla doesn't
+# document the formula; this takes it as 1% slower per point, so none at all at 100 fervor.
+diaspora_fervor_mult = {
+	value = 1
+	subtract = {
+		value = culture.culture_current_fervor
+		multiply = define:NPops|CULTURAL_FERVOR_ASSIMILATIOM_EFFECT
+	}
+	min = 0
+}
+
 # Pop scope. The share of the pop that assimilates into its diaspora culture each month.
 diaspora_assimilation_rate = {
 	value = define:NPops|ASSIMILATION_RATE
 	multiply = diaspora_assimilation_mult
+	multiply = diaspora_fervor_mult
 	if = {
 		limit = { is_pop_type = slaves }
 		multiply = diaspora_slave_assimilation_mult
 	}
 	if = {
-		limit = { diaspora_assimilation_mult > 0 }
+		limit = {
+			diaspora_assimilation_mult > 0
+			diaspora_fervor_mult > 0
+		}
 		min = diaspora_one_person_share
 	}
 }
