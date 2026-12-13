@@ -3000,6 +3000,30 @@ state_assamese_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
+country_assamese_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_assamese_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_assamese_middle_eastern_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
 country_assamese_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -3768,6 +3792,30 @@ state_avadhi_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
+country_avadhi_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_avadhi_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_avadhi_middle_eastern_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
 country_avadhi_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -4289,6 +4337,30 @@ country_fervor_target_bageli_indigenous_oceanic_add={
 }
 
 state_bageli_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_bageli_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_bageli_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_bageli_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -6048,6 +6120,30 @@ state_bastar_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
+country_bastar_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_bastar_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_bastar_middle_eastern_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
 country_bastar_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -6624,6 +6720,30 @@ state_bengali_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
+country_bengali_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_bengali_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_bengali_middle_eastern_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
 country_bengali_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -6977,6 +7097,30 @@ country_fervor_target_bihari_indigenous_oceanic_add={
 }
 
 state_bihari_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_bihari_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_bihari_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_bihari_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -8513,6 +8657,30 @@ country_fervor_target_bundeli_indigenous_oceanic_add={
 }
 
 state_bundeli_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_bundeli_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_bundeli_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_bundeli_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -10625,6 +10793,30 @@ country_fervor_target_chhattisgarhi_indigenous_oceanic_add={
 }
 
 state_chhattisgarhi_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_chhattisgarhi_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_chhattisgarhi_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_chhattisgarhi_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -16848,6 +17040,30 @@ state_gujarati_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
+country_gujarati_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_gujarati_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_gujarati_middle_eastern_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
 country_gujarati_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -17760,6 +17976,30 @@ state_hindustani_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
+country_hindustani_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_hindustani_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_hindustani_middle_eastern_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
 country_hindustani_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -18329,6 +18569,30 @@ country_fervor_target_indian_indigenous_oceanic_add={
 }
 
 state_indian_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_indian_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_indian_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_indian_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -26160,6 +26424,30 @@ state_manipuri_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
+country_manipuri_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_manipuri_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_manipuri_middle_eastern_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
 country_manipuri_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -30216,6 +30504,30 @@ state_oriya_indigenous_oceanic_standard_of_living_add={
 	}
 }
 
+country_oriya_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_oriya_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_oriya_middle_eastern_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
 country_oriya_north_asian_cultural_acceptance_add={
 	decimals=1
 	color=good
@@ -30377,6 +30689,30 @@ country_fervor_target_pahari_indigenous_oceanic_add={
 }
 
 state_pahari_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_pahari_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_pahari_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_pahari_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -30713,6 +31049,30 @@ country_fervor_target_panjabi_indigenous_oceanic_add={
 }
 
 state_panjabi_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_panjabi_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_panjabi_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_panjabi_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -32681,6 +33041,30 @@ country_fervor_target_rajput_indigenous_oceanic_add={
 }
 
 state_rajput_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_rajput_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_rajput_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_rajput_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={
@@ -35201,6 +35585,30 @@ country_fervor_target_sindi_indigenous_oceanic_add={
 }
 
 state_sindi_indigenous_oceanic_standard_of_living_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_sindi_middle_eastern_cultural_acceptance_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+country_fervor_target_sindi_middle_eastern_add={
+	decimals=1
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+state_sindi_middle_eastern_standard_of_living_add={
 	decimals=1
 	color=good
 	game_data={

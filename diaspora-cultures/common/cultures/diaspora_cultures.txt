@@ -7847,6 +7847,61 @@ assamese_indigenous_oceanic = { # Indigenous Oceanic-Assamese (ASM)
 	graphics = south_asian
 }
 
+assamese_middle_eastern = { # Middle Eastern-Assamese (ASM)
+	color = hsv{ 1.00 0.55 0.49 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_eastern_hindi
+	traditions = { }
+	obsessions = { tea }
+	male_common_first_names = {
+		Abd_Allah Abdallah Abol_Ghassem Abu_l-Fath
+		Chandraka
+		Elijah
+		Hafid Hajib Hao Humayun
+		Ibrahim In_Tayaden
+		Jama Jogeshwar
+		Mohammed
+		Patalang
+		Qaysar
+		Ruchinath
+		Yazid Yosef
+	}
+	female_common_first_names = {
+		Aaliyah
+		Bagiyeh
+		Chandrakanti
+		Dipali
+		Emina
+		Hatice
+		Inez
+		Khalida
+		Mihrengiz
+		Nina Nora
+		Pooran
+		Rebqah
+		Salwa Seniye Souhila Sultana
+		Zeina Zulfiya Zuwayne
+	}
+	common_last_names = {
+		Abd_al-Rahman Abraham Aideo Akbarzade Arif al-Tilimsani
+		Babajan Bengar Burhan
+		Dogoi
+		Firnas
+		Gurmani
+		ibm_Kamil
+		Jamali Jooybari
+		Meskoob
+		Shafaei Soukhtehsaraei
+		Yalaz
+		Zuhr
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = south_asian
+}
+
 assamese_north_asian = { # North Asian-Assamese (ASM)
 	color = hsv{ 0.99 0.96 0.68 }
 	religion = hindu
@@ -10010,6 +10065,53 @@ avadhi_indigenous_oceanic = { # Indigenous Oceanic-Avadhi (AWA)
 	graphics = south_asian
 }
 
+avadhi_middle_eastern = { # Middle Eastern-Avadhi (AWA)
+	color = hsv{ 0.10 0.92 0.72 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_hindustani
+	traditions = { }
+	male_common_first_names = {
+		Ahmed Aho Azzan
+		Edhem
+		Hafid Halil
+		Jugal
+		Kamil
+		Mahip Mordecai Moussa Muhammad_Husayn
+		Narayan Nasir
+		Petros Pheran Prasan
+		Yaqub Younan
+		Zafir
+	}
+	female_common_first_names = {
+		Amaliya Amina
+		Bahira Bahiya
+		Eugenie
+		Ghazala
+		Mariam
+		Nasiba Noemie Nuriyya
+		Sadika Sampat Shafri Sheorajvati Shirin Simin Souhila Suhaylah Sussan
+		Tassadit
+	}
+	common_last_names = {
+		Abraham Ahmedani al-Hasi al-Qalasadi al-Qudsi
+		Barak Bey Boroumand
+		Chitgar
+		Dashtyari Devi
+		Ercman
+		ibn_Mustafa
+		Kamil
+		Mazari Montefiore Moradi
+		Shinwari
+		Taymur
+		Yushij
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = south_asian
+}
+
 avadhi_north_asian = { # North Asian-Avadhi (AWA)
 	color = hsv{ 0.78 0.61 0.42 }
 	religion = hindu
@@ -11182,6 +11284,55 @@ bageli_indigenous_oceanic = { # Indigenous Oceanic-Bagheli (BAG)
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+bageli_middle_eastern = { # Middle Eastern-Bagheli (BAG)
+	color = hsv{ 0.43 0.45 0.40 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_hindustani
+	traditions = { }
+	male_common_first_names = {
+		Abu_Bakr Aytarel
+		Habibullah Humayun
+		Inayat_Allah
+		Kailash Kishore
+		Mahmoud Makhanlal Maymun Mikhael
+		Namik
+		Refet
+		Sadegh Salman Siddhartha
+		Tantia
+		Ufayr Uzziel
+		Yomadan
+	}
+	female_common_first_names = {
+		Anoush Asieh Avantibai
+		Bayan
+		Effat
+		Fahda
+		Hatice
+		Krishna
+		Maryam
+		Nasiba Nizoramo
+		Rukmani
+		Salwa Savitri Sedigheh Sita Sousan
+		Tafika
+		Walita
+		Zulfiya
+	}
+	common_last_names = {
+		ag_Amellal al-Araishi al-Arusi al-Faransawi al-Himsi al-Qudsi al-Shiluhi al-Tahtawi al-Wahrani
+		Belkadi Benveniste
+		Das
+		ibn_Fuad
+		Kushwaha
+		Malekpour Mangilal Meskoob Moradi Movahed
+		Raghuwanshi
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }
@@ -15369,6 +15520,59 @@ bastar_indigenous_oceanic = { # Indigenous Oceanic-Bastar (BAS)
 	graphics = south_asian
 }
 
+bastar_middle_eastern = { # Middle Eastern-Bastar (BAS)
+	color = hsv{ 0.72 0.68 0.89 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_south_central
+	traditions = { }
+	male_common_first_names = {
+		Abdulrahim Amira
+		Bakht_Buland
+		Dalpat
+		Fahri
+		Gavriel Gunda
+		Humayun
+		Islaman
+		Kanaka
+		Majila Moushe Mutarrif
+		Najaf_Gholi Nasr Numan
+		Parviz
+		Raghunath
+		Salman
+		Zorawar_Mohammad
+	}
+	female_common_first_names = {
+		Amina Arram
+		Baburao Barbara Bhajju
+		Cecile Chakradhar
+		Diyana
+		Elaheh
+		Ghalia
+		Hatice
+		Jangarh_Singh
+		Leyla
+		Ruth
+		Sakina Sangram Sayyida Shahlyla Shazdeh
+		Zina
+	}
+	common_last_names = {
+		al-Bishri al-Hamawi al-Nablusi al-Nawawi al-Rifi al-Susawi al-Trablusi al-Zanatawi al-Zarqali
+		Ben_Ami Buzarjomehri
+		Dhur
+		Ganjavi Gaon Ghazvini
+		Ildyrym
+		Khan
+		Mizrachi
+		Naqshbandi
+		Raju
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = south_asian
+}
+
 bastar_north_asian = { # North Asian-Bastar (BAS)
 	color = hsv{ 0.08 0.40 0.72 }
 	religion = hindu
@@ -16850,6 +17054,55 @@ bengali_indigenous_oceanic = { # Indigenous Oceanic-Bengali (BGL COO)
 	graphics = south_asian
 }
 
+bengali_middle_eastern = { # Middle Eastern-Bengali (BGL COO)
+	color = hsv{ 0.56 0.84 0.66 }
+	religion = sunni
+	heritage = heritage_middle_eastern_diaspora
+	language = language_magadhan
+	traditions = { }
+	obsessions = { fruit }
+	male_common_first_names = {
+		Abd_al-Quddus Ahmad Alauddin Amira
+		Ehud
+		Farhang Fazlollah
+		Mansur Mir_Muhammad Moshe Mubarak
+		Reshid Reza
+		Sanharib Sherdil Shivendra
+		Vefik
+		Wasif
+		Yusuf
+		Zainul
+	}
+	female_common_first_names = {
+		Aktar Amina
+		Brula
+		Indrani
+		Kiran
+		Laila Lolwah
+		Mastoureh
+		Nura
+		Rahima Rama Razia Ruth
+		Sadika Safinaz Sedigheh Shazdeh Shirin Sitara Sousan
+	}
+	common_last_names = {
+		Akbas Ayrum al-Rifi al-Tanjawi
+		Bin_Mesbah Butrus
+		Gaon
+		ibm_Kamil ibn_Abu_Bakr ibn_Yusuf
+		Jafar Javed
+		Kijouri
+		Maksum Muhammad
+		Noori
+		Parvin
+		Sarkar Singh
+		Tajuddin
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = south_asian
+}
+
 bengali_north_asian = { # North Asian-Bengali (BGL COO)
 	color = hsv{ 0.27 0.38 0.93 }
 	religion = sunni
@@ -17650,6 +17903,63 @@ bihari_indigenous_oceanic = { # Indigenous Oceanic-Bihari (BIH)
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+bihari_middle_eastern = { # Middle Eastern-Bihari (BIH)
+	color = hsv{ 0.05 0.85 0.71 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_magadhan
+	traditions = { }
+	male_common_first_names = {
+		Abareybon Abdallah Abdolazim Abdullah Abol_Ghassem Ahmad Ashoka Ashtravakra Asvaghosa
+		Chanakya
+		Eli
+		Gholamhossein
+		Ihsan
+		Kiddu
+		Lotf_Ali
+		Noureddin
+		Shivshankar Shukri
+		Vachaspati
+		Yaqub
+	}
+	female_common_first_names = {
+		Aktar
+		Batoul Bhawana Bibi
+		Effat
+		Fahda Fayza
+		Hawah Heyran
+		Istir
+		Marbita
+		Nidhi Nilofar
+		Pooran
+		Raya
+		Saffet Sefika
+		Zina Zuhur Zuwayne
+	}
+	common_last_names = {
+		Akbarzade al-Hamawi al-Tarmum al-Wujdi
+		Ben_Ami
+		Davar
+		Edigar
+		Fehmy
+		Ghahreman
+		ibn_Yusuf
+		Janak
+		Kamangar
+		Najafi
+		Ram
+		Shirazi
+		Tabrizi Tufail
+		Valmiki
+		Yachkaschi
+		Zahedi
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }
@@ -20787,7 +21097,7 @@ british_indigenous_oceanic = { # Indigenous Oceanic-British (BCE BIC CNW COL ENG
 	graphics = european
 }
 
-british_middle_eastern = { # Middle Eastern-British (BCE CNW COL ENG GBR SAF SCO ULS)
+british_middle_eastern = { # Middle Eastern-British (BCE BIC CNW COL ENG GBR SAF SCO ULS)
 	color = hsv{ 0.67 0.64 0.89 }
 	religion = protestant
 	heritage = heritage_middle_eastern_diaspora
@@ -22073,6 +22383,62 @@ bundeli_indigenous_oceanic = { # Indigenous Oceanic-Bundeli (BUN JHN)
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+bundeli_middle_eastern = { # Middle Eastern-Bundeli (BUN JHN)
+	color = hsv{ 0.52 0.08 0.21 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_hindustani
+	traditions = { }
+	male_common_first_names = {
+		Cemal Chhatrasal
+		Deshraj
+		Ehud Eliezer
+		Hashem Hossein
+		In_Tayaden
+		Kailash
+		Madhukar Mehmet Mordecai
+		Shalimoon
+		Tahir
+		Ubaydallah Uriel
+		Vrindavan_Lal
+		Yaghoub
+		Zafir Zakay
+	}
+	female_common_first_names = {
+		Aktar Amrita
+		Babli Bayan Beatrice
+		Dunya
+		Esmat
+		Hassa
+		Khayr
+		Leyla Lolwah
+		Maithilisharan Marjane
+		Nour
+		Saffet Salwa Samira
+		Tabitha Tassadit
+		Vanshika
+	}
+	common_last_names = {
+		al-Bishri al-Faransawi al-Qalasadi
+		Bhargava Boroumand
+		Dashtyari
+		Gurmani
+		Habachy
+		Jamali
+		Kaushik
+		Maksum Mishra
+		Oladghobad
+		Pateriya
+		Ratnani
+		Sabanci Shama Shivpink
+		Talishkhan Taymur
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }
@@ -27868,6 +28234,55 @@ chhattisgarhi_indigenous_oceanic = { # Indigenous Oceanic-Chhattisgarhi (SUR)
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+chhattisgarhi_middle_eastern = { # Middle Eastern-Chhattisgarhi (SUR)
+	color = hsv{ 0.35 0.47 0.86 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_hindustani
+	traditions = { }
+	male_common_first_names = {
+		Ali_Mardan Azzan
+		Farouk Fazel Firuz_al-Din Fuad
+		Habib Hassan
+		Mensahe Mostafa Moussa Mozzafer_ed-Din
+		Naum Ninos
+		Osman
+		Rajendra Raman
+		Sharbel Shyama
+		Zuhayr
+	}
+	female_common_first_names = {
+		Bagiyeh
+		Cecile
+		Esmat
+		Fadhma
+		Ghalia
+		Khannah
+		Maha Marsha Mavjuda
+		Nada Nadia Nazia
+		Pooran
+		Shazdeh Sulakshana Sumedha
+		Tafika Talitha
+		Zeina
+	}
+	common_last_names = {
+		al-Qabisi
+		Badgaiyan Bafna Baghel Banai Burhan
+		Dashtyari
+		Ercman
+		Farrokhzad
+		Imalayen ibn_Muhammad
+		Karmahe Kheyr
+		Malekpour Manas
+		Pandit
+		Tamotia Taunsvi Tisbaa Trivedi
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }
@@ -44625,6 +45040,62 @@ gujarati_indigenous_oceanic = { # Indigenous Oceanic-Gujarati (BER BHV DHA GUJ I
 	graphics = south_asian
 }
 
+gujarati_middle_eastern = { # Middle Eastern-Gujarati (BER BHV DHA GUJ IDA KUT NAW)
+	color = hsv{ 0.19 0.08 0.51 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_western_indic
+	traditions = { }
+	obsessions = { tea }
+	male_common_first_names = {
+		Ahmad Amratlal Anand
+		Balwantry Bharatsingh
+		Chetan Curumsey
+		Efraim
+		Fakirbhai
+		Ismet
+		Madhavsingh Mensahe Murad
+		Nanji Noureddin
+		Rajesh Refet
+		Sa_d_al-Din Salim
+		Ufayr
+	}
+	female_common_first_names = {
+		Asha
+		Bibi_Khatoom
+		Diyana
+		Elham
+		Homa
+		Insoph
+		Jamila
+		Khursheda
+		Latofat
+		Meena
+		Nahrin Nazia
+		Raya
+		Samira Samiye Sedigheh Shafira Sousan Sussan
+		Zarah
+	}
+	common_last_names = {
+		Ambani al-Bashaufar al-Qabisi
+		Barak Baro
+		Ghahreman
+		ibn_Khalid ibn_Uthman
+		Khorshidi Khuzai
+		Mehta Moradi
+		Najafi
+		Ocalan
+		Pansara
+		Sebag Shekartchi Solanki
+		Tonekaboni
+		Zahedi
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = south_asian
+}
+
 gujarati_north_asian = { # North Asian-Gujarati (BER BHV DHA GUJ IDA JUN KUT NAW PLP)
 	color = hsv{ 0.55 0.77 0.60 }
 	religion = hindu
@@ -46964,6 +47435,60 @@ hindustani_indigenous_oceanic = { # Indigenous Oceanic-Hindustani (MUG)
 	graphics = south_asian
 }
 
+hindustani_middle_eastern = { # Middle Eastern-Hindustani (MUG)
+	color = hsv{ 0.29 0.92 0.04 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_hindustani
+	traditions = { }
+	male_common_first_names = {
+		Aakash Abd_al-Karim Aho
+		Bahaeddin Bhanwari
+		Esmaeil
+		Fath Firudin
+		Ismayil
+		Kazim Khalid
+		Majila Mohammad-Ali Mohammad-Reza
+		Narendra Nathuram
+		Samad Santosh Shalimoon
+		Zakay
+	}
+	female_common_first_names = {
+		Abhilasha Alieh Amina
+		Fahda
+		Hema Heyran
+		Insoph
+		Marbita
+		Noemie
+		Omvati
+		Priyanka
+		Qadam
+		Safia Souhila Sulafa
+		Talitha
+		Uma
+		Wardiya
+		Zina Zohra
+	}
+	common_last_names = {
+		Abdolmaleki Agrahari al-Qudsi al-Zanatawi
+		Davar Deneche
+		Gandhi Giri Gupta
+		Habachy
+		Iftaten Ildyrym
+		Jan
+		Khalili
+		Larijani
+		Maimon Malekpour
+		Nayar
+		Tandon
+		Verma
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = south_asian
+}
+
 hindustani_north_asian = { # North Asian-Hindustani (MUG)
 	color = hsv{ 0.71 0.55 0.88 }
 	religion = hindu
@@ -48647,6 +49172,63 @@ indian_indigenous_oceanic = { # Indigenous Oceanic-Indian (BHT HND)
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+indian_middle_eastern = { # Middle Eastern-Indian (HND)
+	color = hsv{ 0.24 0.98 0.63 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_southern_indic
+	traditions = { }
+	obsessions = { tea }
+	male_common_first_names = {
+		Abd_al-Malik Abd_al-Rahman Abolghasem Amir
+		Bajirao
+		Ebrahim
+		Habib_Alllah
+		Moshe Mustafa Mutarrif
+		Nasir
+		Osman
+		Petros
+		Raghunath
+		Shahuji Shambhaji Shivaji
+		Teymur
+		Venkatji
+		Yusuf
+	}
+	female_common_first_names = {
+		Ahilyabai Anandibai
+		Bilkees
+		Elaheh
+		Fatima
+		Gangabai Gopikabai Guljahon
+		Hazrat Homa
+		Iffat
+		Khursheda
+		Saffet Samina Sayyida Shargiyya Soyarabai
+		Waheeda
+		Zainab Zehra
+	}
+	common_last_names = {
+		Ayati Azmi al-Sirti al-Tatwani al-Zarqali
+		Baig Bajjah Bhandari Bowa_Sahib
+		Chitgar
+		Emadi
+		Haji Hashmi
+		ibn_Salih
+		Khan
+		Masdoosi Mohiuddin
+		Narayan
+		Phadnis
+		Rao
+		Saban Sabanci Sayeed
+		Tanut Taymur
+		Zore
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }
@@ -68132,6 +68714,54 @@ manipuri_indigenous_oceanic = { # Indigenous Oceanic-Manipuri (MNP)
 	graphics = south_asian
 }
 
+manipuri_middle_eastern = { # Middle Eastern-Manipuri (MNP)
+	color = hsv{ 0.04 0.87 0.63 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_meitei
+	traditions = { }
+	male_common_first_names = {
+		Abdolhossein Ahmad Ayoub
+		Bekendra
+		Chandrakirti Charajit
+		Devendra
+		Fazlullah
+		Genavira
+		Hajib
+		Kohandil
+		Malik Marjit Moduchanrda
+		Shapour Shuja
+		Tawfiq Teymur
+		Uriel
+		Zuhayr
+	}
+	female_common_first_names = {
+		Alaviyya Amina
+		Beatrice
+		Fadhma Fahda
+		Haripriya
+		Konusana
+		Marta Mihrengiz
+		Nesrin Nour Noura
+		Raya Rebqah Ruth
+		Sakina Sefika Shafira Sheitamala Simin
+	}
+	common_last_names = {
+		al-Attar al-Binzarti al-Nadeem al-Qudsi al-Rahman al-Silawi
+		Borujerdi
+		Davallu Devi
+		ibn_Hisham ibn_Ja_far
+		Karroubi Khomba Khuzai
+		Meshhedi
+		Shinwari Soltani Soukhtehsaraei
+		Ziyad Zohari
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = south_asian
+}
+
 manipuri_north_asian = { # North Asian-Manipuri (MNP)
 	color = hsv{ 0.51 0.94 0.66 }
 	religion = hindu
@@ -69008,7 +69638,7 @@ marathi_indigenous_oceanic = { # Indigenous Oceanic-Marathi (BHO GWA IND KHP MHR
 	graphics = south_asian
 }
 
-marathi_middle_eastern = { # Middle Eastern-Marathi (KHP MHR SAT)
+marathi_middle_eastern = { # Middle Eastern-Marathi (GWA IND KHP MHR NAG SAT)
 	color = hsv{ 0.62 0.63 0.50 }
 	religion = hindu
 	heritage = heritage_middle_eastern_diaspora
@@ -77890,6 +78520,62 @@ oriya_indigenous_oceanic = { # Indigenous Oceanic-Oria (JEY MYB NAR ORI PTN)
 	graphics = south_asian
 }
 
+oriya_middle_eastern = { # Middle Eastern-Oria (JEY MYB NAR ORI PTN)
+	color = hsv{ 0.01 0.22 0.49 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_magadhan
+	traditions = { }
+	male_common_first_names = {
+		Abd_al-Karim Abdulhamid Alif
+		Bekir
+		Elijah
+		Firudin
+		Gopinathdeva
+		Hanna Huseyin
+		Jamal
+		Kamran
+		Levi Lotf_Ali
+		Mehrab
+		Padmanavadeva
+		Ramachandradeva
+		Sharro
+		Yunus
+		Zakay Zuhayr
+	}
+	female_common_first_names = {
+		Asieh
+		Bahiya Bibhusita
+		Elaheh Emina Eugenie
+		Fatma
+		Huda
+		Javaher
+		Laleh Laxmi Lolwah
+		Munavvar
+		Qadam
+		Ranjana
+		Sadika Shazdeh Sulafa Sussan
+		Zina
+	}
+	common_last_names = {
+		ag_Sidi al-Binzarti al-Silawi al-Sirti al-Warqali
+		Bajjah Banan Bet_Abram
+		Cohen
+		Debi
+		Esfandiari
+		Ghasemi
+		Iftaten Ishaq
+		Kamangar
+		Maimon Mohaptra Moradi
+		Qasimzade
+		Zaghloul
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = south_asian
+}
+
 oriya_north_asian = { # North Asian-Oria (JEY MYB NAR ORI PTN)
 	color = hsv{ 0.51 0.74 0.07 }
 	religion = hindu
@@ -78275,6 +78961,60 @@ pahari_indigenous_oceanic = { # Indigenous Oceanic-Pahari (GAR)
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+pahari_middle_eastern = { # Middle Eastern-Pahari (GAR)
+	color = hsv{ 0.86 0.68 0.86 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_pahari
+	traditions = { }
+	male_common_first_names = {
+		Aho Anku Asim
+		Enver
+		Fazlullah
+		Hafiz
+		Janardan
+		Karim
+		Lal_Mani
+		Muhammad
+		Nasir Nilamber Ninos
+		Petros
+		Qazi
+		Rauf Ravindra
+		Sher_Ali
+		Toma
+		Zuhayr
+	}
+	female_common_first_names = {
+		Aisha Asha
+		Beatrice
+		Diyana
+		Ghalia Ghazaleh Gulrukh
+		Iffat Inez
+		Javaher
+		Lavanya
+		Maryam Meena
+		Nesrin Nihaarika Nurefsun
+		Zarah Zeina Zina Zuwayne
+	}
+	common_last_names = {
+		Ahmadbek Akbas Asmar al-Bishri al-Warqali
+		Bet_Abram Bin_Mesbah Bisht Buldan
+		Emadi
+		ibn_Hasan
+		Larijani
+		Meshhedi Mirdrekvandi
+		Negi
+		Rawat
+		Tabarsi Tripathi
+		Upreti
+		Zardabi
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }
@@ -79031,6 +79771,60 @@ panjabi_indigenous_oceanic = { # Indigenous Oceanic-Punjabi (BHW IDS PAN PTA)
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+panjabi_middle_eastern = { # Middle Eastern-Punjabi (BHW IDS PAN PTA)
+	color = hsv{ 0.53 0.54 0.49 }
+	religion = sikh
+	heritage = heritage_middle_eastern_diaspora
+	language = language_northwestern_indic
+	traditions = { }
+	obsessions = { tea }
+	male_common_first_names = {
+		Abolghasem Amirteymour Ayyub
+		Baba Bhuma
+		Chand
+		Dhalip Diwan
+		Fazel
+		Ganda
+		Hari Heydar Huseyin
+		Jassa
+		Mattiyahu
+		Natan
+		Ranjit Roi
+		Shalom Shukru
+	}
+	female_common_first_names = {
+		Aisha
+		Cecile
+		Elham Esmat
+		Fateh
+		Guljahon
+		Izzet
+		Javaher
+		Khursheda
+		Maryam Moran
+		Nazli Nurefsun
+		Pooran
+		Rani
+		Sada Soraya Suhaylah
+		Talitha
+		Zuhur
+	}
+	common_last_names = {
+		Akbas al-Attar al-Hamawi al-Murrakushi al-Nablusi al-Silawi al-Tahtawi al-Tatwani
+		Cohen
+		Dhillon
+		Firuzkuhi
+		ibn_Abu_Bakr ibn_Hasan
+		Karroubi Kaur Keshvari
+		Masoumeh Mortazavi Mulraj
+		Ramgarhia
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }
@@ -84451,6 +85245,59 @@ rajput_indigenous_oceanic = { # Indigenous Oceanic-Rajput (ALW BIK JAI JAS JOD K
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+rajput_middle_eastern = { # Middle Eastern-Rajput (ALW BIK JAI JAS JOD KOT MEW RAJ)
+	color = hsv{ 0.33 0.96 0.78 }
+	religion = hindu
+	heritage = heritage_middle_eastern_diaspora
+	language = language_western_indic
+	traditions = { }
+	obsessions = { tea }
+	male_common_first_names = {
+		Abdolmohammad Akram Amir Ayyub
+		Bartel
+		Fateh
+		Hamid Harsha Hayrullah Hussain
+		Jawapala
+		Kohandil
+		Malik Mikal Muhammad
+		Sardar Sawai
+		Tariq
+		Wasil
+		Yunus
+	}
+	female_common_first_names = {
+		Aaliyah Asieh
+		Bayan Beatrice Bethani
+		Dunya Dwura
+		Fadhma
+		Gayatri Guljahon
+		Indira
+		Pooran
+		Samiye Sefika Shargiyya Soraya Sussan
+		Tassadit
+		Wardiya
+		Zarah
+	}
+	common_last_names = {
+		ag_Amellal al-Attar al-Faransawi al-Nadeem al-Silawi al-Tanjawi
+		Bachittar_Singh Bahadori Boroumand
+		Charati
+		Eczacibashi
+		Ghasemi Goudarzi
+		Hosseini
+		ibm_Kamil
+		Maimon
+		Najafi
+		Qaim
+		Tiwana
+		Urabi
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }
@@ -91033,6 +91880,59 @@ sindi_indigenous_oceanic = { # Indigenous Oceanic-Sindi (SIN)
 	}
 	ethnicities = {
 		1 = polynesian
+	}
+	graphics = south_asian
+}
+
+sindi_middle_eastern = { # Middle Eastern-Sindi (SIN)
+	color = hsv{ 0.98 0.08 0.05 }
+	religion = sunni
+	heritage = heritage_middle_eastern_diaspora
+	language = language_northwestern_indic
+	traditions = { }
+	male_common_first_names = {
+		Ali Aytarel
+		Edhem
+		Farid Fuat
+		Gholam
+		Ishaq Iskhaq
+		Jamal
+		Khalil
+		Mahmut Mir_Fath Mohammad-Reza Morad Moushe
+		Nur_Mohammad
+		Shapour Sobhdar
+		Yafe
+		Zulfiqar
+	}
+	female_common_first_names = {
+		Ayse
+		Bibi Bibi_Khatoom
+		Fahmida
+		Ghaliyya
+		Huda
+		Leyla
+		Mastoureh
+		Nadia Nilofar Nina Nizoramo Nura
+		Parvaneh
+		Rebqah
+		Sayyida Shafri Sousan Sulafa
+		Zuhur
+	}
+	common_last_names = {
+		Alwani al-Attar al-Miknasi
+		Bhurgari Bjaeen
+		Cardoso
+		Gabol
+		Hosseini
+		Ishaq
+		Kianouri Kolhi
+		Magsi Mallaah Mirdrekvandi Movahed
+		Sadegh Sirki
+		Tonekaboni
+		Ziyad Zohari
+	}
+	ethnicities = {
+		1 = arab
 	}
 	graphics = south_asian
 }

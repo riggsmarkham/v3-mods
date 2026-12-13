@@ -3750,6 +3750,36 @@ assamese_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_assamese_indigenous_oceanic_standard_of_living_add = 1
 }
 
+assamese_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_assamese_middle_eastern_cultural_acceptance_add = 1
+}
+
+assamese_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_assamese_middle_eastern_cultural_acceptance_add = 1
+}
+
+assamese_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_assamese_middle_eastern_add = 1
+}
+
+assamese_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_assamese_middle_eastern_add = 1
+}
+
+assamese_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_assamese_middle_eastern_standard_of_living_add = 1
+}
+
+assamese_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_assamese_middle_eastern_standard_of_living_add = 1
+}
+
 assamese_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_assamese_north_asian_cultural_acceptance_add = 1
@@ -4710,6 +4740,36 @@ avadhi_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_avadhi_indigenous_oceanic_standard_of_living_add = 1
 }
 
+avadhi_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_avadhi_middle_eastern_cultural_acceptance_add = 1
+}
+
+avadhi_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_avadhi_middle_eastern_cultural_acceptance_add = 1
+}
+
+avadhi_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_avadhi_middle_eastern_add = 1
+}
+
+avadhi_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_avadhi_middle_eastern_add = 1
+}
+
+avadhi_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_avadhi_middle_eastern_standard_of_living_add = 1
+}
+
+avadhi_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_avadhi_middle_eastern_standard_of_living_add = 1
+}
+
 avadhi_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_avadhi_north_asian_cultural_acceptance_add = 1
@@ -5368,6 +5428,36 @@ bageli_indigenous_oceanic_standard_of_living_modifier_positive = {
 bageli_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_bageli_indigenous_oceanic_standard_of_living_add = 1
+}
+
+bageli_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_bageli_middle_eastern_cultural_acceptance_add = 1
+}
+
+bageli_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_bageli_middle_eastern_cultural_acceptance_add = 1
+}
+
+bageli_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_bageli_middle_eastern_add = 1
+}
+
+bageli_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_bageli_middle_eastern_add = 1
+}
+
+bageli_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_bageli_middle_eastern_standard_of_living_add = 1
+}
+
+bageli_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_bageli_middle_eastern_standard_of_living_add = 1
 }
 
 bageli_north_asian_cultural_acceptance_modifier_positive = {
@@ -7560,6 +7650,36 @@ bastar_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_bastar_indigenous_oceanic_standard_of_living_add = 1
 }
 
+bastar_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_bastar_middle_eastern_cultural_acceptance_add = 1
+}
+
+bastar_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_bastar_middle_eastern_cultural_acceptance_add = 1
+}
+
+bastar_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_bastar_middle_eastern_add = 1
+}
+
+bastar_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_bastar_middle_eastern_add = 1
+}
+
+bastar_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_bastar_middle_eastern_standard_of_living_add = 1
+}
+
+bastar_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_bastar_middle_eastern_standard_of_living_add = 1
+}
+
 bastar_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_bastar_north_asian_cultural_acceptance_add = 1
@@ -8280,6 +8400,36 @@ bengali_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_bengali_indigenous_oceanic_standard_of_living_add = 1
 }
 
+bengali_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_bengali_middle_eastern_cultural_acceptance_add = 1
+}
+
+bengali_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_bengali_middle_eastern_cultural_acceptance_add = 1
+}
+
+bengali_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_bengali_middle_eastern_add = 1
+}
+
+bengali_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_bengali_middle_eastern_add = 1
+}
+
+bengali_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_bengali_middle_eastern_standard_of_living_add = 1
+}
+
+bengali_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_bengali_middle_eastern_standard_of_living_add = 1
+}
+
 bengali_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_bengali_north_asian_cultural_acceptance_add = 1
@@ -8728,6 +8878,36 @@ bihari_indigenous_oceanic_standard_of_living_modifier_positive = {
 bihari_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_bihari_indigenous_oceanic_standard_of_living_add = 1
+}
+
+bihari_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_bihari_middle_eastern_cultural_acceptance_add = 1
+}
+
+bihari_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_bihari_middle_eastern_cultural_acceptance_add = 1
+}
+
+bihari_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_bihari_middle_eastern_add = 1
+}
+
+bihari_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_bihari_middle_eastern_add = 1
+}
+
+bihari_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_bihari_middle_eastern_standard_of_living_add = 1
+}
+
+bihari_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_bihari_middle_eastern_standard_of_living_add = 1
 }
 
 bihari_north_asian_cultural_acceptance_modifier_positive = {
@@ -10648,6 +10828,36 @@ bundeli_indigenous_oceanic_standard_of_living_modifier_positive = {
 bundeli_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_bundeli_indigenous_oceanic_standard_of_living_add = 1
+}
+
+bundeli_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_bundeli_middle_eastern_cultural_acceptance_add = 1
+}
+
+bundeli_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_bundeli_middle_eastern_cultural_acceptance_add = 1
+}
+
+bundeli_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_bundeli_middle_eastern_add = 1
+}
+
+bundeli_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_bundeli_middle_eastern_add = 1
+}
+
+bundeli_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_bundeli_middle_eastern_standard_of_living_add = 1
+}
+
+bundeli_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_bundeli_middle_eastern_standard_of_living_add = 1
 }
 
 bundeli_north_asian_cultural_acceptance_modifier_positive = {
@@ -13288,6 +13498,36 @@ chhattisgarhi_indigenous_oceanic_standard_of_living_modifier_positive = {
 chhattisgarhi_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_chhattisgarhi_indigenous_oceanic_standard_of_living_add = 1
+}
+
+chhattisgarhi_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_chhattisgarhi_middle_eastern_cultural_acceptance_add = 1
+}
+
+chhattisgarhi_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_chhattisgarhi_middle_eastern_cultural_acceptance_add = 1
+}
+
+chhattisgarhi_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_chhattisgarhi_middle_eastern_add = 1
+}
+
+chhattisgarhi_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_chhattisgarhi_middle_eastern_add = 1
+}
+
+chhattisgarhi_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_chhattisgarhi_middle_eastern_standard_of_living_add = 1
+}
+
+chhattisgarhi_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_chhattisgarhi_middle_eastern_standard_of_living_add = 1
 }
 
 chhattisgarhi_north_asian_cultural_acceptance_modifier_positive = {
@@ -21060,6 +21300,36 @@ gujarati_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_gujarati_indigenous_oceanic_standard_of_living_add = 1
 }
 
+gujarati_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_gujarati_middle_eastern_cultural_acceptance_add = 1
+}
+
+gujarati_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_gujarati_middle_eastern_cultural_acceptance_add = 1
+}
+
+gujarati_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_gujarati_middle_eastern_add = 1
+}
+
+gujarati_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_gujarati_middle_eastern_add = 1
+}
+
+gujarati_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_gujarati_middle_eastern_standard_of_living_add = 1
+}
+
+gujarati_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_gujarati_middle_eastern_standard_of_living_add = 1
+}
+
 gujarati_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_gujarati_north_asian_cultural_acceptance_add = 1
@@ -22200,6 +22470,36 @@ hindustani_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_hindustani_indigenous_oceanic_standard_of_living_add = 1
 }
 
+hindustani_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_hindustani_middle_eastern_cultural_acceptance_add = 1
+}
+
+hindustani_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_hindustani_middle_eastern_cultural_acceptance_add = 1
+}
+
+hindustani_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_hindustani_middle_eastern_add = 1
+}
+
+hindustani_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_hindustani_middle_eastern_add = 1
+}
+
+hindustani_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_hindustani_middle_eastern_standard_of_living_add = 1
+}
+
+hindustani_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_hindustani_middle_eastern_standard_of_living_add = 1
+}
+
 hindustani_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_hindustani_north_asian_cultural_acceptance_add = 1
@@ -22918,6 +23218,36 @@ indian_indigenous_oceanic_standard_of_living_modifier_positive = {
 indian_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_indian_indigenous_oceanic_standard_of_living_add = 1
+}
+
+indian_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_indian_middle_eastern_cultural_acceptance_add = 1
+}
+
+indian_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_indian_middle_eastern_cultural_acceptance_add = 1
+}
+
+indian_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_indian_middle_eastern_add = 1
+}
+
+indian_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_indian_middle_eastern_add = 1
+}
+
+indian_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_indian_middle_eastern_standard_of_living_add = 1
+}
+
+indian_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_indian_middle_eastern_standard_of_living_add = 1
 }
 
 indian_north_asian_cultural_acceptance_modifier_positive = {
@@ -32700,6 +33030,36 @@ manipuri_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_manipuri_indigenous_oceanic_standard_of_living_add = 1
 }
 
+manipuri_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_manipuri_middle_eastern_cultural_acceptance_add = 1
+}
+
+manipuri_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_manipuri_middle_eastern_cultural_acceptance_add = 1
+}
+
+manipuri_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_manipuri_middle_eastern_add = 1
+}
+
+manipuri_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_manipuri_middle_eastern_add = 1
+}
+
+manipuri_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_manipuri_middle_eastern_standard_of_living_add = 1
+}
+
+manipuri_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_manipuri_middle_eastern_standard_of_living_add = 1
+}
+
 manipuri_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_manipuri_north_asian_cultural_acceptance_add = 1
@@ -37770,6 +38130,36 @@ oriya_indigenous_oceanic_standard_of_living_modifier_negative = {
 	state_oriya_indigenous_oceanic_standard_of_living_add = 1
 }
 
+oriya_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_oriya_middle_eastern_cultural_acceptance_add = 1
+}
+
+oriya_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_oriya_middle_eastern_cultural_acceptance_add = 1
+}
+
+oriya_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_oriya_middle_eastern_add = 1
+}
+
+oriya_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_oriya_middle_eastern_add = 1
+}
+
+oriya_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_oriya_middle_eastern_standard_of_living_add = 1
+}
+
+oriya_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_oriya_middle_eastern_standard_of_living_add = 1
+}
+
 oriya_north_asian_cultural_acceptance_modifier_positive = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 	country_oriya_north_asian_cultural_acceptance_add = 1
@@ -37978,6 +38368,36 @@ pahari_indigenous_oceanic_standard_of_living_modifier_positive = {
 pahari_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_pahari_indigenous_oceanic_standard_of_living_add = 1
+}
+
+pahari_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_pahari_middle_eastern_cultural_acceptance_add = 1
+}
+
+pahari_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_pahari_middle_eastern_cultural_acceptance_add = 1
+}
+
+pahari_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_pahari_middle_eastern_add = 1
+}
+
+pahari_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_pahari_middle_eastern_add = 1
+}
+
+pahari_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_pahari_middle_eastern_standard_of_living_add = 1
+}
+
+pahari_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_pahari_middle_eastern_standard_of_living_add = 1
 }
 
 pahari_north_asian_cultural_acceptance_modifier_positive = {
@@ -38398,6 +38818,36 @@ panjabi_indigenous_oceanic_standard_of_living_modifier_positive = {
 panjabi_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_panjabi_indigenous_oceanic_standard_of_living_add = 1
+}
+
+panjabi_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_panjabi_middle_eastern_cultural_acceptance_add = 1
+}
+
+panjabi_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_panjabi_middle_eastern_cultural_acceptance_add = 1
+}
+
+panjabi_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_panjabi_middle_eastern_add = 1
+}
+
+panjabi_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_panjabi_middle_eastern_add = 1
+}
+
+panjabi_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_panjabi_middle_eastern_standard_of_living_add = 1
+}
+
+panjabi_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_panjabi_middle_eastern_standard_of_living_add = 1
 }
 
 panjabi_north_asian_cultural_acceptance_modifier_positive = {
@@ -40858,6 +41308,36 @@ rajput_indigenous_oceanic_standard_of_living_modifier_positive = {
 rajput_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_rajput_indigenous_oceanic_standard_of_living_add = 1
+}
+
+rajput_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_rajput_middle_eastern_cultural_acceptance_add = 1
+}
+
+rajput_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_rajput_middle_eastern_cultural_acceptance_add = 1
+}
+
+rajput_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_rajput_middle_eastern_add = 1
+}
+
+rajput_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_rajput_middle_eastern_add = 1
+}
+
+rajput_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_rajput_middle_eastern_standard_of_living_add = 1
+}
+
+rajput_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_rajput_middle_eastern_standard_of_living_add = 1
 }
 
 rajput_north_asian_cultural_acceptance_modifier_positive = {
@@ -44008,6 +44488,36 @@ sindi_indigenous_oceanic_standard_of_living_modifier_positive = {
 sindi_indigenous_oceanic_standard_of_living_modifier_negative = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
 	state_sindi_indigenous_oceanic_standard_of_living_add = 1
+}
+
+sindi_middle_eastern_cultural_acceptance_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_sindi_middle_eastern_cultural_acceptance_add = 1
+}
+
+sindi_middle_eastern_cultural_acceptance_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_sindi_middle_eastern_cultural_acceptance_add = 1
+}
+
+sindi_middle_eastern_fervor_target_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_fervor_target_sindi_middle_eastern_add = 1
+}
+
+sindi_middle_eastern_fervor_target_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_fervor_target_sindi_middle_eastern_add = 1
+}
+
+sindi_middle_eastern_standard_of_living_modifier_positive = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	state_sindi_middle_eastern_standard_of_living_add = 1
+}
+
+sindi_middle_eastern_standard_of_living_modifier_negative = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	state_sindi_middle_eastern_standard_of_living_add = 1
 }
 
 sindi_north_asian_cultural_acceptance_modifier_positive = {
