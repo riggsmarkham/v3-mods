@@ -33,5 +33,5 @@ Immigrants of a single culture keep it; a shared identity forms only where sever
 [*]Countries added by other mods get diaspora cultures through their primary culture, if a vanilla country has it too. Cultures added by other mods get none.
 [*]Best started with a new game. Don't remove it from a save that uses it.
 [*]Needed by every player in multiplayer. Like most mods, it disables achievements.
-[*]The culture names are in English in every language until someone translates them.
+[*]In all the game's languages. The culture names are built from the game's own translations (East Asian-American is Ostasiatisch-amerikanisch in German, 東アジア系アメリカ in Japanese), and the event is translated by hand; corrections from native speakers are welcome.
 [/list]
