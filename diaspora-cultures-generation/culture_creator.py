@@ -107,7 +107,7 @@ def formable_nations(all_countries, cultures, formables):
             continue
         members = [cultures[code] for code in country.cultures]
         if len({c.language for c in members}) == 1 and len({c.heritage for c in members}) == 1:
-            nations.append(Nation(country.adj, country.cultures, major))
+            nations.append(Nation(country.adj, country.cultures, major, f'{tag}_ADJ'))
     return nations
 
 
@@ -232,7 +232,8 @@ def main():
     formables = get_formables(game_dir)
     for message in unused_config(all_countries, countries, cultures, formables, homelands, strategic_regions):
         warn(message)
-    nations = get_nations(config.NATIONS, formable_nations(all_countries, cultures, formables))
+    nations = get_nations(config.NATIONS, formable_nations(all_countries, cultures, formables), localization,
+                          all_countries)
     culture_sets = get_culture_sets(countries, cultures, nations, formables, config, warn)
     rule_sets = get_culture_sets(countries, cultures, nations, formables, config, lambda message: None,
                                  hand_made=False)

@@ -9,9 +9,10 @@ class CultureSet:
     """A national identity (American, Japanese, ...) and the diaspora cultures that
     immigrants of each other heritage group assimilate into in its countries."""
 
-    def __init__(self, name, code, source_culture):
+    def __init__(self, name, code, source_culture, name_key=None):
         self.name = name
         self.code = code
+        self.name_key = name_key  # the game's localization key for the name, to translate it
         self.source_culture = source_culture
         self.countries = []
         self.exceptions = {}    # group suffix -> {tag: culture code or None}
@@ -90,11 +91,12 @@ class Nation:
     """Cultures that make up one national identity, whose countries all share a culture set:
     north_german and south_german are German, yankee and dixie American."""
 
-    def __init__(self, name, cultures, major=False):
+    def __init__(self, name, cultures, major=False, name_key=None):
         self.name = name
         self.code = name_to_code(name)
         self.cultures = list(cultures)  # the first is the source culture of the nation's set
         self.major = major
+        self.name_key = name_key  # the game's localization key for the name, to translate it
 
     def __repr__(self):
         return self.code
@@ -103,11 +105,20 @@ class Nation:
         return set(culture_codes) <= set(self.cultures)
 
 
-def get_nations(hand_nations, formable_nations):
+def get_nations(hand_nations, formable_nations, localization, all_countries):
     """All nations, in the order to try them: the hand-written ones (which replace a formable
     nation of the same name), then the formable ones, largest and major formations first, so
     that a country lands in Germany rather than the Confederation of the Rhine."""
-    nations = [Nation(name, codes) for name, codes in hand_nations.items()]
+    # a hand-made nation's name is translated as the adjective of a country called that, or else
+    # of a country whose cultures are exactly the nation's (Québécois: Quebec's)
+    by_text, by_cultures = {}, {}
+    for key, text in sorted(localization.items()):
+        if key.endswith('_ADJ'):
+            by_text.setdefault(text, key)
+    for tag, country in sorted(all_countries.items()):
+        by_cultures.setdefault(frozenset(country.cultures), f'{tag}_ADJ')
+    nations = [Nation(name, codes, name_key=by_text.get(name) or by_cultures.get(frozenset(codes)))
+               for name, codes in hand_nations.items()]
     hand_codes = {n.code for n in nations}
     formable_nations = [n for n in formable_nations if n.code not in hand_codes]
     return nations + sorted(formable_nations, key=lambda n: (-len(n.cultures), not n.major, n.code))
@@ -128,9 +139,9 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
     assigned = {tag for tags in assignments.values() for tag in tags}
     sets = {}
 
-    def join(code, name, source, tag):
+    def join(code, name, source, tag, name_key):
         if code not in sets:
-            sets[code] = CultureSet(name, code, source)
+            sets[code] = CultureSet(name, code, source, name_key)
         sets[code].countries.append(tag)
 
     def nation_of(culture_codes):
@@ -142,23 +153,23 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
             continue
         nation = nation_of(country.cultures)
         if nation:
-            join(nation.code, nation.name, cultures[nation.cultures[0]], country.code)
+            join(nation.code, nation.name, cultures[nation.cultures[0]], country.code, nation.name_key)
         elif len(country.cultures) == 1:
             source = cultures[country.cultures[0]]
-            join(source.code, source.name, source, country.code)
+            join(source.code, source.name, source, country.code, source.code)
         else:
             several.append(country)
     for country in several:
         first = country.cultures[0]
         nation = nation_of([first])
         if country.code in formables or country.code in config.OWN_SETS:
-            join(name_to_code(country.adj), country.adj, cultures[first], country.code)
+            join(name_to_code(country.adj), country.adj, cultures[first], country.code, f'{country.code}_ADJ')
         elif nation:
-            join(nation.code, nation.name, cultures[nation.cultures[0]], country.code)
+            join(nation.code, nation.name, cultures[nation.cultures[0]], country.code, nation.name_key)
         elif first in sets:
             sets[first].countries.append(country.code)
         else:
-            join(name_to_code(country.adj), country.adj, cultures[first], country.code)
+            join(name_to_code(country.adj), country.adj, cultures[first], country.code, f'{country.code}_ADJ')
 
     country_codes = {country.code for country in countries}
     nations_by_code = {nation.code: nation for nation in nations}
@@ -166,12 +177,12 @@ def get_culture_sets(countries, cultures, nations, formables, config, warn, hand
         tags = [tag for tag in tags if tag in country_codes]
         if code not in sets and code in nations_by_code:
             nation = nations_by_code[code]
-            sets[code] = CultureSet(nation.name, code, cultures[nation.cultures[0]])
+            sets[code] = CultureSet(nation.name, code, cultures[nation.cultures[0]], nation.name_key)
         if code not in sets:
             if code not in cultures:
                 warn(f"assignment target {code} is neither a set nor a culture; skipped {tags}")
                 continue
-            sets[code] = CultureSet(cultures[code].name, code, cultures[code])
+            sets[code] = CultureSet(cultures[code].name, code, cultures[code], code)
         sets[code].countries.extend(tags)
 
     for code, culture_code in source_cultures.items():
