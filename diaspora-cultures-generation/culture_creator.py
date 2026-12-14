@@ -13,6 +13,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import config
+import translations
 import writers
 import pdx_parser
 from country import get_countries
@@ -25,10 +26,6 @@ from heritage import get_heritage_traits, get_heritage_groups
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MOD_DIR = REPO_ROOT / 'diaspora-cultures'
-
-# The game's languages besides English, which get copies of the English localization.
-OTHER_LANGUAGES = ['braz_por', 'french', 'german', 'japanese', 'korean', 'polish', 'russian',
-                   'simp_chinese', 'spanish', 'turkish']
 
 warnings = []
 
@@ -46,14 +43,16 @@ def find_game_dir(argument):
     sys.exit("Couldn't find the game. Pass --game-dir with the path to Victoria 3's `game` folder.")
 
 
-def copy_localization(mod_dir):
-    """Copy every English localization file of the mod, generated or hand-written, to the
-    other languages. The game shows a missing key as the key itself, so without a copy players
-    of those languages would see american_east_asian instead of East Asian-American."""
+def copy_localization(mod_dir, skip):
+    """Copy the English localization files of the mod that have no translation (all but those
+    named in skip) to the other languages. The game shows a missing key as the key itself, so
+    without a copy players of those languages would see the key instead of the text."""
     for path in sorted((mod_dir / 'localization' / 'english').glob('*_l_english.yml')):
+        if path.name in skip:
+            continue
         lines = path.read_text(encoding='utf-8-sig').splitlines()
         assert lines[0].strip() == 'l_english:', path
-        for language in OTHER_LANGUAGES:
+        for language in translations.LANGUAGES:
             text = '\n'.join([f"l_{language}:",
                               f" # Copied from localization/english/{path.name} by culture_creator.py,",
                               f" # until there's a translation. Edit the English file, not this one."]
@@ -270,11 +269,29 @@ def main():
         'common/scripted_effects/diaspora_group_effects.txt': writers.group_effects_file(groups),
         'common/scripted_triggers/diaspora_group_triggers.txt': writers.group_triggers_file(groups, config.UNASSIMILATED_HERITAGES),
         'common/script_values/diaspora_group_values.txt': writers.group_values_file(groups),
-        'localization/english/diaspora_cultures_l_english.yml': writers.localization_file(culture_sets, new_heritages),
+        'localization/english/diaspora_cultures_l_english.yml':
+            writers.localization_file('english', culture_sets, new_heritages),
     }
+    groups_by_suffix = {g.suffix: g for g in groups}
+    for language in translations.LANGUAGES:
+        translator = translations.Translator(game_dir, language, localization, all_countries)
+        heritage_names = {g.diaspora_heritage: translator.heritage_name(g) for g in groups
+                          if g.diaspora_heritage in new_heritages}
+        culture_names = {culture.code: translator.culture_name(culture_set, groups_by_suffix[suffix])
+                         for culture_set in culture_sets for suffix, culture in culture_set.cultures.items()}
+        translator.disambiguate(culture_names, {culture.code: culture_set for culture_set in culture_sets
+                                                for culture in culture_set.cultures.values()})
+        duplicated = len(culture_names) - len(set(culture_names.values()))
+        if duplicated:
+            warn(f"{language}: {duplicated} diaspora cultures share a name with another")
+        outputs[f'localization/{language}/diaspora_cultures_l_{language}.yml'] = writers.localization_file(
+            language, culture_sets, heritage_names, culture_names)
+        if translator.untranslated:
+            warn(f"{language}: the game has no translation for {len(translator.untranslated)} names, "
+                 f"such as {sorted(translator.untranslated)[0]}; the English stands in")
     for relative_path, text in outputs.items():
         write_text(MOD_DIR / relative_path, text)
-    copy_localization(MOD_DIR)
+    copy_localization(MOD_DIR, skip={'diaspora_cultures_l_english.yml'})
 
     print(f"{len(culture_sets)} culture sets, {len(generated)} diaspora cultures, "
           f"{len(groups)} heritage groups, {len(new_heritages)} new heritage traits")

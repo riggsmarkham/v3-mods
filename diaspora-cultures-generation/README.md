@@ -19,7 +19,7 @@ It rewrites these files in `diaspora-cultures/`:
 - `common/scripted_effects/diaspora_assignment_effect.txt`: which culture each country uses for each group
 - `common/scripted_effects/diaspora_group_effects.txt`, `common/scripted_triggers/diaspora_group_triggers.txt`, `common/script_values/diaspora_group_values.txt`: per-group dispatch
 - `localization/english/diaspora_cultures_l_english.yml`
-- `localization/<language>/`: copies of every English localization file, generated and hand-written, for the game's other ten languages
+- `localization/<language>/diaspora_cultures_l_<language>.yml`: the same names in the game's other ten languages, built from the game's own translations (see `translations.py`)
 
 The hand-written logic is in `diaspora_effects.txt`, `diaspora_triggers.txt`, `diaspora_values.txt`,
 `diaspora_on_actions.txt` and `common/defines/diaspora_defines.txt`.
@@ -66,6 +66,7 @@ about entries that change nothing.
 - `checks.py`: checks on `config.py`, for entries that change nothing and for mistakes
 - `culture.py`, `country.py`, `heritage.py`: game data models
 - `writers.py`: text of each generated file
+- `translations.py`: how the culture and heritage names are put together in each language
 - `pdx_parser.py`: parser for Paradox script files
 - `validate_mod.py`: static checks of the generated mod against the game
 - `workshop_description.txt`: the Steam Workshop description, in Steam's BBCode

@@ -13,12 +13,18 @@ def cultures_file(culture_sets):
     return GENERATED_HEADER + ''.join(c.file_format() for c in all_cultures(culture_sets))
 
 
-def localization_file(culture_sets, new_heritages):
-    lines = ["l_english:"]
-    for heritage, name in sorted(new_heritages.items()):
-        lines.append(f' {heritage}: "{name}"')
+def localization_file(language, culture_sets, heritage_names, culture_names=None):
+    """The names of the new heritage traits and of every generated culture in one language.
+    culture_names maps culture codes to names; without it, the cultures' English names."""
+    def quoted(text):
+        return text.replace('"', '\\"')
+
+    lines = [f"l_{language}:"]
+    for heritage, name in sorted(heritage_names.items()):
+        lines.append(f' {heritage}: "{quoted(name)}"')
     for culture in all_cultures(culture_sets):
-        lines.append(f' {culture.code}: "{culture.name}"')
+        name = culture_names[culture.code] if culture_names else culture.name
+        lines.append(f' {culture.code}: "{quoted(name)}"')
     return '\n'.join(lines) + '\n'
 
 
