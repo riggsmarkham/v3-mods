@@ -1,7 +1,5 @@
 ﻿l_turkish:
- # Copied from localization/english/diaspora_events_l_english.yml by culture_creator.py,
- # until there's a translation. Edit the English file, not this one.
- diaspora_spawning.1.t: "The [SCOPE.sCulture('diaspora_culture').GetName] Community"
- diaspora_spawning.1.d: "Across [ROOT.GetCountry.GetName], families who came from distant lands have put down roots. Their children speak our language and keep our customs, yet they have not forgotten where their parents came from. A new identity has taken shape among them: [SCOPE.sCulture('diaspora_culture').GetName]. From now on, newcomers of their heritage will gradually join this community."
- diaspora_spawning.1.f: "\"My grandmother still sings the old songs. I sing them too, only in a different language.\""
- diaspora_spawning.1.a: "They are part of our story now."
+ diaspora_spawning.1.t: "Yeni bir topluluk: [SCOPE.sCulture('diaspora_culture').GetName]"
+ diaspora_spawning.1.d: "Ülkemizde uzak diyarlardan gelen aileler kök saldı. Çocukları dilimizi konuşuyor ve geleneklerimizi yaşatıyor, ama ebeveynlerinin nereden geldiğini unutmadılar. Aralarında yeni bir kimlik şekillendi: [SCOPE.sCulture('diaspora_culture').GetName]. Bundan böyle aynı kökenden gelen yeni gelenler yavaş yavaş bu topluluğa katılacak."
+ diaspora_spawning.1.f: "“Büyükannem hâlâ eski şarkıları söylüyor. Ben de söylüyorum, sadece başka bir dilde.”"
+ diaspora_spawning.1.a: "Artık onlar da tarihimizin bir parçası."

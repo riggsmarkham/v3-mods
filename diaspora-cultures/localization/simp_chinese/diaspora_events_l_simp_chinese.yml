@@ -1,7 +1,5 @@
 ﻿l_simp_chinese:
- # Copied from localization/english/diaspora_events_l_english.yml by culture_creator.py,
- # until there's a translation. Edit the English file, not this one.
- diaspora_spawning.1.t: "The [SCOPE.sCulture('diaspora_culture').GetName] Community"
- diaspora_spawning.1.d: "Across [ROOT.GetCountry.GetName], families who came from distant lands have put down roots. Their children speak our language and keep our customs, yet they have not forgotten where their parents came from. A new identity has taken shape among them: [SCOPE.sCulture('diaspora_culture').GetName]. From now on, newcomers of their heritage will gradually join this community."
- diaspora_spawning.1.f: "\"My grandmother still sings the old songs. I sing them too, only in a different language.\""
- diaspora_spawning.1.a: "They are part of our story now."
+ diaspora_spawning.1.t: "新的群体：[SCOPE.sCulture('diaspora_culture').GetName]"
+ diaspora_spawning.1.d: "在我国，来自远方的家庭已经扎下了根。他们的子女说我们的语言、守我们的习俗，却没有忘记父母来自何方。一种新的身份在他们之中形成：[SCOPE.sCulture('diaspora_culture').GetName]。从今往后，同一出身的新移民将逐渐融入这个群体。"
+ diaspora_spawning.1.f: "“我的祖母仍在唱那些老歌。我也唱，只是换了一种语言。”"
+ diaspora_spawning.1.a: "他们如今是我们历史的一部分。"

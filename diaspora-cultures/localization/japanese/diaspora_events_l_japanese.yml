@@ -1,7 +1,5 @@
 ﻿l_japanese:
- # Copied from localization/english/diaspora_events_l_english.yml by culture_creator.py,
- # until there's a translation. Edit the English file, not this one.
- diaspora_spawning.1.t: "The [SCOPE.sCulture('diaspora_culture').GetName] Community"
- diaspora_spawning.1.d: "Across [ROOT.GetCountry.GetName], families who came from distant lands have put down roots. Their children speak our language and keep our customs, yet they have not forgotten where their parents came from. A new identity has taken shape among them: [SCOPE.sCulture('diaspora_culture').GetName]. From now on, newcomers of their heritage will gradually join this community."
- diaspora_spawning.1.f: "\"My grandmother still sings the old songs. I sing them too, only in a different language.\""
- diaspora_spawning.1.a: "They are part of our story now."
+ diaspora_spawning.1.t: "新たな共同体：[SCOPE.sCulture('diaspora_culture').GetName]"
+ diaspora_spawning.1.d: "我が国では、遠い土地からやって来た家族が根を下ろした。その子どもたちは我々の言葉を話し、我々の慣習を守っているが、親がどこから来たのかを忘れてはいない。彼らの間に新たなアイデンティティが生まれた：[SCOPE.sCulture('diaspora_culture').GetName]。今後、同じ出自を持つ新来者たちは、少しずつこの共同体に加わっていくだろう。"
+ diaspora_spawning.1.f: "「祖母は今も昔の歌を歌っている。私も歌う、ただし違う言葉で。」"
+ diaspora_spawning.1.a: "彼らは今や我々の歴史の一部だ。"

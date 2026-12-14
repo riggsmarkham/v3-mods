@@ -1,7 +1,5 @@
 ﻿l_french:
- # Copied from localization/english/diaspora_events_l_english.yml by culture_creator.py,
- # until there's a translation. Edit the English file, not this one.
- diaspora_spawning.1.t: "The [SCOPE.sCulture('diaspora_culture').GetName] Community"
- diaspora_spawning.1.d: "Across [ROOT.GetCountry.GetName], families who came from distant lands have put down roots. Their children speak our language and keep our customs, yet they have not forgotten where their parents came from. A new identity has taken shape among them: [SCOPE.sCulture('diaspora_culture').GetName]. From now on, newcomers of their heritage will gradually join this community."
- diaspora_spawning.1.f: "\"My grandmother still sings the old songs. I sing them too, only in a different language.\""
- diaspora_spawning.1.a: "They are part of our story now."
+ diaspora_spawning.1.t: "Une nouvelle communauté : [SCOPE.sCulture('diaspora_culture').GetName]"
+ diaspora_spawning.1.d: "Dans notre pays, des familles venues de terres lointaines ont pris racine. Leurs enfants parlent notre langue et partagent nos coutumes, sans pour autant oublier d'où venaient leurs parents. Une nouvelle identité est née parmi eux : [SCOPE.sCulture('diaspora_culture').GetName]. Désormais, les nouveaux arrivants de même origine rejoindront peu à peu cette communauté."
+ diaspora_spawning.1.f: "« Ma grand-mère chante encore les vieilles chansons. Je les chante aussi, mais dans une autre langue. »"
+ diaspora_spawning.1.a: "Ils font désormais partie de notre histoire."

@@ -22,7 +22,8 @@ It rewrites these files in `diaspora-cultures/`:
 - `localization/<language>/diaspora_cultures_l_<language>.yml`: the same names in the game's other ten languages, built from the game's own translations (see `translations.py`)
 
 The hand-written logic is in `diaspora_effects.txt`, `diaspora_triggers.txt`, `diaspora_values.txt`,
-`diaspora_on_actions.txt` and `common/defines/diaspora_defines.txt`.
+`diaspora_on_actions.txt`, `common/defines/diaspora_defines.txt`, and the event's text in
+`localization/<language>/diaspora_events_l_<language>.yml` for each language.
 
 Then check the result against the game:
 

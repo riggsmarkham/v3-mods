@@ -43,23 +43,6 @@ def find_game_dir(argument):
     sys.exit("Couldn't find the game. Pass --game-dir with the path to Victoria 3's `game` folder.")
 
 
-def copy_localization(mod_dir, skip):
-    """Copy the English localization files of the mod that have no translation (all but those
-    named in skip) to the other languages. The game shows a missing key as the key itself, so
-    without a copy players of those languages would see the key instead of the text."""
-    for path in sorted((mod_dir / 'localization' / 'english').glob('*_l_english.yml')):
-        if path.name in skip:
-            continue
-        lines = path.read_text(encoding='utf-8-sig').splitlines()
-        assert lines[0].strip() == 'l_english:', path
-        for language in translations.LANGUAGES:
-            text = '\n'.join([f"l_{language}:",
-                              f" # Copied from localization/english/{path.name} by culture_creator.py,",
-                              f" # until there's a translation. Edit the English file, not this one."]
-                             + lines[1:]) + '\n'
-            write_text(mod_dir / 'localization' / language / path.name.replace('_l_english', f'_l_{language}'), text)
-
-
 def get_strategic_regions(game_dir):
     """Map each state region to its strategic region."""
     regions = {}
@@ -291,7 +274,6 @@ def main():
                  f"such as {sorted(translator.untranslated)[0]}; the English stands in")
     for relative_path, text in outputs.items():
         write_text(MOD_DIR / relative_path, text)
-    copy_localization(MOD_DIR, skip={'diaspora_cultures_l_english.yml'})
 
     print(f"{len(culture_sets)} culture sets, {len(generated)} diaspora cultures, "
           f"{len(groups)} heritage groups, {len(new_heritages)} new heritage traits")
