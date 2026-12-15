@@ -1,0 +1,5 @@
+﻿l_german:
+ diaspora_spawning.1.t: "Eine neue Gemeinschaft: [SCOPE.sCulture('diaspora_culture').GetName]"
+ diaspora_spawning.1.d: "In unserem Land haben Familien aus fernen Ländern Wurzeln geschlagen. Ihre Kinder sprechen unsere Sprache und pflegen unsere Bräuche, doch sie haben nicht vergessen, woher ihre Eltern kamen. Unter ihnen ist eine neue Identität entstanden: [SCOPE.sCulture('diaspora_culture').GetName]. Von nun an werden sich Neuankömmlinge derselben Herkunft nach und nach dieser Gemeinschaft anschließen."
+ diaspora_spawning.1.f: "„Meine Großmutter singt noch immer die alten Lieder. Ich singe sie auch, nur in einer anderen Sprache.“"
+ diaspora_spawning.1.a: "Sie sind jetzt Teil unserer Geschichte."

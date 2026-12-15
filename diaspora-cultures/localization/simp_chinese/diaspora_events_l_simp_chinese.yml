@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ diaspora_spawning.1.t: "新的群体：[SCOPE.sCulture('diaspora_culture').GetName]"
+ diaspora_spawning.1.d: "在我国，来自远方的家庭已经扎下了根。他们的子女说我们的语言、守我们的习俗，却没有忘记父母来自何方。一种新的身份在他们之中形成：[SCOPE.sCulture('diaspora_culture').GetName]。从今往后，同一出身的新移民将逐渐融入这个群体。"
+ diaspora_spawning.1.f: "“我的祖母仍在唱那些老歌。我也唱，只是换了一种语言。”"
+ diaspora_spawning.1.a: "他们如今是我们历史的一部分。"

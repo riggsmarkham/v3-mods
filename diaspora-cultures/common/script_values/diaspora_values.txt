@@ -1,12 +1,74 @@
-﻿assimilation_ratio = {
-    if = {
-        limit = { is_pop_type = slaves }
-        add = 0.01
-    } else_if = {
-        limit = { owner.has_institution = institution_schools }
-        add = 0.002
-        multiply  = owner.institution:institution_schools.investment
-    } else = {
-        add = 0.001
-    }
+﻿# Tuning
+diaspora_spawn_min_population = 10000	# people of a heritage group a country needs before its diaspora culture appears
+diaspora_spawn_min_community = 1000	# people that make a community: it also needs them in one state, and of each of two cultures
+diaspora_spawn_seed_fraction = 0.1		# share of those people who join the new culture the moment it appears
+diaspora_slave_assimilation_mult = 5	# enslaved people lose their original culture this much faster
+
+# Pop scope. The share of the pop that is one person. Whenever any of a pop assimilates, at least
+# this much does, as with vanilla assimilation (NPops MIN_ASSIMILATION): otherwise a pop of a few
+# hundred, at 0.2% a month, would never lose a whole person.
+diaspora_one_person_share = {
+	value = 1
+	divide = total_size
+	max = 1
+}
+
+# Pop scope. How the state's assimilation modifiers (laws, decrees, institutions) scale
+# assimilation, like vanilla's: 0 when they block it.
+diaspora_assimilation_mult = {
+	value = 1
+	add = state.modifier:state_assimilation_mult
+	min = 0
+}
+
+# Pop scope. How the pop's culture's fervor slows its assimilation, as it slows vanilla's
+# (NPops CULTURAL_FERVOR_ASSIMILATIOM_EFFECT, 0.01 "harder" per point of fervor). Vanilla doesn't
+# document the formula; this takes it as 1% slower per point, so none at all at 100 fervor.
+diaspora_fervor_mult = {
+	value = 1
+	subtract = {
+		value = culture.culture_current_fervor
+		multiply = define:NPops|CULTURAL_FERVOR_ASSIMILATIOM_EFFECT
+	}
+	min = 0
+}
+
+# Pop scope. The share of the pop that assimilates into its diaspora culture each month.
+diaspora_assimilation_rate = {
+	value = define:NPops|ASSIMILATION_RATE
+	multiply = diaspora_assimilation_mult
+	multiply = diaspora_fervor_mult
+	if = {
+		limit = { is_pop_type = slaves }
+		multiply = diaspora_slave_assimilation_mult
+	}
+	if = {
+		limit = {
+			diaspora_assimilation_mult > 0
+			diaspora_fervor_mult > 0
+		}
+		min = diaspora_one_person_share
+	}
+}
+
+# Culture scope, root = a country. People of this culture in the country's host states who could
+# assimilate into a diaspora culture there.
+diaspora_culture_eligible_population = {
+	value = 0
+	every_scope_pop = {
+		limit = {
+			state = {
+				owner = root
+				diaspora_state_hosts_diaspora = yes
+			}
+			diaspora_pop_can_assimilate = yes
+		}
+		add = total_size
+	}
+}
+
+# Pop scope. The share of the pop that joins a diaspora culture the moment it appears.
+diaspora_spawn_seed_share = {
+	value = diaspora_spawn_seed_fraction
+	min = diaspora_one_person_share
 }

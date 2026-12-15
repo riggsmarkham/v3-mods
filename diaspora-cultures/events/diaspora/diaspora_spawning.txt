@@ -1,12 +1,16 @@
 ﻿namespace = diaspora_spawning
 
+# Fired by diaspora_spawn_group, for players only, with scope:diaspora_culture saved.
 diaspora_spawning.1 = {
 	type = country_event
+	placement = root
+
 	title = diaspora_spawning.1.t
 	desc = diaspora_spawning.1.d
 	flavor = diaspora_spawning.1.f
-	is_popup = yes
-	
+
+	duration = 3
+
 	event_image = {
 		video = "europenorthamerica_rich_and_poor"
 	}
@@ -15,47 +19,12 @@ diaspora_spawning.1 = {
 
 	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 
-	duration = 3
-
 	trigger = {
-		NOT = { has_variable = indigenous_american_diaspora_spawned }
-		has_variable = indigenous_american_diaspora_culture
-		any_scope_culture = {
-			has_discrimination_trait = indigenous_american_heritage
-			culture_is_discriminated_in = root
-			any_scope_pop = {
-				owner = root
-				state = { is_incorporated = yes }
-			}
-			count > 2
-		}
-	}
-
-	immediate = {
-		this.var:indigenous_american_diaspora_culture = {
-			save_scope_as = new_culture
-		}
-		set_variable = indigenous_american_diaspora_spawned
+		exists = scope:diaspora_culture
 	}
 
 	option = {
 		name = diaspora_spawning.1.a
-		every_scope_state = {
-			limit = { is_incorporated = yes }
-			state_region = { add_homeland = scope:new_culture }
-		}
-        every_scope_pop = {
-			limit = {
-				culture = {
-					has_discrimination_trait = indigenous_american_heritage
-					NOT = { has_homeland = prev.state }
-				}
-				state = { is_incorporated = yes }
-			}
-			change_pop_culture = {
-				target = scope:new_culture
-				value = 0.2
-			}
-		}
+		default_option = yes
 	}
 }

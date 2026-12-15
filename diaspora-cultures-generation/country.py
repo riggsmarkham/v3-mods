@@ -1,34 +1,31 @@
-import re
-import file_utils
+import pdx_parser
+
 
 class Country:
-    def __init__(self, input):
-        self.code = re.search(r'(\w{3})\s*=\s*{.*', input, re.DOTALL).group(1)
+    def __init__(self, code, block):
+        self.code = code
         self.adj = ''
-        self.color = []
-        self.country_type = re.search(r'.*country_type\s*=\s*(\w+)', input, re.DOTALL).group(1)
-        self.tier = re.search(r'.*tier\s*=\s*(\w+)', input, re.DOTALL).group(1)
-        self.cultures = re.search(r'.*cultures\s*=\s*{([^}]*)}', input, re.DOTALL).group(1).strip().split()
-        capital_match = re.search(r'.*\scapital\s*=\s*(\w+)', input, re.DOTALL)
-        self.capital = capital_match.group(1) if capital_match != None else ""
-        named_match = re.search(r'.*is_named_from_capital\s*=\s*(\w+)', input, re.DOTALL)
-        self.is_named_from_capital = named_match != None and named_match.group(1) == "yes"
+        self.country_type = block.get('country_type', '')
+        self.tier = block.get('tier', '')
+        self.cultures = block.get_list('cultures')
+        self.capital = block.get('capital', '')
+        self.is_dynamic = block.get('dynamic_country_definition') == 'yes'
 
-    def __str__(self) -> str:
+    def __str__(self):
         return self.code
 
-def get_countries(country_files, country_name_files):
-    country_adj_dict = {}
-    adj_pattern = r'([\w-]+)_[Aa][Dd][Jj]:.*?"(.+?)"'
-    for filename in country_name_files:
-        with open(filename, 'r', encoding="utf-8") as file:
-            data = file.read()
-            matches = re.finditer(adj_pattern, data)
-            for match in matches:
-                country_adj_dict[match.group(1)] = match.group(2)
-    elements = file_utils.files_to_elements(country_files)
-    countries = [Country(element) for element in elements]
-    for parsed_country in countries:
-        if parsed_country.code in country_adj_dict:
-            parsed_country.adj = country_adj_dict[parsed_country.code]
+    def __repr__(self):
+        return self.code
+
+
+def get_countries(country_definitions_dir, localization):
+    """Parse every country definition, attaching the English adjective."""
+    countries = {}
+    for path in sorted(country_definitions_dir.glob('*.txt')):
+        block = pdx_parser.parse_file(path)
+        for code, _, value in block.pairs():
+            if isinstance(value, pdx_parser.Block):
+                country = Country(code, value)
+                country.adj = localization.get(f'{code}_ADJ', '')
+                countries[code] = country
     return countries

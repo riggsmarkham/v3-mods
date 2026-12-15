@@ -1,0 +1,5 @@
+﻿l_korean:
+ diaspora_spawning.1.t: "새로운 공동체: [SCOPE.sCulture('diaspora_culture').GetName]"
+ diaspora_spawning.1.d: "우리나라에 먼 땅에서 건너온 가족들이 뿌리를 내렸습니다. 그 자녀들은 우리말을 쓰고 우리의 관습을 따르지만, 부모가 어디에서 왔는지 잊지 않았습니다. 그들 사이에서 새로운 정체성이 형성되었습니다: [SCOPE.sCulture('diaspora_culture').GetName]. 이제부터 같은 출신의 새 이주민들은 점차 이 공동체에 합류하게 될 것입니다."
+ diaspora_spawning.1.f: "“할머니는 아직도 옛 노래를 부르십니다. 저도 그 노래를 부릅니다. 다만 다른 언어로요.”"
+ diaspora_spawning.1.a: "이제 그들은 우리 역사의 일부입니다."

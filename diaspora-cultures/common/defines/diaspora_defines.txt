@@ -1,0 +1,6 @@
+﻿NPops = {
+	# Vanilla assimilation now only moves pops into a culture of their own heritage group.
+	# Crossing heritage groups is this mod's job: a country's immigrants assimilate into the
+	# diaspora culture for their group (East Asian-American, African-British, ...) instead.
+	ALLOW_ASSIMILATION_REQUIRE_HERITAGE_GROUP = yes
+}

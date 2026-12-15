@@ -1,0 +1,66 @@
+﻿# In all of these, root is the country whose diaspora cultures are being handled.
+
+# State scope. The states where diaspora communities form: the country's incorporated
+# states that are homelands of its primary cultures.
+diaspora_state_hosts_diaspora = {
+	is_incorporated = yes
+	is_homeland_of_country_cultures = root
+}
+
+# Culture scope. Is this a diaspora culture the mod has made active in some country? The mod
+# gives homelands only to those (global list diaspora_cultures, filled by diaspora_spawn_group),
+# so only their homelands are the mod's to remove. Vanilla cultures used as diaspora cultures,
+# such as afro_american, never go on the list.
+diaspora_is_mod_culture = {
+	is_target_in_global_variable_list = { name = diaspora_cultures target = this }
+}
+
+# State region scope. Does a state here host diaspora culture $CULTURE$: is it a core state of a
+# country where $CULTURE$ is active? Then $CULTURE$ should be a homeland here.
+diaspora_region_hosts_culture = {
+	any_scope_state = {
+		is_incorporated = yes
+		is_homeland_of_country_cultures = owner
+		owner = { diaspora_has_active_culture = { CULTURE = $CULTURE$ } }
+	}
+}
+
+# Pop scope. Can this pop assimilate into a diaspora culture? Not if its culture is primary,
+# or shares a heritage group with a primary culture (vanilla assimilation handles those),
+# or keeps its own identity (the Jewish diasporas), or if the pop lives in one of its own
+# culture's homelands.
+diaspora_pop_can_assimilate = {
+	pop_has_primary_culture = no
+	culture = {
+		NOT = { shares_heritage_trait_group_with_any_primary_culture = root }
+		diaspora_keeps_own_culture = no
+		NOT = { has_homeland = prev.state }
+	}
+}
+
+# Country scope. Is the diaspora culture for heritage group $GROUP$ active in this country?
+# It stops being active if the country is reassigned a different culture for the group.
+diaspora_group_is_active = {
+	has_variable = diaspora_$GROUP$
+	var:diaspora_$GROUP$_active ?= var:diaspora_$GROUP$
+}
+
+# Country scope. Has a community of heritage group $GROUP$ grown big enough for its
+# diaspora culture to appear? It needs diaspora_spawn_min_population people in total, a
+# community of diaspora_spawn_min_community people in at least one host state, and communities
+# of at least two cultures. The people needn't be spread out, but they must be diverse:
+# immigrants of a single culture keep it, and a diaspora culture forms where several meet.
+diaspora_group_should_spawn = {
+	has_variable = diaspora_$GROUP$
+	NOT = { diaspora_group_is_active = { GROUP = $GROUP$ } }
+	any_scope_state = {
+		diaspora_state_hosts_diaspora = yes
+		diaspora_state_eligible_population_$GROUP$ >= diaspora_spawn_min_community
+	}
+	diaspora_eligible_population_$GROUP$ >= diaspora_spawn_min_population
+	any_scope_culture = {
+		count >= 2
+		has_discrimination_trait_group = heritage_group_$GROUP$
+		diaspora_culture_eligible_population >= diaspora_spawn_min_community
+	}
+}

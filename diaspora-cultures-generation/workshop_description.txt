@@ -1,0 +1,37 @@
+[h1]Diaspora Cultures[/h1]
+
+Immigrants from distant lands no longer simply become Yankees or Germans. Where people of several cultures of one heritage settle in a country, a new identity forms among them: they speak the country's language and share its customs, but keep their heritage. Chinese and Japanese immigrants to the United States become [b]East Asian-American[/b]; the Circassians, Greeks and Armenians of Egypt become [b]European-Arab[/b].
+
+[h2]What it adds[/h2]
+[list]
+[*]About 1,800 diaspora cultures, one for each nation and heritage group: East Asian-American, African-Arab, European-Japanese, South Asian-British and so on. Each takes its language, religion, traditions and customs from the nation, and its heritage, portraits and half its names from the immigrants' heritage group.
+[*]Countries of one nation share its diaspora cultures: Prussia, Bavaria and a united Germany all have East Asian-German, and the Confederate States share East Asian-American with the Union.
+[*]Vanilla's own diaspora cultures are used where they fit: Afro-American in the United States, Afro-Brazilian in Brazil and Afro-Caribeño across Spanish America.
+[*]An event for the player when a diaspora culture forms in their country.
+[/list]
+
+[h2]How it works[/h2]
+A diaspora culture forms once a country's core states (incorporated states that are homelands of its primary cultures) hold, of one heritage group:
+[list]
+[*]at least 10,000 people who could assimilate,
+[*]communities of at least two different cultures, of 1,000 people each, and
+[*]a community of 1,000 in at least one state.
+[/list]
+Immigrants of a single culture keep it; a shared identity forms only where several meet. When it forms, a tenth of the community joins it at once, and the culture gets homelands in the country's core states. After that, the rest join at vanilla's assimilation rate (0.2% a month), changed by the state's assimilation modifiers and slowed by the culture's fervor, as vanilla assimilation is. Enslaved people assimilate five times as fast. If a state changes hands, its new owner treats the culture's people there as immigrants; if a country stops using a diaspora culture, for example after changing its primary culture, the culture loses its homelands there.
+
+[h2]What changes from vanilla[/h2]
+[list]
+[*]Pops no longer assimilate directly into a culture of another heritage group: immigrants assimilate into the diaspora culture instead. Within a heritage group, assimilation is unchanged.
+[*]Peoples native to a country's part of the world aren't immigrants there, and get no diaspora culture: Native Americans in the United States, Armenians and Greeks in the Ottoman Empire, Africans in the Maghreb. Since they no longer assimilate across heritage groups either, they keep their cultures.
+[*]Jewish cultures keep their identity: they never join a diaspora culture.
+[/list]
+
+[h2]Compatibility[/h2]
+[list]
+[*]Made for game version 1.15.
+[*]Changes the define ALLOW_ASSIMILATION_REQUIRE_HERITAGE_GROUP; mods that change it conflict.
+[*]Countries added by other mods get diaspora cultures through their primary culture, if a vanilla country has it too. Cultures added by other mods get none.
+[*]Best started with a new game. Don't remove it from a save that uses it.
+[*]Needed by every player in multiplayer. Like most mods, it disables achievements.
+[*]In all the game's languages. The culture names are built from the game's own translations (East Asian-American is Ostasiatisch-amerikanisch in German, 東アジア系アメリカ in Japanese), and the event is translated by hand; corrections from native speakers are welcome.
+[/list]

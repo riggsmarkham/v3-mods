@@ -1,0 +1,5 @@
+﻿l_spanish:
+ diaspora_spawning.1.t: "Una nueva comunidad: [SCOPE.sCulture('diaspora_culture').GetName]"
+ diaspora_spawning.1.d: "En nuestro país, familias llegadas de tierras lejanas han echado raíces. Sus hijos hablan nuestra lengua y comparten nuestras costumbres, pero no han olvidado de dónde vinieron sus padres. Entre ellos ha nacido una nueva identidad: [SCOPE.sCulture('diaspora_culture').GetName]. A partir de ahora, los recién llegados de su mismo origen se irán uniendo poco a poco a esta comunidad."
+ diaspora_spawning.1.f: "«Mi abuela todavía canta las viejas canciones. Yo también las canto, solo que en otro idioma.»"
+ diaspora_spawning.1.a: "Ahora forman parte de nuestra historia."
