@@ -1,0 +1,11 @@
+﻿l_english:
+ # Vanilla strings rewritten to report votes. Prose that says "50" matches
+ # election_votes_political_strength_per_vote in common/script_values/election_votes_values.txt.
+
+ ### Election tooltips
+ PROJECTED_VOTES_TOOLTIP: "#header Projected Votes#!\n$PROJECTED_PARTY_POL_STR_FROM_VOTES$\n$TOOLTIP_DELIMITER$\n$PARTY_POL_STR_FROM_VOTES$\n\n$ELECTION_VOTES_VOTES_VS_VOTERS$"
+ PROJECTED_PARTY_POL_STR_FROM_VOTES: "[Party.GetName] is projected to get $ELECTION_VOTES_POLL_VOTES$ [concept_votes] ([Party.GetCurrentPollVotingPowerShare|%0v] of the total), $ELECTION_VOTES_POLL_VOTES_DIFF$ compared to the result of the last [concept_election]\nThey are cast by @population![Party.GetCurrentPollNumVoters|Kv] voters (@population![Party.GetCurrentPollNumVotersDifference|K+=]) and are worth [Party.GetCurrentPollVotingPower|Kv] [concept_political_strength] at $ELECTION_VOTES_PER_VOTE$ per $concept_vote$"
+ PARTY_POL_STR_FROM_VOTES: "Last [concept_election] they got $ELECTION_VOTES_LAST_VOTES$ [concept_votes] ([Party.GetCurrentVotingPowerShare|%0v] of the total)\nThis [SelectLocalization(Party.GetCountry.IsInElectionCampaignPeriod, 'CURRENTLY', '')]provides their Members with [Party.GetCurrentVotingPower|Kv] [concept_political_strength] at $ELECTION_VOTES_PER_VOTE$ per $concept_vote$"
+ PARTY_ELECTION_TOOLTIP: "Candidates from [Party.GetNameNoFormatting|v] received $ELECTION_VOTES_LAST_VOTES$ [concept_votes] ([Party.GetCurrentVotingPowerShare|%1v] of the total) in the last [concept_election]"
+ ELECTION_ENTRY: "#header [Party.GetName] [Party.GetMembersSummary]#!\n[concept_votes]: [SelectLocalization(Party.GetCountry.IsInElectionCampaignPeriod, 'ELECTION_VOTES_POLL_VOTES', 'ELECTION_VOTES_LAST_VOTES')] ($VOTING_POWER_SHARE|%1v$)"
+ ELECTION_VOTER_TURNOUT_TOOLTIP: "#header $TOTAL_VOTERS$#!\n[Election.GetVoterTurnout|v%0] in [GetPlayer.GetName]\n$TOOLTIP_DELIMITER$\n@population![Election.GetTotalVoters|Kv] of @population![Election.GetEligibleVoters|Kv] eligible voters are voting in the election\n\n@information! [Concept('concept_politically_unaligned_aligned', '$concept_politically_unaligned|q$')] [Concept('concept_individual', '$concept_individuals|q$')] will not participate in elections\n\n$ELECTION_VOTES_VOTES_VS_VOTERS$"
