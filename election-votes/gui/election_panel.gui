@@ -392,17 +392,19 @@ types election_panel_types
 												autoresize = yes
 												align = nobaseline
 											}										
+											# election-votes: vote count instead of the share
 											textbox = {
-												raw_text = "[Party.GetCurrentPollVotingPowerShare|%v0]"
+												text = "ELECTION_VOTES_POLL_VOTES"
 												autoresize = yes
 												align = nobaseline
-											}	
+											}
+											# election-votes: share instead of the political strength difference
 											textbox = {
 												parentanchor = vcenter
-												raw_text = "([Party.GetCurrentPollVotingPowerDifference|K+=])"
+												raw_text = "([Party.GetCurrentPollVotingPowerShare|%0])"
 												autoresize = yes
 												align = nobaseline
-											}										
+											}
 										}										
 									}
 								}
