@@ -1,0 +1,13 @@
+{
+    "name": "Election Votes",
+    "id": "com.riggsmarkham.election-votes-mod",
+    "version": "0.1",
+    "game_id": "victoria3",
+    "supported_game_version": "1.15.*",
+    "short_description": "Counts elections in actual votes: every 50 political strength from voting is one vote, so plural votes, literacy tests and turnout show up as real vote totals.",
+    "tags": ["politics","elections","ui"],
+    "relationships": [],
+    "game_custom_data" : {
+      "multiplayer_synchronized" : true
+    }
+}
