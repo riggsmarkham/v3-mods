@@ -13,3 +13,12 @@
 # The election engine already decides vote shares by voting power, so dividing by this
 # value turns the same result into a vote count without changing who wins.
 election_votes_political_strength_per_vote = 50
+
+# The UI multiplies by this instead of dividing by the value above. Voting power runs into the
+# billions for large countries with universal suffrage, and a fixed point division scales its
+# numerator up before dividing, so multiplying by the small reciprocal keeps the intermediate
+# value far smaller.
+election_votes_per_political_strength = {
+	value = 1
+	divide = election_votes_political_strength_per_vote
+}
