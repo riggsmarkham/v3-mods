@@ -10,4 +10,4 @@
  ELECTION_VOTES_LAST_RESULT: "[Party.GetCurrentVotingPowerShare|%1]\n$ELECTION_VOTES_LAST_VOTES$ votes"
 
  # Why the vote count and the voter count differ
- ELECTION_VOTES_VOTES_VS_VOTERS: "@information! Each [concept_vote] is worth #v 50#! [concept_political_strength]. Some franchises let voters cast extra $concept_votes$, while literacy requirements, discrimination and partial [Concept('concept_incorporated_state','$concept_incorporation|q$')] keep some voters' $concept_votes$ from being counted, so the number of $concept_votes$ can be higher or lower than the number of voters."
+ ELECTION_VOTES_VOTES_VS_VOTERS: "@information! Each [Concept('concept_votes','$concept_vote|q$')] is worth #v 50#! [concept_political_strength]. Some franchises let voters cast extra $concept_votes$, while literacy requirements, discrimination and partial [Concept('concept_incorporated_state','$concept_incorporation|q$')] keep some voters' $concept_votes$ from being counted, so the number of $concept_votes$ can be higher or lower than the number of voters."
