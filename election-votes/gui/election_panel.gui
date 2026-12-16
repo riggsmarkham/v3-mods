@@ -519,12 +519,12 @@ types election_panel_types
 						parentanchor = hcenter
 						
 						addcolumn = 180
-						addrow = 85
+						addrow = 100 # election-votes: room for the vote count line
 						datamodel_wrap = 3
 
 						item = {
                             widget = {
-								size = { 175 80 }
+								size = { 175 95 } # election-votes: was 80
 								
 								background = {
 									using = entry_bg_simple
@@ -542,7 +542,8 @@ types election_panel_types
 									textbox = {
 										layoutpolicy_horizontal = expanding
 										layoutpolicy_vertical = expanding
-										raw_text = "[Party.GetCurrentVotingPowerShare|%1]"
+										text = "ELECTION_VOTES_LAST_RESULT" # election-votes: share and vote count
+										multiline = yes # election-votes: two lines
 										tooltip = "PARTY_ELECTION_TOOLTIP"
 										align = center|nobaseline
 									}
