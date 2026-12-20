@@ -1,0 +1,13 @@
+﻿l_english:
+ # Vote counts: political strength from voting times election_votes_per_political_strength (1/50).
+ # All of these need a Party in context.
+ ELECTION_VOTES_POLL_VOTES: "[Multiply_CFixedPoint( Party.GetCurrentPollVotingPower, Party.GetCountry.MakeScope.ScriptValue('election_votes_per_political_strength') )|vK]"
+ ELECTION_VOTES_POLL_VOTES_DIFF: "[Multiply_CFixedPoint( Party.GetCurrentPollVotingPowerDifference, Party.GetCountry.MakeScope.ScriptValue('election_votes_per_political_strength') )|K+=]"
+ ELECTION_VOTES_LAST_VOTES: "[Multiply_CFixedPoint( Party.GetCurrentVotingPower, Party.GetCountry.MakeScope.ScriptValue('election_votes_per_political_strength') )|vK]"
+ ELECTION_VOTES_PER_VOTE: "[Party.GetCountry.MakeScope.ScriptValue('election_votes_political_strength_per_vote')|v0]"
+
+ # Last election results grid in the election panel
+ ELECTION_VOTES_LAST_RESULT: "[Party.GetCurrentVotingPowerShare|%1]\n$ELECTION_VOTES_LAST_VOTES$ votes"
+
+ # Why the vote count and the voter count differ
+ ELECTION_VOTES_VOTES_VS_VOTERS: "@information! Each [Concept('concept_votes','$concept_vote|q$')] is worth #v 50#! [concept_political_strength]. Some franchises let voters cast extra $concept_votes$, while literacy requirements, discrimination and partial [Concept('concept_incorporated_state','$concept_incorporation|q$')] keep some voters' $concept_votes$ from being counted, so the number of $concept_votes$ can be higher or lower than the number of voters."
